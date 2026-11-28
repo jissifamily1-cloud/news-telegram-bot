@@ -65,7 +65,6 @@
     ]
    ],
    "seen_urls": [
-    "https://www.itdaily.kr/news/articleView.html?idxno=243266",
     "https://www.industrynews.co.kr/news/articleView.html?idxno=90334",
     "https://www.hidomin.com/news/articleView.html?idxno=731291",
     "https://www.etoday.co.kr/news/view/2653848",
@@ -1564,10 +1563,10 @@
     "https://www.cbci.co.kr/news/articleView.html?idxno=631663",
     "http://www.issuenbiz.com/news/articleView.html?idxno=82112",
     "https://www.jemin.com/news/articleView.html?idxno=848775",
-    "http://www.issuenbiz.com/news/articleView.html?idxno=82097"
+    "http://www.issuenbiz.com/news/articleView.html?idxno=82097",
+    "https://www.pointdaily.co.kr/news/articleView.html?idxno=327771"
    ],
    "seen_titles": [
-    "SK증권,차기각자대표에박삼규·최창훈추천…경영진교체",
     "반도체업계\"美투자세액공제35%일몰연장해야\"",
     "IPTV늘고케이블TV줄고…유료방송시장격차확대",
     "ESS중앙계약시장3차입찰서삼성SDI'압승'…전체물량63%확보",
@@ -3066,10 +3065,11 @@
     "뉴욕증시주간5~7%상승…코스피4,915회복,새주향방은",
     "[뉴스이슈&비즈]GS,동해에1.2GW첫삽…AI전력전쟁뛰어들었다",
     "이재명대통령방문동해AI산업현장…15조원투자로강원경제새판",
-    "공급과잉뚫을까…에쓰오일,9조원'샤힌프로젝트'본격화"
+    "공급과잉뚫을까…에쓰오일,9조원'샤힌프로젝트'본격화",
+    "[증시UP&DOWN]12월첫주'실적방어주'웃고'빚투주'운다"
    ],
    "initialized": true,
-   "last_run": "2026-11-29T04:00:42.899669+09:00"
+   "last_run": "2026-11-29T04:05:22.545540+09:00"
   }
  },
  "press_names": {
