@@ -174,11 +174,13 @@
     [
      "2026-11-28T22:40:26.397285+09:00",
      "임명 3명 신규 항만위원 울산항만공사"
+    ],
+    [
+     "2026-11-28T22:45:26.984154+09:00",
+     "독이었나 리밸런싱 약이었나 유예 국민연금"
     ]
    ],
    "seen_urls": [
-    "https://www.1conomynews.co.kr/news/articleView.html?idxno=51634",
-    "http://www.econonews.co.kr/news/articleView.html?idxno=447810",
     "https://www.news1.kr/industry/general-industry/6368135",
     "https://www.edaily.co.kr/News/Read?newsId=01872886645649984&mediaCodeNo=257",
     "https://biz.heraldcorp.com/article/10951412",
@@ -1676,11 +1678,11 @@
     "https://weekly.khan.co.kr/article/202611282201001",
     "https://www.topstarnews.net/news/articleView.html?idxno=16288588",
     "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202611280036&t=NN",
-    "https://www.ksilbo.co.kr/news/articleView.html?idxno=1073813"
+    "https://www.ksilbo.co.kr/news/articleView.html?idxno=1073813",
+    "https://www.ikbc.co.kr/article/view/kbc202611280048",
+    "https://www.pennmike.com/news/articleView.html?idxno=133015"
    ],
    "seen_titles": [
-    "삼성전자,오늘배당금입금…100주보유하면약39만원",
-    "SK하이닉스주가장중1%대강세,배당락일하락출발뒤상승전환",
     "ADT캡스,'2026KBO수비상'시상…'지키는힘'브랜드가치연결",
     "WSJ\"머스크,삼성전자에반도체장기계약제안…이재용'뭘더해줄수...",
     "삼성SDI,역대최대3차ESS입찰63%수주…SK온37%확보",
@@ -3178,10 +3180,12 @@
     "‘김민석퇴진’친청계집회에5만명모였다?현장영상으로추산해보...",
     "삼성전자·SK하이닉스주가경고…4만원대폭락시나리오의전제는?",
     "SK하닉'298만→111만원'62%뚝떨어지자…\"싸도너무싸지\"칼빼들었다",
-    "울산항만공사,신규항만위원3명임명"
+    "울산항만공사,신규항만위원3명임명",
+    "한성숙총리,삼성·SK하이닉스에청년채용확대요청",
+    "[금융핫이슈]국민연금'리밸런싱유예',독이었나약이었나"
    ],
    "initialized": true,
-   "last_run": "2026-11-28T22:42:28.368189+09:00"
+   "last_run": "2026-11-28T22:45:26.984154+09:00"
   }
  },
  "press_names": {
