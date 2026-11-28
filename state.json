@@ -254,11 +254,13 @@
     [
      "2026-11-29T08:25:19.876788+09:00",
      "개미 급락장에 퇴직연금이 휘청 DC형 갈아탄 노후자금 퇴직했다"
+    ],
+    [
+     "2026-11-29T08:30:34.702308+09:00",
+     "SK온 음악축제 헝가리서 3년째 발달장애인 개최"
     ]
    ],
    "seen_urls": [
-    "http://www.enewstoday.co.kr/news/articleView.html?idxno=2497944",
-    "https://www.dailian.co.kr/news/view/1720480/?sc=Naver",
     "https://view.asiae.co.kr/article/2026112710244124800",
     "https://www.seoulfn.com/news/articleView.html?idxno=644145",
     "https://www.kukinews.com/article/view/kuk202611270054",
@@ -1756,11 +1758,11 @@
     "https://www.newsfreezone.co.kr/news/articleView.html?idxno=721858",
     "https://www.sentv.co.kr/article/view/sentv202611290002",
     "https://www.jnilbo.com/news/articleView.html?idxno=90000087604",
-    "https://www.news1.kr/finance/general-stock/6368961"
+    "https://www.news1.kr/finance/general-stock/6368961",
+    "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202611290010&t=NN",
+    "https://www.straightnews.co.kr/news/articleView.html?idxno=316471"
    ],
    "seen_titles": [
-    "3차ESS정부입찰…삼성SDI63%·SK온37%수주",
-    "상반기유료방송가입자3605만…작년하반기대비10만감소",
     "유료방송가입자반년새10만명감소···IPTV점유율60%돌파",
     "유료방송가입자3605만명…IPTV만웃었다,SO·위성은감소",
     "유료방송가입자감소세지속…IPTV점유율60%돌파",
@@ -3258,10 +3260,12 @@
     "부회장승진'0명'···삼성·SK·현대차,칼바람대신'방패'들어",
     "하반기증시급락에황제주4개로줄어…SK하이닉스도위태",
     "800조호남반도체,美는왜'과잉생산'이라하나",
-    "\"퇴직연금이퇴직했다\"…DC형갈아탄개미노후자금,급락장에'휘청'"
+    "\"퇴직연금이퇴직했다\"…DC형갈아탄개미노후자금,급락장에'휘청'",
+    "1년새330%커진메모리시장…삼성·하이닉스독주",
+    "SK온,헝가리서발달장애인음악축제3년째개최"
    ],
    "initialized": true,
-   "last_run": "2026-11-29T08:25:19.876788+09:00"
+   "last_run": "2026-11-29T08:30:34.702308+09:00"
   }
  },
  "press_names": {
