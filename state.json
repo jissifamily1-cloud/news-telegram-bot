@@ -126,11 +126,17 @@
     [
      "2026-11-28T23:20:29.161966+09:00",
      "프로축구 포항 승리 광주 잡고 안양 5경기 김천 무패"
+    ],
+    [
+     "2026-11-29T00:05:21.389239+09:00",
+     "서민살이 반도체 엔저에도 팍팍한 주는 시사점 역대급 쏠림"
+    ],
+    [
+     "2026-11-29T00:05:21.389239+09:00",
+     "오고 보고서 트렌드포스 반도체 있다 겨울이"
     ]
    ],
    "seen_urls": [
-    "https://www.g-enews.com/view.php?ud=20261127101945203139bf6e4b2_1",
-    "https://www.viewsnnews.com/article?q=239973",
     "https://news.tf.co.kr/read/national/2394168.htm",
     "https://www.newspost.kr/news/articleView.html?idxno=227852",
     "https://www.mdtoday.co.kr/news/articleView.html?idxno=628108",
@@ -1628,11 +1634,11 @@
     "https://www.sportschosun.com/football/2026-11-28/202611280100176550016355",
     "https://www.koreaittimes.com/news/articleView.html?idxno=159562",
     "http://www.hansbiz.co.kr/news/articleView.html?idxno=888288",
-    "http://www.hansbiz.co.kr/news/articleView.html?idxno=888287"
+    "http://www.hansbiz.co.kr/news/articleView.html?idxno=888287",
+    "https://www.newsis.com/view/NISX20261125_0003883107",
+    "https://www.g-enews.com/view.php?ud=202611270834231699906806b77b_1"
    ],
    "seen_titles": [
-    "SK증권,차기각자대표이사후보에‘박삼규·최창훈’추천",
-    "[오늘증시]대형반도체株밖매수세확장…코스닥로봇·이차전지강세",
     "정부ESS3차입찰,삼성SDI63%확보…SK온37%",
     "정부,증안펀드증액본격시동.\"누구돈으로?\"",
     "민형배시장,호남반도체겨냥한'과잉생산'논리에반박…\"수도권집...",
@@ -3130,10 +3136,12 @@
     "'감재현데뷔골작렬'안양,하스왕희망키운다→제주전1-0승리...광주...",
     "TheAIChipBoom:WhySouthKoreaandTaiwanAreGrowingatDifferentRat",
     "[마켓H]한투연촛불집회…\"공매도금지하고증안기금투입하라\"",
-    "프로축구광주,포항잡고5경기무패…안양·김천승리"
+    "프로축구광주,포항잡고5경기무패…안양·김천승리",
+    "역대급엔저에도서민살이팍팍한日…'반도체쏠림'韓에주는시사점...",
+    "[김대호진단]반도체겨울이오고있다?...트렌드포스보고서"
    ],
    "initialized": true,
-   "last_run": "2026-11-29T00:00:40.400004+09:00"
+   "last_run": "2026-11-29T00:05:21.389239+09:00"
   }
  },
  "press_names": {
