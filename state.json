@@ -4,14 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-11-29T10:45:30.016215+09:00",
-     "비에이치아이 두산퓨얼셀 폭풍쇼 불붙인 에너지 데이터센터가"
-    ],
-    [
-     "2026-11-29T10:50:26.401564+09:00",
-     "앞두고 젠슨황 고용 주간증시전망 바닥 청문회 시험대"
-    ],
-    [
      "2026-11-29T10:55:25.989740+09:00",
      "나눔의 나눠 함께 창원시립 기쁨 SK오션뷰어린이집 아이들과"
     ],
@@ -442,11 +434,13 @@
     [
      "2026-11-29T16:45:26.675812+09:00",
      "자사주 12월 삼성전기 소각 전량 2일"
+    ],
+    [
+     "2026-11-29T16:50:30.918177+09:00",
+     "상장사들 엇갈린 희비 물리보안"
     ]
    ],
    "seen_urls": [
-    "http://www.seouleconews.com/news/articleView.html?idxno=95309",
-    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=508888",
     "https://www.ezyeconomy.com/news/articleView.html?idxno=242289",
     "https://www.wolyo.co.kr/news/articleView.html?idxno=321154",
     "https://www.esgeconomy.com/news/articleView.html?idxno=17578",
@@ -1944,11 +1938,11 @@
     "https://www.segye.com/newsView/20261129508815?OutUrl=naver",
     "https://www.businesspost.co.kr/BP?command=article_view&num=453200",
     "http://www.ftoday.co.kr/news/articleView.html?idxno=370797",
-    "https://www.cbci.co.kr/news/articleView.html?idxno=631707"
+    "https://www.cbci.co.kr/news/articleView.html?idxno=631707",
+    "https://www.dongponews.net/news/articleView.html?idxno=61970",
+    "https://www.boannews.com/news/articleView.html?idxno=147478"
    ],
    "seen_titles": [
-    "추미애,예사롭지않은'치산치수'행보...산불방지대책점검회의도직...",
-    "[화성골드러시]④자동차진화론,모빌리티·에너지·제조플랫폼으로...",
     "대기업IT서비스8社,AI타고매출23조넘겼지만…이익률개선은3곳뿐",
     "전기차넘어ESS수요확대기대…포스코퓨처엠·LG화학관련주'펄펄끓...",
     "삼성전자,역대최대'30조배당'…이재용4488억원받는다",
@@ -3446,10 +3440,12 @@
     "급락장에속속내려놓는왕관…황제주,14개→4개급감",
     "[11월30일자]비즈니스포스트아침의주요기사",
     "SK,K-AI얼라이언스확대…'100개사·기업가치100조원'목표",
-    "삼성전기,12월2일자사주전량소각예정"
+    "삼성전기,12월2일자사주전량소각예정",
+    "최태원화해요청거부한노소영…\"마침표는법원판단이어야\"",
+    "[2026보안이슈결산-12]AI전환속희비엇갈린물리보안상장사들"
    ],
    "initialized": true,
-   "last_run": "2026-11-29T16:45:26.675812+09:00"
+   "last_run": "2026-11-29T16:50:30.918177+09:00"
   }
  },
  "press_names": {
