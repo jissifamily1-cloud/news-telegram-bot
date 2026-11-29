@@ -4,14 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-11-29T09:15:26.681581+09:00",
-     "첫주 한투지주 다우기술 1조 노크 12월 회사채"
-    ],
-    [
-     "2026-11-29T09:15:26.681581+09:00",
-     "구축 규모 생태계 나선다 100조 기업가치"
-    ],
-    [
      "2026-11-29T09:20:29.297680+09:00",
      "수능 사진으로 최교진 책임 대혼란 사표 돌아보 교육부장관"
     ],
@@ -466,11 +458,17 @@
     [
      "2026-11-29T15:05:21.123362+09:00",
      ""
+    ],
+    [
+     "2026-11-29T15:15:27.769957+09:00",
+     "성공적 통합돌봄의 방안 경기도형 경기언론인클럽 안착"
+    ],
+    [
+     "2026-11-29T15:15:27.769957+09:00",
+     "LTE 없이 적용나서 순차 접속 단말 LG유플러스 30일부터 5G 지원"
     ]
    ],
    "seen_urls": [
-    "https://www.mediapen.com/news/view/1140591",
-    "http://www.newsfc.co.kr/news/articleView.html?idxno=82789",
     "https://www.ebn.co.kr/news/articleView.html?idxno=1733240",
     "https://www.job-post.co.kr/news/articleView.html?idxno=241509",
     "http://www.srtimes.kr/news/articleView.html?idxno=218842",
@@ -1968,11 +1966,11 @@
     "https://www.joongboo.com/news/articleView.html?idxno=363743861",
     "https://daily.hankooki.com/news/articleView.html?idxno=1429967",
     "https://www.yna.co.kr/view/AKR20261129034300011?input=1195m",
-    "https://biz.sbs.co.kr/article_hub/20000349546?division=NAVER"
+    "https://biz.sbs.co.kr/article_hub/20000349546?division=NAVER",
+    "https://www.kgnews.co.kr/news/article.html?no=921256",
+    "https://www.kgnews.co.kr/news/article.html?no=921541"
    ],
    "seen_titles": [
-    "코스피4%급등해장중4900선돌파…삼전·닉스4%대상승",
-    "증안펀드에46조배당까지...증시구원투수총출동[마켓딥다이브]",
     "SK케미칼바이오소재'에코젠'커피드리퍼에적용",
     "올해한국증시의'산타랠리'가능성은?...\"글쎄\",\"낮다\"가우세",
     "SK이노베이션'알짜LNG'만료임박…인니현지공들이며연장전돌입",
@@ -3470,10 +3468,12 @@
     "이천시,내년도본예산3.5조규모시의회상정...미래재정안정화차원...",
     "국산신약에복합제·조영제까지…국내제약사,베트남입지넓힌다",
     "[연합뉴스이시각헤드라인]-15:00",
-    "한은\"반도체발초과부가가치576조…가계몫은7%\""
+    "한은\"반도체발초과부가가치576조…가계몫은7%\"",
+    "[알림]경기언론인클럽,‘경기도형통합돌봄의성공적안착방안’토...",
+    "LG유플러스5G,LTE없이접속…30일부터지원단말순차적용나서"
    ],
    "initialized": true,
-   "last_run": "2026-11-29T15:10:31.606649+09:00"
+   "last_run": "2026-11-29T15:15:27.769957+09:00"
   }
  },
  "press_names": {
