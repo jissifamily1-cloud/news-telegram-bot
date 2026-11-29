@@ -513,8 +513,6 @@
     ]
    ],
    "seen_urls": [
-    "https://www.todaykorea.co.kr/news/articleView.html?idxno=409357",
-    "https://biz.newdaily.co.kr/site/data/html/2026/11/27/2026112750204.html",
     "http://www.biztribune.co.kr/news/articleView.html?idxno=363314",
     "http://www.seouleconews.com/news/articleView.html?idxno=95308",
     "https://www.newsis.com/view/NISX20261127_0003886293",
@@ -2012,11 +2010,11 @@
     "https://www.koreaherald.com/article/10952872",
     "https://www.ajunews.com/view/20261129111608379",
     "https://www.ajunews.com/view/20261129141811675",
-    "https://www.news1.kr/finance/financial-policy/6369497"
+    "https://www.news1.kr/finance/financial-policy/6369497",
+    "https://www.news1.kr/industry/general-industry/6369519",
+    "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5233525"
    ],
    "seen_titles": [
-    "\"캠퍼스부부·자녀까지3명모두고대인\"…최동수고려대교우가족,...",
-    "SK온,중앙계약시장누적수주총727MW…3차입찰서37%확보",
     "[장중시황]코스닥,장중700선돌파···코스피도4900선회복'시동'",
     "역대최대2조원규모ESS입찰…삼성SDI63%·SK온37%수주",
     "에이피알,'닥터멜락신'브랜드3900억에취득…\"새로운성장축확보\"",
@@ -3514,10 +3512,12 @@
     "Korea'spay-TVmarketcontinuestoshrink",
     "황제주14개서4개로급감…불장끝나자100만원고지도흔들",
     "급등·급락하는변동성장세에원금손실위험↑…금감원,ELS집중점검",
-    "증시변동성커지자…금감원,ELS투자자원금손실위험점검"
+    "증시변동성커지자…금감원,ELS투자자원금손실위험점검",
+    "사회적가치연구원,사회연대경제활성화공로로대통령표창수상",
+    "코스피,G20국중이달수익률꼴찌…'AI의존'에변동성은1위"
    ],
    "initialized": true,
-   "last_run": "2026-11-29T14:45:27.618554+09:00"
+   "last_run": "2026-11-29T14:50:26.546558+09:00"
   }
  },
  "press_names": {
