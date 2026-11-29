@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-11-29T11:00:40.687054+09:00",
-     "전력 인프라주 급등에 전선주까지 서진시스템 환호성 변압기"
-    ],
-    [
      "2026-11-29T11:05:28.350428+09:00",
      "1위 672MW 국내 확보 동서발전 누적 7개 ESS 사업 입찰서 용량"
     ],
@@ -450,11 +446,17 @@
     [
      "2026-11-29T17:00:39.245013+09:00",
      "제안으로 37년 무게 혼인 일방 정리 노소영"
+    ],
+    [
+     "2026-11-29T17:05:21.879131+09:00",
+     "출하 D램 물량 북미가 흡수 늘린 SK하이닉스에 서버 줄인 DDR5"
+    ],
+    [
+     "2026-11-29T17:05:21.879131+09:00",
+     "안전망 NH농협금융 치매 기부 고령자 강화 카카오페이"
     ]
    ],
    "seen_urls": [
-    "https://www.itdaily.kr/news/articleView.html?idxno=243283",
-    "https://www.asiatoday.co.kr/kn/view.php?key=20261127010010813",
     "https://www.bloter.net/news/articleView.html?idxno=679825",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=508894",
     "https://www.junggi.co.kr/news/articleView.html?idxno=38679",
@@ -1952,11 +1954,11 @@
     "https://www.mk.co.kr/article/12221059",
     "https://www.newsis.com/view/NISX20261129_0003887690",
     "https://www.news2day.co.kr/article/20261129500032",
-    "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000562142"
+    "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000562142",
+    "https://www.ajunews.com/view/20261129152621832",
+    "https://www.webeconomy.co.kr/news/articleView.html?idxno=2395857"
    ],
    "seen_titles": [
-    "美중간선거이후불확실성여전…기업들\"세액공제연장,무역장벽...",
-    "靑AI수석\"부정행위방지글로벌공조,한국이가장먼저해보려는중...",
     "[2026IT결산]AI가바꾼SW·인프라·보안지형",
     "데이터센터냉각전쟁뛰어든정유사…실증레퍼런스확보전",
     "[한국의CISO-권력지도]보안에2000억쏟고도위상은'극과극'…LGU+1위...",
@@ -3454,10 +3456,12 @@
     "\"고점서너무취해있었죠\"韓최고령현역의반성…그래도삼전닉스...",
     "\"10년보유할기업인지부터따져야\"…존리의하락장대응법",
     "[이태희의JOB채(108)]삼성전자주가올리는법,AI잘쓰는인재가만...",
-    "노소영측“37년혼인무게,일방제안으로정리못해”"
+    "노소영측“37년혼인무게,일방제안으로정리못해”",
+    "中이줄인서버D램물량북미가흡수…DDR5출하40%늘린SK하이닉스에...",
+    "[기업ESG]NH농협금융,치매·고령자안전망강화…카카오페이,기부마..."
    ],
    "initialized": true,
-   "last_run": "2026-11-29T17:00:39.245013+09:00"
+   "last_run": "2026-11-29T17:05:21.879131+09:00"
   }
  },
  "press_names": {
