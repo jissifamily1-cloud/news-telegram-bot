@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-11-29T14:55:20.764343+09:00",
-     "내년도 본예산 이천시 시의회 재정안정화 규모 차원 미래 상정 5조"
-    ],
-    [
      "2026-11-29T15:05:21.123362+09:00",
      "조영제까지 넓힌다 복합제 국산 입지 신약에 베트남 제약사 국내"
     ],
@@ -446,11 +442,13 @@
     [
      "2026-11-29T20:30:35.205040+09:00",
      "통신 진짜 5G 드디어 모두 요금 3사 낮춰야 이제라도"
+    ],
+    [
+     "2026-11-29T20:55:21.587852+09:00",
+     "황제주 위태 14개 100만원 이상 하이닉스도 4개"
     ]
    ],
    "seen_urls": [
-    "https://www.ppss.kr/news/articleView.html?idxno=323495",
-    "https://en.yna.co.kr/view/AEN20261127005700320?input=2106m",
     "https://www.kyeonggi.com/article/20261127580113",
     "https://en.yna.co.kr/view/AEN20261127005600320?input=2106m",
     "https://en.yna.co.kr/view/AEN20261127005500320?input=2106m",
@@ -1948,11 +1946,11 @@
     "http://www.biztribune.co.kr/news/articleView.html?idxno=363413",
     "http://coinreaders.com/274351",
     "https://www.khan.co.kr/article/202611292024015",
-    "https://www.thelec.kr/news/articleView.html?idxno=66039"
+    "https://www.thelec.kr/news/articleView.html?idxno=66039",
+    "https://www.knnews.co.kr/news/articleView.php?idxno=1556157",
+    "http://www.inews24.com/view/2031627"
    ],
    "seen_titles": [
-    "삼성SDI,ESS수주'선두탈환'…SK온도물량확대",
-    "코스피4.3%올라4,900회복…코스닥도8%대상승",
     "코스피4900선·코스닥700선동반탈환…얼어붙었던증시모처럼웃었다",
     "KOSPI200ClosingPriceList-5",
     "하이닉스평균‘160층’에물렸다…‘248층’개미는133%올라야본전",
@@ -3450,10 +3448,12 @@
     "BBQ,올해치킨2만2000마리기부…'청년미래콘서트'도후원",
     "[속보]OPEC+동결합의했는데…호르무즈유조선2척폭발",
     "드디어통신3사모두‘진짜5G’…“이제라도요금낮춰야”",
-    "SK,K-AI얼라이언스회원사100곳으로확대추진"
+    "SK,K-AI얼라이언스회원사100곳으로확대추진",
+    "부전~마산복선전철,내년부분개통앞두고현장점검",
+    "'100만원이상'황제주14개→4개⋯하이닉스도위태"
    ],
    "initialized": true,
-   "last_run": "2026-11-29T20:50:28.764301+09:00"
+   "last_run": "2026-11-29T20:55:21.587852+09:00"
   }
  },
  "press_names": {
