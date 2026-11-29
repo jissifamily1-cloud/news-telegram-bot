@@ -4,14 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-11-29T11:15:24.685219+09:00",
-     "삼전닉스 돌아와야 191조 증시 산다 외국인 매도한 연말"
-    ],
-    [
-     "2026-11-29T11:15:24.685219+09:00",
-     "현대엔지니어링 호남 건설 발전사업 용인 잇단 수주 2조2840억원"
-    ],
-    [
      "2026-11-29T11:20:25.939096+09:00",
      "적자의 전기차는 업계는 느는데 충전기"
     ],
@@ -454,12 +446,17 @@
     [
      "2026-11-29T17:10:26.275710+09:00",
      "증안펀드에 증시 반등할까"
+    ],
+    [
+     "2026-11-29T17:15:25.976132+09:00",
+     "최다 배출 세종 변호사 48인 율촌 오른 명예의 전당"
+    ],
+    [
+     "2026-11-29T17:15:25.976132+09:00",
+     "걸다 용인특례시 국가철도망 구축에 사활을 제5차"
     ]
    ],
    "seen_urls": [
-    "https://en.asiatoday.co.kr/view.php?key=20261127001050563",
-    "https://www.industrynews.co.kr/news/articleView.html?idxno=90349",
-    "https://www.job-post.co.kr/news/articleView.html?idxno=241544",
     "https://sateconomy.co.kr/news/view/1065589809157724",
     "https://www.itdaily.kr/news/articleView.html?idxno=243285",
     "https://www.womaneconomy.co.kr/news/articleView.html?idxno=261679",
@@ -1956,12 +1953,12 @@
     "https://www.webeconomy.co.kr/news/articleView.html?idxno=2395857",
     "https://www.ebn.co.kr/news/articleView.html?idxno=1733344",
     "https://www.financialpost.co.kr/news/articleView.html?idxno=303827",
-    "https://www.mk.co.kr/article/12221079"
+    "https://www.mk.co.kr/article/12221079",
+    "https://www.hankookilbo.com/news/article/A2026112913450000834?did=NA",
+    "https://www.hankyung.com/article/2026112971431",
+    "https://www.kgnews.co.kr/news/article.html?no=920904"
    ],
    "seen_titles": [
-    "제조업AI전환속도내나…제닉스로보틱스·에스피시스템스'거침없는...",
-    "삼성반도체직업병에일부암만보상…하이닉스는악성종양전반",
-    "GlobaltechfirmswooKoreanchipmakerstosecurememorychips",
     "'장기구매제안'일론머스크CEO에게이재용회장\"더해줄게있느냐\"...",
     "SK47만3500원으로10%대상승…지주사연결실적에관심",
     "SK인텔릭스,상생기업대상중기부장관표창…AI표준화도수상",
@@ -3458,10 +3455,13 @@
     "[기업ESG]NH농협금융,치매·고령자안전망강화…카카오페이,기부마...",
     "반도체호황에기업유보자금266조원쌓인다...한은\"내년실물투자확...",
     "[상생경영]SK사회성과측정10년…CSES'사회연대경제'대통령표창",
-    "[매일경제TV]증안펀드에증시반등할까"
+    "[매일경제TV]증안펀드에증시반등할까",
+    "반도체머니576조어디로…기업곳간두둑,가계몫은7%뿐",
+    "'명예의전당'오른변호사48인…율촌·세종최다배출",
+    "[특집]용인특례시,\"제5차국가철도망구축에사활을걸다\""
    ],
    "initialized": true,
-   "last_run": "2026-11-29T17:10:26.275710+09:00"
+   "last_run": "2026-11-29T17:15:25.976132+09:00"
   }
  },
  "press_names": {
