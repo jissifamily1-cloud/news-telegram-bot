@@ -529,8 +529,6 @@
     ]
    ],
    "seen_urls": [
-    "https://biz.newdaily.co.kr/site/data/html/2026/11/27/2026112750119.html",
-    "https://www.safetimes.co.kr/news/articleView.html?idxno=247980",
     "https://www.bizwork.co.kr/news/articleView.html?idxno=421254",
     "https://news.tf.co.kr/read/economy/2394240.htm",
     "https://www.ikbc.co.kr/article/view/kbc202611270038",
@@ -2028,11 +2026,11 @@
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509277",
     "https://www.etnews.com/20261129000065",
     "https://view.asiae.co.kr/article/2026112912035528157",
-    "https://it.chosun.com/news/articleView.html?idxno=3000000002025"
+    "https://it.chosun.com/news/articleView.html?idxno=3000000002025",
+    "http://www.newslock.co.kr/news/articleView.html?idxno=141257",
+    "http://www.newslock.co.kr/news/articleView.html?idxno=141255"
    ],
    "seen_titles": [
-    "SK증권,차기각자대표이사후보추천",
-    "삼성전자휴머노이드공개임박했나…두산로보틱스·로봇부품주에돈...",
     "통상압박부메랑된3대메가프로젝트[취재수첩]",
     "영업익1조현대로템'주주환원'미흡…증권가\"목표가하향\"",
     "부동산원,건설사4곳과'2027년온실가스감축협약'",
@@ -3530,10 +3528,12 @@
     "SK온,헝가리서제3회발달장애인음악축제개최",
     "SK,'K-AI얼라이언스'100개회원사·100조원생태계로확장한다",
     "SK사회적가치연구원,사회연대경제활성화공로로대통령표창",
-    "반도체호황이만든초과부가가치576조…가계몫은7%"
+    "반도체호황이만든초과부가가치576조…가계몫은7%",
+    "SK,K-AI얼라이언스서울밋업개최...\"AI협력강화\"",
+    "[함께가자우리ESG]SK온,헝가리서발달장애인음악축제개최"
    ],
    "initialized": true,
-   "last_run": "2026-11-29T12:15:31.502243+09:00"
+   "last_run": "2026-11-29T12:20:25.593233+09:00"
   }
  },
  "press_names": {
