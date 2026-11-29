@@ -549,9 +549,6 @@
     ]
    ],
    "seen_urls": [
-    "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611251000400760103795",
-    "https://www.tfmedia.co.kr/news/article.html?no=209292",
-    "https://www.dkilbo.com/news/articleView.html?idxno=562416",
     "https://www.itdaily.kr/news/articleView.html?idxno=243277",
     "https://www.financialpost.co.kr/news/articleView.html?idxno=303682",
     "http://www.newskr.kr/news/articleView.html?idxno=108368",
@@ -2048,12 +2045,12 @@
     "https://www.segye.com/newsView/20261129504606?OutUrl=naver",
     "https://www.m-i.kr/news/articleView.html?idxno=2024663",
     "https://biz.newdaily.co.kr/site/data/html/2026/11/29/2026112950081.html",
-    "http://www.yonhapnewstv.co.kr/news/AKR20261129134503DDl"
+    "http://www.yonhapnewstv.co.kr/news/AKR20261129134503DDl",
+    "https://www.newsworks.co.kr/news/articleView.html?idxno=904841",
+    "https://www.nspna.com/news/?newsid=838268",
+    "https://www.hankyung.com/article/2026112969267"
    ],
    "seen_titles": [
-    "부부·자녀교우가족,고려대인문관건립에1억원기부",
-    "SK증권,박삼규·최창훈차기각자대표이사후보추천",
-    "[더벨]반도체로불어난현금…SK하이닉스,삼성운용매니저영입",
     "태평양,개정상법첫주총…법률검토‧주주표심이렇게잡는다",
     "노후화심한영주가흥동에단비같은새아파트···'트리븐가흥'2...",
     "[강좌]짧은답에추론은얼마나필요할까",
@@ -3550,10 +3547,13 @@
     "노소영“숨겨진재산있나”…최태원9440억전액지급화해권고거부",
     "SK,K-AI기업연합체100개사로확대…'100조원생태계'목표",
     "반도체초호황이만든576조…가계몫은고작7%,그마저도'IT성과급...",
-    "SK,AI기업100개모아100조생태계구축한다"
+    "SK,AI기업100개모아100조생태계구축한다",
+    "SK사회적가치연구원,대통령표창…\"SPC로사회성과보상확산\"",
+    "LG유플러스,11월30일5G단독모드상용화…12월1일부터이통3사전국...",
+    "9440억원지급제안에도…노소영이화해권고요청거부한이유"
    ],
    "initialized": true,
-   "last_run": "2026-11-29T13:50:27.156340+09:00"
+   "last_run": "2026-11-29T13:55:21.832448+09:00"
   }
  },
  "press_names": {
