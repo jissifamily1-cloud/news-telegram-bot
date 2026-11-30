@@ -606,18 +606,21 @@
     [
      "2026-12-01T08:40:30.955410+09:00",
      "반도체 1월이 피크아웃 시금석 논쟁의"
+    ],
+    [
+     "2026-12-01T08:45:28.252081+09:00",
+     "1위 11월 이재용 삼성전자 관심도 한국인 10대 회장중 회장"
+    ],
+    [
+     "2026-12-01T08:45:28.252081+09:00",
+     "효성중공업 손잡았다 전력 설계 데이터센터 SK에코플랜트"
+    ],
+    [
+     "2026-12-01T08:45:28.252081+09:00",
+     "반전 설비투자 이통3사 5년째 내리막 될까 카드 6G"
     ]
    ],
    "seen_urls": [
-    "https://news.bizwatch.co.kr/article/market/2026/11/30/0012",
-    "https://www.dizzotv.com/site/data/html_dir/2026/11/30/2026113080049.html",
-    "https://www.munhwa.com/article/11635022",
-    "https://www.yna.co.kr/view/AKR20261130060000017?input=1195m",
-    "https://www.mk.co.kr/article/12221464",
-    "https://www.hankyung.com/article/202611273875r",
-    "https://www.mk.co.kr/article/12221462",
-    "https://www.hankyung.com/article/2026113083926",
-    "https://www.chosun.com/economy/tech_it/2026/11/30/734HG2LC3BFXRAFV3AOXE3PUYQ/",
     "http://www.newsdream.kr/news/articleView.html?idxno=123265",
     "https://www.etnews.com/20261130000197",
     "https://www.businesskorea.co.kr/news/articleView.html?idxno=282468",
@@ -2108,18 +2111,18 @@
     "https://news.tvchosun.com/site/data/html_dir/2026/12/01/2026120190061.html",
     "https://www.chosun.com/economy/money/2026/12/01/3LRQ5J7B2BCTBLDZ7MR7TGFYHA/",
     "https://news.einfomax.co.kr/news/articleView.html?idxno=4447335",
-    "https://www.newspim.com/news/view/20261201000103"
+    "https://www.newspim.com/news/view/20261201000103",
+    "https://www.newsian.co.kr/news/articleView.html?idxno=102335",
+    "https://www.seoultimes.news/news/article.html?no=2000102912",
+    "https://www.wolyo.co.kr/news/articleView.html?idxno=321259",
+    "https://www.edaily.co.kr/News/Read?newsId=01915526645674256&mediaCodeNo=257",
+    "http://www.opinionnews.co.kr/news/articleView.html?idxno=147715",
+    "https://view.asiae.co.kr/article/2026120108401553448",
+    "https://www.thebigdata.co.kr/view.php?ud=202612010833169289d0a8833aad_23",
+    "https://www.mediapen.com/news/view/1141305",
+    "http://www.srtimes.kr/news/articleView.html?idxno=219018"
    ],
    "seen_titles": [
-    "금융당국,10조원대증안펀드가동준비...증시안정·규모확대주목",
-    "[핫스톡]증안펀드가동기대에증권주급등…키움證12%↑",
-    "SK하닉8%·삼전4%‘쌍끌이’…코스피5100넘었다",
-    "'120만닉스'재도전…증안펀드기대에코스피5000선회복",
-    "SKT,5G단독모드상용화시작...AI·로봇산업현장으로확대",
-    "블룸버그“코스피변동성닷컴버블붕괴때보다심해”",
-    "[테크스냅]SKB,와이파이자가진단·조치기술특허출원",
-    "SKecoplant,HyosungHeavypartneronAIdatacenterpowersystems",
-    "글로벌로펌에맡겼던해외M&A…이젠K로펌이진두지휘",
     "SamsungElectronics,SKhynixsurgeasKospirebounds",
     "코스닥살아나나…바이오·로봇ETF수익률싹쓸이[종목+]",
     "AI가전화까지걸어주는데...한참늦은정부의‘모두의AI’통할까",
@@ -3610,10 +3613,19 @@
     "증안펀드기대에외국인폭풍매수…미국반도체주도상승",
     "증안펀드확대기대에증권주‘불기둥’…“반등의시작은증권주부터...",
     "[뉴욕마켓워치]증시바닥론에베팅하는월가…주식·달러↑채권혼조",
-    "[모닝리포트]\"반도체,1월이피크아웃논쟁의시금석\""
+    "[모닝리포트]\"반도체,1월이피크아웃논쟁의시금석\"",
+    "대기업영업익267%급증에도고용제자리…산업양극화심화",
+    "[뉴스앤데이터]대기업영업익267%늘고고용은제자리…반도체·조선...",
+    "모건스탠리,美증시추가상승전망...韓코스피목표치는하향",
+    "20초기다리던전기차충전'2초컷'…현대차그룹,신기술확대",
+    "[증시포인트]상승흐름지속기대",
+    "현대차그룹,전기차충전대기시간단축기술국내제조사로확대",
+    "이재용삼성전자회장,10대그룹회장중11월한국인관심도1위",
+    "SK에코플랜트·효성중공업,AI데이터센터전력설계손잡았다",
+    "이통3사설비투자5년째'내리막'…6G반전카드될까"
    ],
    "initialized": true,
-   "last_run": "2026-12-01T08:40:30.955410+09:00"
+   "last_run": "2026-12-01T08:45:28.252081+09:00"
   }
  },
  "press_names": {
