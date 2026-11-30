@@ -4,14 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-01T00:15:36.774272+09:00",
-     "회전율 아톤 활발 KH바텍 손바뀜"
-    ],
-    [
-     "2026-12-01T00:15:36.774272+09:00",
-     "엑스게이트 아이씨티케이 강세 양자보안주 급등"
-    ],
-    [
      "2026-12-01T00:30:42.221298+09:00",
      "4종 주요 코스피200 반도체 ETF 거래"
     ],
@@ -310,10 +302,13 @@
     [
      "2026-12-01T06:15:31.030074+09:00",
      "무죄에도 카카오 분할에 8조 투심 김범수 증발 싸늘한"
+    ],
+    [
+     "2026-12-01T06:20:36.676547+09:00",
+     "대형 GS건설 눈덩이 소송 리스크 건설사 6조 피소액"
     ]
    ],
    "seen_urls": [
-    "https://www.lcnews.co.kr/news/articleView.html?idxno=212220",
     "http://www.weeklytoday.com/news/articleView.html?idxno=803955",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509469",
     "https://news.bizwatch.co.kr/article/industry/2026/11/30/0004",
@@ -1812,10 +1807,10 @@
     "https://it.chosun.com/news/articleView.html?idxno=3000000002143",
     "https://www.seoul.co.kr/news/economy/2026/12/01/20261201500005?wlog_tag3=naver",
     "https://www.etoday.co.kr/news/view/2654773",
-    "http://www.hansbiz.co.kr/news/articleView.html?idxno=888499"
+    "http://www.hansbiz.co.kr/news/articleView.html?idxno=888499",
+    "http://www.consumernews.co.kr/news/articleView.html?idxno=769415"
    ],
    "seen_titles": [
-    "\"사이버사고대응강화\"…SK쉴더스,법무법인동인과맞손",
     "내년성장률전망은올랐는데…코스피눈높이는'뚝'",
     "마이크론,'서울근무'내걸고HBM인재채용…삼성·SK정조준",
     "유진투자증권컨소시엄,스케일업팁스우수운영사선정",
@@ -3314,10 +3309,11 @@
     "[5G,잃어버린7년]①세계최초자부하더니…7년만에야'진짜'",
     "[서울데이터랩]미국증시,기술주강세에일제히상승마감…나스닥1...",
     "산타랠리낙관10명중4명뿐…반도체주목하되“매수는나눠서”[202...",
-    "김범수무죄에도싸늘한투심…카카오분할에3.8조증발"
+    "김범수무죄에도싸늘한투심…카카오분할에3.8조증발",
+    "대형건설사'소송리스크',피소액6.6조눈덩이…GS건설1.6조'최대',..."
    ],
    "initialized": true,
-   "last_run": "2026-12-01T06:15:31.030074+09:00"
+   "last_run": "2026-12-01T06:20:36.676547+09:00"
   }
  },
  "press_names": {
