@@ -470,12 +470,21 @@
     [
      "2026-12-01T07:55:27.971151+09:00",
      "민주당 지지율 12월1일 지리멸렬한 충격 갈등 슬로우레터"
+    ],
+    [
+     "2026-12-01T08:00:49.441177+09:00",
+     ""
+    ],
+    [
+     "2026-12-01T08:00:49.441177+09:00",
+     "확산에 바닥론 연속 이틀 상승 뉴욕증시"
+    ],
+    [
+     "2026-12-01T08:00:49.441177+09:00",
+     "증안펀드 시장은 벌써부터 단비 들썩 유동성 가뭄에 출현에"
     ]
    ],
    "seen_urls": [
-    "http://www.joseilbo.com/news/news_read.php?uid=580697&class=17",
-    "http://www.econonews.co.kr/news/articleView.html?idxno=447928",
-    "https://www.newsquest.co.kr/news/articleView.html?idxno=306106",
     "https://www.e-science.co.kr/news/articleView.html?idxno=140997",
     "https://www.smartbizn.com/news/articleView.html?idxno=160969",
     "https://it.chosun.com/news/articleView.html?idxno=3000000002106",
@@ -1972,12 +1981,12 @@
     "https://biz.sbs.co.kr/article_hub/20000349896?division=NAVER",
     "https://imnews.imbc.com/replay/2026/nwtoday/article/6869902_37012.html",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509819",
-    "https://slownews.kr/170483"
+    "https://slownews.kr/170483",
+    "https://jp.yna.co.kr/view/AJP20261201000100882?input=1728m",
+    "http://www.yonhapnewstv.co.kr/news/MYH20261201075704Y5O",
+    "https://www.getnews.co.kr/news/articleView.html?idxno=889007"
    ],
    "seen_titles": [
-    "日키옥시아,美엔비디아와'SSD협업'…AI인프라시장서삼전·닉스'추...",
-    "차바이오텍,514억정부스케일업사업주관기관선정",
-    "블프특수에K뷰티시총지각변동…ODM·유통주동반급등",
     "삼성4%·하닉8%반등…격차벌린하닉의'자사주승부수'[칩칩폭폭]",
     "삼성전자3%·SK하이닉스6%상승…동반강세",
     "SK인텔릭스,공정거래위원장표창…납품대금연동제확산공로",
@@ -3474,10 +3483,13 @@
     "[애프터마켓리뷰]CES앞두고주목받는'로봇주'",
     "뉴욕증시,AI주반등세이어져",
     "중국신약이돈된다…HK이노엔·JW중외제약,비만치료제시장'정조준'",
-    "지리멸렬한명-청갈등,민주당지지율31.8%충격:슬로우레터12월1일..."
+    "지리멸렬한명-청갈등,민주당지지율31.8%충격:슬로우레터12월1일...",
+    "韓国主要紙の朝刊ヘッドライン（12月1日）",
+    "[3분증시]뉴욕증시,바닥론확산에이틀연속상승",
+    "유동성가뭄에'단비?'...증안펀드출현에시장은벌써부터'들썩'"
    ],
    "initialized": true,
-   "last_run": "2026-12-01T07:55:27.971151+09:00"
+   "last_run": "2026-12-01T08:00:49.441177+09:00"
   }
  },
  "press_names": {
