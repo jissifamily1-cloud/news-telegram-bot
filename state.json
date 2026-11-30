@@ -334,10 +334,13 @@
     [
      "2026-12-01T06:55:28.739237+09:00",
      "기대감에 조정 AI주 종료 나스닥 껑충"
+    ],
+    [
+     "2026-12-01T07:00:44.419395+09:00",
+     "엔스로픽 나스닥 AI반도체주 폭등에 훨훨"
     ]
    ],
    "seen_urls": [
-    "https://www.sentv.co.kr/article/view/sentv202611300056",
     "https://www.nocutnews.co.kr/news/6614336",
     "https://www.gokorea.kr/news/articleView.html?idxno=887587",
     "https://www.etnews.com/20261130000124",
@@ -1836,10 +1839,10 @@
     "https://www.mt.co.kr/stock/2026/12/01/2026113010511851767",
     "https://www.financialpost.co.kr/news/articleView.html?idxno=304126",
     "https://www.vegannews.co.kr/news/article.html?no=414283",
-    "https://it.chosun.com/news/articleView.html?idxno=3000000002223"
+    "https://it.chosun.com/news/articleView.html?idxno=3000000002223",
+    "https://www.jasm.co.kr/news/view/326968/?sc=Naver"
    ],
    "seen_titles": [
-    "차세대메모리모듈시장열린다…ISC·심텍도'기세등등'",
     "와이파이이상스스로조치…SKB,‘자동복구기술’특허출원",
     "“해킹분석부터법률대응까지”…SK쉴더스,법무법인동인과협력",
     "SK텔레콤,12월1일5G단독모드상용화…산업특화서비스추진",
@@ -3338,10 +3341,11 @@
     "2년수익률419%…글로벌반도체밸류체인투자로높은성과",
     "[美시황]앤트로픽16%급등…AI주랠리에나스닥1.45%↑",
     "SK리츠4885원마감…거래량20만3814주",
-    "AI주조정종료기대감에나스닥1.5%'껑충'"
+    "AI주조정종료기대감에나스닥1.5%'껑충'",
+    "[뉴욕증시]엔스로픽15%폭등에AI반도체주'훨훨'…나스닥1.45%↑"
    ],
    "initialized": true,
-   "last_run": "2026-12-01T06:55:28.739237+09:00"
+   "last_run": "2026-12-01T07:00:44.419395+09:00"
   }
  },
  "press_names": {
