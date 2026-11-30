@@ -618,13 +618,21 @@
     [
      "2026-12-01T08:45:28.252081+09:00",
      "반전 설비투자 이통3사 5년째 내리막 될까 카드 6G"
+    ],
+    [
+     "2026-12-01T08:50:30.897029+09:00",
+     "젬백스 두산에 IPARK현대산업개발 HJ중공업"
+    ],
+    [
+     "2026-12-01T08:50:30.897029+09:00",
+     "스타링크 글로벌 재편 통신판 시장 이동통신 넘보는 구도 경쟁"
+    ],
+    [
+     "2026-12-01T08:50:30.897029+09:00",
+     "생존 렌터카 캐피털사에 비상 푸는 금융위 중소 빗장"
     ]
    ],
    "seen_urls": [
-    "http://www.newsdream.kr/news/articleView.html?idxno=123265",
-    "https://www.etnews.com/20261130000197",
-    "https://www.businesskorea.co.kr/news/articleView.html?idxno=282468",
-    "https://www.edaily.co.kr/News/Read?newsId=02023766645650968&mediaCodeNo=257",
     "https://zdnet.co.kr/view/?no=20261130105541",
     "https://www.cbci.co.kr/news/articleView.html?idxno=631838",
     "https://www.meconomynews.com/news/articleView.html?idxno=204284",
@@ -2120,13 +2128,13 @@
     "https://view.asiae.co.kr/article/2026120108401553448",
     "https://www.thebigdata.co.kr/view.php?ud=202612010833169289d0a8833aad_23",
     "https://www.mediapen.com/news/view/1141305",
-    "http://www.srtimes.kr/news/articleView.html?idxno=219018"
+    "http://www.srtimes.kr/news/articleView.html?idxno=219018",
+    "https://www.cstimes.com/news/articleView.html?idxno=730078",
+    "https://www.g-enews.com/view.php?ud=202612010840093989923c501012_1",
+    "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719005",
+    "https://www.ajunews.com/view/20261201081833741"
    ],
    "seen_titles": [
-    "SamsungElectronics,SKhynixsurgeasKospirebounds",
-    "코스닥살아나나…바이오·로봇ETF수익률싹쓸이[종목+]",
-    "AI가전화까지걸어주는데...한참늦은정부의‘모두의AI’통할까",
-    "SK인텔릭스,'납품대금연동우수기업'2년연속선정",
     "엔코아,국방정보본부AI민간자문기업위촉...국방데이터표준화·AI역...",
     "[개장시황]코스피,증안펀드기대감및반도체훈풍타고'5,000선'전격...",
     "SK에코플랜트,효성중공업과맞손...AI데이터센터설계경쟁력강화",
@@ -3622,10 +3630,14 @@
     "현대차그룹,전기차충전대기시간단축기술국내제조사로확대",
     "이재용삼성전자회장,10대그룹회장중11월한국인관심도1위",
     "SK에코플랜트·효성중공업,AI데이터센터전력설계손잡았다",
-    "이통3사설비투자5년째'내리막'…6G반전카드될까"
+    "이통3사설비투자5년째'내리막'…6G반전카드될까",
+    "대기업'K자형성장'뚜렷…70%이상반도체·조선등24개사몫",
+    "[개장전주요공시]SK·젬백스·HJ중공업·IPARK현대산업개발·두산에...",
+    "이동통신시장넘보는스타링크…글로벌통신판경쟁구도재편",
+    "[경제일보]캐피털사에빗장푸는금융위…중소렌터카'생존비상'"
    ],
    "initialized": true,
-   "last_run": "2026-12-01T08:45:28.252081+09:00"
+   "last_run": "2026-12-01T08:50:30.897029+09:00"
   }
  },
  "press_names": {
