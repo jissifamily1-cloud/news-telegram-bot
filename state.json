@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-11-30T23:50:33.813890+09:00",
-     "시간 시작된 다시 FOMC 12월 인상폭에 연준의 금리"
-    ],
-    [
      "2026-11-30T23:55:24.245201+09:00",
      "돌아온 강세 매수세 달러화"
     ],
@@ -214,11 +210,13 @@
     [
      "2026-12-01T05:50:30.737503+09:00",
      "기대감 회복 증안펀드에 전력기기 증시 살았다 수급 반도체"
+    ],
+    [
+     "2026-12-01T05:55:22.540799+09:00",
+     "급증에 나간다고 당장 지출 복지 재정학자들 늘렸다간"
     ]
    ],
    "seen_urls": [
-    "https://www.ntoday.co.kr/news/articleView.html?idxno=131222",
-    "https://www.mk.co.kr/article/12221336",
     "https://news.jtbc.co.kr/article/NB12330438?influxDiv=NAVER",
     "https://www.smarttoday.co.kr/ko-kr/articles/114156",
     "https://news.einfomax.co.kr/news/articleView.html?idxno=4447175",
@@ -1716,11 +1714,11 @@
     "https://www.jemin.com/news/articleView.html?idxno=849051",
     "https://www.the-today.com/news/articleView.html?idxno=94334",
     "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611301112286540179",
-    "https://www.mk.co.kr/article/12222212"
+    "https://www.mk.co.kr/article/12222212",
+    "https://www.g-enews.com/view.php?ud=2026113017454550520c8c1c064d_1",
+    "https://www.mk.co.kr/article/12222216"
    ],
    "seen_titles": [
-    "코스피,외인매수'5000'탈환...SK하닉6%대강세",
-    "美증시훈풍에증안펀드까지…코스피,단숨에5000선돌파",
     "한국경제인협회,'리드'키워드로기업AI사회공헌확장...교육부터취...",
     "[마켓펄스]\"증안펀드규모40조가나\"...펀드가동기대감에코스피,5...",
     "코스피,2%대올라5000선회복…SK하이닉스5%대급등",
@@ -3218,10 +3216,12 @@
     "마이크론,12월실적공개앞두고기대감고조…AI메모리성장주목",
     "[핫이슈]엔비디아,미국밖네오클라우드에GPU위치확인의무화…한...",
     "[어떻게생각하십니까]‘보호’대신‘처벌’…개보위,과징금기관으...",
-    "반도체전력기기株살았다…증안펀드에증시수급회복기대감"
+    "반도체전력기기株살았다…증안펀드에증시수급회복기대감",
+    "모닝스타,“미수출통제에도삼전·하닉HBM·D램공급부족내년말까...",
+    "“당장잘나간다고복지확늘렸다간”…지출급증에재정학자들‘경..."
    ],
    "initialized": true,
-   "last_run": "2026-12-01T05:50:30.737503+09:00"
+   "last_run": "2026-12-01T05:55:22.540799+09:00"
   }
  },
  "press_names": {
