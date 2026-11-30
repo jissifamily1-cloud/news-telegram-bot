@@ -630,17 +630,29 @@
     [
      "2026-12-01T08:50:30.897029+09:00",
      "생존 렌터카 캐피털사에 비상 푸는 금융위 중소 빗장"
+    ],
+    [
+     "2026-12-01T08:55:22.453188+09:00",
+     "기대 증권가 12월 시간 분수령 반등의 FOMC"
+    ],
+    [
+     "2026-12-01T08:55:22.453188+09:00",
+     "인프라 싣고 LG 반도체에 넓히고 내년 전략 삼성 윤곽"
+    ],
+    [
+     "2026-12-01T08:55:22.453188+09:00",
+     "통신주 확대 앤스로픽발 현대차증권 충격 수급 과도 비중"
+    ],
+    [
+     "2026-12-01T08:55:22.453188+09:00",
+     "최근 돌아서나 매수로 외국인"
+    ],
+    [
+     "2026-12-01T08:55:22.453188+09:00",
+     "11월 주요공시 30일 주식시장"
     ]
    ],
    "seen_urls": [
-    "https://zdnet.co.kr/view/?no=20261130105541",
-    "https://www.cbci.co.kr/news/articleView.html?idxno=631838",
-    "https://www.meconomynews.com/news/articleView.html?idxno=204284",
-    "https://magazine.hankyung.com/business/article/202611308483b",
-    "http://www.newsdream.kr/news/articleView.html?idxno=123264",
-    "https://www.lcnews.co.kr/news/articleView.html?idxno=212242",
-    "https://www.newsworker.co.kr/news/articleView.html?idxno=516860",
-    "https://www.newsquest.co.kr/news/articleView.html?idxno=306111",
     "https://www.businesskorea.co.kr/news/articleView.html?idxno=282477",
     "https://www.m-i.kr/news/articleView.html?idxno=2024930",
     "https://www.energy-news.co.kr/news/articleView.html?idxno=230181",
@@ -2132,17 +2144,17 @@
     "https://www.cstimes.com/news/articleView.html?idxno=730078",
     "https://www.g-enews.com/view.php?ud=202612010840093989923c501012_1",
     "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719005",
-    "https://www.ajunews.com/view/20261201081833741"
+    "https://www.ajunews.com/view/20261201081833741",
+    "https://www.youthdaily.co.kr/news/article.html?no=230549",
+    "https://www.ajunews.com/view/20261201084556855",
+    "https://www.ajunews.com/view/20261201083900818",
+    "https://www.ebn.co.kr/news/articleView.html?idxno=1733523",
+    "https://www.dailian.co.kr/news/view/1719778/?sc=Naver",
+    "https://www.g-enews.com/view.php?ud=20261201083358839044093b5d4e_1",
+    "https://www.chosun.com/economy/stock-finance/2026/12/01/4FGR2ADXPNFDJFARGUOKUTSFJA/",
+    "https://www.catchnews.kr/news/articleView.html?idxno=131163"
    ],
    "seen_titles": [
-    "엔코아,국방정보본부AI민간자문기업위촉...국방데이터표준화·AI역...",
-    "[개장시황]코스피,증안펀드기대감및반도체훈풍타고'5,000선'전격...",
-    "SK에코플랜트,효성중공업과맞손...AI데이터센터설계경쟁력강화",
-    "엔코아,국방AI고도화지원…데이터관리·활용전략자문",
-    "[기업家]SK그룹㉚ㅣAI생태계확장·사업경쟁력강화…사회적가치...",
-    "SKT,5G단독모드상용화...별도신청없이이용가능",
-    "코스피‘역대급거품’...외신도깜짝놀랐다",
-    "[특징주]효성중공업,SK에코플랜트와AIDC협업…주가8%↑",
     "롯데,9개계열사29개직무수시채용",
     "[뉴스워커_SK인텔릭스]납품대금연동약정기업1곳서15곳으로…2년연...",
     "'20조증안펀드'기대에증권주들썩…키움증권12%급등",
@@ -3634,10 +3646,18 @@
     "대기업'K자형성장'뚜렷…70%이상반도체·조선등24개사몫",
     "[개장전주요공시]SK·젬백스·HJ중공업·IPARK현대산업개발·두산에...",
     "이동통신시장넘보는스타링크…글로벌통신판경쟁구도재편",
-    "[경제일보]캐피털사에빗장푸는금융위…중소렌터카'생존비상'"
+    "[경제일보]캐피털사에빗장푸는금융위…중소렌터카'생존비상'",
+    "500대기업'K자형성장'심화…24개사가영업이익72%차지",
+    "[마켓프리뷰]美반도체훈풍에증안펀드기대까지…코스피반등이어...",
+    "롯데이노베이트EVSIS,현대차그룹과충전기술협력…충전시작시간단...",
+    "증권가\"12월반등의시간기대\"…美FOMC분수령",
+    "반도체에힘싣고AI인프라넓히고…삼성·SK·LG내년전략윤곽",
+    "현대차증권\"통신주,앤스로픽발수급충격과도…비중확대\"",
+    "외국인최근왜매수로돌아서나",
+    "11월30일주식시장주요공시"
    ],
    "initialized": true,
-   "last_run": "2026-12-01T08:50:30.897029+09:00"
+   "last_run": "2026-12-01T08:55:22.453188+09:00"
   }
  },
  "press_names": {
