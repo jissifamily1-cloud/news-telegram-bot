@@ -4,18 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-11-30T06:25:24.203423+09:00",
-     "젠슨 의회 증언 고용 운명의 11월 주간 뉴욕증시 반등한"
-    ],
-    [
-     "2026-11-30T06:25:24.203423+09:00",
-     "ETF 반도체 소부장도 하락 빠져"
-    ],
-    [
-     "2026-11-30T06:25:24.203423+09:00",
-     "지원책 중국산 점령한 한국 대당 연기 전기차 400만원"
-    ],
-    [
      "2026-11-30T06:35:22.887903+09:00",
      "소부장 동맹 협력 삼성 거점 반도체 공급망"
     ],
@@ -1226,14 +1214,13 @@
     [
      "2026-11-30T12:20:26.959368+09:00",
      "촉진 성장 대한민국 제주도 이행 사회연대경제박람회"
+    ],
+    [
+     "2026-11-30T12:30:34.933185+09:00",
+     "금융위기보다 롤러코스피의 치솟더니 심각"
     ]
    ],
    "seen_urls": [
-    "https://www.jemin.com/news/articleView.html?idxno=848783",
-    "https://www.yna.co.kr/view/AKR20261128000200003?input=1195m",
-    "https://www.econovill.com/news/articleView.html?idxno=758565",
-    "https://www.xportsnews.com/article/2224052",
-    "https://www.kukinews.com/article/view/kuk202611270181",
     "https://biz.chosun.com/real_estate/real_estate_general/2026/11/29/QQY2PALL55AHPMFPHLNIJSZIHE/",
     "https://www.medipana.com/news/articleView.html?idxno=422874",
     "https://www.joongang.co.kr/article/25482814",
@@ -2728,14 +2715,14 @@
     "https://www.pointdaily.co.kr/news/articleView.html?idxno=328003",
     "https://www.globalepic.co.kr/view.php?ud=20261130121724598948439a4874_29",
     "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003289783&CMPT_CD=P0010",
-    "https://www.pointe.co.kr/news/articleView.html?idxno=88637"
+    "https://www.pointe.co.kr/news/articleView.html?idxno=88637",
+    "https://www.mk.co.kr/article/12221564",
+    "https://www.womaneconomy.co.kr/news/articleView.html?idxno=261758",
+    "https://www.autodaily.co.kr/news/articleView.html?idxno=602559",
+    "https://www.yna.co.kr/view/AKR20261130090000008?input=1195m",
+    "https://www.imaeil.com/page/view/2026113012222263614"
    ],
    "seen_titles": [
-    "엔비디아반등에마이크론7%대급등…美반도체주매수세확산",
-    "반도체관세리스크재부상…삼성·SK내년셈법'안갯속'",
-    "[ER인터뷰]이영곤토스증권리서치센터장\"반도체주매력여전하지만...",
-    "\"데뷔골인데커피사야하지않겠나\"안양이점찍은'미래자원'김재현...",
-    "5GSA시대,SKT·KT·LGU+새격전지는B2B…맞춤형서비스경쟁시작",
     "[르포]공장서찍어내고현장서쌓는다…일주일안돼2층골조세운‘...",
     "[제약공시책갈피]11월4주차-한미사이언스·동국제약外",
     "전입신고부터항공권예약까지…AI비서에카드번호줘도될까",
@@ -4230,10 +4217,15 @@
     "SKT,12월1일5GSA상용서비스시작",
     "SK,K-AI얼라이언스기업가치100조로키운다",
     "'경기남부정당'선언한개혁신당\"호남반도체클러스터막겠다\"",
-    "SKAI위원회,'K-AI얼라이언스서울밋업2026'개최…100조원AI생태계..."
+    "SKAI위원회,'K-AI얼라이언스서울밋업2026'개최…100조원AI생태계...",
+    "“시스템통합역량강화”…SK에코플랜트,효성중공업과인공지능데이...",
+    "대만의영웅제물로바쳐서라도···블랙웰中반입,'기가바이트'감추...",
+    "SK텔레콤,12월부터'5G'단독모드상용화⋯LTE망의존없는서비스시작",
+    "코스피,4%대급등…매수사이드카발동",
+    "\"2008금융위기보다더심각\"…116%치솟더니17%로뚝,롤러코스피의민..."
    ],
    "initialized": true,
-   "last_run": "2026-11-30T12:25:19.604303+09:00"
+   "last_run": "2026-11-30T12:30:34.933185+09:00"
   }
  },
  "press_names": {
