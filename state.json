@@ -414,10 +414,13 @@
     [
      "2026-12-01T07:22:48.407835+09:00",
      "브리 훈풍 앤트로픽 불었다 AI반도체 마이크론 뉴욕증시"
+    ],
+    [
+     "2026-12-01T07:25:22.266620+09:00",
+     "훈풍 출발할까 코스피 삼성전자 SK하이닉스 상승"
     ]
    ],
    "seen_urls": [
-    "https://www.m-economynews.com/news/article.html?no=73739",
     "https://www.etnews.com/20261130000148",
     "https://www.newspim.com/news/view/20261130000380",
     "https://www.etoday.co.kr/news/view/2654584",
@@ -1916,10 +1919,10 @@
     "https://www.viva100.com/article/20261201500014",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509809",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509810",
-    "https://www.hankyung.com/article/2026120104126"
+    "https://www.hankyung.com/article/2026120104126",
+    "https://www.topstarnews.net/news/articleView.html?idxno=16290052"
    ],
    "seen_titles": [
-    "SK브로드밴드,와이파이'자가진단·조치'기술특허출원",
     "\"증안펀드기대\"코스피5,100선회복…삼전닉스3%·7%대↑",
     "SK에코플랜트,효성중공업과AI데이터센터차세대전력인프라협력",
     "코스피3%대급등하며5,000선회복...삼성전자·SK하이닉스강세",
@@ -3418,10 +3421,11 @@
     "대기업‘K자형’양극화뚜렷⋯삼성전자•SK하이닉스,영업익864%늘며...",
     "AI데이터폭증에HDD·SSD동반관심…파두수혜기대'모락모락'",
     "앤트로픽급등에사이버보안주도폭발…안랩·지니언스수혜기대커지...",
-    "AI반도체'훈풍'불었다…앤트로픽15%↑·마이크론6%↑[뉴욕증시브리..."
+    "AI반도체'훈풍'불었다…앤트로픽15%↑·마이크론6%↑[뉴욕증시브리...",
+    "코스피상승출발할까…삼성전자·SK하이닉스훈풍"
    ],
    "initialized": true,
-   "last_run": "2026-12-01T07:22:48.407835+09:00"
+   "last_run": "2026-12-01T07:25:22.266620+09:00"
   }
  },
  "press_names": {
