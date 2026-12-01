@@ -990,16 +990,13 @@
     [
      "2026-12-01T10:35:22.161189+09:00",
      "산타랠리 길목에 개미들 고비 기다리는 번의 놓인"
+    ],
+    [
+     "2026-12-01T10:40:28.479131+09:00",
+     "가장 많이 팔린 대박 올랐다 1위 원작까지 올해 찍더니 극장가"
     ]
    ],
    "seen_urls": [
-    "http://www.hansbiz.co.kr/news/articleView.html?idxno=888540",
-    "https://kpenews.com/View.aspx?No=4335821",
-    "https://www.joongang.co.kr/article/25483166",
-    "https://www.chosun.com/english/market-money-en/2026/11/30/DMOFFGX4RNEVHGYWPVGBYTJNOA/",
-    "http://www.breaknews.com/1255186",
-    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509557",
-    "https://www.techm.kr/news/articleView.html?idxno=157910",
     "https://www.cnbizm.com/news/articleView.html?idxno=323099",
     "https://www.etnews.com/20261130000312",
     "https://www.news1.kr/local/ulsan/6370481",
@@ -2492,16 +2489,16 @@
     "https://www.kukinews.com/article/view/kuk202612010061",
     "https://www.businesskorea.co.kr/news/articleView.html?idxno=282567",
     "https://www.businesspost.co.kr/BP?command=article_view&num=453344",
-    "https://www.newsis.com/view/NISX20261201_0003890235"
+    "https://www.newsis.com/view/NISX20261201_0003890235",
+    "https://www.businesskorea.co.kr/news/articleView.html?idxno=282571",
+    "http://www.econonews.co.kr/news/articleView.html?idxno=447969",
+    "https://www.newsian.co.kr/news/articleView.html?idxno=102359",
+    "http://www.econonews.co.kr/news/articleView.html?idxno=447970",
+    "https://www.ziksir.com/news/articleView.html?idxno=155292",
+    "https://view.asiae.co.kr/article/2026120110291687453",
+    "https://www.wikitree.co.kr/articles/1179272"
    ],
    "seen_titles": [
-    "5GSA전국망시대개막…이통3사,AI·로봇앞세워B2B시장공략",
-    "[통신레이더]LG유플러스·SKT·SK브로드밴드,상생·기술행보…나눔·...",
-    "SK에코플랜트·효성중공업,AI데이터센터전력기술맞손",
-    "최태원→구자열LS의장대한상의차기회장유력..민간경제외교힘실...",
-    "증안펀드증액기대감에코스피4%대급등…5150선탈환",
-    "Damodaran:“Kospiisachipindex”—Koreaninvestorsshouldsteeraw..",
-    "조용술국민의힘대변인“통일주식부·불통·부동산헛발질·공소취소...",
     "\"저PBR지주사도다시보자\"…HD현대·POSCO홀딩스밸류업기대감부각",
     "SK쉴더스,보험사이어로펌과맞손...해킹사고대응범위확대",
     "SK에코플랜트,효성중공업과AI데이터센터전력인프라기술협력",
@@ -3994,10 +3991,17 @@
     "‘신한superSOL26-27핸드볼H리그’오는6일개막…6개월간전국8개...",
     "MorganStanleySlashesKOSPITargetto7,000,Retains'Overweight'",
     "SK하이닉스미국D램투자로마이크론과경쟁전망,\"메모리업황불안...",
-    "산타랠리기다리는개미들…길목에놓인'세번의고비'"
+    "산타랠리기다리는개미들…길목에놓인'세번의고비'",
+    "[개장시황]코스피,외국인'사자'행렬속5,300선돌파…환율은1320원...",
+    "현대차그룹,EV충전시작속도개선기술확대…국내충전기제조사3곳...",
+    "[한입지식]SK하이닉스'트리니티팹'이'소부장검증문턱'낮추는법",
+    "SK하이닉스,소부장기업양산검증지원…8746억원규모'트리니티팹'...",
+    "대기업도K자형성장…상위24개사가영업익72%독식",
+    "40조증안펀드기대감…코스피5300탈환성공",
+    "극장가1위찍더니'대박'…원작까지올해가장많이팔린책1위올랐다"
    ],
    "initialized": true,
-   "last_run": "2026-12-01T10:35:22.161189+09:00"
+   "last_run": "2026-12-01T10:40:28.479131+09:00"
   }
  },
  "press_names": {
