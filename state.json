@@ -4,14 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-02T00:40:31.885705+09:00",
-     "사각지대 표면 남은 패스키 보안 복구가 가입 계정 공격 확산에도"
-    ],
-    [
-     "2026-12-02T00:40:31.885705+09:00",
-     "결함 집어 수리 찾아 불량 최소화 HBM"
-    ],
-    [
      "2026-12-02T00:55:25.255120+09:00",
      "국립창원대 서울대 구축 지역기업 진출 전략 공급망 글로벌 SMR"
     ],
@@ -306,14 +298,13 @@
     [
      "2026-12-02T06:40:30.499744+09:00",
      "시총 랠리 꺾이지 반도체 않은 국채금리 에도"
+    ],
+    [
+     "2026-12-02T06:45:27.581207+09:00",
+     "엔비디아 마이크론 반도체주 이어 상승세"
     ]
    ],
    "seen_urls": [
-    "https://biz.newdaily.co.kr/site/data/html/2026/12/01/2026120150076.html",
-    "https://www.m-i.kr/news/articleView.html?idxno=2025476",
-    "https://www.news1.kr/it-science/mobile/6371552",
-    "https://www.hankookilbo.com/news/article/A2026120110080005083?did=NA",
-    "https://www.joongangenews.com/news/articleView.html?idxno=567766",
     "http://www.choicenews.co.kr/news/articleView.html?idxno=173663",
     "https://www.sentv.co.kr/article/view/sentv202612010083",
     "https://www.joongangenews.com/news/articleView.html?idxno=567780",
@@ -1808,14 +1799,14 @@
     "https://www.munhwa.com/article/11635536",
     "http://www.hansbiz.co.kr/news/articleView.html?idxno=888909",
     "https://www.goodkyung.com/news/articleView.html?idxno=294052",
-    "https://www.moneystorm.kr/news/articleView.html?idxno=9101"
+    "https://www.moneystorm.kr/news/articleView.html?idxno=9101",
+    "https://www.jasm.co.kr/news/view/327113/?sc=Naver",
+    "https://it.chosun.com/news/articleView.html?idxno=3000000002359",
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510204",
+    "https://www.ebn.co.kr/news/articleView.html?idxno=1733648",
+    "http://www.beyondpost.co.kr/view.php?ud=2026120206334127542aaae0046f_30"
    ],
    "seen_titles": [
-    "코스피,美AI·반도체훈풍에5240선상승출발…장중5300선터치",
-    "인천서해구,기업과현장소통…환경개선협력강화",
-    "'수능특수'에11월번호이동60만명대회복…전월比3.5%↑",
-    "레드랜즈,페이스튼과협력해담양국제학교설립추진",
-    "SK하이닉스주가,12월1일장중1,255,000원1.46%상승",
     "亞장중..아시아6國증시'혼조',코스피&SK하이닉스는'활짝'",
     "SK쉴더스,글로벌보안관제평가리더선정…AI기반대응역량인정",
     "SK스퀘어주가,12월1일장중782,000원1.56%상승",
@@ -3310,10 +3301,15 @@
     "[속보]나스닥1.3%상승…마이크론6%↑",
     "[오디트①]이미경배만불린CJENM…1조적자에주주는'나몰라'",
     "SK,SK에코플랜트보통증권장외매수완료…RCPS매입으로완전자회사...",
-    "[글로벌마켓뷰]美국채금리5%에도꺾이지않은AI랠리…반도체시총..."
+    "[글로벌마켓뷰]美국채금리5%에도꺾이지않은AI랠리…반도체시총...",
+    "[뉴욕증시]엔비디아2.7%상승AI주매수유입...나스닥1.3%↑",
+    "나스닥,반도체주강세에1.3%상승…美국채금리5%돌파",
+    "엔비디아2.7%반등에나스닥1.31%상승…삼성전자·SK하이닉스다시날...",
+    "美기술주랠리에코스피5300선재도전…금리·유가변수",
+    "엔비디아2.7%,마이크론6%↑...반도체주,상승세이어"
    ],
    "initialized": true,
-   "last_run": "2026-12-02T06:40:30.499744+09:00"
+   "last_run": "2026-12-02T06:45:27.581207+09:00"
   }
  },
  "press_names": {
