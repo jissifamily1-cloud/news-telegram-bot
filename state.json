@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-01T23:45:28.295164+09:00",
-     "SK하이닉스 미국증시 혼조 강세 엔비디아"
-    ],
-    [
      "2026-12-02T00:05:24.492330+09:00",
      "충전시작 인증 2초면 현대차그룹 전기차"
     ],
@@ -249,7 +245,6 @@
     ]
    ],
    "seen_urls": [
-    "https://www.dailian.co.kr/news/view/1721752/?sc=Naver",
     "https://www.nocutnews.co.kr/news/6615002",
     "https://www.yna.co.kr/view/AKR20261201054900057?input=1195m",
     "https://www.financialpost.co.kr/news/articleView.html?idxno=304195",
@@ -1748,10 +1743,10 @@
     "https://www.mt.co.kr/industry/2026/12/02/2026120113161977649",
     "https://www.newsis.com/view/NISX20261201_0003891288",
     "https://www.mt.co.kr/opinion/2026/12/02/2026113022491390764",
-    "https://www.jasm.co.kr/news/view/327063/?sc=Naver"
+    "https://www.jasm.co.kr/news/view/327063/?sc=Naver",
+    "http://www.choicenews.co.kr/news/articleView.html?idxno=173678"
    ],
    "seen_titles": [
-    "외국인홀로사자…코스피1%대상승세[시황]",
     "5300선찍은코스피,상승폭줄여5200선등락",
     "동서발전,에너지저장장치입찰672㎿확보…누적용량국내최대",
     "[상생경영]SK하이닉스'라라워시이천점'이보여준동반성장자립모델",
@@ -3250,10 +3245,11 @@
     "AI칩하나에HBM24개까지…삼전닉스,커지는성장판",
     "HBM에쏠렸던AI특수'낸드'로확산…글로벌업체,장기공급계약대세...",
     "'AI거품론'에낀거품이걷히면…",
-    "\"석윳값찍어누르더니고작1조?\"…업계-정부,소송전벌이나"
+    "\"석윳값찍어누르더니고작1조?\"…업계-정부,소송전벌이나",
+    "미국증시마감1시간前..나스닥·엔비디아·SKHY·마이크론·AI주'급등..."
    ],
    "initialized": true,
-   "last_run": "2026-12-02T05:45:27.822414+09:00"
+   "last_run": "2026-12-02T05:50:29.319096+09:00"
   }
  },
  "press_names": {
