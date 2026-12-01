@@ -4,14 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-02T00:15:30.074373+09:00",
-     "한빛레이저 손바뀜 코스모로보틱스 회전율 활발"
-    ],
-    [
-     "2026-12-02T00:15:30.074373+09:00",
-     "상한가 19종목 하나에어로 미래에셋생명"
-    ],
-    [
      "2026-12-02T00:20:28.162115+09:00",
      "보전 정유사 1조만 정부는 손실봤단 6조"
     ],
@@ -298,11 +290,13 @@
     [
      "2026-12-02T06:15:27.589524+09:00",
      "이용 실적 GPU 배분 차등 따라 모두의"
+    ],
+    [
+     "2026-12-02T06:20:27.870121+09:00",
+     "경기 3일 내일의"
     ]
    ],
    "seen_urls": [
-    "http://autotimes.co.kr/detail.php?number=690178&thread=27",
-    "https://www.ntoday.co.kr/news/articleView.html?idxno=131261",
     "https://www.sedaily.com/article/20121085",
     "https://www.cnbizm.com/news/articleView.html?idxno=323264",
     "https://www.ajunews.com/view/20261201101710346",
@@ -1800,11 +1794,11 @@
     "https://www.edaily.co.kr/News/Read?newsId=01413686645674584&mediaCodeNo=257",
     "https://www.news1.kr/it-science/internet-platform/6372548",
     "http://www.consumernews.co.kr/news/articleView.html?idxno=769511",
-    "https://www.kfenews.co.kr/news/articleView.html?idxno=669168"
+    "https://www.kfenews.co.kr/news/articleView.html?idxno=669168",
+    "https://www.seoul.co.kr/news/economy/securities/2026/12/02/20261202500005?wlog_tag3=naver",
+    "https://www.yna.co.kr/view/AKR20261130125452007?input=1195m"
    ],
    "seen_titles": [
-    "채비,\"현대차그룹과EV충전시작속도개선나선다\"",
-    "[마켓펄스]돌아온외인수급에코스피5300선회복",
     "증안펀드효과로반등한韓증시…“FOMC행보지켜봐야”",
     "고려대·한양대연합팀,국제석유·가스탐사경진대회3위",
     "[핫타임]삼전·닉스나란히상승…전날급등이어강세",
@@ -3302,10 +3296,12 @@
     "고위직아닌'허리급'이떠난다…공직사회덮친민간행엑소더스",
     "\"어?이미되는건데\"…출시앞둔'모두의AI',승부수는?",
     "10대건설사미청구공사액14.4조,10%↑…현대건설4.5조최대,GS·롯데...",
-    "[기획]모두의AI,이용실적따라GPU차등배분"
+    "[기획]모두의AI,이용실적따라GPU차등배분",
+    "[서울데이터랩]미국증시,기술주·반도체강세에일제히상승마감…나...",
+    "◇내일의경기(3일)"
    ],
    "initialized": true,
-   "last_run": "2026-12-02T06:15:27.589524+09:00"
+   "last_run": "2026-12-02T06:20:27.870121+09:00"
   }
  },
  "press_names": {
