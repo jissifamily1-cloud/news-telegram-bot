@@ -746,11 +746,17 @@
     [
      "2026-12-01T22:10:34.640633+09:00",
      "온도탑 사랑의 충북 모금 출범 104억원 목표"
+    ],
+    [
+     "2026-12-01T22:15:29.334313+09:00",
+     "경쟁력 여전히 숙제 시대 벤처 4만개 글로벌"
+    ],
+    [
+     "2026-12-01T22:15:29.334313+09:00",
+     "Gap NAND YMTC hynix with Narrows Samsung"
     ]
    ],
    "seen_urls": [
-    "https://www.newspim.com/news/view/20261201000269",
-    "https://news.mtn.co.kr/article/2026120109354758905",
     "https://daily.hankooki.com/news/articleView.html?idxno=1430703",
     "https://www.etnews.com/20261201000069",
     "https://biz.chosun.com/industry/car/2026/12/01/ZAPTTF7NBZAXBES72XQFJAOIV4/",
@@ -2248,11 +2254,11 @@
     "https://www.hankyung.com/article/2026120121136",
     "https://www.newsworker.co.kr/news/articleView.html?idxno=517332",
     "https://www.maniareport.com/view.php?ud=2026120115482850126cf2d78c68_19",
-    "https://www.ccdailynews.com/news/articleView.html?idxno=2454385"
+    "https://www.ccdailynews.com/news/articleView.html?idxno=2454385",
+    "http://www.4th.kr/news/articleView.html?idxno=2123174",
+    "https://www.businesskorea.co.kr/news/articleView.html?idxno=282651"
    ],
    "seen_titles": [
-    "[개장시황]美기술주강세에코스피·코스닥상승출발",
-    "코스피소폭상승…반도체·금융주오름세",
     "EVSIS,현대차그룹과충전기술협력…글로벌사업확대",
     "SK쉴더스,IDC아태보안관제평가서국내유일'리더'선정",
     "“2초만에전기차충전시작”…현대차그룹,국내충전기3사로신기...",
@@ -3750,10 +3756,12 @@
     "1320원대안착한환율…연말'24조역외송금'변수될까[분석+]",
     "전남광주통합특별시의회반도체특위,'광주군공항이전·산단조성'.....",
     "'국내선수1호해트트릭'최병찬,37라운드MVP...강원은베스트팀·베...",
-    "충북사랑의온도탑출범…104억원모금목표"
+    "충북사랑의온도탑출범…104억원모금목표",
+    "K-벤처4만개시대,글로벌경쟁력여전히숙제",
+    "YMTCNarrowsNANDGapwithSamsung,SKhynix"
    ],
    "initialized": true,
-   "last_run": "2026-12-01T22:10:34.640633+09:00"
+   "last_run": "2026-12-01T22:15:29.334313+09:00"
   }
  },
  "press_names": {
