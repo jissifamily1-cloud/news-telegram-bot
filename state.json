@@ -4,22 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-01T12:10:27.492426+09:00",
-     "이끈 기업들 기술 포상 정부 SW 자립 산업인의"
-    ],
-    [
-     "2026-12-01T12:10:27.492426+09:00",
-     "백화점 이석구 김홍극 신세계몰까지 맡는다"
-    ],
-    [
-     "2026-12-01T12:10:27.492426+09:00",
-     "종근당 신약 일정표 임상 2027년 시밀러 분수령"
-    ],
-    [
-     "2026-12-01T12:10:27.492426+09:00",
-     "모두의 성능 유료 출시 버전의 15일 도달 이달"
-    ],
-    [
      "2026-12-01T12:15:27.240208+09:00",
      "부른 급등이 501배 직전 휴지조각 막판 콜옵션이 만에 10분 삼전닉스"
     ],
@@ -1322,14 +1306,17 @@
     [
      "2026-12-01T18:05:24.109949+09:00",
      "낙폭 사자 담은 연기금 덜고 증권 하닉 삼전"
+    ],
+    [
+     "2026-12-01T18:10:30.553004+09:00",
+     "끝이라는데 찍었다 한은 금리 모건스탠리는"
+    ],
+    [
+     "2026-12-01T18:10:30.553004+09:00",
+     "박정현 추격했던 그래도 흔들렸던 초반부터 LG"
     ]
    ],
    "seen_urls": [
-    "https://biz.sbs.co.kr/article_hub/20000349908?division=NAVER",
-    "https://www.edaily.co.kr/News/Read?newsId=01902406645674256&mediaCodeNo=257",
-    "http://www.newsprime.co.kr/news/article.html?no=757156",
-    "https://www.jemin.com/news/articleView.html?idxno=849064",
-    "https://www.newspim.com/news/view/20261201000089",
     "http://www.hansbiz.co.kr/news/articleView.html?idxno=888845",
     "http://www.spochoo.com/news/articleView.html?idxno=132569",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509596",
@@ -2824,14 +2811,14 @@
     "https://www.munhwa.com/article/11635490",
     "https://biz.chosun.com/stock/stock_general/2026/12/01/WEKTRGRKPRBMTGKXKLIFAAJNKI/",
     "https://www.newscj.com/news/articleView.html?idxno=3453833",
-    "https://www.sedaily.com/article/20121433"
+    "https://www.sedaily.com/article/20121433",
+    "https://www.sedaily.com/article/20121445",
+    "https://www.betanews.net/article/view/beta202612010076",
+    "https://biz.sbs.co.kr/article_hub/20000350123?division=NAVER",
+    "https://www.ekn.kr/web/view.php?key=20261201025077354",
+    "https://basketkorea.com/news/newsview.php?ncode=1065602494421274"
    ],
    "seen_titles": [
-    "[기업이슈]'20조증안펀드'에삼전닉스날았다",
-    "‘TV로짧게보고산다’…SKBBtv핫딜,1년만에150억판매",
-    "[해외시황]뉴욕증시,AI기술주강세에'상승'…나스닥1.45%↑",
-    "SK하이닉스,미국ADR강세…12월국내반도체주상승기대감",
-    "[AIMY증시전망]코스피5200선회복뒤추가상승시도",
     "SK쉴더스,IDC아태보안관제평가'리더'선정…국내유일",
     "생각도못한일이!NC1선발라일리,뉴욕메츠와2년700만달러계약…...",
     "네이버,12월통합AI에이전트출시…자체플랫폼앞세워'피클'에도전...",
@@ -4326,10 +4313,15 @@
     "삼성바이오·셀트리온·SK바이오팜까지…대륙향하는국내제약바이오...",
     "“회수후재투자”SBVA,노타CB254억인수",
     "한경협,김병준전회장직무대행추모…\"커다란발자취\"",
-    "하닉덜고삼전담은연기금…낙폭큰증권株도‘사자’"
+    "하닉덜고삼전담은연기금…낙폭큰증권株도‘사자’",
+    "LG전자,AIDC냉각시장선점승부수…HVAC신기술연구조직확대",
+    "SK브로드밴드'Btv핫딜',1년간판매액150억",
+    "돌아온외국인에코스피나흘째랠리…5280선마감",
+    "“3.25%면끝이라는데”...모건스탠리는한은금리3.75%찍었다",
+    "[D리그]초반부터흔들렸던LG,그래도추격했던박정현"
    ],
    "initialized": true,
-   "last_run": "2026-12-01T18:05:24.109949+09:00"
+   "last_run": "2026-12-01T18:10:30.553004+09:00"
   }
  },
  "press_names": {
