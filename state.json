@@ -354,11 +354,13 @@
     [
      "2026-12-02T00:25:24.154342+09:00",
      "인버스 증가 ETF 거래대금 코스피200 레버리지 동반"
+    ],
+    [
+     "2026-12-02T00:30:37.826083+09:00",
+     "SK하이닉스 삼성전기 코스피 상승"
     ]
    ],
    "seen_urls": [
-    "http://www.metroseoul.co.kr/article/20261201500086",
-    "https://www.newsquest.co.kr/news/articleView.html?idxno=306205",
     "https://www.cstimes.com/news/articleView.html?idxno=730096",
     "https://www.ajunews.com/view/20261201092638069",
     "https://biz.chosun.com/it-science/ict/2026/12/01/HQJYU7ZJENCL3HGLBQMJTRZ6Z4/",
@@ -1856,11 +1858,11 @@
     "http://www.kwangju.co.kr/article.php?aid=1796137800805907074",
     "http://www.newstown.co.kr/news/articleView.html?idxno=724161",
     "http://www.kjdaily.com/article.php?aid=1796138561694016276",
-    "http://www.kjdaily.com/article.php?aid=1796138342694023276"
+    "http://www.kjdaily.com/article.php?aid=1796138342694023276",
+    "http://www.kjdaily.com/article.php?aid=1796138671694003276",
+    "https://www.cbci.co.kr/news/articleView.html?idxno=632377"
    ],
    "seen_titles": [
-    "SK브로드밴드'B티비핫딜',누적판매액150억원달성…출시1년만",
-    "60대여성사로잡은'1분홈쇼핑'…SK브로드밴드,1년만에150억원판매",
     "현대차그룹·현대케피코공동개발초고속충전인증기술,국내충전기...",
     "SKB'Btv핫딜',1년만에판매액150억원달성",
     "1분영상보고리모컨으로주문…SK브로드밴드‘Btv핫딜’1년만에...",
@@ -3358,10 +3360,12 @@
     "호남팹350만평…완결형산업생태계구축",
     "안성시,용인반도체산단우회방류계획놓고시민의견듣는다",
     "\"12월코스피4,600~6,100…삼성전자·SK하이닉스중심반등\"",
-    "코스피200ETF거래대금43%↑…레버리지·인버스동반증가"
+    "코스피200ETF거래대금43%↑…레버리지·인버스동반증가",
+    "\"내년코스피상단8,500…삼성전자·SK하이닉스반등주도\"",
+    "코스피1.21%상승5,284…SK하이닉스4.0%·삼성전기4.7%상승"
    ],
    "initialized": true,
-   "last_run": "2026-12-02T00:25:24.154342+09:00"
+   "last_run": "2026-12-02T00:30:37.826083+09:00"
   }
  },
  "press_names": {
