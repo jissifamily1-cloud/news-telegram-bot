@@ -654,16 +654,21 @@
     [
      "2026-12-01T09:00:54.347597+09:00",
      "배터리사업 이끌까 수주 ESS 확대 SK온 반등"
+    ],
+    [
+     "2026-12-01T09:05:22.426329+09:00",
+     "커넥터 맞손 현대차 기다리는 충전기 시간 꽂고 줄인다 3사와"
+    ],
+    [
+     "2026-12-01T09:05:22.426329+09:00",
+     "만족 반도체용 소재 CCL로 두산 필름 착수 개발"
+    ],
+    [
+     "2026-12-01T09:05:22.426329+09:00",
+     "진짜 시대 투자해야 UX 기업이"
     ]
    ],
    "seen_urls": [
-    "http://www.popcornnews.net/news/articleView.html?idxno=142045",
-    "https://www.newsis.com/view/NISX20261130_0003888527",
-    "https://www.meconomynews.com/news/articleView.html?idxno=204278",
-    "https://dealsite.co.kr/articles/173177",
-    "https://www.edaily.co.kr/News/Read?newsId=02099206645650968&mediaCodeNo=257",
-    "https://www.dailian.co.kr/news/view/1721216/?sc=Naver",
-    "https://www.newsquest.co.kr/news/articleView.html?idxno=306113",
     "https://www.etoday.co.kr/news/view/2653566",
     "https://view.asiae.co.kr/article/2026112920463888271",
     "https://www.boannews.com/news/articleView.html?idxno=147622",
@@ -2156,16 +2161,16 @@
     "https://www.etoday.co.kr/news/view/2655032",
     "https://www.pointe.co.kr/news/articleView.html?idxno=88668",
     "https://www.yna.co.kr/view/AKR20261201033000003?input=1195m",
-    "http://www.datanews.co.kr/news/article.html?no=147902"
+    "http://www.datanews.co.kr/news/article.html?no=147902",
+    "https://www.newsis.com/view/NISX20261201_0003889933",
+    "https://www.financialpost.co.kr/news/articleView.html?idxno=304153",
+    "https://www.yna.co.kr/view/PYH20261201027400013?input=1196m",
+    "https://www.mt.co.kr/industry/2026/12/01/2026120108343658783",
+    "https://www.seoulfn.com/news/articleView.html?idxno=644421",
+    "https://biz.heraldcorp.com/article/10954700",
+    "https://ditoday.com/ai-%ec%8b%9c%eb%8c%80-ux-%ea%b8%b0%ec%97%85%ec%9d%b4-%ec%a7%84%ec%a7%9c-%ed%88%ac%ec%9e%90%ed%95%b4%ec%95%bc-%ed%95%a0-%ea%b2%83-uxer%ec%9d%98-%ed%98%84%ec%9e%a5-%ec%88%98%ec%97%85-%e2%91%a2/"
    ],
    "seen_titles": [
-    "코스피5000선회복...삼성전자·SK하이닉스급등에'오천피'탈환",
-    "SK텔레콤,내달1일5G단독모드상용화…LTE의존벗고차세대통신시...",
-    "알럭스,연중최대뷰티기획전…연말선물수요공략",
-    "쿠팡알럭스,연말뷰티수요겨냥...35개브랜드참여'뷰티페스타'개...",
-    "글로벌시총삼전10→16위·SK하닉13→23위…증안펀드,구원투수될까",
-    "SK브로드밴드,국내통신업계최초와이파이자가진단·조치기술특허...",
-    "中에쏠린LFP공급망…피노,한국산양극재로美ESS시장노린다",
     "'4%성장률'의착시와'삼전닉스'의눈물...고금리·강달러파고넘는연...",
     "개혁신당,'경기남부정당화'본격추진…이기인\"민주당텃밭에경쟁자...",
     "SK하이닉스용인팹건설속도…동일하이빌파크밸리2단지도흥행도전",
@@ -3658,10 +3663,17 @@
     "현대차그룹,전기차충전시작시간2초대로단축…충전기3사와협력",
     "현대차그룹,EV충전시작대기'2초대'로단축…채비·SK시그넷등3사...",
     "현대차그룹,전기차충전시작20∼30초서2초대로",
-    "SK온,ESS수주확대…배터리사업반등이끌까"
+    "SK온,ESS수주확대…배터리사업반등이끌까",
+    "[속보]삼성전자1.41%,SK하이닉스2.26%나란히상승출발",
+    "현대차그룹·충전기3사,맞손…커넥터꽂자마자전력공급",
+    "현대차그룹,EV충전시작속도개선기술업무협약체결",
+    "2초면전기차충전시작…현대차그룹,충전기3사로기술확대",
+    "커넥터꽂고기다리는시간줄인다···현대차,충전기3사와맞손",
+    "[단독]CCL로만족못해…두산,반도체용필름소재개발착수",
+    "AI시대,UX기업이진짜투자해야할것[UXer의현장수업③]"
    ],
    "initialized": true,
-   "last_run": "2026-12-01T09:00:54.347597+09:00"
+   "last_run": "2026-12-01T09:05:22.426329+09:00"
   }
  },
  "press_names": {
