@@ -4,14 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-01T14:40:27.434198+09:00",
-     "고전압 구현 핀펫 뭉쳤다 세계 5사 낸드 삼성"
-    ],
-    [
-     "2026-12-01T14:40:27.434198+09:00",
-     "현대차 방어 수익성 대신 대표 재무통 포석 앉힌 기술통"
-    ],
-    [
      "2026-12-01T14:45:28.316618+09:00",
      "D조직 냉각 시장 선점한다 신기술 AIDC LG전자 HVAC 신설"
     ],
@@ -1169,8 +1161,6 @@
     ]
    ],
    "seen_urls": [
-    "https://www.munhwa.com/article/11635275",
-    "https://www.industrynews.co.kr/news/articleView.html?idxno=90517",
     "https://www.cbci.co.kr/news/articleView.html?idxno=632136",
     "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611251456550160103531",
     "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003290022&CMPT_CD=P0010",
@@ -2668,11 +2658,11 @@
     "https://www.ebn.co.kr/news/articleView.html?idxno=1733645",
     "https://www.econovill.com/news/articleView.html?idxno=759093",
     "https://www.newstnt.com/news/articleView.html?idxno=731716",
-    "https://www.segye.com/newsView/20261201516324?OutUrl=naver"
+    "https://www.segye.com/newsView/20261201516324?OutUrl=naver",
+    "https://www.siminilbo.co.kr/news/newsview.php?ncode=1160273827674505",
+    "https://www.khan.co.kr/article/202612012035025"
    ],
    "seen_titles": [
-    "“변동성큰증시…퇴직연금,생애주기맞춰자산배분하는TDF활용을...",
-    "SK하이닉스,'트리니티팹·분석센터'로소부장양산문턱낮춘다…\"공...",
     "고체산화물연료전지(SOFC)관련주'불기둥'…아모센스비나텍두산퓨얼...",
     "[더벨]TKG태광그룹,윌비에스엔티인수에800억후순위베팅",
     "유럽최강G2,9년만에한국인품었다...신윤환영입",
@@ -4170,10 +4160,12 @@
     "삼성전자·SK하이닉스,3Q글로벌D램1·2위수성…시장성장세는둔화",
     "전남광주특별시,반도체용수30만톤공급추진",
     "[공시]12월2일,코스피상장사56개종목자사주매수신청",
-    "증시위기감최고조…투매수준‘목표주가하향’"
+    "증시위기감최고조…투매수준‘목표주가하향’",
+    "안성시,4일용인SK반도체산단방류수주민설명회",
+    "‘모두의AI’15일출시…이대통령“많이쓰면데이터배당”"
    ],
    "initialized": true,
-   "last_run": "2026-12-01T20:35:22.325216+09:00"
+   "last_run": "2026-12-01T20:40:28.878208+09:00"
   }
  },
  "press_names": {
