@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-02T01:15:30.054082+09:00",
-     "투자 1876억원 SK네트웍스 인천공항 T2 운영권에"
-    ],
-    [
      "2026-12-02T01:25:24.315029+09:00",
      "SK스퀘어 기관 1위 80만5000원 종가 순매수 이틀째"
     ],
@@ -414,12 +410,17 @@
     [
      "2026-12-02T07:15:26.702072+09:00",
      "코스피 코스닥은 외국인 회복에도 280선 하락 매수"
+    ],
+    [
+     "2026-12-02T07:20:28.644465+09:00",
+     "3일째 기술주 오름세 강세에 나스닥 뉴욕증시"
+    ],
+    [
+     "2026-12-02T07:20:28.644465+09:00",
+     "경고 공급 AI발 메모리 2028년까지 품귀 압박 장기화 마이크론"
     ]
    ],
    "seen_urls": [
-    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509930",
-    "https://news.einfomax.co.kr/news/articleView.html?idxno=4447402",
-    "https://weekly.hankooki.com/news/articleView.html?idxno=7196531",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509931",
     "https://www.yna.co.kr/view/AKR20261201056500017?input=1195m",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509929",
@@ -1916,12 +1917,12 @@
     "https://www.hankyung.com/article/2026120232356",
     "https://www.the-today.com/news/articleView.html?idxno=94426",
     "https://www.sedaily.com/article/20121380",
-    "https://www.upkoreanews.kr/news/articleView.html?idxno=101498"
+    "https://www.upkoreanews.kr/news/articleView.html?idxno=101498",
+    "https://biz.chosun.com/international/international_general/2026/12/02/2TC3R532V5A7ZHFHSRHSYVE664/",
+    "https://www.getnews.co.kr/news/articleView.html?idxno=889148",
+    "https://www.jemin.com/news/articleView.html?idxno=849254"
    ],
    "seen_titles": [
-    "설계·제조·패키징'삼박자'호조…비메모리관련주에매수봇물",
-    "5개월연속하락한달러-원…연말수급지형뒤흔들요인은",
-    "고려대·한양대연합팀,아시아석유·가스탐사학생경진대회3위",
     "전력반도체관련주신바람…AI데이터센터·전기차전력효율수요확...",
     "SKB'Btv핫딜',1년간70만건판매…주간거래액20배↑",
     "[11월결산·12월전망]코스피급락속코스닥상승...증안펀드,연말...",
@@ -3418,10 +3419,13 @@
     "AI기술주투심회복에3일째상승…나스닥1.3%↑[뉴욕증시브리핑]",
     "[단독]SK하이닉스美IPO겨냥증권집단소송본격화",
     "Btv핫딜,출시1년만에판매액150억달성",
-    "[오늘증시전망]코스피5,280선회복에도코스닥은하락…외국인매수..."
+    "[오늘증시전망]코스피5,280선회복에도코스닥은하락…외국인매수...",
+    "뉴욕증시,반도체주강세에3대지수모두상승마감",
+    "뉴욕증시,AI기술주강세에3일째오름세…나스닥1.3%↑",
+    "마이크론,AI발메모리품귀장기화경고…2028년까지공급압박"
    ],
    "initialized": true,
-   "last_run": "2026-12-02T07:15:26.702072+09:00"
+   "last_run": "2026-12-02T07:20:28.644465+09:00"
   }
  },
  "press_names": {
