@@ -458,18 +458,17 @@
     [
      "2026-12-02T07:35:21.406860+09:00",
      "태양광 대장주 거래 수혜 HD현대에너지솔루션 한화솔루션 폭발"
+    ],
+    [
+     "2026-12-02T07:40:27.592380+09:00",
+     "데이터도 결과 SK바이오팜 3상 ADC 임상 코오롱티슈진 이달 잇따 대기"
+    ],
+    [
+     "2026-12-02T07:40:27.592380+09:00",
+     "7200억원 전남광주시 반도체산단 투입 용수 공급"
     ]
    ],
    "seen_urls": [
-    "https://www.newspim.com/news/view/20261201000365",
-    "http://www.newsroad.co.kr/news/articleView.html?idxno=68741",
-    "https://www.mk.co.kr/article/12222547",
-    "https://biz.heraldcorp.com/article/10955048",
-    "http://www.smedaily.co.kr/news/articleView.html?idxno=366845",
-    "https://biz.newdaily.co.kr/site/data/html/2026/12/01/2026120150111.html",
-    "https://www.dailian.co.kr/news/view/1721812/?sc=Naver",
-    "https://biz.chosun.com/policy/policy_sub/2026/12/01/R5QRNQNF3ZCPXECYIXW5EEXJKA/",
-    "http://www.nongaek.com/news/articleView.html?idxno=97680",
     "https://sateconomy.co.kr/news/view/1065577218610120",
     "https://www.inthenews.co.kr/news/article.html?no=95247",
     "https://www.ytn.co.kr/_ln/0102_202612011100411353",
@@ -1960,18 +1959,18 @@
     "https://www.autodaily.co.kr/news/articleView.html?idxno=602634",
     "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719685",
     "https://www.fntimes.com/html/view.php?ud=202612020702511746141825007d_18",
-    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510223"
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510223",
+    "https://m.sports.naver.com/basketball/article/065/0000305437",
+    "https://www.financialpost.co.kr/news/articleView.html?idxno=304414",
+    "https://www.newsian.co.kr/news/articleView.html?idxno=102432",
+    "http://www.opinionnews.co.kr/news/articleView.html?idxno=147771",
+    "https://biz.sbs.co.kr/article_hub/20000350199?division=NAVER",
+    "https://www.globale.co.kr/news/articleView.html?idxno=41977",
+    "https://biz.sbs.co.kr/article_hub/20000350198?division=NAVER",
+    "https://www.medicopharma.co.kr/news/articleView.html?idxno=70750",
+    "https://www.sidae.com/article/2026120118044572632"
    ],
    "seen_titles": [
-    "MSCI리밸런싱에외인'뭉칫돈'…내년한진칼·삼성E&A편입가시권",
-    "K제조,첫주문부터최종인도까지…어디에돈쓰나",
-    "블룸버그“한은,물가우선‘대담한베팅’…AI신뢰무너지면주된...",
-    "[사설]증안펀드,유동성가뭄해갈효과…체질개선이근본책",
-    "외국인자금복귀에활기도는코스피증안펀드집행기대…삼성전자1...",
-    "PF빚만36조…금리인상이자폭탄에대형건설사도'초비상'",
-    "국표원,첨단산업표준리더십포럼개최",
-    "국가기술표준원,‘첨단산업표준리더십포럼총회’개최",
-    "반도체·방산·조선날고,건설·기계·식음료기고…업종·대기업'K자...",
     "삼성SDI·SK온,ESS중앙계약시장우선협상서1194MW배터리물량낙찰",
     "올해가장많이팔린화장품은?…롯데온‘뷰티어워즈’",
     "코스피,4거래일연속상승개장...코스닥상승전환",
@@ -3462,10 +3461,19 @@
     "[기획]연말인사로본4대그룹내년전략⋯수장은'안정',실무는'기술...",
     "메모리패키지도기판공급부족…판가인상시작",
     "[KFT모닝브리프]2026.12.02—오늘꼭알아야할국내외경제뉴스",
-    "美태양광대장주거래폭발…한화솔루션·HD현대에너지솔루션수혜기..."
+    "美태양광대장주거래폭발…한화솔루션·HD현대에너지솔루션수혜기...",
+    "4라운드에뽑힌LG백승혁,D리그데뷔경기서3점슛4방",
+    "[美시황]뉴욕증시,AI株반등에3일연속상승…나스닥1.31%↑",
+    "\"더싼요금제쓰세요\"…이통3사,최적요금제안내의무화",
+    "[오늘의글로벌마켓]뉴욕증시,AI주상승세지속...3대지수일제히강세",
+    "[마켓프리뷰]코스피4거래일연속상승마감…'산타랠리'기대감",
+    "미10년물금리5%·유가4%급등악재뚫은뉴욕증시···반도체폭등",
+    "[마켓브리핑]뉴욕증시12월첫거래일상승시작…AI관련주강세",
+    "SK바이오팜·코오롱티슈진,이달임상3상결과대기…ADC데이터도잇따...",
+    "전남광주시,7200억원투입반도체산단용수공급"
    ],
    "initialized": true,
-   "last_run": "2026-12-02T07:35:21.406860+09:00"
+   "last_run": "2026-12-02T07:40:27.592380+09:00"
   }
  },
  "press_names": {
