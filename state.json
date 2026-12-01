@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-01T23:10:28.099882+09:00",
-     "고령친화 세종창조경제혁신센터 지역 식품으로 SK텔레콤 간병"
-    ],
-    [
      "2026-12-01T23:35:25.221089+09:00",
      "직원 증권사 급여 평균 25곳 14곳 1억6521만원 상반기 메리츠증권"
     ],
@@ -214,12 +210,17 @@
     [
      "2026-12-02T05:05:30.739561+09:00",
      "시험대 오너 신유열 성과 입증 경영 3세 전면에"
+    ],
+    [
+     "2026-12-02T05:10:32.518876+09:00",
+     "대중 11월 넘었다 1216억 달러 수출 300억"
+    ],
+    [
+     "2026-12-02T05:10:32.518876+09:00",
+     "하나로 요금제 통신 KT는 쪼개던"
     ]
    ],
    "seen_urls": [
-    "https://dealsite.co.kr/articles/173775",
-    "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612010938352470366",
-    "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612010946406010372",
     "https://www.sidae.com/article/2026120108252284986",
     "https://www.nextdaily.co.kr/news/articleView.html?idxno=255489",
     "https://m.sports.naver.com/basketball/article/065/0000305413",
@@ -1716,12 +1717,12 @@
     "https://www.lawtimes.co.kr/news/articleView.html?idxno=229552",
     "https://www.asiatime.co.kr/article/20261201500358",
     "https://www.nocutnews.co.kr/news/6615467",
-    "https://www.shinailbo.co.kr/news/articleView.html?idxno=5089769"
+    "https://www.shinailbo.co.kr/news/articleView.html?idxno=5089769",
+    "https://www.seoul.co.kr/news/economy/car/2026/12/02/20261202030002?wlog_tag3=naver",
+    "https://www.seoul.co.kr/news/economy/2026/12/02/20261202031002?wlog_tag3=naver",
+    "https://www.seoul.co.kr/news/economy/industry/2026/12/02/20261202030001?wlog_tag3=naver"
    ],
    "seen_titles": [
-    "[엔비디아發투자파장]젠슨황돌아왔지만…엔비디아변수커진韓전...",
-    "[CAR브리프]한국앤컴퍼니ㆍ넥센타이어ㆍ롯데렌탈ㆍ벤츠ㆍBMWㆍ볼보ㆍ...",
-    "[뷰티톡톡]쿠팡ㆍ롯데온ㆍ오딧세이ㆍ바이오던스ㆍ미샤",
     "KT,데이터덜쓰면포인트더주는무제한요금제출시",
     "'광명자이힐스테이트SKVIEW'단지내상가공개입찰",
     "[D리그]'후배'배현식이프로진출한선배들에게…\"연습한대로자기만...",
@@ -3218,10 +3219,13 @@
     "\"韓기업특허부서수익화시작\"",
     "판커지는AI데이터센터시장…대형건설사잇단출사표",
     "석유손실보전금에실망한정유업계…'벙어리냉가슴'",
-    "[넥스트롯데①]'오너3세'신유열,경영전면에…성과입증시험대"
+    "[넥스트롯데①]'오너3세'신유열,경영전면에…성과입증시험대",
+    "전기차충전기앞기다림줄인다…현대차그룹,20~30초→2초대로",
+    "11월수출1216억달러…대중첫300억달러넘었다",
+    "쪼개던통신요금제,KT는하나로"
    ],
    "initialized": true,
-   "last_run": "2026-12-02T05:05:30.739561+09:00"
+   "last_run": "2026-12-02T05:10:32.518876+09:00"
   }
  },
  "press_names": {
