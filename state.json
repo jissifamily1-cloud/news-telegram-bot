@@ -302,12 +302,17 @@
     [
      "2026-12-02T06:45:27.581207+09:00",
      "엔비디아 마이크론 반도체주 이어 상승세"
+    ],
+    [
+     "2026-12-02T06:50:28.017997+09:00",
+     "배터리 943억 공급 2공장 SK온 가동률 코마롬 추가 폭스바겐에"
+    ],
+    [
+     "2026-12-02T06:50:28.017997+09:00",
+     "엔비디아 삼성전자 우주 추론 차세대 낙점 한미반도 먹거리로"
     ]
    ],
    "seen_urls": [
-    "http://www.choicenews.co.kr/news/articleView.html?idxno=173663",
-    "https://www.sentv.co.kr/article/view/sentv202612010083",
-    "https://www.joongangenews.com/news/articleView.html?idxno=567780",
     "https://www.esgeconomy.com/news/articleView.html?idxno=17602",
     "https://www.businesspost.co.kr/BP?command=article_view&num=453333",
     "https://www.delighti.co.kr/news/articleView.html?idxno=125958",
@@ -1804,12 +1809,12 @@
     "https://it.chosun.com/news/articleView.html?idxno=3000000002359",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510204",
     "https://www.ebn.co.kr/news/articleView.html?idxno=1733648",
-    "http://www.beyondpost.co.kr/view.php?ud=2026120206334127542aaae0046f_30"
+    "http://www.beyondpost.co.kr/view.php?ud=2026120206334127542aaae0046f_30",
+    "https://view.asiae.co.kr/article/2026120205453143091",
+    "https://www.g-enews.com/view.php?ud=2026120206411150792bd56fbc3c_1",
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510208"
    ],
    "seen_titles": [
-    "亞장중..아시아6國증시'혼조',코스피&SK하이닉스는'활짝'",
-    "SK쉴더스,글로벌보안관제평가리더선정…AI기반대응역량인정",
-    "SK스퀘어주가,12월1일장중782,000원1.56%상승",
     "500대기업K자형양극화심화…고성장24개사가영업익72%독차지",
     "코스피미국기술주강세에장중5260선상승,코스닥도소폭올라",
     "산업계'K자형성장'심화…상위24개사가대기업영업이익72%싹쓸이",
@@ -3306,10 +3311,13 @@
     "나스닥,반도체주강세에1.3%상승…美국채금리5%돌파",
     "엔비디아2.7%반등에나스닥1.31%상승…삼성전자·SK하이닉스다시날...",
     "美기술주랠리에코스피5300선재도전…금리·유가변수",
-    "엔비디아2.7%,마이크론6%↑...반도체주,상승세이어"
+    "엔비디아2.7%,마이크론6%↑...반도체주,상승세이어",
+    "[뉴욕증시]AI랠리에나스닥1.31%상승마감…美10년물5%",
+    "SK온,폭스바겐에약943억원배터리추가공급…코마롬2공장가동률...",
+    "엔비디아,차세대먹거리로'AI추론·우주'낙점…삼성전자·한미반도..."
    ],
    "initialized": true,
-   "last_run": "2026-12-02T06:45:27.581207+09:00"
+   "last_run": "2026-12-02T06:50:28.017997+09:00"
   }
  },
  "press_names": {
