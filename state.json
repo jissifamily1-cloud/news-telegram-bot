@@ -1366,17 +1366,17 @@
     [
      "2026-12-01T19:05:24.015290+09:00",
      "기대이익 1조674억 손실보존액 정유사 이의신청 빠져 석유최고가"
+    ],
+    [
+     "2026-12-01T19:10:29.516545+09:00",
+     "정부도 판단 설치 무단 사유지 통신선로 울주군 위반"
+    ],
+    [
+     "2026-12-01T19:10:29.516545+09:00",
+     "공세 물량 메모리 높은 의존 비상 수출 위축 수요 중국칩"
     ]
    ],
    "seen_urls": [
-    "https://www.newsis.com/view/NISX20261130_0003889539",
-    "https://www.newsquest.co.kr/news/articleView.html?idxno=306186",
-    "https://www.ebn.co.kr/news/articleView.html?idxno=1733529",
-    "https://www.yna.co.kr/view/AKR20261201039800008?input=1195m",
-    "https://www.newsis.com/view/NISX20261201_0003889968",
-    "https://www.newsis.com/view/NISX20261201_0003889954",
-    "https://news.mtn.co.kr/article/2026120109101236849",
-    "https://www.mk.co.kr/article/12222374",
     "https://www.ajunews.com/view/20261201090401921",
     "https://www.viva100.com/article/20261201500209",
     "http://www.ftoday.co.kr/news/articleView.html?idxno=370933",
@@ -2868,17 +2868,17 @@
     "https://www.betanews.net/article/view/beta202612010169",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510169",
     "https://www.edaily.co.kr/News/Read?newsId=04519846645674256&mediaCodeNo=257",
-    "https://www.segye.com/newsView/20261201516515?OutUrl=naver"
+    "https://www.segye.com/newsView/20261201516515?OutUrl=naver",
+    "https://www.ccdn.co.kr/news/articleView.html?idxno=1114938",
+    "https://www.edaily.co.kr/News/Read?newsId=04526406645674256&mediaCodeNo=257",
+    "https://www.ggilbo.com/news/articleView.html?idxno=1196764",
+    "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085046",
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510116",
+    "https://www.hani.co.kr/arti/economy/economy_general/1290039.html",
+    "https://www.iusm.co.kr/news/articleView.html?idxno=1071272",
+    "https://www.edaily.co.kr/News/Read?newsId=04523126645674256&mediaCodeNo=257"
    ],
    "seen_titles": [
-    "\"올해가장사랑받은화장품은?\"롯데온,부문별뷰티어워즈진행",
-    "전기차충전시작대기'30초→2초대'…현대차그룹,국내충전기확대적...",
-    "코스피,美반도체주훈풍에5300선회복…4거래일연속상승세",
-    "[특징주]삼전·닉스,장초반2∼3%대상승…4거래일연속강세",
-    "코스피5300선·코스닥740선회복…外人·개인동반'사자'",
-    "현대차그룹,채비·SK시그넷등과MOU…충전시작2초대로단축",
-    "SK브로드밴드'Btv핫딜',1년만에판매액150억원…내년케이블TV확대",
-    "현대차그룹“EV충전대기30초→2초대”…충전신기술확대",
     "\"충전대기시간30초서2초대로\"…현대차그룹,국내충전기에기술확...",
     "[특징주]삼성전자·SK하이닉스동반상승…美반도체주훈풍에투심개...",
     "롯데온,'2026뷰티어워즈'진행…베스트셀러·라이징브랜드소개",
@@ -4370,10 +4370,18 @@
     "\"18년만에꺼낸'증안펀드',코스피방파제될까\"",
     "금리상승국면진입하나…KB금융·DB손해보험투자전략달라진다",
     "AI수요에낸드매출사상최대…삼성전자1위수성",
-    "석유최고가첫손실보존액1조674억…정유사,기대이익빠져이의신청..."
+    "석유최고가첫손실보존액1조674억…정유사,기대이익빠져이의신청...",
+    "코스피,4거래일동안12.5%상승",
+    "꺾인낸드값,정체된D램…확당겨진메모리정점론",
+    "충청에퍼지는온기...사랑의온도탑제막",
+    "안성시용인반도체방류수주민설명회",
+    "전남광주통합특별시,반도체산단에하수재이용수하루30만t",
+    "석유최고가격제첫정산…정유사에1조보전,하루97억꼴",
+    "울주군사유지통신선로무단설치…정부도법위반판단",
+    "중국칩물량공세·수요위축…메모리의존높은韓수출비상"
    ],
    "initialized": true,
-   "last_run": "2026-12-01T19:05:24.015290+09:00"
+   "last_run": "2026-12-01T19:10:29.516545+09:00"
   }
  },
  "press_names": {
