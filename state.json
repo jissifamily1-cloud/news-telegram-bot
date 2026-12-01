@@ -1069,9 +1069,6 @@
     ]
    ],
    "seen_urls": [
-    "https://www.seoulfn.com/news/articleView.html?idxno=644351",
-    "https://www.newsquest.co.kr/news/articleView.html?idxno=306135",
-    "https://www.newsis.com/view/NISX20261130_0003888405",
     "http://www.inews24.com/view/2031884",
     "https://www.wikitree.co.kr/articles/1179042",
     "https://www.yna.co.kr/view/AKR20261130123800053?input=1195m",
@@ -2568,12 +2565,12 @@
     "https://www.financialpost.co.kr/news/articleView.html?idxno=304244",
     "http://www.babytimes.co.kr/news/articleView.html?idxno=74830",
     "https://news-s.kr/view.html?id=L2612011218345253",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008871898&plink=ORI&cooper=NAVER"
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008871898&plink=ORI&cooper=NAVER",
+    "https://www.m-i.kr/news/articleView.html?idxno=2025593",
+    "http://www.weeklytoday.com/news/articleView.html?idxno=804079",
+    "https://news.tf.co.kr/read/economy/2395437.htm"
    ],
    "seen_titles": [
-    "AI수출4배늘때일자리는20%증가…한은,반도체편중성장경고",
-    "블룸버그“코스피,전례없는폭등락…닷컴버블붕괴때보다변동성커...",
-    "SK증권,각자대표체제맞춰조직개편···AI·디지털사업강화",
     "'역대급'실적에도'반토막'주가…여의도덮친'4만전자설'의실체는",
     "'젠슨황후폭풍'…美매치법통과되면韓소부장은어쩌나",
     "[증안펀드채비]'삼전닉스'쏠림불가피⋯외국인이탈물량떠안나",
@@ -4070,10 +4067,13 @@
     "3년걸리던양산검증30%단축…SK하이닉스'동일장비·환경'개방승...",
     "국내증시회복세이어지나",
     "경기반도체수출260%폭증했는데...지역경제낙수는아직'찔끔'",
-    "K리그1올시즌국내선수첫'해트트릭'강원최병찬,37라운드MVP"
+    "K리그1올시즌국내선수첫'해트트릭'강원최병찬,37라운드MVP",
+    "롯데이노베이트EVSIS,현대차그룹과충전대기시간줄인다",
+    "[위클리오늘]산업일반소식_SK쉴더스,한화시스템(12.1)",
+    "SK쉴더스,IDC보안관제서비스평가'아태리더기업'선정"
    ],
    "initialized": true,
-   "last_run": "2026-12-01T12:25:22.535694+09:00"
+   "last_run": "2026-12-01T12:30:34.356346+09:00"
   }
  },
  "press_names": {
