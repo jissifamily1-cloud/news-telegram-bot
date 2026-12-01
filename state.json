@@ -570,10 +570,13 @@
     [
      "2026-12-01T22:40:29.765147+09:00",
      "대응 다져 결속 기후변화재단 위기 기후 의지와"
+    ],
+    [
+     "2026-12-01T22:55:25.250550+09:00",
+     "반도체 약진 상승 동반 삼성전자 관련주 소폭"
     ]
    ],
    "seen_urls": [
-    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509888",
     "https://www.yna.co.kr/view/AKR20261201037651008?input=1195m",
     "https://www.seoul.co.kr/news/economy/securities/2026/12/01/20261201500029?wlog_tag3=naver",
     "https://www.newspim.com/news/view/20261130000781",
@@ -2072,10 +2075,10 @@
     "https://www.businesskorea.co.kr/news/articleView.html?idxno=282654",
     "http://www.00news.co.kr/news/articleView.html?idxno=108503",
     "https://www.todayenergy.kr/news/articleView.html?idxno=306350",
-    "https://www.geconomy.co.kr/news/article.html?no=326364"
+    "https://www.geconomy.co.kr/news/article.html?no=326364",
+    "https://www.cbci.co.kr/news/articleView.html?idxno=632404"
    ],
    "seen_titles": [
-    "계절성호흡기경계감에'들썩'…SK바이오사이언스·리가켐바이오수급...",
     "코스피,장초반2%가까이오르다탄력둔화…보합권서등락(종합)",
     "[서울데이터랩]개장직후인기검색종목20選",
     "[단독]정유사44조원담합심의,내년으로미뤄져…SK·HD현대오일뱅크...",
@@ -3574,10 +3577,11 @@
     "ChinaExtendsTariffsonEVMaterialsforFiveYears",
     "메가특구노사정첫합의에도입법까지'가시밭길'",
     "기후변화재단,기후위기대응의지와결속다져",
-    "1분짜리TV숏폼으로150억팔았다…5070여심홀린SKB‘Btv핫딜’,..."
+    "1분짜리TV숏폼으로150억팔았다…5070여심홀린SKB‘Btv핫딜’,...",
+    "삼성전자,소폭약진...반도체관련주동반상승"
    ],
    "initialized": true,
-   "last_run": "2026-12-01T22:50:29.603401+09:00"
+   "last_run": "2026-12-01T22:55:25.250550+09:00"
   }
  },
  "press_names": {
