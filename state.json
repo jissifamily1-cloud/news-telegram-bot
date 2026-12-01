@@ -4,14 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-01T19:10:29.516545+09:00",
-     "정부도 판단 설치 무단 사유지 통신선로 울주군 위반"
-    ],
-    [
-     "2026-12-01T19:10:29.516545+09:00",
-     "공세 물량 메모리 높은 의존 비상 수출 위축 수요 중국칩"
-    ],
-    [
      "2026-12-01T19:30:36.617775+09:00",
      "반도체실 미래산업실장 이원화 농수축 신설"
     ],
@@ -306,10 +298,13 @@
     [
      "2026-12-02T00:55:25.255120+09:00",
      "국립창원대 서울대 구축 지역기업 진출 전략 공급망 글로벌 SMR"
+    ],
+    [
+     "2026-12-02T01:15:30.054082+09:00",
+     "투자 1876억원 SK네트웍스 인천공항 T2 운영권에"
     ]
    ],
    "seen_urls": [
-    "https://www.ddaily.co.kr/page/view/2026120109485072203",
     "https://biz.chosun.com/it-science/ict/2026/12/01/YVRZDT3HG5FQXPI4TS7KBRZ3EU/",
     "http://www.inews24.com/view/2032247",
     "http://www.finomy.com/news/articleView.html?idxno=268416",
@@ -1808,10 +1803,10 @@
     "https://www.interfootball.co.kr/news/articleView.html?idxno=699708",
     "https://www.mhns.co.kr/news/articleView.html?idxno=771307",
     "https://sports.khan.co.kr/article/202612020100006?pt=nv",
-    "https://www.vegannews.co.kr/news/article.html?no=414743"
+    "https://www.vegannews.co.kr/news/article.html?no=414743",
+    "https://www.vegannews.co.kr/news/article.html?no=414749"
    ],
    "seen_titles": [
-    "SKB'Btv핫딜'출시1년,누적판매150억…주간거래액20배",
     "EVSIS,현대차그룹과전기차충전시작속도개선MOU체결",
     "韓11월수출1216억달러'역대최대'…반도체가절반넘었다",
     "[특징주]삼전·SK하닉,4거래일연속상승···美반도체주강세",
@@ -3310,10 +3305,11 @@
     "[오피셜]감독도망간스완지,엄지성지도할새감독급하게구했다......",
     "국립창원대·서울대,SMR글로벌공급망구축및지역기업진출전략모...",
     "5등부터다꿇어!삼성·정관장‘양강’비결",
-    "[종목브리핑]SK하이닉스,오하이오D램연내착공부인"
+    "[종목브리핑]SK하이닉스,오하이오D램연내착공부인",
+    "SK네트웍스,인천공항T2운영권에1876억원투자"
    ],
    "initialized": true,
-   "last_run": "2026-12-02T01:10:29.350591+09:00"
+   "last_run": "2026-12-02T01:15:30.054082+09:00"
   }
  },
  "press_names": {
