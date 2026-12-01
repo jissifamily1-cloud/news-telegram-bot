@@ -1361,9 +1361,6 @@
     ]
    ],
    "seen_urls": [
-    "https://www.fnnews.com/news/202612010910313157",
-    "http://www.yonhapnewstv.co.kr/news/MYH20261201091405KiS",
-    "https://www.veritas-a.com/news/articleView.html?idxno=640243",
     "https://www.asiaa.co.kr/news/articleView.html?idxno=273730",
     "https://magazine.hankyung.com/business/article/202611184537b",
     "https://www.newsian.co.kr/news/articleView.html?idxno=102338",
@@ -2860,12 +2857,12 @@
     "https://m.sports.naver.com/basketball/article/065/0000305429",
     "http://www.e-platform.net/news/articleView.html?idxno=107499",
     "https://www.dt.co.kr/article/12098373",
-    "http://www.kjdaily.com/article.php?aid=1796119688694081004"
+    "http://www.kjdaily.com/article.php?aid=1796119688694081004",
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510173",
+    "http://www.kjdaily.com/article.php?aid=1796119964694089002",
+    "https://www.ytn.co.kr/_ln/0102_202612011914437150"
    ],
    "seen_titles": [
-    "11번가,연말'월간십일절'…패션·뷰티최대83%할인",
-    "[속보]코스피,1.04%오른5,275.40개장",
-    "고려대/한양대학생연합팀국제석유/가스탐사경진대회'노틸러스챌...",
     "[12월증시프리뷰]바닥다지기시작하나...반도체대신새주도주찾기",
     "M&A·IPO베스트로이어는율촌박재현·세종장재영·화우이진국[2026베...",
     "굿바이잠실야구장…한국야구44년희로애락안고역사속으로",
@@ -4362,10 +4359,13 @@
     "[화보]26-27KBLD리그SK,LG에68-58로승",
     "현대차그룹,EV충전시작2초대로단축기술주요충전기로확대",
     "[기획]2년만에가격하락…'메모리조기피크론'현실일까기우일까",
-    "끝없는추락겪은코스피…12월‘산타랠리’올까"
+    "끝없는추락겪은코스피…12월‘산타랠리’올까",
+    "AI반도체투자열기확산…한미반도체·코세스·이수페타시스'눈에띄...",
+    "삼성‘속도’·SK‘확장’…호남반도체큰그림그린다",
+    "석유최고가격제첫손실보전액확정...2분기1조674억"
    ],
    "initialized": true,
-   "last_run": "2026-12-01T19:15:29.891592+09:00"
+   "last_run": "2026-12-01T19:20:28.500969+09:00"
   }
  },
  "press_names": {
