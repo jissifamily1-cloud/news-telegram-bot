@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-01T23:05:24.878590+09:00",
-     "1주 주요 제조업 전망 12월"
-    ],
-    [
      "2026-12-01T23:10:28.099882+09:00",
      "고령친화 세종창조경제혁신센터 지역 식품으로 SK텔레콤 간병"
     ],
@@ -202,13 +198,25 @@
     [
      "2026-12-02T04:55:24.481268+09:00",
      "미국 한미반도체 들썩이나 100억달러 테크윙도 ETF에 몰렸다 반도체"
+    ],
+    [
+     "2026-12-02T05:05:30.739561+09:00",
+     "수익화 시작 기업 특허부서"
+    ],
+    [
+     "2026-12-02T05:05:30.739561+09:00",
+     "출사표 시장 건설사 커지는 잇단 데이터센터 대형"
+    ],
+    [
+     "2026-12-02T05:05:30.739561+09:00",
+     "실망한 냉가슴 벙어리 정유업계 석유 손실보전금에"
+    ],
+    [
+     "2026-12-02T05:05:30.739561+09:00",
+     "시험대 오너 신유열 성과 입증 경영 3세 전면에"
     ]
    ],
    "seen_urls": [
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008871415&plink=ORI&cooper=NAVER",
-    "https://www.ytn.co.kr/_ln/0104_202612010958513983",
-    "http://www.breaknews.com/1255495",
-    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509906",
     "https://dealsite.co.kr/articles/173775",
     "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612010938352470366",
     "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612010946406010372",
@@ -1704,13 +1712,13 @@
     "https://www.mediapen.com/news/view/1141622",
     "https://www.woodkorea.co.kr/news/articleView.html?idxno=92941",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510200",
-    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510201"
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510201",
+    "https://www.lawtimes.co.kr/news/articleView.html?idxno=229552",
+    "https://www.asiatime.co.kr/article/20261201500358",
+    "https://www.nocutnews.co.kr/news/6615467",
+    "https://www.shinailbo.co.kr/news/articleView.html?idxno=5089769"
    ],
    "seen_titles": [
-    "코스피,2%가까이오르다가탄력둔화…보합권서등락",
-    "블룸버그\"한은,AI거품경고속물가우선'대담한베팅'\"",
-    "건설업계,필수인력채용은지속..반도건설·서한등공개채용",
-    "KB금융주가기세등등…STO테마에무슨이슈있나",
     "[엔비디아發투자파장]젠슨황돌아왔지만…엔비디아변수커진韓전...",
     "[CAR브리프]한국앤컴퍼니ㆍ넥센타이어ㆍ롯데렌탈ㆍ벤츠ㆍBMWㆍ볼보ㆍ...",
     "[뷰티톡톡]쿠팡ㆍ롯데온ㆍ오딧세이ㆍ바이오던스ㆍ미샤",
@@ -3206,10 +3214,14 @@
     "[美증시특징주]반도체,엔비디아·앤트로픽쌍끌이에급등…브로드컴...",
     "동서트레일봉화·울진구간외지인방문비중69.9%…전국160개시군구...",
     "블룸에너지20%폭등…AI데이터센터전력난에두산퓨얼셀도주목",
-    "미국반도체ETF에100억달러몰렸다…한미반도체·테크윙도들썩이나"
+    "미국반도체ETF에100억달러몰렸다…한미반도체·테크윙도들썩이나",
+    "\"韓기업특허부서수익화시작\"",
+    "판커지는AI데이터센터시장…대형건설사잇단출사표",
+    "석유손실보전금에실망한정유업계…'벙어리냉가슴'",
+    "[넥스트롯데①]'오너3세'신유열,경영전면에…성과입증시험대"
    ],
    "initialized": true,
-   "last_run": "2026-12-02T05:00:47.088919+09:00"
+   "last_run": "2026-12-02T05:05:30.739561+09:00"
   }
  },
  "press_names": {
