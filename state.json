@@ -4,18 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-01T06:15:31.030074+09:00",
-     "강세에 상승 미국 증시 마감 일제히 나스닥 기술주"
-    ],
-    [
-     "2026-12-01T06:15:31.030074+09:00",
-     "10명 주목하되 매수는 낙관 산타랠리 4명뿐 반도체 나눠서"
-    ],
-    [
-     "2026-12-01T06:15:31.030074+09:00",
-     "무죄에도 카카오 분할에 8조 투심 김범수 증발 싸늘한"
-    ],
-    [
      "2026-12-01T06:20:36.676547+09:00",
      "대형 GS건설 눈덩이 소송 리스크 건설사 6조 피소액"
     ],
@@ -1098,11 +1086,13 @@
     [
      "2026-12-01T12:15:27.240208+09:00",
      "부른 급등이 501배 직전 휴지조각 막판 콜옵션이 만에 10분 삼전닉스"
+    ],
+    [
+     "2026-12-01T12:20:27.831610+09:00",
+     "증시 회복세 이어지나 국내"
     ]
    ],
    "seen_urls": [
-    "http://www.rookie.co.kr/news/articleView.html?idxno=131434",
-    "https://www.econovill.com/news/articleView.html?idxno=758894",
     "https://www.ziksir.com/news/articleView.html?idxno=155176",
     "https://www.donga.com/news/Inter/article/all/20261130/135115602/2",
     "https://www.seoulfn.com/news/articleView.html?idxno=644351",
@@ -2600,11 +2590,11 @@
     "https://www.news1.kr/industry/general-industry/6371818",
     "https://www.g-enews.com/view.php?ud=2026120111441524844093b5d4e_1",
     "http://www.4th.kr/news/articleView.html?idxno=2123070",
-    "https://www.thepublic.kr/news/articleView.html?idxno=329254"
+    "https://www.thepublic.kr/news/articleView.html?idxno=329254",
+    "https://www.financialpost.co.kr/news/articleView.html?idxno=304244",
+    "http://www.babytimes.co.kr/news/articleView.html?idxno=74830"
    ],
    "seen_titles": [
-    "SK증권,넥슨과주식증정이벤트…게임접속고객추첨",
-    "SK증권,디지털센터사업및AX·디지털자산전담부서신설",
     "DB신인이채형,1군데뷔조준...해먼즈도복귀시동→현재부상자상황...",
     "E1,12월국내LPG공급가격동결…\"소비자부담완화\"",
     "AI수출4배늘때일자리는20%증가…한은,반도체편중성장경고",
@@ -4102,10 +4092,12 @@
     "SK하이닉스,소부장양산검증지원…2027년4Q'트리니티팹'가동",
     "[특징주]반도체및반도체장비관련주,대형주강세에'훈풍'",
     "[유통소식]롯데하이마트,12월'연말총결산'세일",
-    "휴지조각직전콜옵션이10분만에'501배'…삼전닉스막판급등이부른..."
+    "휴지조각직전콜옵션이10분만에'501배'…삼전닉스막판급등이부른...",
+    "3년걸리던양산검증30%단축…SK하이닉스'동일장비·환경'개방승...",
+    "국내증시회복세이어지나"
    ],
    "initialized": true,
-   "last_run": "2026-12-01T12:15:27.240208+09:00"
+   "last_run": "2026-12-01T12:20:27.831610+09:00"
   }
  },
  "press_names": {
