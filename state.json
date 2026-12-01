@@ -994,15 +994,21 @@
     [
      "2026-12-01T10:40:28.479131+09:00",
      "가장 많이 팔린 대박 올랐다 1위 원작까지 올해 찍더니 극장가"
+    ],
+    [
+     "2026-12-01T10:45:24.822100+09:00",
+     "10억 아파트 반도체 사라졌다 언제 외인의 팔이 220만채가 끝날까"
+    ],
+    [
+     "2026-12-01T10:45:24.822100+09:00",
+     "대기업도 반도체 K자 성장 조선 몰렸다 방산에"
+    ],
+    [
+     "2026-12-01T10:45:24.822100+09:00",
+     "SK하이닉스 삼성전자와 버블론의 피해자인가 수혜자인가"
     ]
    ],
    "seen_urls": [
-    "https://www.cnbizm.com/news/articleView.html?idxno=323099",
-    "https://www.etnews.com/20261130000312",
-    "https://www.news1.kr/local/ulsan/6370481",
-    "http://www.consumernews.co.kr/news/articleView.html?idxno=769374",
-    "http://www.beyondpost.co.kr/view.php?ud=2026113013354650492e75d13a3_30",
-    "https://www.etoday.co.kr/news/view/2654676",
     "https://www.joongangenews.com/news/articleView.html?idxno=567507",
     "https://dealsite.co.kr/articles/173754",
     "https://www.cstimes.com/news/articleView.html?idxno=729943",
@@ -2496,15 +2502,15 @@
     "http://www.econonews.co.kr/news/articleView.html?idxno=447970",
     "https://www.ziksir.com/news/articleView.html?idxno=155292",
     "https://view.asiae.co.kr/article/2026120110291687453",
-    "https://www.wikitree.co.kr/articles/1179272"
+    "https://www.wikitree.co.kr/articles/1179272",
+    "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612011008089290385",
+    "http://www.the-biz.co.kr/news/articleView.html?idxno=732462",
+    "https://www.nocutnews.co.kr/news/6615066",
+    "http://www.newswell.co.kr/news/articleView.html?idxno=24098",
+    "https://m.skyedaily.com/news_view.html?ID=315484",
+    "http://www.newsfc.co.kr/news/articleView.html?idxno=82865"
    ],
    "seen_titles": [
-    "\"저PBR지주사도다시보자\"…HD현대·POSCO홀딩스밸류업기대감부각",
-    "SK쉴더스,보험사이어로펌과맞손...해킹사고대응범위확대",
-    "SK에코플랜트,효성중공업과AI데이터센터전력인프라기술협력",
-    "SK쉴더스-법무법인동인,정보유출공동대응…포렌식부터소송까지",
-    "생산7조·일자리5500명감소우려…울산남구\"전기료낮춰달라\"",
-    "SK에코플랜트,효성중공업과AI데이터센터차세대전력시스템개발나...",
     "국악방송'구술프로젝트',이영명인의50년피리인생조명",
     "잘나가는K-반도체에‘위기경고’…HBM·첨단파운드리골든타임은내...",
     "대한상의·일본상의,한일경제협력새판짠다…양국의회에첫공동제...",
@@ -3998,10 +4004,16 @@
     "SK하이닉스,소부장기업양산검증지원…8746억원규모'트리니티팹'...",
     "대기업도K자형성장…상위24개사가영업익72%독식",
     "40조증안펀드기대감…코스피5300탈환성공",
-    "극장가1위찍더니'대박'…원작까지올해가장많이팔린책1위올랐다"
+    "극장가1위찍더니'대박'…원작까지올해가장많이팔린책1위올랐다",
+    "KT,5G무약정‘냅냅’출시…SKT‘에어’에맞불",
+    "코스피,4거래일연속상승출발…장초반1%대강세",
+    "전남광주특별시,삼성전자·SK하이닉스전담조직꾸린다…2급3자리신...",
+    "10억아파트220만채가사라졌다,외인의'반도체팔이'언제끝날까[오...",
+    "대기업도K자성장…반도체·조선·방산에몰렸다",
+    "삼성전자와SK하이닉스,AI버블론의피해자인가수혜자인가"
    ],
    "initialized": true,
-   "last_run": "2026-12-01T10:40:28.479131+09:00"
+   "last_run": "2026-12-01T10:45:24.822100+09:00"
   }
  },
  "press_names": {
