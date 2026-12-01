@@ -618,17 +618,21 @@
     [
      "2026-12-02T08:25:23.823131+09:00",
      "회사채 안정성 3000억 재무 발행"
+    ],
+    [
+     "2026-12-02T08:30:33.447630+09:00",
+     "웨이브 CJ 장악한 관문 마지막 이사회"
+    ],
+    [
+     "2026-12-02T08:30:33.447630+09:00",
+     "국민배당 이게 귀한 얼마나 유승민 돈인데"
+    ],
+    [
+     "2026-12-02T08:30:33.447630+09:00",
+     "데이터센터 키운다 장비 풀스택 SW 국산 수요기업과 개발부터"
     ]
    ],
    "seen_urls": [
-    "https://www.dailian.co.kr/news/view/1721666/?sc=Naver",
-    "https://www.newsinside.kr/news/articleView.html?idxno=5061048",
-    "https://www.munhwa.com/article/11635341",
-    "https://www.newsis.com/view/NISX20261201_0003890451",
-    "https://www.jnilbo.com/news/articleView.html?idxno=90000088456",
-    "http://www.hansbiz.co.kr/news/articleView.html?idxno=889014",
-    "https://www.ekn.kr/web/view.php?key=20261201026027057",
-    "https://www.newscj.com/news/articleView.html?idxno=3453645",
     "https://www.cbci.co.kr/news/articleView.html?idxno=632205",
     "https://www.news2day.co.kr/article/20261119500115",
     "https://biz.sbs.co.kr/article_hub/20000350000?division=NAVER",
@@ -2120,17 +2124,17 @@
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510242",
     "http://www.metroseoul.co.kr/article/20261202500022",
     "http://www.enewstoday.co.kr/news/articleView.html?idxno=2499213",
-    "https://www.financialpost.co.kr/news/articleView.html?idxno=304423"
+    "https://www.financialpost.co.kr/news/articleView.html?idxno=304423",
+    "https://www.seoul.co.kr/news/society/2026/12/02/20261202500019?wlog_tag3=naver",
+    "https://www.cstimes.com/news/articleView.html?idxno=730269",
+    "http://www.segyebiz.com/newsView/20261202503357?OutUrl=naver",
+    "https://www.yna.co.kr/view/AKR20261202030300008?input=1195m",
+    "https://www.etoday.co.kr/news/view/2655588",
+    "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611230754150640104433",
+    "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8727859",
+    "https://www.edaily.co.kr/News/Read?newsId=01863046645674584&mediaCodeNo=257"
    ],
    "seen_titles": [
-    "데이터덜쓰면포인트로돌려준다…KT‘냅냅’,SKT‘에어’와맞대...",
-    "TV리모컨이쇼핑채널로…SKB'Btv핫딜'1년새150억팔았다",
-    "전남광주,삼전닉스전담조직신설…반도체사업속도전",
-    "[속보]삼성전자3%·SK하이닉스5%대급등…'130만닉스'재탈환",
-    "'반도체호황'가계체감내년부터…전남광주에는온기안닿나",
-    "모건스탠리\"반도체투자·소비동반확대…한국내년3.5%성장\"",
-    "[똑똑한케어]SK-II,미샤,아모레퍼시픽오딧세이,롯데백화점엘트리...",
-    "대기업영업익267%늘었지만CAPEX는2%↑…투자양극화심화",
     "[속보]아이에스티이,SK하이닉스와62억1000만원규모공급계약…지난...",
     "[광고로본경영-한화②]사서,살려서,키웠다",
     "모건스탠리\"한은내년금리2번더인상…성장률3.0→3.5%\"",
@@ -3622,10 +3626,18 @@
     "GPU만잘팔리는게아니다…HD현대일렉트릭·GST로번지는AI투자효과",
     "[2026metro조경대상'休&休']<조경혁신대상>SK에코플랜트'드파인광...",
     "[고려대소식]고려대-한양대학생팀,'국제석유탐사경진대회'3위외",
-    "[공시분석]SK,최대3000억회사채발행추진…재무안정성↑"
+    "[공시분석]SK,최대3000억회사채발행추진…재무안정성↑",
+    "전남광주시,호남반도체산단에‘하수재이용수공급’본격화",
+    "뉴욕증시,반도체주강세에상승",
+    "[뉴욕증시]AI기술주강세에상승…나스닥1.3%↑",
+    "하나증권\"향후통신요금인상가능성커…SK텔레콤최선호\"",
+    "하나證“SK텔레콤,8년만의요금인상가능할까⋯배당·ARPU상승기대...",
+    "[더벨][티빙·웨이브합병표류기]웨이브이사회장악한CJ,마지막관문...",
+    "[KBS열린토론]유승민“국민배당?이게얼마나귀한돈인데…”",
+    "국산AI데이터센터‘풀스택’키운다…장비·SW개발부터수요기업과..."
    ],
    "initialized": true,
-   "last_run": "2026-12-02T08:25:23.823131+09:00"
+   "last_run": "2026-12-02T08:30:33.447630+09:00"
   }
  },
  "press_names": {
