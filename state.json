@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-01T04:55:26.666619+09:00",
-     "아이씨티케이 기술력 위협 양자컴퓨터 부각 현실화 암호 해독"
-    ],
-    [
      "2026-12-01T05:05:22.061664+09:00",
      "고점서 빠진 SK하이닉스 vs 이렇게 264만원 갈렸 목표가 105만"
     ],
@@ -1042,14 +1038,13 @@
     [
      "2026-12-01T10:55:20.922030+09:00",
      "글로벌 위기 어포더빌리티"
+    ],
+    [
+     "2026-12-01T11:00:41.045106+09:00",
+     "주문부터 최종 어디에 K제조 쓰나 인도까지"
     ]
    ],
    "seen_urls": [
-    "https://www.fnnews.com/news/202611301359561999",
-    "https://www.job-post.co.kr/news/articleView.html?idxno=241808",
-    "https://www.thebigdata.co.kr/view.php?ud=202611301337336736d0a8833aad_23",
-    "https://www.thelec.kr/news/articleView.html?idxno=66050",
-    "https://www.betanews.net/article/view/beta202611300076",
     "https://www.kukinews.com/article/view/kuk202611300103",
     "https://www.koreaherald.com/article/10954012",
     "https://www.financialpost.co.kr/news/articleView.html?idxno=303997",
@@ -2544,14 +2539,14 @@
     "https://news.tf.co.kr/read/economy/2395378.htm",
     "https://www.womaneconomy.co.kr/news/articleView.html?idxno=261787",
     "https://www.insightkorea.co.kr/news/articleView.html?idxno=260113",
-    "https://www.insightkorea.co.kr/news/articleView.html?idxno=260117"
+    "https://www.insightkorea.co.kr/news/articleView.html?idxno=260117",
+    "https://news.tf.co.kr/read/economy/2395384.htm",
+    "https://biz.chosun.com/it-science/ict/2026/12/01/KLMXXRFMXRHGTILIZ3IJ2TYSQ4/",
+    "https://www.widedaily.com/news/articleView.html?idxno=305190",
+    "https://www.newspim.com/news/view/20261201000365",
+    "http://www.newsroad.co.kr/news/articleView.html?idxno=68741"
    ],
    "seen_titles": [
-    "코스피‘증안펀드’기대감에외국인1조원유입…매수사이드카발동",
-    "SK쉴더스-법무법인동인,업무협약체결...보안사고분석부터법률대...",
-    "교통안전공단,사내AI플랫폼'ISO/IEC42001'인증",
-    "SK스퀘어76만7000원…3분기영업이익7조9406억원",
-    "쿠팡알럭스,연중최대'뷰티페스타'개최…10월'알럭스'관심도큰폭...",
     "SK에코플랜트-효성중공업,AI데이터센터전력시스템개발",
     "SK브로드밴드,스스로문제를해결하는'와이파이자가진단-조치'특허...",
     "증안펀드기대에코스피5%가까이급등…매수사이드카",
@@ -4046,10 +4041,15 @@
     "젠슨황美청문회임박…글로벌반도체공급망분수령",
     "\"지난여름초지능,이번엔강화학습\"···10조증안펀드뒤에숨은SK...",
     "박찬구대표\"리더는'일잘러'보다'척하는것'에익숙해야\"",
-    "[양재찬칼럼]글로벌'어포더빌리티위기'"
+    "[양재찬칼럼]글로벌'어포더빌리티위기'",
+    "20조증안펀드거론되지만…코스닥시총37%는'사각지대'",
+    "SK하이닉스,용인반도체공장1000평협력사에개방…양산검증에8746...",
+    "\"피크아웃우려는기우\"…메모리반도체비관론에증권가·업계반론잇...",
+    "MSCI리밸런싱에외인'뭉칫돈'…내년한진칼·삼성E&A편입가시권",
+    "K제조,첫주문부터최종인도까지…어디에돈쓰나"
    ],
    "initialized": true,
-   "last_run": "2026-12-01T10:55:20.922030+09:00"
+   "last_run": "2026-12-01T11:00:41.045106+09:00"
   }
  },
  "press_names": {
