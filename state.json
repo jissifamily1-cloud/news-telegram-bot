@@ -342,13 +342,17 @@
     [
      "2026-12-02T00:35:24.827256+09:00",
      "부문에 기관 기업 경쟁력 신설 AX 수상 16개"
+    ],
+    [
+     "2026-12-02T00:40:31.885705+09:00",
+     "사각지대 표면 남은 패스키 보안 복구가 가입 계정 공격 확산에도"
+    ],
+    [
+     "2026-12-02T00:40:31.885705+09:00",
+     "결함 집어 수리 찾아 불량 최소화 HBM"
     ]
    ],
    "seen_urls": [
-    "http://www.inews24.com/view/2032239",
-    "https://www.wikitree.co.kr/articles/1179270",
-    "http://www.newslock.co.kr/news/articleView.html?idxno=141383",
-    "https://www.viva100.com/article/20261201500396",
     "https://www.lcnews.co.kr/news/articleView.html?idxno=212306",
     "https://www.newsian.co.kr/news/articleView.html?idxno=102351",
     "https://www.the-today.com/news/articleView.html?idxno=94348",
@@ -1844,13 +1848,13 @@
     "https://www.donga.com/news/Economy/article/all/20261201/135124399/2",
     "https://www.newsian.co.kr/news/articleView.html?idxno=102417",
     "https://www.chosun.com/economy/tech_it/2026/12/02/6OG2IM2N2RHWBFOKEV2NLUTMDM/",
-    "https://www.donga.com/news/People/article/all/20261201/135123741/2"
+    "https://www.donga.com/news/People/article/all/20261201/135123741/2",
+    "https://www.chosun.com/economy/money/2026/12/02/MIFAQ6YNIJBVVMBIEAWT5UIM54/",
+    "http://www.kjdaily.com/article.php?aid=1796139229694024276",
+    "https://www.datanet.co.kr/news/articleView.html?idxno=300770",
+    "https://www.chosun.com/economy/tech_it/2026/12/02/ZDXWACC7IVDAFNY3X5WZFXC2ZI/"
    ],
    "seen_titles": [
-    "美AI훈풍·증안펀드기대감⋯코스피'5230선'강보합",
-    "충전기꽂고멍때리던시간'1/10'로…현대차그룹,충전기3사와협약",
-    "현대차그룹\"2초만에전기차충전시작\"",
-    "[통신업계소식]SKB‘Btv핫딜’,1년간판매액150억원⋯“TV홈쇼핑...",
     "현대차그룹,EV충전속도개선부터맞춤형정비까지'고객편의'강화",
     "코스피,5300선회복후상승폭축소…외국인818억순매수",
     "LG전자성과급개편식언(食言)···조직내갈등불씨'활활'",
@@ -3346,10 +3350,14 @@
     "전국민무료이용‘모두의AI’15일첫선",
     "뉴욕증시,AI반도체주강세에상승출발…엔비디아·AMD4%대↑",
     "낸드값23개월만에하락",
-    "16개기업-기관수상…경쟁력부문에‘AX’신설"
+    "16개기업-기관수상…경쟁력부문에‘AX’신설",
+    "‘증안펀드’확대기대감에증권주들썩",
+    "SK하이닉스ETF7.2%↑…전력ETN10.5%상승",
+    "패스키확산에도남은계정보안사각지대…가입·복구가새공격표면",
+    "결함찾아콕집어수리…HBM불량최소화"
    ],
    "initialized": true,
-   "last_run": "2026-12-02T00:35:24.827256+09:00"
+   "last_run": "2026-12-02T00:40:31.885705+09:00"
   }
  },
  "press_names": {
