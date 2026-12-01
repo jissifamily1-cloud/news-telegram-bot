@@ -450,16 +450,17 @@
     [
      "2026-12-02T07:30:39.582817+09:00",
      "스페이스X 블룸에너지 이틀새 연료전지 공급에 주가"
+    ],
+    [
+     "2026-12-02T07:35:21.406860+09:00",
+     "알아야 국내외 경제뉴스"
+    ],
+    [
+     "2026-12-02T07:35:21.406860+09:00",
+     "태양광 대장주 거래 수혜 HD현대에너지솔루션 한화솔루션 폭발"
     ]
    ],
    "seen_urls": [
-    "https://news.tf.co.kr/read/economy/2395378.htm",
-    "https://www.womaneconomy.co.kr/news/articleView.html?idxno=261787",
-    "https://www.insightkorea.co.kr/news/articleView.html?idxno=260113",
-    "https://www.insightkorea.co.kr/news/articleView.html?idxno=260117",
-    "https://news.tf.co.kr/read/economy/2395384.htm",
-    "https://biz.chosun.com/it-science/ict/2026/12/01/KLMXXRFMXRHGTILIZ3IJ2TYSQ4/",
-    "https://www.widedaily.com/news/articleView.html?idxno=305190",
     "https://www.newspim.com/news/view/20261201000365",
     "http://www.newsroad.co.kr/news/articleView.html?idxno=68741",
     "https://www.mk.co.kr/article/12222547",
@@ -1952,16 +1953,16 @@
     "https://www.newsis.com/view/NISX20261202_0003891602",
     "https://www.newsway.co.kr/news/view?ud=2026120115023202834",
     "https://www.imaeil.com/page/view/2026120207251377861",
-    "https://www.yna.co.kr/view/AKR20261202017300009?input=1195m"
+    "https://www.yna.co.kr/view/AKR20261202017300009?input=1195m",
+    "https://www.public25.com/news/articleView.html?idxno=59494",
+    "https://www.wikitree.co.kr/articles/1179564",
+    "https://biz.heraldcorp.com/article/10956005",
+    "https://www.autodaily.co.kr/news/articleView.html?idxno=602634",
+    "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719685",
+    "https://www.fntimes.com/html/view.php?ud=202612020702511746141825007d_18",
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510223"
    ],
    "seen_titles": [
-    "젠슨황美청문회임박…글로벌반도체공급망분수령",
-    "\"지난여름초지능,이번엔강화학습\"···10조증안펀드뒤에숨은SK...",
-    "박찬구대표\"리더는'일잘러'보다'척하는것'에익숙해야\"",
-    "[양재찬칼럼]글로벌'어포더빌리티위기'",
-    "20조증안펀드거론되지만…코스닥시총37%는'사각지대'",
-    "SK하이닉스,용인반도체공장1000평협력사에개방…양산검증에8746...",
-    "\"피크아웃우려는기우\"…메모리반도체비관론에증권가·업계반론잇...",
     "MSCI리밸런싱에외인'뭉칫돈'…내년한진칼·삼성E&A편입가시권",
     "K제조,첫주문부터최종인도까지…어디에돈쓰나",
     "블룸버그“한은,물가우선‘대담한베팅’…AI신뢰무너지면주된...",
@@ -3454,10 +3455,17 @@
     "[오늘의증시]美반도체주'훈풍'…코스피상승기대감↑",
     "삼성·SK,美매치법에中공장부담…CXMT·YMTC추격은제동[NW리포트]",
     "\"괴로워도버텨라\"삼전18만원이바닥?…'코스피내년7500'전망한이유",
-    "블룸에너지,스페이스X연료전지공급에주가이틀새39%↑"
+    "블룸에너지,스페이스X연료전지공급에주가이틀새39%↑",
+    "뉴욕증시,AI기술주강세·나스닥1.31%↑...국제유가WTI4.87%급등",
+    "남진도태진아도불렀던그노래…가슴먹먹한작사가조운파별세",
+    "“AI살아났다!”뉴욕증시3거래일연속상승…나스닥1.31%↑[투자360]",
+    "[기획]연말인사로본4대그룹내년전략⋯수장은'안정',실무는'기술...",
+    "메모리패키지도기판공급부족…판가인상시작",
+    "[KFT모닝브리프]2026.12.02—오늘꼭알아야할국내외경제뉴스",
+    "美태양광대장주거래폭발…한화솔루션·HD현대에너지솔루션수혜기..."
    ],
    "initialized": true,
-   "last_run": "2026-12-02T07:30:39.582817+09:00"
+   "last_run": "2026-12-02T07:35:21.406860+09:00"
   }
  },
  "press_names": {
