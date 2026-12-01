@@ -302,12 +302,17 @@
     [
      "2026-12-02T01:15:30.054082+09:00",
      "투자 1876억원 SK네트웍스 인천공항 T2 운영권에"
+    ],
+    [
+     "2026-12-02T01:25:24.315029+09:00",
+     "SK스퀘어 기관 1위 80만5000원 종가 순매수 이틀째"
+    ],
+    [
+     "2026-12-02T01:25:24.315029+09:00",
+     "장비 아이에스티이 62억 SK하이닉스에 공급"
     ]
    ],
    "seen_urls": [
-    "https://biz.chosun.com/it-science/ict/2026/12/01/YVRZDT3HG5FQXPI4TS7KBRZ3EU/",
-    "http://www.inews24.com/view/2032247",
-    "http://www.finomy.com/news/articleView.html?idxno=268416",
     "http://www.4th.kr/news/articleView.html?idxno=2123073",
     "https://www.sedaily.com/article/20121058",
     "https://www.newstree.kr/article/view/ntr202612010003",
@@ -1804,12 +1809,12 @@
     "https://www.mhns.co.kr/news/articleView.html?idxno=771307",
     "https://sports.khan.co.kr/article/202612020100006?pt=nv",
     "https://www.vegannews.co.kr/news/article.html?no=414743",
-    "https://www.vegannews.co.kr/news/article.html?no=414749"
+    "https://www.vegannews.co.kr/news/article.html?no=414749",
+    "https://www.sportschosun.com/baseball/2026-12-01/202612020100009580000357",
+    "https://www.vegannews.co.kr/news/article.html?no=414753",
+    "https://www.vegannews.co.kr/news/article.html?no=414752"
    ],
    "seen_titles": [
-    "EVSIS,현대차그룹과전기차충전시작속도개선MOU체결",
-    "韓11월수출1216억달러'역대최대'…반도체가절반넘었다",
-    "[특징주]삼전·SK하닉,4거래일연속상승···美반도체주강세",
     "SK하이닉스,8746억원'트리니티팹'구축..소부장양산검증",
     "현대차그룹,채비·SK시그넷·이브이시스와‘EV충전시작속도개선기...",
     "EV충전시작속도30초→2초대…현대차,충전기술생태계넓힌다",
@@ -3306,10 +3311,13 @@
     "국립창원대·서울대,SMR글로벌공급망구축및지역기업진출전략모...",
     "5등부터다꿇어!삼성·정관장‘양강’비결",
     "[종목브리핑]SK하이닉스,오하이오D램연내착공부인",
-    "SK네트웍스,인천공항T2운영권에1876억원투자"
+    "SK네트웍스,인천공항T2운영권에1876억원투자",
+    "'은퇴위기→1억대박'KIA방출베테랑기적썼다,'12억초대박'드라...",
+    "SK스퀘어종가80만5000원…기관순매수이틀째1위",
+    "아이에스티이,SK하이닉스에62억장비공급"
    ],
    "initialized": true,
-   "last_run": "2026-12-02T01:20:30.075769+09:00"
+   "last_run": "2026-12-02T01:25:24.315029+09:00"
   }
  },
  "press_names": {
