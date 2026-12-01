@@ -4,14 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-01T18:50:36.915061+09:00",
-     "시대의 주식시장은 교훈 튤립버블의 안전한가 신춘우"
-    ],
-    [
-     "2026-12-01T18:55:21.609582+09:00",
-     "기술주 나흘 증시 만에 반락 차익매물로 홍콩 마감 H주"
-    ],
-    [
      "2026-12-01T19:00:48.584803+09:00",
      "모두의 검토 출격 15일 바우처 데이터 배당"
     ],
@@ -322,10 +314,13 @@
     [
      "2026-12-02T00:40:31.885705+09:00",
      "결함 집어 수리 찾아 불량 최소화 HBM"
+    ],
+    [
+     "2026-12-02T00:55:25.255120+09:00",
+     "국립창원대 서울대 구축 지역기업 진출 전략 공급망 글로벌 SMR"
     ]
    ],
    "seen_urls": [
-    "https://www.the-today.com/news/articleView.html?idxno=94348",
     "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8726860",
     "http://www.hansbiz.co.kr/news/articleView.html?idxno=888927",
     "https://www.ddaily.co.kr/page/view/2026120109485072203",
@@ -1824,10 +1819,10 @@
     "https://www.datanet.co.kr/news/articleView.html?idxno=300770",
     "https://www.chosun.com/economy/tech_it/2026/12/02/ZDXWACC7IVDAFNY3X5WZFXC2ZI/",
     "https://www.kmib.co.kr/article/20261201502051",
-    "https://www.interfootball.co.kr/news/articleView.html?idxno=699708"
+    "https://www.interfootball.co.kr/news/articleView.html?idxno=699708",
+    "https://www.mhns.co.kr/news/articleView.html?idxno=771307"
    ],
    "seen_titles": [
-    "LG전자성과급개편식언(食言)···조직내갈등불씨'활활'",
     "[전격시사]조계원더불어민주당대변인-“내란의밤국민이지켜주지...",
     "[개장]외국인·개인동반순매수…코스피4거래일째상승",
     "SKB'Btv핫딜'출시1년,누적판매150억…주간거래액20배",
@@ -3326,10 +3321,11 @@
     "패스키확산에도남은계정보안사각지대…가입·복구가새공격표면",
     "결함찾아콕집어수리…HBM불량최소화",
     "1.6兆vs3.6兆…석유최고가격제보전액충돌,행정소송가나",
-    "[오피셜]감독도망간스완지,엄지성지도할새감독급하게구했다......"
+    "[오피셜]감독도망간스완지,엄지성지도할새감독급하게구했다......",
+    "국립창원대·서울대,SMR글로벌공급망구축및지역기업진출전략모..."
    ],
    "initialized": true,
-   "last_run": "2026-12-02T00:50:36.877591+09:00"
+   "last_run": "2026-12-02T00:55:25.255120+09:00"
   }
  },
  "press_names": {
