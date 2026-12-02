@@ -690,11 +690,13 @@
     [
      "2026-12-02T22:15:36.297679+09:00",
      "Six Memory Quantum Tradr Leveraged Across ETFs Lists on and Cboe Space"
+    ],
+    [
+     "2026-12-02T22:20:27.719730+09:00",
+     "개미들은 요즘 안녕하신가"
     ]
    ],
    "seen_urls": [
-    "http://www.kjdaily.com/article.php?aid=1796170345694118276",
-    "https://news.einfomax.co.kr/news/articleView.html?idxno=4447576",
     "https://www.g-enews.com/view.php?ud=20261202090309137344093b5d4e_1",
     "http://www.iminju.net/news/articleView.html?idxno=173440",
     "https://www.m-i.kr/news/articleView.html?idxno=2025903",
@@ -2192,11 +2194,11 @@
     "https://www.businesskorea.co.kr/news/articleView.html?idxno=282752",
     "https://www.cctoday.co.kr/news/articleView.html?idxno=2241398",
     "https://www.businesskorea.co.kr/news/articleView.html?idxno=282754",
-    "https://econotimes.com/Tradr-Lists-Six-Leveraged-ETFs-on-Cboe-Across-Memory-Quantum-and-Space-1782611"
+    "https://econotimes.com/Tradr-Lists-Six-Leveraged-ETFs-on-Cboe-Across-Memory-Quantum-and-Space-1782611",
+    "https://www.vegannews.co.kr/news/article.html?no=415308",
+    "http://www.tongilnews.com/news/articleView.html?idxno=218445"
    ],
    "seen_titles": [
-    "美반도체주반등에장초반삼전3%↑SK하이닉스5%↑[핫스탁]",
-    "[속보]코스피,1.87%오른5,383.17개장",
     "대덕전자,원자재조달부담에도실적성장기대…설비투자'확대'",
     "뉴욕증시3거래일연속상승…엔비디아·AMD등반도체주강세",
     "코스피,2.7%급등하며5,400선돌파…외국인순매수",
@@ -3694,10 +3696,12 @@
     "NvidiaPartnerswithCerebras,ChallengingHBMDominance",
     "무대위서빛난천사들의열정",
     "NvidiatoSecureLong-TermMemoryandSubstrateSupplies",
-    "TradrListsSixLeveragedETFsonCboeAcrossMemory,QuantumandSpace"
+    "TradrListsSixLeveragedETFsonCboeAcrossMemory,QuantumandSpace",
+    "SK스퀘어기관,이틀순매수뒤145억원순매도",
+    "요즘개미들은안녕하신가?"
    ],
    "initialized": true,
-   "last_run": "2026-12-02T22:15:36.297679+09:00"
+   "last_run": "2026-12-02T22:20:27.719730+09:00"
   }
  },
  "press_names": {
@@ -4339,6 +4343,7 @@
   "gocj.net": "대전시티저널",
   "koreahealthlog.com": "코리아헬스로그",
   "farmnmarket.com": "농림축산식품정책, 농림축산유통, GAP, G마크, 청년",
-  "news-s.kr": "news-s.kr"
+  "news-s.kr": "news-s.kr",
+  "tongilnews.com": "통일뉴스"
  }
 }
