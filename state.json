@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-02T23:45:33.151565+09:00",
-     "미국증시 젠슨 증언에 혼조 의회 엔비디아"
-    ],
-    [
      "2026-12-02T23:55:22.437546+09:00",
      "불티 루빈 엔비디아 한국산 폭풍 베라 출하 HBM4도"
     ],
@@ -206,11 +202,17 @@
     [
      "2026-12-03T05:45:28.868269+09:00",
      "상회 1년 가동률 SK온 코마롬 헝가리 2공장 직원"
+    ],
+    [
+     "2026-12-03T05:50:34.269579+09:00",
+     "떠났지만 봐라 주가 가치투자주 삼성물산 버크셔 버핏 눈여겨 보합"
+    ],
+    [
+     "2026-12-03T05:50:34.269579+09:00",
+     "따져봤더니 있는 무료 국민이 성능 나온다 드디어"
     ]
    ],
    "seen_urls": [
-    "https://it.chosun.com/news/articleView.html?idxno=3000000002293",
-    "https://www.yna.co.kr/view/PYH20261202035200013?input=1196m",
     "https://www.spotvnews.co.kr/news/articleView.html?idxno=1022962",
     "https://it.chosun.com/news/articleView.html?idxno=3000000002381",
     "https://www.edaily.co.kr/News/Read?newsId=02233686645674584&mediaCodeNo=257",
@@ -1708,11 +1710,11 @@
     "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612021401464340675",
     "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612021355297580671",
     "https://www.shinailbo.co.kr/news/articleView.html?idxno=5089968",
-    "https://www.the-today.com/news/articleView.html?idxno=94472"
+    "https://www.the-today.com/news/articleView.html?idxno=94472",
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510605",
+    "https://www.mk.co.kr/article/12224570"
    ],
    "seen_titles": [
-    "[포토]코스피,삼전닉스에힘입어5400선회복",
-    "패션부터먹거리·생활가전까지...유통업계,겨울맞춤형신제품잇따라...",
     "나태준현대엔지니어링대표,취임후첫행보는‘현장’…사업부문경...",
     "매출은늘고이익은줄고…최수연2기숙제[네이버2026①]",
     "상승세이어가는코스피",
@@ -3210,10 +3212,12 @@
     "[SKT아픈손가락‘리벨리온’]②적자에도손놓지않는SKT…‘토큰원...",
     "[SKT아픈손가락‘리벨리온’]①사피온과합병승부수에도장부가절...",
     "[기자수첩]한일,'소부장독립'서'전략적공생'으로",
-    "[투데이온]SK온코마롬2공장가동률80%상회…헝가리직원1년새881..."
+    "[투데이온]SK온코마롬2공장가동률80%상회…헝가리직원1년새881...",
+    "버핏떠났지만버크셔주가보합…삼성물산·SK가치투자주눈여겨봐라",
+    "전국민이쓸수있는무료AI,드디어나온다…성능따져봤더니"
    ],
    "initialized": true,
-   "last_run": "2026-12-03T05:45:28.868269+09:00"
+   "last_run": "2026-12-03T05:50:34.269579+09:00"
   }
  },
  "press_names": {
