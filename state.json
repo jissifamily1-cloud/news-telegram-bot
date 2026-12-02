@@ -214,10 +214,13 @@
     [
      "2026-12-03T03:05:25.028171+09:00",
      "나스닥 마이크론도 메모리 상승 SK하이닉스 경고 공급난"
+    ],
+    [
+     "2026-12-03T03:45:27.979160+09:00",
+     "판매 몸값 뛴다 확대 차세대 부족 2배 HBM 공급 내년"
     ]
    ],
    "seen_urls": [
-    "https://www.munhwa.com/article/11635591",
     "https://www.mk.co.kr/article/12223666",
     "http://www.the-biz.co.kr/news/articleView.html?idxno=732581",
     "https://www.g-enews.com/view.php?ud=20261202091918129923c501012_1",
@@ -1716,10 +1719,10 @@
     "https://www.jemin.com/news/articleView.html?idxno=849481",
     "https://www.vegannews.co.kr/news/article.html?no=415424",
     "https://www.mt.co.kr/tech/2026/12/03/2026120219454451201",
-    "https://www.g-enews.com/view.php?ud=2026120220363266559a1f309431_1"
+    "https://www.g-enews.com/view.php?ud=2026120220363266559a1f309431_1",
+    "https://www.mt.co.kr/industry/2026/12/03/2026120219324029871"
    ],
    "seen_titles": [
-    "SlowLetter:December02,2026.",
     "세종로컬푸드11년,생산자·소비자경영참여확대추진",
     "SK증권\"KG모빌리티플랫폼,대당마진올해반등…수입차중고거래확대...",
     "‘HBM적층’대체불가장비사…‘TC본더’글로벌1위[K-히든챔피언]",
@@ -3218,10 +3221,11 @@
     "마이크론,생산기지확충에승부수…월가2027년투자액550억달러전망",
     "SK이노베이션,나래에너지서비스와2027년4분기166억원거래",
     "전국민AI비서,진짜'모두의AI'됐다",
-    "美나스닥SK하이닉스5%상승…마이크론도메모리공급난경고"
+    "美나스닥SK하이닉스5%상승…마이크론도메모리공급난경고",
+    "공급부족·차세대판매확대…내년HBM몸값2배뛴다"
    ],
    "initialized": true,
-   "last_run": "2026-12-03T03:40:29.726504+09:00"
+   "last_run": "2026-12-03T03:45:27.979160+09:00"
   }
  },
  "press_names": {
