@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-02T06:20:27.870121+09:00",
-     "경기 3일 내일의"
-    ],
-    [
      "2026-12-02T06:25:24.641937+09:00",
      "SK에코 품었다 다시 초강수 강화 인프라 반도체 엔지니어링"
     ],
@@ -1210,14 +1206,17 @@
     [
      "2026-12-02T12:15:27.195723+09:00",
      "위축 주요 건설사 건설경기 신입 시작 채용 경력"
+    ],
+    [
+     "2026-12-02T12:25:20.625951+09:00",
+     "삼성 전남지원조직 전남광주통합특별시 만든다"
+    ],
+    [
+     "2026-12-02T12:25:20.625951+09:00",
+     "체계 SK텔레콤 3년 연속 시대 의사결정 효율화 줄인다 임원"
     ]
    ],
    "seen_urls": [
-    "https://www.yna.co.kr/view/AKR20261201144051008?input=1195m",
-    "https://www.m-economynews.com/news/article.html?no=73831",
-    "https://www.m-i.kr/news/articleView.html?idxno=2025718",
-    "https://www.hankyung.com/article/202612011367i",
-    "https://www.dt.co.kr/article/12098290",
     "https://www.hani.co.kr/arti/economy/car/1289974.html",
     "https://www.news1.kr/industry/sb-founded/6372017",
     "http://www.biztribune.co.kr/news/articleView.html?idxno=363550",
@@ -2712,14 +2711,14 @@
     "https://www.kmib.co.kr/article/20261202500624",
     "https://www.insightkorea.co.kr/news/articleView.html?idxno=260253",
     "http://www.dtnews24.com/news/articleView.html?idxno=817927",
-    "https://www.lcnews.co.kr/news/articleView.html?idxno=212426"
+    "https://www.lcnews.co.kr/news/articleView.html?idxno=212426",
+    "https://www.m-economynews.com/news/article.html?no=73869",
+    "https://www.polinews.co.kr/news/articleView.html?idxno=749767",
+    "https://www.sedaily.com/article/20121740",
+    "https://biz.heraldcorp.com/article/10956620",
+    "https://www.edaily.co.kr/News/Read?newsId=02906086645674584&mediaCodeNo=257"
    ],
    "seen_titles": [
-    "외국인'사자'지속…코스피,1.2%올라4거래일째상승(종합)",
-    "코스피5,284선마감...외국인매수세에4거래일연속상승",
-    "코스피,반도체수출호조에나흘째상승...5284.58마감[마감시황]",
-    "매출1000억벤처기업첫1000곳돌파…고용규모삼성넘어",
-    "올해코스피엔‘산타’찾아올까…‘삼전닉스·FOMC’에달렸다",
     "현대차블루핸즈예약물량185만대→370만대…전기차충전서비스강화",
     "벤처천억기업첫1000개돌파…매출280조'재계3위'규모",
     "채비,현대차그룹과충전기술협력확대…대기시간수초로단축",
@@ -4214,10 +4213,15 @@
     "광주군공항이전속도…전남광주-무안군‘3대선결조건’전격합의",
     "NaverAIFactory、初契約は約2兆ウォン顧客確保と価格維持が収益化の...",
     "건설경기위축속주요건설사신입·경력채용시작",
-    "삼성자산운용,KODEX200커버드콜액티브11월분배금121원지급"
+    "삼성자산운용,KODEX200커버드콜액티브11월분배금121원지급",
+    "한·대만경제계\"AI시대,메모리·파운드리강점결합해야\"",
+    "반도체수출630억달러돌파···AI메모리호황에한국수출성장견...",
+    "초고수,SK하이닉스쓸어담고‘20만전자’·삼성전기는팔았다[주식...",
+    "전남광주통합특별시,삼성·SK전남지원조직만든다",
+    "SK텔레콤,3년연속임원줄인다…AI시대의사결정체계효율화"
    ],
    "initialized": true,
-   "last_run": "2026-12-02T12:20:26.900335+09:00"
+   "last_run": "2026-12-02T12:25:20.625951+09:00"
   }
  },
  "press_names": {
