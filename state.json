@@ -4,38 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-02T15:35:22.980031+09:00",
-     "올해의 AI는 밝히고 밤길을 제40회 길을 잇고 독립운동의 일바지는"
-    ],
-    [
-     "2026-12-02T15:35:22.980031+09:00",
-     "뮤즈엠 K팝 433억원 IP 사업 유치 투자"
-    ],
-    [
-     "2026-12-02T15:35:22.980031+09:00",
-     "기업들 방산 소프트웨어로 넘어 AI와 테크 이끄는 진화"
-    ],
-    [
-     "2026-12-02T15:35:22.980031+09:00",
-     "현대제철 기술협력 청정수소 한수원과 CCUS"
-    ],
-    [
-     "2026-12-02T15:35:22.980031+09:00",
-     "305만주 잠재 오버행 SK네트웍스 노타 큰손이 꽂힌"
-    ],
-    [
-     "2026-12-02T15:35:22.980031+09:00",
-     "우량채 선택 절반이 부각되나 방어주 투자자 SK텔레콤 KT"
-    ],
-    [
-     "2026-12-02T15:35:22.980031+09:00",
-     "테마 화장품 K뷰티 새로운 투자 달라질까 몸값 월가의"
-    ],
-    [
-     "2026-12-02T15:35:22.980031+09:00",
-     "인프라 크래프톤 내재화 투입 5270억 사업화에 라온"
-    ],
-    [
      "2026-12-02T15:40:36.146317+09:00",
      "우리기술투자 12월 비트코인 가를 시선 한화투자증권에 FOMC 운명"
     ],
@@ -874,12 +842,17 @@
     [
      "2026-12-02T21:30:42.987751+09:00",
      "SK온에 공급 ESS 서진시스템 1303억원"
+    ],
+    [
+     "2026-12-02T21:35:24.267511+09:00",
+     "SK실트론에 공급 OCI 폴리실리콘 8065억원"
+    ],
+    [
+     "2026-12-02T21:35:24.267511+09:00",
+     "SK하이닉스 기관 7126억원 2일 순매도"
     ]
    ],
    "seen_urls": [
-    "https://www.etoday.co.kr/news/view/2655629",
-    "https://dealsite.co.kr/articles/173890",
-    "https://www.mt.co.kr/thebio/2026/12/02/2026120208593985089",
     "http://news.lghellovision.net/news/articleView.html?idxno=564099",
     "https://www.venturesquare.net/1133189/",
     "https://www.koreareport.co.kr/news/articleView.html?idxno=55432",
@@ -2376,12 +2349,12 @@
     "https://econotimes.com/SOXL-Contract-Shows-8-85-Discount-During-U-S-Market-Closure-1782582",
     "https://www.newstnt.com/news/articleView.html?idxno=731998",
     "https://www.segye.com/newsView/20261202517233?OutUrl=naver",
-    "https://www.vegannews.co.kr/news/article.html?no=415286"
+    "https://www.vegannews.co.kr/news/article.html?no=415286",
+    "http://www.econonews.co.kr/news/articleView.html?idxno=448068",
+    "https://www.vegannews.co.kr/news/article.html?no=415288",
+    "https://www.vegannews.co.kr/news/article.html?no=415287"
    ],
    "seen_titles": [
-    "SK인텔릭스,맞춤세정기능갖춘신제품비데출시",
-    "[크레딧뷰어]SK,재무개선·실적반등에AA+유지",
-    "美'전력망인허가개혁법(BAAJA)'하원통과…K-전력'2027년수주랠리...",
     "SK증권\"연말연초는LG전자의시간…성수기·CES앞두고저점매수\"",
     "\"9440억다준다는데\"…최태원·노소영,130억의셈법",
     "약먹어도멈추지않는중증뇌전증…'엑스코프리'새치료가능성",
@@ -3878,10 +3851,13 @@
     "SOXLContractShows8.85%DiscountDuringU.S.MarketClosure",
     "[공시]썸에이지'거래정지',에이전트AI·가이아코퍼레이션·애니메디...",
     "현대차,韓·美경제협력기여…암참비즈니스어워드수상",
-    "서진시스템,SK온에ESS1303억원공급"
+    "서진시스템,SK온에ESS1303억원공급",
+    "코스피,1%대상승에5300선회복...SK스퀘어,SK하이닉스등상승",
+    "OCI,SK실트론에폴리실리콘8065억원공급",
+    "SK하이닉스기관,2일7126억원순매도"
    ],
    "initialized": true,
-   "last_run": "2026-12-02T21:30:42.987751+09:00"
+   "last_run": "2026-12-02T21:35:24.267511+09:00"
   }
  },
  "press_names": {
