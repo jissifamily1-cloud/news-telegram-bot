@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-03T00:50:30.972085+09:00",
-     "경품 기차표 나선 싹쓸이 차단 기업들 AI비서가"
-    ],
-    [
      "2026-12-03T01:00:46.421154+09:00",
      "SK리츠 17일 72원 배당안 주총서 차입계획 심의"
     ],
@@ -298,16 +294,25 @@
     [
      "2026-12-03T06:50:27.111426+09:00",
      "반도체주 행진 약세 상승 앤트로픽 5거래일째 일제히 마감"
+    ],
+    [
+     "2026-12-03T06:55:34.069861+09:00",
+     "하이닉스 아니었다 블랙홀 사는 팔고 개미 앤트로픽"
+    ],
+    [
+     "2026-12-03T06:55:34.069861+09:00",
+     "대신 금지 접속 빗장 예매까지 기업들 기차표 비서가 응모하고"
+    ],
+    [
+     "2026-12-03T06:55:34.069861+09:00",
+     "코스닥 ESG HK이노엔 대상 제약계"
+    ],
+    [
+     "2026-12-03T06:55:34.069861+09:00",
+     "삼전닉스 외국인 담았다 돌아온"
     ]
    ],
    "seen_urls": [
-    "https://www.news1.kr/finance/market-exr/6372933",
-    "https://hbnpress.com/news/view/1065573852756405",
-    "https://www.sentv.co.kr/article/view/sentv202612020052",
-    "https://news.mtn.co.kr/article/2026120209471939755",
-    "https://www.joongangenews.com/news/articleView.html?idxno=568101",
-    "https://www.newsis.com/view/NISX20261202_0003891945",
-    "https://www.cstimes.com/news/articleView.html?idxno=730304",
     "http://www.metroseoul.co.kr/article/20261202500082",
     "http://www.finomy.com/news/articleView.html?idxno=268585",
     "https://www.cstimes.com/news/articleView.html?idxno=730305",
@@ -1800,16 +1805,16 @@
     "https://www.ebn.co.kr/news/articleView.html?idxno=1733765",
     "https://www.enetnews.co.kr/news/articleView.html?idxno=57043",
     "https://www.viva100.com/article/20261203500026",
-    "http://www.beyondpost.co.kr/view.php?ud=2026120306391291652aaae0046f_30"
+    "http://www.beyondpost.co.kr/view.php?ud=2026120306391291652aaae0046f_30",
+    "https://www.financialpost.co.kr/news/articleView.html?idxno=304668",
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510622",
+    "https://www.moneystorm.kr/news/articleView.html?idxno=9146",
+    "http://www.metroseoul.co.kr/article/20261203500016",
+    "https://www.jibs.co.kr/news/articles/articlesDetail/68186?feed=na",
+    "https://dailymedi.com/news/news_view.php?wr_id=943257",
+    "https://view.asiae.co.kr/article/2026120216185094658"
    ],
    "seen_titles": [
-    "삼성전자'자사주소각'여력커지나…배당분리과세문턱낮춘국회",
-    "[특징주]매드업,증권가호평속반등매수세유입...AI솔루션'레버...",
-    "동의과학대전기자동차과한국산업융합학회추계학술대회우수논문발...",
-    "\"AI투자규모줄지않아\"…SK하닉130만원회복·삼전2%↑[핫종목]",
-    "SK텔레콤,대한민국광고대상대상·동상...AI활용독립운동가기념캠페...",
-    "코스피,5거래일연속올라5400선회복…AI주·수출훈풍",
-    "전국민AI서비스'모두의AI'확정…SKT·카카오·KT15일동시출시",
     "SK스퀘어주가,12월2일장중857,000원6.46%상승",
     "코스피,美반도체주훈풍에2%대↑…13거래일만에5400선회복",
     "SKT'1만8776명의독립운동가기억하길',대한민국광고대상대상·동상...",
@@ -3302,10 +3307,17 @@
     "美기술주반등제동…코스피,5400선앞두고숨고르기",
     "[이넷뉴스브랜드평판]현대차,전기차상장기업12월1위...삼성SDI,LG...",
     "장애인고용,삼성전자2146명최다⋯대기업증가율은둔화",
-    "앤트로픽,5거래일째상승행진...반도체주,일제히약세마감"
+    "앤트로픽,5거래일째상승행진...반도체주,일제히약세마감",
+    "[뉴욕증시]혼조마감…반도체주춤·다우7연속상승",
+    "삼성전자반도체브랜드평판1위…SK하이닉스·한미반도체順",
+    "[글로벌마켓뷰]엔비디아發AI주제동에나스닥등뉴욕증시혼조…다...",
+    "하이닉스팔고앤트로픽사는개미…'블랙홀'은아니었다",
+    "AI비서가대신응모하고기차표예매까지...기업들\"접속금지\"빗장",
+    "HK이노엔,제약계코스닥최초'ESG대상'",
+    "돌아온외국인,'삼전닉스'담았다"
    ],
    "initialized": true,
-   "last_run": "2026-12-03T06:50:27.111426+09:00"
+   "last_run": "2026-12-03T06:55:34.069861+09:00"
   }
  },
  "press_names": {
