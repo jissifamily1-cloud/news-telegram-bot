@@ -4,26 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-02T13:10:25.408575+09:00",
-     "역주행 증설 선점 특허의 신중 배터리 삼성SDI 기술"
-    ],
-    [
-     "2026-12-02T13:10:25.408575+09:00",
-     "도시가스 1년 860km 설치 전국 배관망"
-    ],
-    [
-     "2026-12-02T13:10:25.408575+09:00",
-     "데이터 배당 주목 대전환 공공 출시 모두의 서비스"
-    ],
-    [
-     "2026-12-02T13:10:25.408575+09:00",
-     "전날보다 거래 삼성전자 SK하이닉스 6조"
-    ],
-    [
-     "2026-12-02T13:10:25.408575+09:00",
-     "호남 하수재이용수 반도체 용수 공급한다"
-    ],
-    [
      "2026-12-02T13:15:26.300163+09:00",
      "medicines drugmakers step for novel Korean up search global next"
     ],
@@ -1294,12 +1274,17 @@
     [
      "2026-12-02T19:05:22.178819+09:00",
      "청약 가능 누구나 구성 높은 실수요자 선호도"
+    ],
+    [
+     "2026-12-02T19:10:29.640229+09:00",
+     "고용으로 확산돼야 호황을 반도체 지역"
+    ],
+    [
+     "2026-12-02T19:10:29.640229+09:00",
+     "수단 시장기능 최고가격제는 최후 회복해야"
     ]
    ],
    "seen_urls": [
-    "https://www.hinews.co.kr/view.php?ud=2026120117493989329aeda69934_48",
-    "http://www.newsprime.co.kr/news/article.html?no=757367",
-    "https://www.newsian.co.kr/news/articleView.html?idxno=102434",
     "https://www.etoday.co.kr/news/view/2655597",
     "https://www.hankyung.com/article/2026120233896",
     "https://www.g-enews.com/view.php?ud=202612020822358848923c501012_1",
@@ -2796,12 +2781,12 @@
     "https://www.kyeonggi.com/article/20261202580467",
     "https://www.ccdn.co.kr/news/articleView.html?idxno=1115212",
     "https://www.pointdaily.co.kr/news/articleView.html?idxno=328469",
-    "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3042889"
+    "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3042889",
+    "https://daily.hankooki.com/news/articleView.html?idxno=1431557",
+    "https://www.ccdn.co.kr/news/articleView.html?idxno=1115231",
+    "https://www.dt.co.kr/article/12098608"
    ],
    "seen_titles": [
-    "[스트레이트뉴스여론조사]개미가원하는건'기업의실적과정부의정...",
-    "정유업계,손실보전금에이의신청고심…\"실제판매가격·국제시세차...",
-    "매드업,AI로실제돈버는'한국판앱러빈'…\"수익화증명으로4분기사...",
     "SK-II,손피부연구반영한첫핸드크림‘피테라핸드크림’12월3일...",
     "[해외시황]뉴욕증시,AI투자심리회복에'상승'…나스닥1.31%↑",
     "[초점]고유가막으라더니손실은3분의1만…정유업계'이중부담'",
@@ -4298,10 +4283,13 @@
     "경기교사합창단,추억이될서른번째이야기…3일정기연주회",
     "\"열차승차권예매,AI에게말만하세요\"",
     "OCI,SK실트론과8065억원규모반도체용폴리실리콘공급계약",
-    "누구나청약가능…실수요자선호도높은구성"
+    "누구나청약가능…실수요자선호도높은구성",
+    "'모두의AI'통해코레일열차승차권예매가능해진다",
+    "\"반도체호황을지역내고용으로확산돼야\"",
+    "“최고가격제는최후수단…시장기능회복해야”"
    ],
    "initialized": true,
-   "last_run": "2026-12-02T19:05:22.178819+09:00"
+   "last_run": "2026-12-02T19:10:29.640229+09:00"
   }
  },
  "press_names": {
