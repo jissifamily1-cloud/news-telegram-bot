@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-02T05:20:36.475392+09:00",
-     "원에 고종욱 계약 1억 연봉 돌아왔다 키움과 8년 만에"
-    ],
-    [
      "2026-12-02T05:25:25.001795+09:00",
      "현대차그룹 채비와 EVSIS EV충전 개선 공조 시작 속도 SK시그넷"
     ],
@@ -1198,21 +1194,25 @@
     [
      "2026-12-02T11:20:27.231937+09:00",
      "대비 일본 발탁 유망주 2008년생 26명 소집 SBS컵 김정수호"
+    ],
+    [
+     "2026-12-02T11:25:22.222320+09:00",
+     "만드는 8조 산업 번다 무대 이젠 한국 지식으로 해양 원대"
+    ],
+    [
+     "2026-12-02T11:25:22.222320+09:00",
+     "짓는 데이터센터 투자 5270억원 크래프톤 게임사"
+    ],
+    [
+     "2026-12-02T11:25:22.222320+09:00",
+     "연속 외친 사자 봤더니 코스피서 담았나 4거래일 외국인"
+    ],
+    [
+     "2026-12-02T11:25:22.222320+09:00",
+     "요구에 노소영 출석 행보 노쇼 안하무인격 국가기관"
     ]
    ],
    "seen_urls": [
-    "https://www.khan.co.kr/article/202612011534001",
-    "https://www.chosun.com/economy/tech_it/2026/12/01/A5M7WU6J5VBOZA5TI2ZHSTZBN4/",
-    "https://daily.hankooki.com/news/articleView.html?idxno=1430946",
-    "https://news.tf.co.kr/read/economy/2395583.htm",
-    "https://biz.sbs.co.kr/article_hub/20000350025?division=NAVER",
-    "https://biz.newdaily.co.kr/site/data/html/2026/12/01/2026120150256.html",
-    "https://www.economytalk.kr/news/articleView.html?idxno=425649",
-    "http://www.4th.kr/news/articleView.html?idxno=2123132",
-    "https://biz.sbs.co.kr/article_hub/20000350024?division=NAVER",
-    "http://www.iminju.net/news/articleView.html?idxno=173414",
-    "https://news.bbsi.co.kr/news/articleView.html?idxno=4122217",
-    "https://www.ebn.co.kr/news/articleView.html?idxno=1733621",
     "http://www.joseilbo.com/news/news_read.php?uid=580843&class=53",
     "https://it.chosun.com/news/articleView.html?idxno=3000000002285",
     "https://biz.sbs.co.kr/article_hub/20000350062?division=NAVER",
@@ -2700,21 +2700,21 @@
     "https://www.fnnews.com/news/202612021114112944",
     "https://www.financialpost.co.kr/news/articleView.html?idxno=304501",
     "https://www.newsgn.com/news/articleView.html?idxno=589507",
-    "https://www.etoday.co.kr/news/view/2655771"
+    "https://www.etoday.co.kr/news/view/2655771",
+    "https://sports.khan.co.kr/article/202612021120003?pt=nv",
+    "https://biz.heraldcorp.com/article/10956519",
+    "https://www.newsis.com/view/NISX20261202_0003892227",
+    "https://www.greened.kr/news/articleView.html?idxno=356152",
+    "https://www.newscj.com/news/articleView.html?idxno=3454000",
+    "http://www.newsdream.kr/news/articleView.html?idxno=123484",
+    "https://www.chosun.com/national/national_general/2026/12/02/TN4GKG2MVVAJJHWGT7EUUSKOFY/",
+    "https://www.wikileaks-kr.org/news/articleView.html?idxno=195564",
+    "https://www.munhwa.com/article/11635645",
+    "https://view.asiae.co.kr/article/2026120209310389853",
+    "https://www.mt.co.kr/stock/2026/12/02/2026120211132829275",
+    "https://www.ilyosisa.co.kr/news/article.html?no=259328"
    ],
    "seen_titles": [
-    "호남반도체산단에필요한물···전남광주,하루30만t‘하수’로확...",
-    "낸드값23개월만에하락,D램은오름폭둔화…메모리정점론두고갑...",
-    "베트남LNG사업곳곳서제동…SK이노,공급망경쟁력시험대",
-    "'삼전닉스'가끌고바이오·자동차가밀고…하나증권\"8500피가능\"",
-    "[셀럽의한수]트럼프전에김정은먼저국빈…시진핑속내는?",
-    "국제시세·회계기준무시한채손실보전액30%도못미쳐…석유최고가...",
-    "[Q4전망]'항암제수출·영업분리'보령…\"보령파마솔루션출범(사업...",
-    "SK하이닉스,지역사회공헌인정기업5년연속..장관표창·특별상",
-    "[투자전략따라잡기]논란의증안펀드\"10조만있어도충분해\"",
-    "코스피,4거래일연속상승…1.21%오른5284.58마감",
-    "JDC'제6회영리더스포럼제주'3~4일개최…AI·글로벌청년논의",
-    "코스피,외국인7300억'사자'에4거래일연속상승…5280대마감",
     "코스피,1.21%올라5280선회복...코스닥은하락전환",
     "\"설비안줄인대산1호처럼\"…울산산단,'통폐합·고부가'절충안찾...",
     "\"더싼요금제이겁니다\"…통신사가먼저알려준다",
@@ -4202,10 +4202,22 @@
     "스틸美대사\"한미경제파트너십토대는신뢰\"..암참어워즈참석뒤소...",
     "박주선석유협회장\"내수우선공급협조…최고가격제단계적정상화...",
     "SK오션플랜트띠앗봉사단,공공실버주택입주민에겨울나기물품후원",
-    "김정수호,일본SBS컵대비26명소집⋯2008년생유망주발탁"
+    "김정수호,일본SBS컵대비26명소집⋯2008년생유망주발탁",
+    "7승이모두한곳에서…잠실을떠나면사라지는SK의‘12점’,그리고...",
+    "3조손실에보조금은고작1조…“시장가격기능회복해야”",
+    "정유업계\"석유최고가격제정당한보상원칙·출구전략조율기대\"",
+    "삼성전자·SK하이닉스,D램가격인상에동반성장…점유율격차축소",
+    "전국민AI서비스'모두의AI'15일출시…전화·카톡·TV로쓴다",
+    "고려아연최윤범회장,암참'대미투자리더십어워드'수상",
+    "전남광주시·무안군,군공항이전공동합의…차기과제는주민투표",
+    "SKT,통신인프라앞세워'모두의AI'대중화속도",
+    "배만드는한국,이젠해양지식으로돈번다…8조원대新산업무대부...",
+    "AI데이터센터짓는게임사…크래프톤,5270억원투자(종합)",
+    "4거래일연속코스피서'사자'외친외국인…뭐담았나봤더니",
+    "국가기관출석요구에‘노쇼’⋯안하무인격노소영행보"
    ],
    "initialized": true,
-   "last_run": "2026-12-02T11:20:27.231937+09:00"
+   "last_run": "2026-12-02T11:25:22.222320+09:00"
   }
  },
  "press_names": {
