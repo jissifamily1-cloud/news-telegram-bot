@@ -1238,17 +1238,13 @@
     [
      "2026-12-02T11:35:24.659421+09:00",
      "사업재편 170조 철강 풀렸지만 지원 계획 미달 넘게 정책금융 석화"
+    ],
+    [
+     "2026-12-02T11:40:26.976860+09:00",
+     "선순환 합의 반도체의 지원책 군공항이전 서남권발전 군공항"
     ]
    ],
    "seen_urls": [
-    "https://news.tf.co.kr/read/economy/2395621.htm",
-    "https://biz.heraldcorp.com/article/10955559",
-    "https://www.sedaily.com/article/20121310",
-    "http://www.opinionnews.co.kr/news/articleView.html?idxno=147747",
-    "http://www.smedaily.co.kr/news/articleView.html?idxno=366895",
-    "https://www.joongang.co.kr/article/25483590",
-    "https://www.sportsseoul.com/news/read/1653486",
-    "https://mhnse.com/news/articleView.html?idxno=1718519",
     "http://www.finomy.com/news/articleView.html?idxno=268496",
     "http://www.opinionnews.co.kr/news/articleView.html?idxno=147760",
     "https://www.shinailbo.co.kr/news/articleView.html?idxno=5090003",
@@ -2740,17 +2736,17 @@
     "https://www.yna.co.kr/view/AKR20261202090200003?input=1195m",
     "https://edu.donga.com/news/articleView.html?idxno=114217",
     "https://www.edaily.co.kr/News/Read?newsId=02797846645674584&mediaCodeNo=257",
-    "https://www.ntoday.co.kr/news/articleView.html?idxno=131300"
+    "https://www.ntoday.co.kr/news/articleView.html?idxno=131300",
+    "https://www.mk.co.kr/article/12223821",
+    "https://www.1conomynews.co.kr/news/articleView.html?idxno=51765",
+    "https://www.newsquest.co.kr/news/articleView.html?idxno=306360",
+    "https://biz.sbs.co.kr/article_hub/20000350290?division=NAVER",
+    "https://www.jnilbo.com/news/articleView.html?idxno=90000088955",
+    "http://www.seouleconews.com/news/articleView.html?idxno=95397",
+    "https://en.yna.co.kr/view/AEN20261202005300320?input=2106m",
+    "https://www.newsis.com/view/NISX20261202_0003892226"
    ],
    "seen_titles": [
-    "\"전기차팔면손해?\"…국내생산세액공제,현대차·기아해결책될까",
-    "“최고가격제로3조원대손실입었는데보조금은고작1조원”…이의신...",
-    "기업공시[12월1일]",
-    "'삼성·SK·현대차·LG4대그룹'인사코드...\"기술인재앞으로,미래사...",
-    "이통3사'더싼요금제'매년알린다",
-    "정유업계는3조6000억원손실봤다는데…정부는“1조원만보전”",
-    "[공식]“다시돌아오게돼기쁘다”…‘넥센→SK→KIA→키움’고종욱...",
-    "[오피셜]'고영민의발+이종욱의타격센스'고종욱의귀환…친정서다시...",
     "[공시]아이에스티이,SK하이닉스에62억원규모반도체장비공급",
     "외국인순매수코스피,1.2%오른5284마감...투심회복지속",
     "'모두의AI'15일부터전국민사용…배경훈부총리\"유료버전의90%성능...",
@@ -4242,10 +4238,18 @@
     "석유협회\"최고가격제는최후수단…안정시시장기능회복해야\"",
     "대전AI디지털배움터,SKT와협업해보이스피싱예방교육…AI전화모의...",
     "D램값10개월연속사상최고…中업체들\"너무비싸\"구매보류",
-    "정책금융170조넘게풀렸지만…철강·석화사업재편지원계획'미달'"
+    "정책금융170조넘게풀렸지만…철강·석화사업재편지원계획'미달'",
+    "최윤범고려아연회장,암참‘대미투자리더십상’수상",
+    "SK매직,'풀스텐베이직비데'선봬…위생·편의강화",
+    "고려아연최윤범,美핵심광물공급망강화공로암참'대미투자리더...",
+    "어느새20만전자·130만닉스…美반도체훈풍에코스피5400선탈환",
+    "코스피5400선안착시도…외국인1조원넘게순매수",
+    "글로벌낸드업체,HBM이어낸드까지…AI發메모리장기계약확산",
+    "SeoulsharesextendgainsWed.morningontechrally",
+    "'반도체의힘,군공항·서남권발전선순환'…군공항이전지원책합의"
    ],
    "initialized": true,
-   "last_run": "2026-12-02T11:35:24.659421+09:00"
+   "last_run": "2026-12-02T11:40:26.976860+09:00"
   }
  },
  "press_names": {
