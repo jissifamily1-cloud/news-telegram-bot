@@ -382,14 +382,25 @@
     [
      "2026-12-03T07:10:27.990997+09:00",
      "목표가 광고로 클릭 영업익 유지 기반 확대 매드업 고객"
+    ],
+    [
+     "2026-12-03T07:15:27.641197+09:00",
+     "엔비디아 혼조마감 약세속 AI관련주 하락 뉴욕증시 마이크론"
+    ],
+    [
+     "2026-12-03T07:15:27.641197+09:00",
+     "가족결합상품 추가 회선 장기고객 3사 차단 혜택 전면 통신 축소"
+    ],
+    [
+     "2026-12-03T07:15:27.641197+09:00",
+     "개인 바이오주 vs 두고 제약 온도차 기관 극명한"
+    ],
+    [
+     "2026-12-03T07:15:27.641197+09:00",
+     "ESS 수주전 24GWh 삼성 북미 스페이스X LG 구상"
     ]
    ],
    "seen_urls": [
-    "https://www.shinailbo.co.kr/news/articleView.html?idxno=5090275",
-    "https://www.newstree.kr/article/view/ntr202612020002",
-    "https://www.newspim.com/news/view/20261202000297",
-    "https://view.asiae.co.kr/article/2026120209433814168",
-    "https://econotimes.com/South-Korea-s-KOSPI-Rises-3-Intraday-to-5-443-37-as-SK-Hynix-Samsung-Electronics-Gain-1782389",
     "https://www.newspim.com/news/view/20261202000330",
     "https://view.asiae.co.kr/article/2026120208044118273",
     "https://news.einfomax.co.kr/news/articleView.html?idxno=4447600",
@@ -1884,14 +1895,14 @@
     "http://www.press9.kr/news/articleView.html?idxno=87466",
     "https://www.businesspost.co.kr/BP?command=article_view&num=453545",
     "https://www.newsway.co.kr/news/view?ud=2026120215550341591",
-    "https://view.asiae.co.kr/article/2026120216572974230"
+    "https://view.asiae.co.kr/article/2026120216572974230",
+    "https://www.bntnews.co.kr/article/view/bnt202612030032",
+    "http://www.econonews.co.kr/news/articleView.html?idxno=448080",
+    "http://www.consumernews.co.kr/news/articleView.html?idxno=769206",
+    "http://www.newsmp.com/news/articleView.html?idxno=259680",
+    "https://www.shinailbo.co.kr/news/articleView.html?idxno=5090111"
    ],
    "seen_titles": [
-    "“해외AI성능의90%”…15일출시하는‘모두의AI’,기능살펴보니",
-    "[마켓펄스]美정부,엔비디아지분인수설에반도체株들썩...코스피,...",
-    "코스피,외인순매수에5390선강세",
-    "TBWA코리아,2026대한민국광고대상서대상등7개상수상",
-    "에이닷올·톡톡박사·이음큐브…‘모두의AI’3개15일출격",
     "[모닝리포트]\"대덕전자,실적개선에도수급부담…목표가하향\"",
     "\"해외유료AI90%이상성능을무료로\"…'모두의AI'이달15일출시",
     "SouthKorea’sKOSPIRises3%Intradayto5,443.37asSKHynix,Samsung.",
@@ -3386,10 +3397,15 @@
     "NH농협금융,1조2천억자본수혈반년만에'증안펀드'복병",
     "[WhoIs?]박승흡근로복지공단이사장",
     "네이버는지휘통제,SKT는특화LLM…IT기업의'국방AI'출사표[NW리포...",
-    "\"AI광고로영업익확대·고객기반확대…매드업,목표가유지\"[클릭..."
+    "\"AI광고로영업익확대·고객기반확대…매드업,목표가유지\"[클릭...",
+    "반도체브랜드평판'삼성전자독주'…SK하이닉스15%하락",
+    "뉴욕증시.AI관련주약세속혼조마감⋯엔비디아3%,마이크론1%대하락...",
+    "통신3사,가족결합상품'회선추가'전면차단...장기고객혜택축소논...",
+    "제약ㆍ바이오주두고기관vs개인극명한온도차",
+    "'스페이스X24GWhESS구상'…LG·삼성·SK,북미수주전"
    ],
    "initialized": true,
-   "last_run": "2026-12-03T07:10:27.990997+09:00"
+   "last_run": "2026-12-03T07:15:27.641197+09:00"
   }
  },
  "press_names": {
