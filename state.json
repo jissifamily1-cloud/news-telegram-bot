@@ -1234,13 +1234,13 @@
     [
      "2026-12-02T12:05:26.459798+09:00",
      "54곳 95개 제약 하락 ROE 바이오 3분기"
+    ],
+    [
+     "2026-12-02T12:10:27.521311+09:00",
+     "GIFT 시험대 제품화 4년 차세대 식약처 항암제 국산"
     ]
    ],
    "seen_urls": [
-    "https://news.tf.co.kr/read/economy/2395629.htm",
-    "https://news.mtn.co.kr/article/2026120116031682780",
-    "https://www.fnnews.com/news/202612011601362912",
-    "https://www.slist.kr/news/articleView.html?idxno=786267",
     "https://www.pointdaily.co.kr/news/articleView.html?idxno=328209",
     "https://www.etoday.co.kr/news/view/2655344",
     "https://www.ajunews.com/view/20261201154812578",
@@ -2736,13 +2736,13 @@
     "https://www.insightkorea.co.kr/news/articleView.html?idxno=260252",
     "https://www.econovill.com/news/articleView.html?idxno=759243",
     "https://www.junggi.co.kr/news/articleView.html?idxno=38736",
-    "https://www.medipana.com/news/articleView.html?idxno=423109"
+    "https://www.medipana.com/news/articleView.html?idxno=423109",
+    "https://www.businesspost.co.kr/BP?command=article_view&num=453478",
+    "https://www.thefairnews.co.kr/news/articleView.html?idxno=96258",
+    "https://biz.newdaily.co.kr/site/data/html/2026/12/02/2026120250180.html",
+    "http://www.newsmp.com/news/articleView.html?idxno=259661"
    ],
    "seen_titles": [
-    "3%넘게뛰던코스피,상승폭반납…코스닥은결국'파란불'",
-    "코스피4거래일째상승…코스닥장막판반락[MTN마감시황]",
-    "\"막판내리기\"…코스피5300선안착실패,코스닥은하락전환[fn마감시...",
-    "정부,정유사손실보전금1조674억원확정…업계반발가능성",
     "유럽선전기차,미국선ESS…K배터리내년반등조건은",
     "정유업계,손실3.6조원추산했는데보전은1조…2.5조원격차에업계‘...",
     "외국인순매수에코스피4거래일째오름세…코스닥은뒷걸음",
@@ -4238,10 +4238,14 @@
     "NaverAIFactory拿下首份约2万亿韩元合同，后续客户与价格成为关键",
     "증안펀드출자부담커진은행·증권업계…자본·유동성관리'골머리'",
     "[오전시황]전선주급등,상한가6개종목...외국인은매수",
-    "제약·바이오95개社,3분기ROE5.78%…54곳하락"
+    "제약·바이오95개社,3분기ROE5.78%…54곳하락",
+    "중국매체\"한국미국에반도체공급망의존은위험,중국과협력확대...",
+    "노소영,비자금노쇼언제까지?...수사기관출석요구무시일관",
+    "돌아온外人4일째'사자'…삼전20만·하닉130만장중탈환",
+    "식약처GIFT4년,국산차세대항암제제품화시험대"
    ],
    "initialized": true,
-   "last_run": "2026-12-02T12:05:26.459798+09:00"
+   "last_run": "2026-12-02T12:10:27.521311+09:00"
   }
  },
  "press_names": {
