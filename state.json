@@ -4,14 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-02T12:45:27.410231+09:00",
-     "A주 발행돼 92만달러어치 새로 앤트로픽 토큰이"
-    ],
-    [
-     "2026-12-02T12:45:27.410231+09:00",
-     "Semiconductor Chipmaking hynix Opens Infrastructure Supp Strengthen to"
-    ],
-    [
      "2026-12-02T12:50:30.669640+09:00",
      "이끈 원스토어 투입 매각 CEO 솔솔 SK플래닛 분리매각설"
     ],
@@ -1298,12 +1290,13 @@
     [
      "2026-12-02T18:40:38.371732+09:00",
      "선박 막으려면 떼줘 한국형 시급 추격 척당 화물창 170억"
+    ],
+    [
+     "2026-12-02T18:45:27.877883+09:00",
+     "주식 이래 코스피 10개 반도체주만 신났다 올랐다는데"
     ]
    ],
    "seen_urls": [
-    "https://biz.sbs.co.kr/article_hub/20000350210?division=NAVER",
-    "https://www.kbmaeil.com/article/20261202500064",
-    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510253",
     "https://www.sentv.co.kr/article/view/sentv202612020015",
     "https://www.jasm.co.kr/news/view/327108/?sc=Naver",
     "https://www.ntoday.co.kr/news/articleView.html?idxno=131295",
@@ -2800,12 +2793,12 @@
     "http://www.4th.kr/news/articleView.html?idxno=2123260",
     "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092940",
     "https://www.hankyung.com/article/2026120254871",
-    "https://www.sedaily.com/article/20122000"
+    "https://www.sedaily.com/article/20122000",
+    "https://www.hankyung.com/article/2026120253951",
+    "https://www.m-i.kr/news/articleView.html?idxno=2026430",
+    "https://biz.heraldcorp.com/article/10956824"
    ],
    "seen_titles": [
-    "[더벨][티빙·웨이브합병표류기]웨이브이사회장악한CJ,마지막관문...",
-    "[KBS열린토론]유승민“국민배당?이게얼마나귀한돈인데…”",
-    "국산AI데이터센터‘풀스택’키운다…장비·SW개발부터수요기업과...",
     "[어제장오늘장]코스피나흘간12%급등…5300선앞두고숨고르기",
     "코스피닷새째오를까…美반도체주4.7%상승",
     "HBM에서테스트·패키징까지…SK하이닉스·삼성전자공급망확대기대",
@@ -4302,10 +4295,13 @@
     "전국AI데이터센터유치경쟁…제주도'그린AI'승부수",
     "구미사랑의온도탑제막…5억100만원모여목표의약45%",
     "OCI,SK실트론과폴리실리콘공급계약",
-    "선박한척당170억떼줘…中추격막으려면‘한국형화물창’시급"
+    "선박한척당170억떼줘…中추격막으려면‘한국형화물창’시급",
+    "카카오모빌리티까지가세…'국방AX'판커졌다",
+    "SKT,독립운동가1만8776명AI로재조명…대한민국광고대상대상",
+    "“코스피올랐다는데내주식왜이래?”반도체주만신났다…10개중8..."
    ],
    "initialized": true,
-   "last_run": "2026-12-02T18:40:38.371732+09:00"
+   "last_run": "2026-12-02T18:45:27.877883+09:00"
   }
  },
  "press_names": {
