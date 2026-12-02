@@ -402,15 +402,13 @@
     [
      "2026-12-03T07:20:32.318037+09:00",
      "세라젬 SK매직 신세계까사 자주 한샘 코웨이"
+    ],
+    [
+     "2026-12-03T07:25:20.585581+09:00",
+     "젠슨 증언 흔들린 호르무즈 변수에 뉴욕증시 의회"
     ]
    ],
    "seen_urls": [
-    "https://news.einfomax.co.kr/news/articleView.html?idxno=4447600",
-    "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065595725935641",
-    "https://www.financialpost.co.kr/news/articleView.html?idxno=304469",
-    "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612020039&t=NN",
-    "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085099",
-    "https://www.news2day.co.kr/article/20261202500066",
     "https://www.dailian.co.kr/news/view/1722347/?sc=Naver",
     "https://www.news1.kr/entertain/celebrity-topic/6373004",
     "http://autotimes.co.kr/detail.php?number=690217&thread=27",
@@ -1904,15 +1902,15 @@
     "http://www.newsmp.com/news/articleView.html?idxno=259680",
     "https://www.shinailbo.co.kr/news/articleView.html?idxno=5090111",
     "https://www.livebiz.today/news/articleView.html?idxno=207189",
-    "https://www.ekn.kr/web/view.php?key=20261203024587998"
+    "https://www.ekn.kr/web/view.php?key=20261203024587998",
+    "https://www.economytalk.kr/news/articleView.html?idxno=425680",
+    "https://news.tf.co.kr/read/world/2396262.htm",
+    "https://www.khan.co.kr/article/202612030722001",
+    "https://www.ziksir.com/news/articleView.html?idxno=155576",
+    "https://www.sidae.com/article/2026120307163799810",
+    "https://www.globale.co.kr/news/articleView.html?idxno=41999"
    ],
    "seen_titles": [
-    "SouthKorea’sKOSPIRises3%Intradayto5,443.37asSKHynix,Samsung.",
-    "\"지앤비에스에코,2027년영업익344억원전망\"-한국투자증권",
-    "벤처천억기업1000곳돌파…고용은삼성넘고,매출은현대차와맞먹어",
-    "[신윤우의외환분석]축적된상승에너지",
-    "글로벌주목中혁신신약…K-바이오,기대와우려교차",
-    "젠슨황,中우회공급의혹부인…삼성·SKHBM발주변수될까",
     "한·대만,AI반도체설계·제조역량결합…글로벌AI시장공동공략",
     "SKT광복캠페인대한민국광고대상AI이노베이션대상",
     "코스피,수출호조·美AI주강세에2%대상승…5,420선돌파",
@@ -3406,10 +3404,16 @@
     "제약ㆍ바이오주두고기관vs개인극명한온도차",
     "'스페이스X24GWhESS구상'…LG·삼성·SK,북미수주전",
     "한국인이개발한AI에이전트'피클'돌풍...신규설치3위로제미나이도...",
-    "[똑똑한리빙]신세계까사자주,SK매직,코웨이,한샘,세라젬"
+    "[똑똑한리빙]신세계까사자주,SK매직,코웨이,한샘,세라젬",
+    "\"7년요금전부환불해줘라\"…통신3사5G전환에이용자분노",
+    "뉴욕증시,AI주약세속혼조마감…엔비디아3%↓",
+    "피클,국내AI앱신규설치3위…제미나이제쳤다",
+    "엔비디아'중국우회반입'쇼크에나스닥하락…다우7거래일연속상...",
+    "뉴욕증시,AI관련주약세…젠슨황청문회후엔비디아3%↓",
+    "젠슨황의회증언·호르무즈변수에흔들린뉴욕증시"
    ],
    "initialized": true,
-   "last_run": "2026-12-03T07:20:32.318037+09:00"
+   "last_run": "2026-12-03T07:25:20.585581+09:00"
   }
  },
  "press_names": {
