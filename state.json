@@ -770,20 +770,21 @@
     [
      "2026-12-03T09:30:33.013051+09:00",
      "코스닥은 이차전지 질주 빠져도 코스피 삼전닉스 웃었다"
+    ],
+    [
+     "2026-12-03T09:35:23.053424+09:00",
+     "지역혁신 새단장하고 IBK기업은행 캐릭터 브랜드 친근한"
+    ],
+    [
+     "2026-12-03T09:35:23.053424+09:00",
+     "SK하이닉스 집단소송 40조원 1부 후폭풍 상장 주주"
+    ],
+    [
+     "2026-12-03T09:35:23.053424+09:00",
+     "확인 폭스콘 해킹 피해 위탁 아이폰 애플 전자제품 세계 만드는"
     ]
    ],
    "seen_urls": [
-    "https://www.mt.co.kr/stock/2026/12/02/2026120211132829275",
-    "https://www.ilyosisa.co.kr/news/article.html?no=259328",
-    "https://biz.heraldcorp.com/article/10956551",
-    "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719921",
-    "https://en.yna.co.kr/view/AEN20261202004900320?input=2106m",
-    "https://www.joongangenews.com/news/articleView.html?idxno=568154",
-    "https://sateconomy.co.kr/news/view/1065576336000038",
-    "https://biz.heraldcorp.com/article/10956549",
-    "https://biz.heraldcorp.com/article/10956554",
-    "https://www.mk.co.kr/article/12223813",
-    "https://www.pennmike.com/news/articleView.html?idxno=133306",
     "https://www.asiatime.co.kr/article/20261202500159",
     "https://www.bloter.net/news/articleView.html?idxno=680189",
     "https://biz.heraldcorp.com/article/10956540",
@@ -2272,20 +2273,20 @@
     "https://www.munhwa.com/article/11635891",
     "https://www.hanyangeconomy.com/news/articleView.html?idxno=80082",
     "https://www.munhwa.com/article/11635892",
-    "https://news.tf.co.kr/read/economy/2396298.htm"
+    "https://news.tf.co.kr/read/economy/2396298.htm",
+    "http://www.inews24.com/view/2033259",
+    "https://biz.newdaily.co.kr/site/data/html/2026/12/03/2026120350057.html",
+    "https://www.hankyung.com/article/2026120364356",
+    "https://www.joongangenews.com/news/articleView.html?idxno=568427",
+    "https://www.dailian.co.kr/news/view/1722866/?sc=Naver",
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510695",
+    "https://www.socialvalue.kr/news/view/1065572520464099",
+    "https://www.jnilbo.com/news/articleView.html?idxno=90000089326",
+    "http://www.sisacast.kr/news/articleView.html?idxno=101969",
+    "https://www.the-today.com/news/articleView.html?idxno=94487",
+    "https://www.news2day.co.kr/article/20261203500074"
    ],
    "seen_titles": [
-    "SKT,통신인프라앞세워'모두의AI'대중화속도",
-    "배만드는한국,이젠해양지식으로돈번다…8조원대新산업무대부...",
-    "AI데이터센터짓는게임사…크래프톤,5270억원투자(종합)",
-    "4거래일연속코스피서'사자'외친외국인…뭐담았나봤더니",
-    "국가기관출석요구에‘노쇼’⋯안하무인격노소영행보",
-    "최윤범고려아연회장,암참‘대미투자리더십어워드’수상…“美...",
-    "현대차·기아등글로벌車업체6곳,美전고체배터리에베팅",
-    "AMCHAMhonors11companies,individualsforU.S.-Koreabusinessties",
-    "재산분할땐비자금메모꺼낸노소영…수사불응에과태료까지불복",
-    "SK텔레콤·카카오·KT,15일'모두의AI'동시출시…전국민무료제공",
-    "시장위축에신규상장주무더기공모가하회",
     "부익부빈익빈…84%‘코스피상승률보다낮아’",
     "SamsungElectronics,SKhynixriseonU.S.techrally",
     "[재계핫이슈]등기이사,대표이사도아닌회장경영의문제",
@@ -3774,10 +3775,21 @@
     "전보·전화·5G‘KT인프라저력’…140년도전정신‘AI시대’이끈다...",
     "최종관문앞둔'오세훈표청년AI사업'…취업·실무경쟁력된AI활용...",
     "시스템경영장착‘수송보국한진’…‘최첨단항공우주기업’다시날...",
-    "'삼전닉스'빠져도코스피웃었다…코스닥은이차전지질주"
+    "'삼전닉스'빠져도코스피웃었다…코스닥은이차전지질주",
+    "[특징주]美반도체약세에도'삼전닉스'1%강세",
+    "美반도체하락에도코스피5400선약반등…삼전닉스1%↑",
+    "美전력망투자빗장풀렸다…대한전선8%·LS일렉트릭6%급등",
+    "[개장시황]코스피5390선출발…기관매수에6거래일째상승시도",
+    "SK디스커버리,한국ESG기준원우수기업…지주사관리역량인정",
+    "코스피,美기술주약세에도5400선회복...반도체·2차전지주강세",
+    "청년구직자월평균취업준비비용58만원…한국지텔프,응시료부담...",
+    "미전력인프라투자확대기대…국내전력기기주강세",
+    "[生기업TALK]IBK기업은행,친근한브랜드캐릭터새단장하고지역혁신...",
+    "SK하이닉스,40조원美상장후폭풍…주주집단소송(1부)",
+    "애플아이폰만드는폭스콘,해킹피해확인…세계최대전자제품위탁..."
    ],
    "initialized": true,
-   "last_run": "2026-12-03T09:30:33.013051+09:00"
+   "last_run": "2026-12-03T09:35:23.053424+09:00"
   }
  },
  "press_names": {
