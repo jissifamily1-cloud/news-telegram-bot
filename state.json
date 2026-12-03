@@ -4,22 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-03T14:05:21.848448+09:00",
-     "KT SK브로드밴드 LG유플러스 SK텔레콤"
-    ],
-    [
-     "2026-12-03T14:05:21.848448+09:00",
-     "SK바이오팜"
-    ],
-    [
-     "2026-12-03T14:05:21.848448+09:00",
-     "한국소비자평가 KIMA 한국산업주요기업평가 개최 기념식"
-    ],
-    [
-     "2026-12-03T14:05:21.848448+09:00",
-     "본격화 생산 K배터리 ESS 시장 북미 정조준"
-    ],
-    [
      "2026-12-03T14:10:28.372075+09:00",
      "기술 리더십 미래 조직개편 SK하이닉스 지속 중심 고객"
     ],
@@ -1178,11 +1162,13 @@
     [
      "2026-12-03T20:00:48.230959+09:00",
      "컨트롤타워 3세 시동 합류 장녀 경영 최태원"
+    ],
+    [
+     "2026-12-03T20:05:26.055243+09:00",
+     "투자 암참 리더십 어워드 대미 회장 고려아연 수상 최윤범"
     ]
    ],
    "seen_urls": [
-    "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8729216",
-    "https://www.newspim.com/news/view/20261203000480",
     "http://www.seouleconews.com/news/articleView.html?idxno=95426",
     "https://www.newstnt.com/news/articleView.html?idxno=732116",
     "https://www.econovill.com/news/articleView.html?idxno=759407",
@@ -2680,11 +2666,11 @@
     "http://www.osen.co.kr/article/G1112918677",
     "http://www.osen.co.kr/article/G1112918679",
     "http://www.osen.co.kr/article/G1112918675",
-    "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000562868"
+    "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000562868",
+    "https://www.hankyung.com/article/2026120378416",
+    "http://www.knpnews.com/news/articleView.html?idxno=34967"
    ],
    "seen_titles": [
-    "유티마코,서울사무소개설…SK쉴더스·케이사인과국내공략'잰걸음'",
-    "[뉴스TOP5]SK하이닉스·유진투자증권·투썸플레이스",
     "[무등의아침]이대통령‘반도체승부수’의파급효과…19년묵은군...",
     "[글로벌이슈K]아마존·엔비디아가띄운SRAM…삼성파운드리'4나노의...",
     "대기업장애인고용2년째증가…삼성전자2146명최다",
@@ -4182,10 +4168,12 @@
     "[사진]한화정우주'겨울엔농구'",
     "[사진]권민규-강건우-정우주,'뜨거운농구열기를함께'",
     "[사진]힉스'환상앨리웁덩크'",
-    "최태원장녀,SK컨트롤타워합류…3세경영시동?"
+    "최태원장녀,SK컨트롤타워합류…3세경영시동?",
+    "6일연속뛴코스피…\"바닥지났다\"vs\"6천피넘어야\"[분석+]",
+    "고려아연최윤범회장,암참'대미투자리더십어워드'수상"
    ],
    "initialized": true,
-   "last_run": "2026-12-03T20:00:48.230959+09:00"
+   "last_run": "2026-12-03T20:05:26.055243+09:00"
   }
  },
  "press_names": {
