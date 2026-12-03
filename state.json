@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-04T00:45:27.719849+09:00",
-     "보안 다우 뉴욕증시 청문회 우려에 하락 엔비디아"
-    ],
-    [
      "2026-12-04T00:50:30.710352+09:00",
      "공급난 비껴간 간다 메모리 2028년까지 스노우플레이크 사스포칼립소"
     ],
@@ -226,13 +222,21 @@
     [
      "2026-12-04T06:40:28.407250+09:00",
      "AX"
+    ],
+    [
+     "2026-12-04T06:45:37.496471+09:00",
+     "석유화학주 하락 유리할까 사흘 항공 만에 정유주보다 국제유가"
+    ],
+    [
+     "2026-12-04T06:45:37.496471+09:00",
+     "6거래일 넘게 급등하며 연속 상승 앤트로픽 시총 1조6천억달러"
+    ],
+    [
+     "2026-12-04T06:45:37.496471+09:00",
+     "위협 안랩 드림시큐 AI가 뒤흔든 암호체계까지 뚫는다 뉴욕증시 보안"
     ]
    ],
    "seen_urls": [
-    "https://www.gasnews.com/news/articleView.html?idxno=128030",
-    "https://kpenews.com/View.aspx?No=4341912",
-    "https://www.ebn.co.kr/news/articleView.html?idxno=1733842",
-    "https://www.dailian.co.kr/news/view/1723074/?sc=Naver",
     "https://dealsite.co.kr/articles/174033",
     "http://www.paxetv.com/news/articleView.html?idxno=288584",
     "https://www.sentv.co.kr/article/view/sentv202612030149",
@@ -1728,13 +1732,13 @@
     "https://dailymedi.com/news/news_view.php?wr_id=943279",
     "https://www.kpanews.co.kr/news/articleView.html?idxno=550687",
     "https://www.g-enews.com/view.php?ud=2026120318425028850c8c1c064d_1",
-    "https://www.financialpost.co.kr/news/articleView.html?idxno=304850"
+    "https://www.financialpost.co.kr/news/articleView.html?idxno=304850",
+    "http://www.inews24.com/view/2033731",
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511029",
+    "http://www.beyondpost.co.kr/view.php?ud=2026120406354970852aaae0046f_30",
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511027"
    ],
    "seen_titles": [
-    "SK이노베이션계열,2027년임원인사및조직개편단행",
-    "[인사]SK바이오팜전략/AX부문장최윤정외",
-    "[인사]SK텔레콤(신임임원)",
-    "[인사]SK브로드밴드",
     "SK바이오팜,‘오너3세’최윤정승진…성장전략총괄",
     "SK그룹,2027임원인사단행···최태원회장장녀최윤정수펙스합류",
     "SK하이닉스,글로벌AI거점신설…신규임원32명선임",
@@ -3230,10 +3234,14 @@
     "최태원회장장녀최윤정,SK바이오팜인공지능총괄",
     "엑스코프리넘어오파칼림으로…SK바이오팜의다음승부",
     "中CXMT,맞춤형AI칩설계사에9억위안투자…美규제속반도체생...",
-    "[인사]SKAX"
+    "[인사]SKAX",
+    "속속빗장⋯네이버,AI비서'피클'로그인연동제한",
+    "국제유가사흘만에하락전환…정유주보다항공·석유화학주유리할까",
+    "앤트로픽,8%넘게급등하며6거래일연속상승...시총,1조6천억달러돌...",
+    "AI가암호체계까지뚫는다?뉴욕증시뒤흔든보안위협…안랩·드림시큐..."
    ],
    "initialized": true,
-   "last_run": "2026-12-04T06:40:28.407250+09:00"
+   "last_run": "2026-12-04T06:45:37.496471+09:00"
   }
  },
  "press_names": {
