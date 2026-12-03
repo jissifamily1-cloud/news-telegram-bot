@@ -262,10 +262,13 @@
     [
      "2026-12-04T02:20:36.641970+09:00",
      "신규 최태원 장녀 최윤정도 80년대생 합류 임원 수펙스"
+    ],
+    [
+     "2026-12-04T02:55:22.444757+09:00",
+     "SKT 정보보호 피싱 피해 국민 격상 직속 CEO 예방"
     ]
    ],
    "seen_urls": [
-    "http://www.inews24.com/view/2033452",
     "https://www.news1.kr/it-science/cc-newmedia/6374914",
     "https://www.etoday.co.kr/news/view/2656421",
     "https://www.financialpost.co.kr/news/articleView.html?idxno=304791",
@@ -1764,10 +1767,10 @@
     "https://www.woodkorea.co.kr/news/articleView.html?idxno=92999",
     "https://www.vegannews.co.kr/news/article.html?no=415883",
     "https://www.apnews.kr/news/articleView.html?idxno=3053809",
-    "https://www.greened.kr/news/articleView.html?idxno=356405"
+    "https://www.greened.kr/news/articleView.html?idxno=356405",
+    "https://www.kmib.co.kr/article/20261203501740"
    ],
    "seen_titles": [
-    "[인사]SK㈜",
     "SK스퀘어,하이닉스와전략투자수장맞교체…AI·반도체투자강화",
     "[인사]SKAX",
     "[인사]SK어스온",
@@ -3266,10 +3269,11 @@
     "\"한·미·베트남등5개국서매출100억뚫었다\"…내년흑자전환예고...",
     "[종목브리핑]SK증권,SK목표가80만원유지…에코플랜트100%편입추...",
     "SK,신규임원30%'80년대생'…'최태원장녀'최윤정도수펙스합류",
-    "코스피5500선회복에도월가불안…엔비디아청문회·美금리인상'변..."
+    "코스피5500선회복에도월가불안…엔비디아청문회·美금리인상'변...",
+    "SKT,정보보호조직CEO직속격상…“전국민피싱피해예방”"
    ],
    "initialized": true,
-   "last_run": "2026-12-04T02:50:30.569855+09:00"
+   "last_run": "2026-12-04T02:55:22.444757+09:00"
   }
  },
  "press_names": {
