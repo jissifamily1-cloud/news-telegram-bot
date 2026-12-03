@@ -214,13 +214,21 @@
     [
      "2026-12-04T06:10:28.914370+09:00",
      "미래 청년 제주서 모색 AI시대 방향"
+    ],
+    [
+     "2026-12-04T06:15:28.976247+09:00",
+     "나스닥 강세에 증시 P500 상승 마감 혼조 반도체"
+    ],
+    [
+     "2026-12-04T06:15:28.976247+09:00",
+     "133만원선 상승 SK하이닉스"
+    ],
+    [
+     "2026-12-04T06:15:28.976247+09:00",
+     "공장 생산시스템 투트랙 FDE 묶어 자율형 피지컬 승부 로봇 AX"
     ]
    ],
    "seen_urls": [
-    "https://economist.co.kr/article/view/ecn202612030032",
-    "http://www.newstomato.com/ReadNews.aspx?no=1322867&inflow=N",
-    "https://www.ddaily.co.kr/page/view/2026120313472395750",
-    "https://news.tf.co.kr/read/economy/2396574.htm",
     "https://biz.chosun.com/it-science/ict/2026/12/03/HCCD4URM3ZCXPFDVWUT4F5IG6I/",
     "https://www.fnnews.com/news/202612031343340087",
     "https://weekly.chosun.com/news/articleView.html?idxno=60371",
@@ -1716,13 +1724,13 @@
     "https://www.newsis.com/view/NISX20261203_0003895018",
     "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612031409177570862",
     "https://www.medipana.com/news/articleView.html?idxno=423319",
-    "https://www.segye.com/newsView/20261203516169?OutUrl=naver"
+    "https://www.segye.com/newsView/20261203516169?OutUrl=naver",
+    "http://www.consumernews.co.kr/news/articleView.html?idxno=769689",
+    "https://www.seoul.co.kr/news/economy/securities/2026/12/04/20261204500006?wlog_tag3=naver",
+    "https://www.cbci.co.kr/news/articleView.html?idxno=633111",
+    "https://www.financialpost.co.kr/news/articleView.html?idxno=304914"
    ],
    "seen_titles": [
-    "SK스퀘어,SK하이닉스와핵심인력교류…미국투자법인샌프란시스코로...",
-    "(인사)SK바이오사이언스",
-    "SKAX조직개편…제조특화'인공지능전환'전문조직신설",
-    "SK이노베이션,임원26명신규선임…46%리더십교체",
     "SK스퀘어,SK하이닉스와인력맞교환…美투자거점샌프란시스코로이...",
     "최태원장녀최윤정,SK수펙스서그룹글로벌R&D지원맡는다",
     "최태원장녀최윤정,SK그룹컨트롤타워로…신규임원30%가80년대생",
@@ -3218,10 +3226,14 @@
     "네이버·쿠팡빗장에…'피클'질주브레이크걸리나",
     "박정원두산회장,AI산업승부수…반도체·전력인프라에‘통큰베팅...",
     "SK바이오팜,AI역량강화행보…오너최윤정역할확대주목",
-    "제주서AI시대청년미래방향모색"
+    "제주서AI시대청년미래방향모색",
+    "최태원장녀최윤정,초고속승진하며4년연속역할확대…후계자입지...",
+    "[서울데이터랩]미증시혼조마감…반도체강세에나스닥·S＆P500상승,...",
+    "SK하이닉스3%대상승…133만원선",
+    "로봇·생산시스템묶어자율형공장…SKAX'피지컬AI·FDE'투트랙승부..."
    ],
    "initialized": true,
-   "last_run": "2026-12-04T06:10:28.914370+09:00"
+   "last_run": "2026-12-04T06:15:28.976247+09:00"
   }
  },
  "press_names": {
