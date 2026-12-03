@@ -722,18 +722,17 @@
     [
      "2026-12-03T09:15:27.281807+09:00",
      "2조 SOXL에 서학개미 주가 엔비디아"
+    ],
+    [
+     "2026-12-03T09:20:27.875404+09:00",
+     "확산 상한가 에이전트AI 근접 오르비텍 매수세 급등 에너지장비주"
+    ],
+    [
+     "2026-12-03T09:20:27.875404+09:00",
+     "성과 KT 시장서 국내 추론 토큰 모델로 글로벌"
     ]
    ],
    "seen_urls": [
-    "https://www.newspim.com/news/view/20261202000610",
-    "https://www.polinews.co.kr/news/articleView.html?idxno=749776",
-    "https://www.econovill.com/news/articleView.html?idxno=759236",
-    "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612020058&t=NN",
-    "https://www.etoday.co.kr/news/view/2655767",
-    "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612020057&t=NN",
-    "http://www.kdfnews.com/news/articleView.html?idxno=191702",
-    "https://www.newscj.com/news/articleView.html?idxno=3453994",
-    "https://www.news1.kr/photos/8242995",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510347",
     "https://www.thepowernews.co.kr/view.php?ud=202612021108034764de3f0aa1be_7",
     "https://www.econovill.com/news/articleView.html?idxno=759228",
@@ -2224,18 +2223,18 @@
     "https://www.joongangenews.com/news/articleView.html?idxno=568418",
     "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085279",
     "https://www.epnc.co.kr/news/articleView.html?idxno=410656",
-    "http://coinreaders.com/275316"
+    "http://coinreaders.com/275316",
+    "http://www.yonhapnewstv.co.kr/news/MYH20261203091814TcR",
+    "https://www.mediapen.com/news/view/1142001",
+    "https://www.edaily.co.kr/News/Read?newsId=02066406645674912&mediaCodeNo=257",
+    "https://biz.chosun.com/stock/stock_general/2026/12/03/Q2467ALZYFAV3EQNTIXSGVDJOQ/",
+    "https://www.newspim.com/news/view/20261203000196",
+    "https://www.sedaily.com/article/20122115",
+    "https://www.hankyung.com/article/2026120363556",
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510689",
+    "https://www.viva100.com/article/20261203500207"
    ],
    "seen_titles": [
-    "정유업계“최고가격제9개월…단계적정상화기대”",
-    "반도체플랜트시공·품질·사업관리…SK에코플랜트프로젝트인력채용",
-    "[OpeningMarket]KOSPIReclaims5,400AsForeignBuyingDrivesRally",
-    "과기부,대국민AI브랜드확정…15일동시출시",
-    "[재계포커스]SK에코플랜트,상장대신SK㈜100%자회사로…반도체재...",
-    "최윤범고려아연회장,암참'대미투자리더십어워드'수상",
-    "[속보]20만전자·132만닉스재탈환…\"내년코스피최대9300간다”",
-    "美핵심광물공급망강화공로…고려아연최윤범회장,암참리더십상...",
-    "악재털고본격반등?…코스피닷새째우상향행진",
     "고려아연최윤범,암참대미투자리더십상…\"프로젝트성공에최선\"",
     "[통신View]역사복원·도심드론탐지·피싱예방…AI·통신활용법...",
     "삼전닉스,2~4%대상승에코스피도5400선돌파",
@@ -3726,10 +3725,19 @@
     "반도체산단종사자수요겨냥...라온건설,'용인반도체클러스터라온프...",
     "트럼프와엔비디아,국가안보흔드는권력과자본의위험한거래",
     "KISIA,제3회시큐리티아카데미밋업데이성료",
-    "[서학개미레이더]엔비디아주가2.5~3%↓…서학개미SOXL에4.2조"
+    "[서학개미레이더]엔비디아주가2.5~3%↓…서학개미SOXL에4.2조",
+    "[속보]코스피,0.12%오른5,355.54개장",
+    "반도체산단입지‘용인반도체클러스터라온프라이빗파크원’,4일견...",
+    "삼성전자,장애인2146명고용‘최다’…대기업증가세는둔화",
+    "5거래일연속오른코스피,상승출발했지만오름폭축소",
+    "[개장시황]코스피·코스닥동반상승출발…단기급등에변동성경계",
+    "美반도체주악세에도코스피5350선출발…외인5일째‘사자’[마켓시...",
+    "코스피,장초반강보합…코스닥1.5%↑",
+    "에이전트AI상한가근접·오르비텍급등…에너지장비주매수세확산",
+    "[통신업계소식]KT,국내추론AI모델로글로벌AI토큰시장서성과..."
    ],
    "initialized": true,
-   "last_run": "2026-12-03T09:15:27.281807+09:00"
+   "last_run": "2026-12-03T09:20:27.875404+09:00"
   }
  },
  "press_names": {
