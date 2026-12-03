@@ -4,14 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-03T18:30:38.136470+09:00",
-     "Biohaven deal desp million Biopharmaceuticals completes licensing"
-    ],
-    [
-     "2026-12-03T18:35:21.143296+09:00",
-     "다시 7만전자 25만닉스 삼전닉스 슈퍼사이클 비슷 때와"
-    ],
-    [
      "2026-12-03T18:40:28.658070+09:00",
      "절실 선순환 다음 창업기획자 재투자 10년은 회수 순환 완성"
     ],
@@ -358,15 +350,21 @@
     [
      "2026-12-04T00:30:37.166509+09:00",
      "하락 삼성생명 삼성전기 코스피 상승"
+    ],
+    [
+     "2026-12-04T00:35:24.315049+09:00",
+     "5배 몰려 모집액 수요예측에 1조5천800억 회사채"
+    ],
+    [
+     "2026-12-04T00:35:24.315049+09:00",
+     "외국인 한달만에 5500선 회복 순매수 코스피 7조 5거래일간"
+    ],
+    [
+     "2026-12-04T00:35:24.315049+09:00",
+     "소부장 반도체 2배로 구직 껑충 호황에 지원자"
     ]
    ],
    "seen_urls": [
-    "https://www.financialpost.co.kr/news/articleView.html?idxno=304778",
-    "http://www.newsdream.kr/news/articleView.html?idxno=123602",
-    "http://www.4th.kr/news/articleView.html?idxno=2123319",
-    "https://www.pointdaily.co.kr/news/articleView.html?idxno=328569",
-    "https://www.widedaily.com/news/articleView.html?idxno=305481",
-    "https://www.newsworks.co.kr/news/articleView.html?idxno=905467",
     "https://theviewers.co.kr/View.aspx?No=4341893",
     "https://www.joongangenews.com/news/articleView.html?idxno=568546",
     "https://www.businessplus.kr/news/articleView.html?idxno=120889",
@@ -1860,15 +1858,15 @@
     "http://www.kjdaily.com/article.php?aid=1796310543694468276",
     "http://www.kjdaily.com/article.php?aid=1796311354694382276",
     "https://www.vegannews.co.kr/news/article.html?no=415847",
-    "https://www.cbci.co.kr/news/articleView.html?idxno=633087"
+    "https://www.cbci.co.kr/news/articleView.html?idxno=633087",
+    "https://www.chosun.com/economy/industry-company/2026/12/04/AGSCH26GYNBLVGXWPO7B3KRDUQ/",
+    "https://www.donga.com/news/Economy/article/all/20261203/135140053/2",
+    "http://www.kjdaily.com/article.php?aid=1796311603694377276",
+    "http://www.kjdaily.com/article.php?aid=1796311598694474276",
+    "https://www.donga.com/news/Economy/article/all/20261203/135140007/2",
+    "https://www.donga.com/news/Economy/article/all/20261203/135140004/2"
    ],
    "seen_titles": [
-    "[인사]SK하이닉스",
-    "[인사]㈜SK",
-    "[인사]SK이노베이션",
-    "SK하이닉스,조직개편·임원인사단행…차세대R&D·글로벌고객대응강...",
-    "[특징주]예스티,국내반도체대형주강세·HBM테마훈풍에11%대급등",
-    "SKT,통신·AI한지붕아래로…사업총괄에한명진",
     "SK하이닉스,조직개편및임원인사…신규임원32명선임",
     "SK이노베이션,2027년임원인사·조직개편단행...부문장급이상46%교체",
     "[영상]대기업장애인고용늘었지만,증가폭은주춤…'삼성전자최다'",
@@ -3362,10 +3360,16 @@
     "아이씨티케이·엑스게이트상한가…HD현대일렉트릭20%↑",
     "방산레버리지ETF15%급등…AI전력설비12%대상승",
     "SK바이오팜,오파칼림독점라이선스확보",
-    "코스피3.17%상승5,518…삼성전기7.4%상승·삼성생명0.5%하락"
+    "코스피3.17%상승5,518…삼성전기7.4%상승·삼성생명0.5%하락",
+    "최태원장녀‘1인3역’…SK그룹경영전면에",
+    "‘최태원장녀’최윤정,SK수펙스로…그룹경영합류",
+    "코스피200ETF거래6조7천억원…AI전력설비거래91%↑",
+    "SK회사채수요예측에1조5천800억몰려…모집액10.5배",
+    "코스피한달만에5500선회복…외국인,5거래일간7조순매수",
+    "반도체호황에…소부장구직지원자2배로껑충"
    ],
    "initialized": true,
-   "last_run": "2026-12-04T00:30:37.166509+09:00"
+   "last_run": "2026-12-04T00:35:24.315049+09:00"
   }
  },
  "press_names": {
