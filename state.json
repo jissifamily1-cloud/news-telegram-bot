@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-03T12:55:20.783997+09:00",
-     "제조기업 마키나락스 지원 규모 충남 5억원 공동 인프라"
-    ],
-    [
      "2026-12-03T13:00:44.406221+09:00",
      "김민태 박성철 문희순 허성 전무 체제"
     ],
@@ -1345,8 +1341,6 @@
     ]
    ],
    "seen_urls": [
-    "https://www.e-science.co.kr/news/articleView.html?idxno=141399",
-    "https://www.womaneconomy.co.kr/news/articleView.html?idxno=261855",
     "http://www.newsroad.co.kr/news/articleView.html?idxno=68871",
     "https://www.news1.kr/local/gyeonggi/6374673",
     "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8729174",
@@ -2844,11 +2838,11 @@
     "https://news.tf.co.kr/read/economy/2396804.htm",
     "https://www.kmib.co.kr/article/20261203501662",
     "http://www.sisafocus.co.kr/news/articleView.html?idxno=368442",
-    "https://www.yna.co.kr/view/AKR20261203168751504?input=1195m"
+    "https://www.yna.co.kr/view/AKR20261203168751504?input=1195m",
+    "https://sports.hankooki.com/news/articleView.html?idxno=6944715",
+    "http://www.yonhapnewstv.co.kr/news/MYH20261203185149ui9"
    ],
    "seen_titles": [
-    "AI로연결되는제조현장…SK쉴더스,OT보안대응전략제시",
-    "복재성닷컴,실시간시장현황판‘경제와이파이·자체개발AI복클론’...",
     "코레일,AI와대화하며기차표예매…행동형AI시대열린다",
     "[초격차기업가]⑤최종현<상>직기네대로시작한정유제국건설",
     "한화시스템,해남태양광1500억수주…AI로발전손실찾는다",
@@ -4346,10 +4340,12 @@
     "SK바이오팜오파칼림라이선스거래종결…독점권확보",
     "최태원장녀최윤정SK수펙스합류…80년대생32명‘젊은피’전진배...",
     "[이슈]출범앞둔201조원미래대응기금…투자실효성확보관건",
-    "재외공관장들,방산·첨단산업현장방문…\"주재국과협력지원\"(종합)"
+    "재외공관장들,방산·첨단산업현장방문…\"주재국과협력지원\"(종합)",
+    "[건설소식]현대건설·롯데건설·SK에코플랜트·IPARK현대산업개발",
+    "코스피5,518.27마감…6거래일연속상승"
    ],
    "initialized": true,
-   "last_run": "2026-12-03T18:50:27.848462+09:00"
+   "last_run": "2026-12-03T18:55:22.714469+09:00"
   }
  },
  "press_names": {
