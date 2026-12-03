@@ -165,7 +165,6 @@
     ]
    ],
    "seen_urls": [
-    "https://www.financialpost.co.kr/news/articleView.html?idxno=304787",
     "https://www.dizzotv.com/site/data/html_dir/2026/12/03/2026120380086.html",
     "https://www.epnc.co.kr/news/articleView.html?idxno=410687",
     "https://biz.sbs.co.kr/article_hub/20000350595?division=NAVER",
@@ -1664,10 +1663,10 @@
     "https://www.mt.co.kr/industry/2026/12/04/2026120320061156682",
     "https://www.vegannews.co.kr/news/article.html?no=415942",
     "https://www.hankookilbo.com/news/article/A2026120309130000875?did=NA",
-    "https://www.mt.co.kr/society/2026/12/04/2026120320440985643"
+    "https://www.mt.co.kr/society/2026/12/04/2026120320440985643",
+    "https://biz.sbs.co.kr/article_hub/20000350741?division=NAVER"
    ],
    "seen_titles": [
-    "[프로필]한명진SK텔레콤사업총괄사장…통신·투자두루거친전문가",
     "SK그룹,2027년조직개편·임원인사단행…신규임원112명선임",
     "SK하이닉스,AI시대맞춰조직재편…R&D·글로벌역량강화",
     "SKT,통신·AI사업'사업총괄'로통합…데이터센터사업확대",
@@ -3166,10 +3165,11 @@
     "AI컴퍼니·세대교체'가속'…SK,임원112명발탁",
     "SK스퀘어,3일85만1000원마감…기관663억원순매수",
     "2026스포츠사자성어,경우의수[뉴스룸에서]",
-    "머니투데이오프라인헤드라인-4일"
+    "머니투데이오프라인헤드라인-4일",
+    "메모리공급난2028년까지...월가,마이크론'픽'"
    ],
    "initialized": true,
-   "last_run": "2026-12-04T04:35:24.118230+09:00"
+   "last_run": "2026-12-04T04:40:27.789689+09:00"
   }
  },
  "press_names": {
