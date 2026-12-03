@@ -442,12 +442,13 @@
     [
      "2026-12-04T08:05:23.431059+09:00",
      "바꿔 시장 뚝심 놓은 글로벌 에너지로 최태원의 위상"
+    ],
+    [
+     "2026-12-04T08:10:31.608004+09:00",
+     "2027년 SK그룹 시행 임원 인사 개편 SK하이닉스"
     ]
    ],
    "seen_urls": [
-    "https://dealsite.co.kr/articles/174037",
-    "https://dealsite.co.kr/articles/174038",
-    "https://biz.chosun.com/it-science/ict/2026/12/03/NTJWQ4SP7VBNBET6PER3CVIV6Y/",
     "https://www.yna.co.kr/view/AKR20261203125100003?input=1195m",
     "https://www.financialpost.co.kr/news/articleView.html?idxno=304813",
     "http://www.4th.kr/news/articleView.html?idxno=2123338",
@@ -1944,12 +1945,12 @@
     "https://www.edaily.co.kr/News/Read?newsId=01833526645675240&mediaCodeNo=257",
     "https://view.asiae.co.kr/article/2026120408010018041",
     "https://www.rcast.co.kr/news/articleView.html?idxno=32242",
-    "http://www.newsdream.kr/news/articleView.html?idxno=123472"
+    "http://www.newsdream.kr/news/articleView.html?idxno=123472",
+    "https://biz.newdaily.co.kr/site/data/html/2026/12/04/2026120450018.html",
+    "https://www.theguru.co.kr/news/article.html?no=110590",
+    "https://www.wsobi.com/news/articleView.html?idxno=400134"
    ],
    "seen_titles": [
-    "SKAX,2027년조직개편·임원인사단행…'AX가속화'",
-    "이상락ISC대표영입…SKC,정기임원인사단행",
-    "SK브로드밴드,AX추진실·사업개발실신설…AI전환·신사업발굴속도",
     "SK에코플랜트머티리얼즈,조직개편…경영협의체신설",
     "[인사]강소지주사틀지키고'투자·AI'힘실었다…SK㈜내실경영·성...",
     "아파트대신AI데이터센터…건설사'兆단위'수주전쟁",
@@ -3446,10 +3447,13 @@
     "메모리호황지속되나…월가,마이크론투자의견상향",
     "[클릭e종목]\"엠플러스,방산·전고체배터리로수주다변화…글로벌공...",
     "'용인반도체클러스터라온프라이빗파크원'SK하이닉스최인접입지'눈...",
-    "최태원의'뚝심'이바꿔놓은SK'글로벌위상'…AI·에너지로시장더..."
+    "최태원의'뚝심'이바꿔놓은SK'글로벌위상'…AI·에너지로시장더...",
+    "[속보]삼성전자·SK하이닉스프리마켓서동반급등…美반도체주강...",
+    "SK바이오팜,美바이오헤이븐'뇌전증신약'글로벌독점권확보…1조원...",
+    "SK그룹-SK하이닉스,2027년조직개편및임원인사시행"
    ],
    "initialized": true,
-   "last_run": "2026-12-04T08:05:23.431059+09:00"
+   "last_run": "2026-12-04T08:10:31.608004+09:00"
   }
  },
  "press_names": {
@@ -3593,7 +3597,7 @@
   "lecturernews.com": "한국강사신문",
   "newsquest.co.kr": "뉴스퀘스트",
   "wikileaks-kr.org": "위키리크스한국",
-  "wsobi.com": "wsobi.com",
+  "wsobi.com": "여성소비자신문",
   "businessplus.kr": "비즈니스플러스",
   "slist.kr": "싱글리스트",
   "smarttoday.co.kr": "스마트투데이",
