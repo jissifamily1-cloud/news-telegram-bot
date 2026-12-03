@@ -1330,12 +1330,13 @@
     [
      "2026-12-03T19:20:30.982604+09:00",
      "한국마사회 개최 사인회 전설 그랑프리 야구 6일 이만수"
+    ],
+    [
+     "2026-12-03T19:25:21.433098+09:00",
+     "전고체 협약 6곳과 완성차 1200km 팩토리얼 상용화 벤츠 현대차"
     ]
    ],
    "seen_urls": [
-    "https://www.sportsseoul.com/news/read/1654024",
-    "http://www.finomy.com/news/articleView.html?idxno=268764",
-    "https://www.busan.com/view/busan/view.php?code=2026120309221803250",
     "https://www.businessplus.kr/news/articleView.html?idxno=120879",
     "https://www.m-i.kr/news/articleView.html?idxno=2026643",
     "https://www.jbnews.com/news/articleView.html?idxno=1517511",
@@ -2832,12 +2833,12 @@
     "http://www.enewstoday.co.kr/news/articleView.html?idxno=2500547",
     "https://www.etnews.com/20261203000487",
     "http://www.jndn.com/article.php?aid=1796292833444365001",
-    "https://www.newsis.com/view/NISX20261203_0003895087"
+    "https://www.newsis.com/view/NISX20261203_0003895087",
+    "http://www.osen.co.kr/article/G1112918636",
+    "http://www.kwangju.co.kr/article.php?aid=1796209200805999277",
+    "https://www.g-enews.com/view.php?ud=202612031918242320fbbec65dfb_1"
    ],
    "seen_titles": [
-    "SK브로드밴드,AI활용본격화…미디어부터고객서비스까지확장",
-    "SK바이오사이언스,자체백신·글로벌공동개발·CDMO로사업다각화",
-    "“나는정말운이좋은사람”김광현,SK왕조주역들과재회…야구팬...",
     "SKT,AI로순직영웅과가족의일상재현···기술로전한'위로'",
     "대기업장애인고용2년연속↑…삼성전자,2146명으로최다",
     "밸류업공시기업809개사…전체시가총액82.5%차지",
@@ -4334,10 +4335,13 @@
     "식스티헤르츠,그룹매출100억원돌파전망···내년흑자전환기대",
     "[테크차이나]中메모리반도체역습…2027년글로벌공급판도흔든다",
     "첨단미래·에너지·서남권균형발전‘통합시너지’",
-    "한국마사회,6일그랑프리개최…'야구전설'이만수사인회"
+    "한국마사회,6일그랑프리개최…'야구전설'이만수사인회",
+    "[사진]덩크꽂아넣는아이재아힉스",
+    "미래위한800조원투자…320만지역민과함께한다",
+    "팩토리얼,현대차·벤츠등완성차6곳과협약…1200km전고체상용화추..."
    ],
    "initialized": true,
-   "last_run": "2026-12-03T19:20:30.982604+09:00"
+   "last_run": "2026-12-03T19:25:21.433098+09:00"
   }
  },
  "press_names": {
