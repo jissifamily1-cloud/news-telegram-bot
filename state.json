@@ -154,10 +154,13 @@
     [
      "2026-12-04T05:25:22.405029+09:00",
      "장벽 약가 환자들 신약 4년 보험은 나와도 좌절하는"
+    ],
+    [
+     "2026-12-04T05:35:22.502391+09:00",
+     "재무통 속도내나 권태섭 수익성 개선 등판 11번가"
     ]
    ],
    "seen_urls": [
-    "https://view.asiae.co.kr/article/2026120313370470846",
     "https://biz.sbs.co.kr/article_hub/20000350591?division=NAVER",
     "http://www.press9.kr/news/articleView.html?idxno=87589",
     "https://www.smartbizn.com/news/articleView.html?idxno=161414",
@@ -1656,10 +1659,10 @@
     "https://www.shinailbo.co.kr/news/articleView.html?idxno=5088776",
     "https://www.maniareport.com/view.php?ud=20261203232432755dad9f33a29_19",
     "https://www.seoul.co.kr/news/economy/industry/2026/12/04/20261204032006?wlog_tag3=naver",
-    "https://www.edaily.co.kr/News/Read?newsId=01252966645675240&mediaCodeNo=257"
+    "https://www.edaily.co.kr/News/Read?newsId=01252966645675240&mediaCodeNo=257",
+    "https://www.economytalk.kr/news/articleView.html?idxno=425693"
    ],
    "seen_titles": [
-    "SK스퀘어,하이닉스와인력교류…AI·반도체투자강화",
     "SK그룹,신규임원112명선임…최윤정수펙스합류",
     "SKT,통신·AI사업총괄신설…AI중심조직재편본격화",
     "최태원SK그룹회장,미래성장중심조직재편···장녀최윤정수펙스...",
@@ -3158,10 +3161,11 @@
     "[12월의만남]최경진한국인공지능법학회회장\"AI악용,기초프로세스...",
     "'연장10점중8점'36세정희재,이정현없는소노구했다",
     "최태원장녀,SK의사협의기구합류",
-    "신약나와도보험은4년뒤…약가장벽앞좌절하는韓환자들"
+    "신약나와도보험은4년뒤…약가장벽앞좌절하는韓환자들",
+    "'재무통'권태섭등판…11번가,수익성개선·AI전환속도내나"
    ],
    "initialized": true,
-   "last_run": "2026-12-04T05:30:45.499120+09:00"
+   "last_run": "2026-12-04T05:35:22.502391+09:00"
   }
  },
  "press_names": {
