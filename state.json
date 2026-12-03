@@ -530,17 +530,17 @@
     [
      "2026-12-04T08:45:27.036520+09:00",
      "반도체엔 불안이 7거래일 강세 삼전닉스 코인 시장 호재"
+    ],
+    [
+     "2026-12-04T08:50:27.884575+09:00",
+     "작년의 올해 아파트값 7배 꺾였는데 서울 상승률 올랐다 경기"
+    ],
+    [
+     "2026-12-04T08:50:27.884575+09:00",
+     "감소 2200억 줄어 법인세 관세 내년 걷지만 Pick코 국세수입 부가세"
     ]
    ],
    "seen_urls": [
-    "https://www.newsis.com/view/NISX20261203_0003894374",
-    "https://www.newsway.co.kr/news/view?ud=2026120314072963172",
-    "https://www.businesspost.co.kr/BP?command=article_view&num=453615",
-    "http://www.issuenbiz.com/news/articleView.html?idxno=82295",
-    "https://www.newsian.co.kr/news/articleView.html?idxno=102562",
-    "http://www.popcornnews.net/news/articleView.html?idxno=142662",
-    "https://www.ddaily.co.kr/page/view/2026120314151737037",
-    "https://www.news1.kr/industry/general-industry/6375001",
     "https://www.joongang.co.kr/article/25484304",
     "https://www.businessplus.kr/news/articleView.html?idxno=120891",
     "https://www.topdaily.kr/articles/113282",
@@ -2032,17 +2032,17 @@
     "https://www.gpkorea.com/news/articleView.html?idxno=149314",
     "http://www.newsprime.co.kr/news/article.html?no=757782",
     "https://www.sidae.com/article/2026120320391334694",
-    "https://www.news1.kr/finance/market-exr/6375800"
+    "https://www.news1.kr/finance/market-exr/6375800",
+    "https://zdnet.co.kr/view/?no=20261204084806",
+    "https://www.ddaily.co.kr/page/view/2026120408483140813",
+    "https://www.mdtoday.co.kr/news/articleView.html?idxno=629421",
+    "https://www.mt.co.kr/industry/2026/12/04/2026120408393295787",
+    "https://www.yna.co.kr/view/AKR20261204030300003?input=1195m",
+    "http://www.issuenbiz.com/news/articleView.html?idxno=82321",
+    "https://view.asiae.co.kr/article/2026120323030784575",
+    "https://www.sedaily.com/article/20122641"
    ],
    "seen_titles": [
-    "SK브로드밴드,'AX추진실·사업개발실'신설",
-    "SKAX,제조AI전담조직신설…고객현장에엔지니어투입",
-    "SK이노베이션계열임원대폭교체,신규임원42%는1980년대생",
-    "SK에코플랜트조직개편…AIDC·에너지인프라역량강화",
-    "SK하이닉스,美빅테크전담조직신설…'맞춤형AI메모리'속도전",
-    "SK하이닉스,2027년조직개편단행…AI연구개발·글로벌고객대응강화",
-    "최태원장녀최윤정,SK바이오팜전략·AX부문장승진…AI신사업총괄",
-    "SK㈜,바이오포트폴리오관리조직통합…임원4명승진",
     "AI시대,세계와미래를잇다…JDC영리더스포럼,제주개막",
     "SK하이닉스조직개편임원인사…80년대생임원5명신규선임",
     "[인사]SK하이닉스,차세대R&D·빅테크전담조직신설…신규임원32명",
@@ -3534,10 +3534,18 @@
     "세종아파트분양4년간1800가구그쳐…공급가뭄장기화",
     "테스,램리서치독점'BSD장비국산화'주목…\"연내HBM향출하로내년...",
     "경북국립의대신설본격화…\"2030년첫신입생모집\"",
-    "코인시장불안이반도체엔호재…삼전닉스7거래일강세"
+    "코인시장불안이반도체엔호재…삼전닉스7거래일강세",
+    "전액국비지원에대기업채용연계까지…연말교육생모집총정리",
+    "젠슨황청문회여진…백악관·의회충돌에엔비디아신용등급·회계리...",
+    "'이정현없이도강했다'소노,SK에10점차열세뒤집고4연승",
+    "SK네트웍스,AI사업추진부문신설…AI컴퍼니전환가속",
+    "SK해운,'K-LNG'로새출발…\"글로벌3위권LNG선사도약\"",
+    "SK네트웍스,AI중심사업지주회사전환본격화",
+    "서울꺾였는데경기아파트값또올랐다…올해상승률작년의7배",
+    "법인세더걷지만관세·부가세줄어…내년국세수입2200억감소[Pick코..."
    ],
    "initialized": true,
-   "last_run": "2026-12-04T08:45:27.036520+09:00"
+   "last_run": "2026-12-04T08:50:27.884575+09:00"
   }
  },
  "press_names": {
