@@ -446,15 +446,17 @@
     [
      "2026-12-04T08:10:31.608004+09:00",
      "2027년 SK그룹 시행 임원 인사 개편 SK하이닉스"
+    ],
+    [
+     "2026-12-04T08:15:27.962372+09:00",
+     "ESS 삼성SDI 데이터센터가 전력시장 바꾸는 기회 LG에너지솔루션"
+    ],
+    [
+     "2026-12-04T08:15:27.962372+09:00",
+     "빅테크 전담팀 현대차 SK하이닉스 꾸린 EV공장 6조"
     ]
    ],
    "seen_urls": [
-    "https://www.yna.co.kr/view/AKR20261203125100003?input=1195m",
-    "https://www.financialpost.co.kr/news/articleView.html?idxno=304813",
-    "http://www.4th.kr/news/articleView.html?idxno=2123338",
-    "https://dealsite.co.kr/articles/174009",
-    "http://www.popcornnews.net/news/articleView.html?idxno=142658",
-    "http://www.newsprime.co.kr/news/article.html?no=757679",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510794",
     "https://www.etoday.co.kr/news/view/2656470",
     "https://news.ifm.kr/news/articleView.html?idxno=486304",
@@ -1948,15 +1950,15 @@
     "http://www.newsdream.kr/news/articleView.html?idxno=123472",
     "https://biz.newdaily.co.kr/site/data/html/2026/12/04/2026120450018.html",
     "https://www.theguru.co.kr/news/article.html?no=110590",
-    "https://www.wsobi.com/news/articleView.html?idxno=400134"
+    "https://www.wsobi.com/news/articleView.html?idxno=400134",
+    "http://coinreaders.com/275735",
+    "https://www.gosiweek.com/article/1065567134217403",
+    "https://www.newsis.com/view/NISX20261204_0003895329",
+    "https://www.yna.co.kr/view/AKR20261204021400008?input=1195m",
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511053",
+    "https://www.etoday.co.kr/news/view/2656764"
    ],
    "seen_titles": [
-    "SK에코플랜트머티리얼즈,조직개편…경영협의체신설",
-    "[인사]강소지주사틀지키고'투자·AI'힘실었다…SK㈜내실경영·성...",
-    "아파트대신AI데이터센터…건설사'兆단위'수주전쟁",
-    "[IT는지금]카카오,‘모두의카톡설명서’리뉴얼공개外",
-    "\"서비스부터일하는방식까지AI로\"…SK브로드밴드,2027년조직개편·임...",
-    "'반도체·AI인프라·에너지'힘싣는SK그룹,조직개편·임원인사",
     "SK브로드밴드,'Bworld'전면개편…AI검색창으로고객편의높인다",
     "SKB,‘AX추진실’신설…미래성장동력위한리더십세대교체",
     "SK하이닉스,2027년조직개편단행…AI주도권·미래성장'정조준'",
@@ -3450,10 +3452,16 @@
     "최태원의'뚝심'이바꿔놓은SK'글로벌위상'…AI·에너지로시장더...",
     "[속보]삼성전자·SK하이닉스프리마켓서동반급등…美반도체주강...",
     "SK바이오팜,美바이오헤이븐'뇌전증신약'글로벌독점권확보…1조원...",
-    "SK그룹-SK하이닉스,2027년조직개편및임원인사시행"
+    "SK그룹-SK하이닉스,2027년조직개편및임원인사시행",
+    "삼성전자,매출21%급증에도고점론고개...낸드호황언제까지?",
+    "겨울방학에AI·반도체·로봇실무역량쌓는다…SK쉴더스·한화로보틱스...",
+    "美반도체훈풍…프리마켓서삼성전자3%↑SK하닉5%↑",
+    "[마켓뷰]5,500선탈환한코스피,7거래일연속상승시도하나",
+    "AI데이터센터가바꾸는전력시장…삼성SDI·LG에너지솔루션ESS기회커...",
+    "[증시키워드]빅테크전담팀꾸린SK하이닉스…2.6조EV공장연현대차·..."
    ],
    "initialized": true,
-   "last_run": "2026-12-04T08:10:31.608004+09:00"
+   "last_run": "2026-12-04T08:15:27.962372+09:00"
   }
  },
  "press_names": {
