@@ -314,11 +314,13 @@
     [
      "2026-12-04T07:05:21.193999+09:00",
      "HBM 보이지 경쟁 표준 삼성 엔비디아 않는 전쟁"
+    ],
+    [
+     "2026-12-04T07:10:27.545554+09:00",
+     "7명 KT 태극전사 격돌 1순위 12명 현대모비스 배출"
     ]
    ],
    "seen_urls": [
-    "https://www.cnbizm.com/news/articleView.html?idxno=323649",
-    "https://kpenews.com/View.aspx?No=4341924",
     "https://www.cnbizm.com/news/articleView.html?idxno=323641",
     "https://www.yna.co.kr/view/AKR20261203119400003?input=1195m",
     "https://daily.hankooki.com/news/articleView.html?idxno=1431868",
@@ -1816,11 +1818,11 @@
     "https://www.businesspost.co.kr/BP?command=article_view&num=453201",
     "https://www.huffingtonpost.kr/article/262616",
     "https://www.fetv.co.kr/news/articleView.html?idxno=314782",
-    "http://www.inews24.com/view/2033443"
+    "http://www.inews24.com/view/2033443",
+    "https://biz.heraldcorp.com/article/10958702",
+    "https://basketkorea.com/news/newsview.php?ncode=1065554818571007"
    ],
    "seen_titles": [
-    "SK텔레콤,2027년'사업총괄'체제로전환…통신·AI시너지강화",
-    "SK브로드밴드,고객서비스부터직원업무까지AI전환..AX추진실신설",
     "SKAX,제조특화AX조직신설…고객사AI전환지원강화",
     "SK하이닉스,미국빅테크전담조직신설…AI메모리전열정비",
     "SK이노,핵심경영진46%교체…미래성장사업힘싣는다",
@@ -3318,10 +3320,12 @@
     "[WhoIs?]김병주유니슨대표이사사장",
     "[영상]빅테크들이AI데이터센터거점으로한국주목한다:전력난과주...",
     "[SK그룹인사&조직]①주요CEO지킨SK,신규임원은32%늘렸다",
-    "[사이드B]엔비디아發'보이지않는전쟁'…삼성·SKHBM표준경쟁"
+    "[사이드B]엔비디아發'보이지않는전쟁'…삼성·SKHBM표준경쟁",
+    "SK바이오팜,바이오헤이븐과‘오파칼림’라이선스거래종결…최대7...",
+    "[BK프리뷰]‘태극전사12명중7명배출’KT-현대모비스격돌,1순위..."
    ],
    "initialized": true,
-   "last_run": "2026-12-04T07:05:21.193999+09:00"
+   "last_run": "2026-12-04T07:10:27.545554+09:00"
   }
  },
  "press_names": {
