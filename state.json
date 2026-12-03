@@ -4,18 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-03T18:25:23.010252+09:00",
-     "큰손 가야 실리콘밸리 글로벌로 창업 과학도 첫날부터"
-    ],
-    [
-     "2026-12-03T18:25:23.010252+09:00",
-     "은행원 24년차 구세주 기업"
-    ],
-    [
-     "2026-12-03T18:25:23.010252+09:00",
-     "5000억 SK바이오팜 신약물질에 제동 걸린 FDA 임상 베팅"
-    ],
-    [
      "2026-12-03T18:30:38.136470+09:00",
      "Biohaven deal desp million Biopharmaceuticals completes licensing"
     ],
@@ -362,11 +350,17 @@
     [
      "2026-12-04T00:25:20.722407+09:00",
      "급등 레버리지 ETF AI전력설비 상승 방산"
+    ],
+    [
+     "2026-12-04T00:30:37.166509+09:00",
+     "확보 오파칼림 라이선스 SK바이오팜 독점"
+    ],
+    [
+     "2026-12-04T00:30:37.166509+09:00",
+     "하락 삼성생명 삼성전기 코스피 상승"
     ]
    ],
    "seen_urls": [
-    "http://www.inews24.com/view/2033447",
-    "https://www.financialpost.co.kr/news/articleView.html?idxno=304779",
     "https://www.financialpost.co.kr/news/articleView.html?idxno=304778",
     "http://www.newsdream.kr/news/articleView.html?idxno=123602",
     "http://www.4th.kr/news/articleView.html?idxno=2123319",
@@ -1864,11 +1858,11 @@
     "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436297",
     "http://www.kjdaily.com/article.php?aid=1796310371694265276",
     "http://www.kjdaily.com/article.php?aid=1796310543694468276",
-    "http://www.kjdaily.com/article.php?aid=1796311354694382276"
+    "http://www.kjdaily.com/article.php?aid=1796311354694382276",
+    "https://www.vegannews.co.kr/news/article.html?no=415847",
+    "https://www.cbci.co.kr/news/articleView.html?idxno=633087"
    ],
    "seen_titles": [
-    "[인사]SK그룹",
-    "[특징주]한화비전,HBM소부장훈풍타고장중15%넘게올라",
     "[인사]SK하이닉스",
     "[인사]㈜SK",
     "[인사]SK이노베이션",
@@ -3366,10 +3360,12 @@
     "반등장서개인11조팔때,외국인5조샀다…코스피5,500탈환",
     "AI앱'피클'신규설치19배급증…제미나이제치고3위",
     "아이씨티케이·엑스게이트상한가…HD현대일렉트릭20%↑",
-    "방산레버리지ETF15%급등…AI전력설비12%대상승"
+    "방산레버리지ETF15%급등…AI전력설비12%대상승",
+    "SK바이오팜,오파칼림독점라이선스확보",
+    "코스피3.17%상승5,518…삼성전기7.4%상승·삼성생명0.5%하락"
    ],
    "initialized": true,
-   "last_run": "2026-12-04T00:25:20.722407+09:00"
+   "last_run": "2026-12-04T00:30:37.166509+09:00"
   }
  },
  "press_names": {
