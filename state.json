@@ -4,14 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-03T20:55:25.313664+09:00",
-     "윤석민 우승 못한 끝내 4관왕까지 선동열 KIA 받지 이후 했는데 투수"
-    ],
-    [
-     "2026-12-03T20:55:25.313664+09:00",
-     "주요기사 비즈니스포스트 아침의"
-    ],
-    [
      "2026-12-03T21:05:23.278614+09:00",
      "왕좌 두산 핸드볼 세대교체로 되찾을까"
     ],
@@ -266,10 +258,13 @@
     [
      "2026-12-04T02:55:22.444757+09:00",
      "SKT 정보보호 피싱 피해 국민 격상 직속 CEO 예방"
+    ],
+    [
+     "2026-12-04T03:00:44.807248+09:00",
+     "잡는 피싱 지구 전문가 끝까지 활용 추적 보안"
     ]
    ],
    "seen_urls": [
-    "https://www.news1.kr/it-science/cc-newmedia/6374914",
     "https://www.etoday.co.kr/news/view/2656421",
     "https://www.financialpost.co.kr/news/articleView.html?idxno=304791",
     "https://www.fnnews.com/news/202612031005487404",
@@ -1768,10 +1763,10 @@
     "https://www.vegannews.co.kr/news/article.html?no=415883",
     "https://www.apnews.kr/news/articleView.html?idxno=3053809",
     "https://www.greened.kr/news/articleView.html?idxno=356405",
-    "https://www.kmib.co.kr/article/20261203501740"
+    "https://www.kmib.co.kr/article/20261203501740",
+    "https://www.kmib.co.kr/article/20261203501743"
    ],
    "seen_titles": [
-    "SK스퀘어,하이닉스와전략투자수장맞교체…AI·반도체투자강화",
     "[인사]SKAX",
     "[인사]SK어스온",
     "SK브로드밴드,홈페이지에AI들였다...인터넷가입부터이전신청까지",
@@ -3270,10 +3265,11 @@
     "[종목브리핑]SK증권,SK목표가80만원유지…에코플랜트100%편입추...",
     "SK,신규임원30%'80년대생'…'최태원장녀'최윤정도수펙스합류",
     "코스피5500선회복에도월가불안…엔비디아청문회·美금리인상'변...",
-    "SKT,정보보호조직CEO직속격상…“전국민피싱피해예방”"
+    "SKT,정보보호조직CEO직속격상…“전국민피싱피해예방”",
+    "‘피싱’잡는보안전문가,AI활용지구끝까지추적"
    ],
    "initialized": true,
-   "last_run": "2026-12-04T02:55:22.444757+09:00"
+   "last_run": "2026-12-04T03:00:44.807248+09:00"
   }
  },
  "press_names": {
