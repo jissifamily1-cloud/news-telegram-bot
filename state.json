@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-03T13:05:21.215291+09:00",
-     "OCI 반도체용 실리콘 공급 SK실트론에"
-    ],
-    [
      "2026-12-03T13:10:26.276177+09:00",
      "회전율 신영스팩12호 활발 양자보안주 로봇 거래"
     ],
@@ -1342,14 +1338,13 @@
     [
      "2026-12-03T19:00:45.871399+09:00",
      "채권시장 임재균 유입전망 KB 절반 미래기금 이상 여유재원"
+    ],
+    [
+     "2026-12-03T19:05:24.257274+09:00",
+     "75점 감독 전희철 타는 수비에 종합병원된 서울SK 어려워 뽑기도"
     ]
    ],
    "seen_urls": [
-    "https://www.itdaily.kr/news/articleView.html?idxno=243426",
-    "https://www.ekn.kr/web/view.php?key=20261203026100699",
-    "https://ilyo.co.kr/?ac=article_view&entry_id=513904",
-    "http://www.snmnews.com/news/articleView.html?idxno=578261",
-    "https://www.g-enews.com/view.php?ud=202612031008269405fbbec65dfb_1",
     "https://sports.khan.co.kr/article/202612031103003?pt=nv",
     "https://www.newsgn.com/news/articleView.html?idxno=589791",
     "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065578240474842",
@@ -2844,14 +2839,14 @@
     "https://www.datanet.co.kr/news/articleView.html?idxno=300863",
     "https://www.kukinews.com/article/view/kuk202612030278",
     "https://www.joongboo.com/news/articleView.html?idxno=363744320",
-    "https://news.einfomax.co.kr/news/articleView.html?idxno=4447962"
+    "https://news.einfomax.co.kr/news/articleView.html?idxno=4447962",
+    "https://m.sports.naver.com/basketball/article/065/0000305492",
+    "https://www.insight.co.kr/news/584728",
+    "http://www.rookie.co.kr/news/articleView.html?idxno=131635",
+    "https://www.koreajoongangdaily.com/business/the-kospi-is-hemorrhaging-can-koreas-rescue-fund-stop-the-bleeding/13004193",
+    "https://www.kukinews.com/article/view/kuk202612030279"
    ],
    "seen_titles": [
-    "삼성전자·SK하이닉스\"커스텀HBM에승부건다\"…개발조직·美거점재...",
-    "SKB,B월드에AI검색·맞춤형상품추천도입",
-    "Bworld,'AI검색창'으로전면개편…궁금한건말하듯입력",
-    "[EE칼럼]흔들리는AI기대와되돌리기어려운미국의환경규제완화",
-    "'강남집값하락만으론…'권혁세전금감원장이본이재명정부부동산...",
     "SK오션플랜트띠앗봉사단,3년째겨울나기지원",
     "포드·블루오벌SK,켄터키공장초과근무소송기각실패…본안직행",
     "‘필드인형’박결,상금순위는67위지만인기는여전…KLPGA,8일까지...",
@@ -4346,10 +4341,15 @@
     "3분기낸드매출23%급증'사상최고'···'삼성전자·SK하이닉스'톱...",
     "가드진줄부상에고심하는고양소노손창환감독“이정현,아직염증...",
     "[기고]미래성장동력K반도체,방류수는안전한가?",
-    "KB證임재균\"미래기금여유재원150兆…절반이상채권시장유입전망\""
+    "KB證임재균\"미래기금여유재원150兆…절반이상채권시장유입전망\"",
+    "[웜업터뷰]“수비에목숨을걸어야이길것같다”머리짚은SK전희철...",
+    "SK이노베이션,C레벨·부문장급46%교체...에너지솔루션조직신설",
+    "손창환감독\"정신력,리바운드가중요한경기\"",
+    "TheKospiishemorrhaging.CanKorea'srescuefundstopthebleeding?",
+    "종합병원된서울SK…속타는전희철감독“75점뽑기도어려워,수비에..."
    ],
    "initialized": true,
-   "last_run": "2026-12-03T19:00:45.871399+09:00"
+   "last_run": "2026-12-03T19:05:24.257274+09:00"
   }
  },
  "press_names": {
