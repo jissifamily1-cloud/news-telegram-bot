@@ -154,10 +154,13 @@
     [
      "2026-12-04T04:35:24.118230+09:00",
      "헤드라인 4일 오프라인 머니투데이"
+    ],
+    [
+     "2026-12-04T04:55:24.065297+09:00",
+     "워런 제기 엘리자베스 쪼개기 엔비디아 분할론"
     ]
    ],
    "seen_urls": [
-    "https://www.dizzotv.com/site/data/html_dir/2026/12/03/2026120380086.html",
     "https://www.epnc.co.kr/news/articleView.html?idxno=410687",
     "https://biz.sbs.co.kr/article_hub/20000350595?division=NAVER",
     "https://www.dailian.co.kr/news/view/1723056/?sc=Naver",
@@ -1656,10 +1659,10 @@
     "https://www.vegannews.co.kr/news/article.html?no=415942",
     "https://www.hankookilbo.com/news/article/A2026120309130000875?did=NA",
     "https://www.mt.co.kr/society/2026/12/04/2026120320440985643",
-    "https://biz.sbs.co.kr/article_hub/20000350741?division=NAVER"
+    "https://biz.sbs.co.kr/article_hub/20000350741?division=NAVER",
+    "https://biz.sbs.co.kr/article_hub/20000350747?division=NAVER"
    ],
    "seen_titles": [
-    "SK그룹,2027년조직개편·임원인사단행…신규임원112명선임",
     "SK하이닉스,AI시대맞춰조직재편…R&D·글로벌역량강화",
     "SKT,통신·AI사업'사업총괄'로통합…데이터센터사업확대",
     "최태원장녀최윤정,그룹R&D로보폭확대…SK,AI조직키운다",
@@ -3158,10 +3161,11 @@
     "SK스퀘어,3일85만1000원마감…기관663억원순매수",
     "2026스포츠사자성어,경우의수[뉴스룸에서]",
     "머니투데이오프라인헤드라인-4일",
-    "메모리공급난2028년까지...월가,마이크론'픽'"
+    "메모리공급난2028년까지...월가,마이크론'픽'",
+    "[글로벌비즈브리핑]엔비디아쪼개기?...엘리자베스워런,분할론제기..."
    ],
    "initialized": true,
-   "last_run": "2026-12-04T04:50:29.235294+09:00"
+   "last_run": "2026-12-04T04:55:24.065297+09:00"
   }
  },
  "press_names": {
