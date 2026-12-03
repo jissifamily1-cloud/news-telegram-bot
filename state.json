@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-03T22:05:28.063370+09:00",
-     "단행 2027년 제조 AX 조직개편 신설 FDE 임원인사"
-    ],
-    [
      "2026-12-03T22:15:28.766338+09:00",
      "서강대 CEO 금융권 실력으로 뽑는 약진"
     ],
@@ -162,11 +158,13 @@
     [
      "2026-12-04T04:05:22.501929+09:00",
      "내년 열쇠는 전망 9200선 코스피 반등"
+    ],
+    [
+     "2026-12-04T04:10:38.652340+09:00",
+     "세대교체 임원 가속 컴퍼니 발탁 112명"
     ]
    ],
    "seen_urls": [
-    "https://www.fnnews.com/news/202612031005487404",
-    "http://www.4th.kr/news/articleView.html?idxno=2123323",
     "https://www.thefairnews.co.kr/news/articleView.html?idxno=96440",
     "https://www.newsis.com/view/NISX20261203_0003894304",
     "https://www.etoday.co.kr/news/view/2656434",
@@ -1664,11 +1662,11 @@
     "https://www.kmib.co.kr/article/20261203501740",
     "https://www.kmib.co.kr/article/20261203501743",
     "http://www.breaknews.com/1256632",
-    "https://www.pointdaily.co.kr/news/articleView.html?idxno=328595"
+    "https://www.pointdaily.co.kr/news/articleView.html?idxno=328595",
+    "https://www.mt.co.kr/stock/2026/12/04/2026120320073374574",
+    "https://www.mt.co.kr/industry/2026/12/04/2026120320061156682"
    ],
    "seen_titles": [
-    "SK브로드밴드,홈페이지에AI들였다...인터넷가입부터이전신청까지",
-    "최태원장녀최윤정,수펙스합류..SK그룹,세대교체가속",
     "AI인프라·반도체·에너지역량결집…SK그룹,2027년조직개편·임원...",
     "SK스퀘어,하이닉스와인력교류…美투자법인샌프란시스코로이전",
     "SKC,ISC신임대표에이상락영입…정기임원인사단행",
@@ -3166,10 +3164,12 @@
     "SKT,정보보호조직CEO직속격상…“전국민피싱피해예방”",
     "‘피싱’잡는보안전문가,AI활용지구끝까지추적",
     "K-LNG,새CI선포...부산이전,친환경에너지운송기업으로새출발",
-    "내년코스피전망최대9200선…반등열쇠는AI"
+    "내년코스피전망최대9200선…반등열쇠는AI",
+    "한달만에…반갑다,'5500피'",
+    "AI컴퍼니·세대교체'가속'…SK,임원112명발탁"
    ],
    "initialized": true,
-   "last_run": "2026-12-04T04:05:22.501929+09:00"
+   "last_run": "2026-12-04T04:10:38.652340+09:00"
   }
  },
  "press_names": {
