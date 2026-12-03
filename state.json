@@ -4,14 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-03T04:45:37.917098+09:00",
-     "수요 전망 저장장치 시장 낸드 비중 폭발 샌디스크 데이터센터"
-    ],
-    [
-     "2026-12-03T04:45:37.917098+09:00",
-     "엔비디아 숨고르기 반도체 메모리 하락에 보합권"
-    ],
-    [
      "2026-12-03T05:00:47.336358+09:00",
      "드림 굴기 중국 제약 바이오 올라타라 차이나"
     ],
@@ -970,14 +962,25 @@
     [
      "2026-12-03T10:45:26.163085+09:00",
      "조일교 매집 캔들 대표 녹색 에이원리서치 활용"
+    ],
+    [
+     "2026-12-03T10:50:27.183859+09:00",
+     "신한자산운용 마이크론커버드콜채권혼합 SOL 선봬 새롭게"
+    ],
+    [
+     "2026-12-03T10:50:27.183859+09:00",
+     "IBK자산운용 AI반도체코어테크TOP3채권혼합50 ETF 선봬 IBK"
+    ],
+    [
+     "2026-12-03T10:50:27.183859+09:00",
+     "청년에게 포럼 필요한 JDC 개막 힘은 리더스 시대"
+    ],
+    [
+     "2026-12-03T10:50:27.183859+09:00",
+     "1조원대 두산행 확보 SK실트론 폴리실리콘 34년까지 물량 앞둔 OCI서"
     ]
    ],
    "seen_urls": [
-    "https://www.edaily.co.kr/News/Read?newsId=03014326645674584&mediaCodeNo=257",
-    "https://www.asiatime.co.kr/article/20261202500248",
-    "https://www.ebn.co.kr/news/articleView.html?idxno=1733697",
-    "https://www.yonhapmidas.com/news/articleView.html?idxno=10735",
-    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510381",
     "https://www.newsis.com/view/NISX20261202_0003892308",
     "https://sports.khan.co.kr/article/202612021342003?pt=nv",
     "https://www.wsobi.com/news/articleView.html?idxno=400030",
@@ -2472,14 +2475,14 @@
     "https://www.businesspost.co.kr/BP?command=article_view&num=453577",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510749",
     "http://www.joseilbo.com/news/news_read.php?uid=580996&class=17",
-    "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612030054&t=NN"
+    "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612030054&t=NN",
+    "https://www.lcnews.co.kr/news/articleView.html?idxno=212491",
+    "http://www.newslock.co.kr/news/articleView.html?idxno=141654",
+    "http://www.newslock.co.kr/news/articleView.html?idxno=141657",
+    "https://www.news1.kr/local/jeju/6374666",
+    "https://sateconomy.co.kr/news/view/1065574336878063"
    ],
    "seen_titles": [
-    "KBI메탈29.85%·대원전선26.65%급등…전선주강세",
-    "SK스퀘어84만5000원…하이닉스배당연계주주환원계획",
-    "SK가스,한국ESG기준원'ESG최우수기업'선정",
-    "“삼성전자7만원때와닮았다”…반도체주에‘희소식’",
-    "고객에서경쟁자로…AI반도체시장넘보는아마존·구글",
     "중소형운용사가키운자문형랩…잔고1년새3배",
     "시험장뚫은'AI안경'다음표적은?기업채용·핵심기술도'비상'",
     "AI서버전력효율높이는소캠…대덕전자·티엘비에무슨이슈있나",
@@ -3974,10 +3977,15 @@
     "인텔과AMD'메모리반도체공급부족'난제로지목,AI데이터센터투자...",
     "빗썸,AI로거래감시까지…더존비즈온·안랩수혜부각",
     "외인은삼전·하닉5조샀는데…증권사는목표가줄하향[칩칩폭폭]",
-    "[조일교선행시선]조일교에이원리서치대표,녹색캔들활용매집기..."
+    "[조일교선행시선]조일교에이원리서치대표,녹색캔들활용매집기...",
+    "SK브로드밴드,'Bworld'전면개편…AI검색창·와이파이매니저도입",
+    "신한자산운용,'SOL마이크론커버드콜채권혼합'새롭게선봬",
+    "IBK자산운용,`IBKK-AI반도체코어테크TOP3채권혼합50ETF'선봬",
+    "\"AI시대,청년에게필요한힘은?\"…JDC'영리더스포럼'개막",
+    "'두산행'앞둔SK실트론,34년까지OCI서폴리실리콘1조원대물량확보"
    ],
    "initialized": true,
-   "last_run": "2026-12-03T10:45:26.163085+09:00"
+   "last_run": "2026-12-03T10:50:27.183859+09:00"
   }
  },
  "press_names": {
