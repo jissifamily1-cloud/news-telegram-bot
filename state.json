@@ -298,10 +298,13 @@
     [
      "2026-12-04T01:35:22.429491+09:00",
      "SK에코플랜트 SK오션플랜트 담보 주식 해지 500만주"
+    ],
+    [
+     "2026-12-04T01:50:40.442881+09:00",
+     "5개국서 매출 흑자 예고 뚫었다 100억 내년 베트남"
     ]
    ],
    "seen_urls": [
-    "https://www.etoday.co.kr/news/view/2656425",
     "https://www.financialpost.co.kr/news/articleView.html?idxno=304783",
     "https://www.financialpost.co.kr/news/articleView.html?idxno=304781",
     "https://www.financialpost.co.kr/news/articleView.html?idxno=304786",
@@ -1800,10 +1803,10 @@
     "http://www.kjdaily.com/article.php?aid=1796312962694278276",
     "https://www.chosun.com/economy/real_estate/2026/12/04/KUEA2AEWCFBCZMCXEPRKIYVXHU/",
     "http://www.issuenbiz.com/news/articleView.html?idxno=82312",
-    "https://www.vegannews.co.kr/news/article.html?no=415874"
+    "https://www.vegannews.co.kr/news/article.html?no=415874",
+    "https://www.woodkorea.co.kr/news/articleView.html?idxno=92999"
    ],
    "seen_titles": [
-    "SK,바이오포트폴리오조직통합…투자관리담당신설",
     "[인사]SK에너지",
     "[인사]SK이노베이션E&S",
     "[인사]SK온",
@@ -3302,10 +3305,11 @@
     "SK하이닉스,美엔비디아등빅테크전담조직신설",
     "‘세금공포’에고가급매쏟아져…“당분간조정가능성”",
     "[뉴스이슈&비즈]SK하이닉스,빅테크별전담조직가동…'맞춤형AI메모...",
-    "SK에코플랜트,SK오션플랜트주식500만주담보해지"
+    "SK에코플랜트,SK오션플랜트주식500만주담보해지",
+    "\"한·미·베트남등5개국서매출100억뚫었다\"…내년흑자전환예고..."
    ],
    "initialized": true,
-   "last_run": "2026-12-04T01:45:31.275438+09:00"
+   "last_run": "2026-12-04T01:50:40.442881+09:00"
   }
  },
  "press_names": {
