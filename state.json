@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-04T00:15:41.297301+09:00",
-     "상한가 HD현대일렉트릭 아이씨티케이 엑스게이트"
-    ],
-    [
      "2026-12-04T00:25:20.722407+09:00",
      "급등 레버리지 ETF AI전력설비 상승 방산"
     ],
@@ -226,12 +222,17 @@
     [
      "2026-12-04T06:15:28.976247+09:00",
      "공장 생산시스템 투트랙 FDE 묶어 자율형 피지컬 승부 로봇 AX"
+    ],
+    [
+     "2026-12-04T06:20:27.773735+09:00",
+     "부담 예상 금리 미국 커지나 삼성전자 강세 고용시장 SK하이닉스"
+    ],
+    [
+     "2026-12-04T06:20:27.773735+09:00",
+     "내일의 경기 6일"
     ]
    ],
    "seen_urls": [
-    "https://biz.chosun.com/it-science/ict/2026/12/03/HCCD4URM3ZCXPFDVWUT4F5IG6I/",
-    "https://www.fnnews.com/news/202612031343340087",
-    "https://weekly.chosun.com/news/articleView.html?idxno=60371",
     "https://zdnet.co.kr/view/?no=20261203134807",
     "http://www.hansbiz.co.kr/news/articleView.html?idxno=890020",
     "https://www.inthenews.co.kr/news/article.html?no=95422",
@@ -1728,12 +1729,12 @@
     "http://www.consumernews.co.kr/news/articleView.html?idxno=769689",
     "https://www.seoul.co.kr/news/economy/securities/2026/12/04/20261204500006?wlog_tag3=naver",
     "https://www.cbci.co.kr/news/articleView.html?idxno=633111",
-    "https://www.financialpost.co.kr/news/articleView.html?idxno=304914"
+    "https://www.financialpost.co.kr/news/articleView.html?idxno=304914",
+    "https://www.moneystorm.kr/news/articleView.html?idxno=9197",
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511026",
+    "https://www.yna.co.kr/view/AKR20261203087900007?input=1195m"
    ],
    "seen_titles": [
-    "SK스퀘어,SK하이닉스와인력맞교환…美투자거점샌프란시스코로이...",
-    "최태원장녀최윤정,SK수펙스서그룹글로벌R&D지원맡는다",
-    "최태원장녀최윤정,SK그룹컨트롤타워로…신규임원30%가80년대생",
     "SKC2027년정기임원인사",
     "무디스·한신평\"AI가키운반도체…한국경제K자형양극화\"",
     "SK그룹,2027년조직개편·임원인사단행…사업·조직운영효율화",
@@ -3230,10 +3231,13 @@
     "최태원장녀최윤정,초고속승진하며4년연속역할확대…후계자입지...",
     "[서울데이터랩]미증시혼조마감…반도체강세에나스닥·S＆P500상승,...",
     "SK하이닉스3%대상승…133만원선",
-    "로봇·생산시스템묶어자율형공장…SKAX'피지컬AI·FDE'투트랙승부..."
+    "로봇·생산시스템묶어자율형공장…SKAX'피지컬AI·FDE'투트랙승부...",
+    "[비즈인사이트]SK바이오팜,뇌전증신약'오파칼림'독점권확보…최...",
+    "미국고용시장예상밖강세…삼성전자·SK하이닉스금리부담커지나",
+    "◇내일의경기(5·6일)"
    ],
    "initialized": true,
-   "last_run": "2026-12-04T06:15:28.976247+09:00"
+   "last_run": "2026-12-04T06:20:27.773735+09:00"
   }
  },
  "press_names": {
