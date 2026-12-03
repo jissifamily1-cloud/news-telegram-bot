@@ -1041,8 +1041,6 @@
     ]
    ],
    "seen_urls": [
-    "https://www.yna.co.kr/view/AKR20261202118700003?input=1195m",
-    "https://www.g-enews.com/view.php?ud=20261202141512875324debea800_1",
     "https://www.delighti.co.kr/news/articleView.html?idxno=126072",
     "https://www.financialpost.co.kr/news/articleView.html?idxno=304552",
     "https://www.viva100.com/article/20261202500841",
@@ -2540,11 +2538,11 @@
     "https://www.dailian.co.kr/news/view/1722900/?sc=Naver",
     "https://www.mediapen.com/news/view/1142052",
     "https://www.yna.co.kr/view/AKR20261203098700530?input=1195m",
-    "https://basketkorea.com/news/newsview.php?ncode=1065579970229387"
+    "https://basketkorea.com/news/newsview.php?ncode=1065579970229387",
+    "https://www.job-post.co.kr/news/articleView.html?idxno=242689",
+    "http://www.popcornnews.net/news/articleView.html?idxno=142625"
    ],
    "seen_titles": [
-    "OCI,SK실트론과8065억원규모반도체용폴리실리콘공급계약체결",
-    "광복81주년캠페인만든SKT,'대한민국광고대상'대상수상",
     "SK바이오팜,지배구조부문‘최우수기업’선정…독립이사과반구성",
     "OCI,SK실트론에반도체용폴리실리콘8천억규모장기공급",
     "OCI,SK실트론에2034년까지반도체용폴리실리콘공급…8065억규모계약",
@@ -4042,10 +4040,12 @@
     "에너지효율연2.8%개선…협약사업장2029년까지200곳확대",
     "산업계,에너지효율혁신확산…KEEP참여사업장200곳으로확대",
     "SK하이닉스등7개사,에너지효율개선우수기업선정",
-    "[경기전]소노이정현-조석호,결장확정…SK안영준-오재현-김형빈..."
+    "[경기전]소노이정현-조석호,결장확정…SK안영준-오재현-김형빈...",
+    "한화시스템,해남400MW급태양광사업수주…1500억원규모",
+    "\"검색부터와이파이관리까지\"…SK브로드밴드,Bworld전면개편"
    ],
    "initialized": true,
-   "last_run": "2026-12-03T12:05:23.827912+09:00"
+   "last_run": "2026-12-03T12:10:29.544331+09:00"
   }
  },
  "press_names": {
