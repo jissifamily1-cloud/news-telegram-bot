@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-04T19:15:26.400075+09:00",
-     "대표 복귀 운용 이현택 인사이트운용"
-    ],
-    [
      "2026-12-04T19:25:19.933739+09:00",
      "수출 삼성전자 2000억달러 SK하이닉스 700억달러"
     ],
@@ -169,7 +165,6 @@
     ]
    ],
    "seen_urls": [
-    "https://www.ddaily.co.kr/page/view/2026120409271917889",
     "https://www.newspim.com/news/view/20261204000194",
     "https://www.wolyo.co.kr/news/articleView.html?idxno=321513",
     "https://www.cbci.co.kr/news/articleView.html?idxno=633306",
@@ -1668,10 +1663,10 @@
     "https://www.spotvnews.co.kr/news/articleView.html?idxno=1023583",
     "https://www.fnnews.com/news/202612050048153142",
     "https://www.jasm.co.kr/news/view/327486/?sc=Naver",
-    "https://www.jasm.co.kr/news/view/327487/?sc=Naver"
+    "https://www.jasm.co.kr/news/view/327487/?sc=Naver",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878617&plink=ORI&cooper=NAVER"
    ],
    "seen_titles": [
-    "삼전닉스,AI투자우려완화에2~4%대상승…7거래일연속올라",
     "SKT,삼성전자와연말갤럭시체험이벤트…31일까지",
     "[개장시황]코스피,반도체주강세에1.3%상승…코스닥은약보합",
     "엔비디아넘어빅테크자체AI칩확산…삼성·하이닉스HBM전략바뀐다",
@@ -3170,10 +3165,11 @@
     "K리그1'감독춘추전국시대'열린다!김기동·이정효·윤정환·정경호에...",
     "SK하이닉스,美뉴욕59조원규모낸드공장건설철회",
     "SK온,중국창저우법인690억에매각…생산능력최적화일환",
-    "SK하이닉스,60조규모미국낸드플래시공장건설계획철회"
+    "SK하이닉스,60조규모미국낸드플래시공장건설계획철회",
+    "\"SK하이닉스,미뉴욕주'450억달러규모'반도체공장계획철회\""
    ],
    "initialized": true,
-   "last_run": "2026-12-05T01:10:26.332965+09:00"
+   "last_run": "2026-12-05T01:15:28.577162+09:00"
   }
  },
  "press_names": {
