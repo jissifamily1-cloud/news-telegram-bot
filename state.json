@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-04T18:40:28.062779+09:00",
-     "앤트로픽 나스닥100 만에 입성 상장"
-    ],
-    [
      "2026-12-04T18:45:26.875081+09:00",
      "과징금 소송 공정위 3사부터 통신 장기화 네카오까지"
     ],
@@ -201,8 +197,6 @@
     ]
    ],
    "seen_urls": [
-    "https://www.lcnews.co.kr/news/articleView.html?idxno=212555",
-    "https://www.kado.net/news/articleView.html?idxno=2089228",
     "https://www.mt.co.kr/stock/2026/12/04/2026120408552835601",
     "https://www.moneystorm.kr/news/articleView.html?idxno=9202",
     "https://www.news1.kr/finance/market-exr/6375950",
@@ -1700,11 +1694,11 @@
     "https://www.cbci.co.kr/news/articleView.html?idxno=633552",
     "https://www.chosun.com/economy/industry-company/2026/12/05/DTOSWY6HI5FSLANQ7SPCFSQJXQ/",
     "http://www.hansbiz.co.kr/news/articleView.html?idxno=890699",
-    "https://www.chosun.com/culture-life/book/2026/12/05/RNQQIRY6QJEMBCAOFFQDBU64YI/"
+    "https://www.chosun.com/culture-life/book/2026/12/05/RNQQIRY6QJEMBCAOFFQDBU64YI/",
+    "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436331",
+    "https://www.financialpost.co.kr/news/articleView.html?idxno=305152"
    ],
    "seen_titles": [
-    "코스피,美반도체주강세에장초반5600돌파",
-    "SKT,삼성전자와갤럭시체험연말이벤트",
     "코스피,7거래일연속상승출발5600선등락…삼전닉스강세",
     "코스피,한달만에장중5600선넘어…美반도체주훈풍",
     "SK네트웍스,2027임원인사…AI사업추진부문·인텔리전스랩신설",
@@ -3202,10 +3196,12 @@
     "코스피5.01%급락5,241…오픈AI우려에삼성전자·SK하이닉스5%대하락",
     "李대통령“한국,무역강국으로우뚝…기업이익지킬것”",
     "[피플H]\"AI거품론에흔들리지마라…반도체다음은미국소프트웨어\"",
-    "[잠깐이저자]“휠체어타고갈수있게세상의계단‘뿌시는’중”"
+    "[잠깐이저자]“휠체어타고갈수있게세상의계단‘뿌시는’중”",
+    "오픈AI매출정체소식에코스피5%하락…VKOSPI반등",
+    "SK하이닉스,美60조낸드공장접나…로이터\"철회\""
    ],
    "initialized": true,
-   "last_run": "2026-12-05T00:40:25.130268+09:00"
+   "last_run": "2026-12-05T00:45:25.108515+09:00"
   }
  },
  "press_names": {
