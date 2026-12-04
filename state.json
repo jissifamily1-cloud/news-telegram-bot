@@ -1026,19 +1026,13 @@
     [
      "2026-12-04T17:15:28.304917+09:00",
      "2000억불 수출의 1847곳 무협 삼성전자 달성 선정"
+    ],
+    [
+     "2026-12-04T17:20:25.585148+09:00",
+     "SK하이닉스 검증 분석지원센터 트리니티 소부장"
     ]
    ],
    "seen_urls": [
-    "https://www.investchosun.com/site/data/html_dir/2026/12/03/2026120380105.html",
-    "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612011017173960101821",
-    "https://dealsite.co.kr/articles/173615",
-    "https://www.ekn.kr/web/view.php?key=20261204023338686",
-    "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612031636557520101189",
-    "https://www.koreatimes.co.kr/path/A2026110608380002339",
-    "https://www.newsis.com/view/NISX20261203_0003894488",
-    "https://www.ceoscoredaily.com/page/view/2026120315544665758",
-    "https://www.businesspost.co.kr/BP?command=article_view&num=453678",
-    "https://www.businesspost.co.kr/BP?command=article_view&num=453201",
     "https://www.huffingtonpost.kr/article/262616",
     "https://www.fetv.co.kr/news/articleView.html?idxno=314782",
     "http://www.inews24.com/view/2033443",
@@ -2528,19 +2522,19 @@
     "https://www.cfnews.kr/news/article.html?no=113978",
     "https://www.insightkorea.co.kr/news/articleView.html?idxno=260596",
     "https://www.newsis.com/view/NISX20261204_0003896463",
-    "https://news.tvchosun.com/site/data/html_dir/2026/12/04/2026120490239.html"
+    "https://news.tvchosun.com/site/data/html_dir/2026/12/04/2026120490239.html",
+    "https://www.stnsports.co.kr/news/articleView.html?idxno=326349",
+    "https://www.womennews.co.kr/news/articleView.html?idxno=285315",
+    "https://www.newsian.co.kr/news/articleView.html?idxno=102651",
+    "http://www.newsroad.co.kr/news/articleView.html?idxno=68960",
+    "https://www.news1.kr/it-science/internet-platform/6376767",
+    "https://www.mk.co.kr/article/12226357",
+    "https://www.bigtanews.co.kr/article/view/big202612040017",
+    "https://www.businessplus.kr/news/articleView.html?idxno=120989",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878340&plink=ORI&cooper=NAVER",
+    "https://www.wikileaks-kr.org/news/articleView.html?idxno=195800"
    ],
    "seen_titles": [
-    "[Invest]대형법무법인들,규제·분쟁일감에호황…매출5000억시대눈...",
-    "[Invest]증시랠리때벌인'고수익장사'…연말청구서에증권사진땀",
-    "[더벨][하우스분석|SK증권]새대표체제앞두고IB총괄교체…본부장...",
-    "[액티브ETF줄상폐]액티브ETF규제손보자는운용사…당국은수수방...",
-    "[패트롤]안동시-봉화군-예천군-영주시",
-    "[더벨][현장줌인]한국성장금융,내년2조원이상출자목표",
-    "[Interview]OnceNorthKoreanmissilescientist,nowSouthKoreanlaw",
-    "증안펀드·밸류업업고뛴증권주…관건은'거래대금회복'",
-    "매각변수다올·호실적유안타…중소형증권사CEO9명거취‘안갯속...",
-    "[WhoIs?]정승일SK이노베이션총괄사장",
     "[WhoIs?]김병주유니슨대표이사사장",
     "[영상]빅테크들이AI데이터센터거점으로한국주목한다:전력난과주...",
     "[SK그룹인사&조직]①주요CEO지킨SK,신규임원은32%늘렸다",
@@ -4030,10 +4024,20 @@
     "[신목민심서]반도체보국의길,쉼없이달려온용인…이상일시장,산...",
     "롯데신유열·SK최윤정,바이오사업성과등에업고그룹내위상'쑥쑥...",
     "日언론\"韓은한일경제공동체주창하는데…뒤쳐진日,각오시험대\"",
-    "무협,수출의탑1847곳선정…삼성전자첫'2000억불'달성"
+    "무협,수출의탑1847곳선정…삼성전자첫'2000억불'달성",
+    "벤투감독,포르투갈서'K리그로한국복귀'보도나왔다",
+    "‘오픈AI쇼크’에코스피5%급락…삼성전자·SK하이닉스6%대급락",
+    "수출1조달러시대연'삼전닉스'…무역의날'수출의탑'나란히석권",
+    "오픈AI성장둔화우려에코스피5%급락…양시장매도사이드카",
+    "'피클차단'갈등에정부나섰다…통신·플랫폼과첫협력모색(종합)",
+    "삼전닉스·K뷰티…수출1조弗이끈주역들'금탑훈장'",
+    "[증시오늘]코스피·코스닥5%대급락",
+    "정진완우리은행장,수출금융확대공로로대통령표창",
+    "'해외도전'최준용,이현중뛰었던일본나가사키입단",
+    "[ChipWar]SK하이닉스,'트리니티팹·분석지원센터'로소부장검증문..."
    ],
    "initialized": true,
-   "last_run": "2026-12-04T17:15:28.304917+09:00"
+   "last_run": "2026-12-04T17:20:25.585148+09:00"
   }
  },
  "press_names": {
