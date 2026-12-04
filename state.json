@@ -829,7 +829,6 @@
     ]
    ],
    "seen_urls": [
-    "https://www.newsian.co.kr/news/articleView.html?idxno=102610",
     "https://www.ajunews.com/view/20261204085234727",
     "https://www.news1.kr/industry/general-industry/6375868",
     "https://www.g-enews.com/view.php?ud=202612040836085893fbbec65dfb_1",
@@ -2328,10 +2327,10 @@
     "https://www.sentv.co.kr/article/view/sentv202612030032",
     "http://www.newsfc.co.kr/news/articleView.html?idxno=82983",
     "https://www.mediaus.co.kr/news/articleView.html?idxno=319389",
-    "https://www.businesspost.co.kr/BP?command=article_view&num=453779"
+    "https://www.businesspost.co.kr/BP?command=article_view&num=453779",
+    "http://www.kjdaily.com/article.php?aid=1796385029694517276"
    ],
    "seen_titles": [
-    "SK네트웍스,AI사업추진부문·인텔리전스랩신설…2027년조직개편·임...",
     "겨울방학교육생모집활발…KBS미디어·SK쉴더스·한화로보틱스등참...",
     "[마켓프리뷰]美반도체훈풍에코스피상승출발전망…7거래일연속...",
     "SK네트웍스,AI전담조직신설…사업전환속도낸다",
@@ -3830,10 +3829,11 @@
     "안성고삼저수지우회방류가닥…갈등새국면",
     "삼전닉스,7일만상승세꺾여...시장\"현재주가,비관론과도하게반영...",
     "코스피5%급락…오픈AI성장둔화에반도체주직격탄",
-    "[12월5일자]비즈니스포스트아침의주요기사"
+    "[12월5일자]비즈니스포스트아침의주요기사",
+    "삼성전자·SK하이닉스거래대금70.5%급증…합산12.8조원"
    ],
    "initialized": true,
-   "last_run": "2026-12-04T20:50:28.407047+09:00"
+   "last_run": "2026-12-04T20:55:21.448280+09:00"
   }
  },
  "press_names": {
