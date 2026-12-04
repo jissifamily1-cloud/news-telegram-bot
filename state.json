@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-05T00:30:35.725227+09:00",
-     "경기남부광역철도 수원 반영 국가철도망 도시 4개 신규 연결 용인"
-    ],
-    [
      "2026-12-05T00:40:25.130268+09:00",
      "이익 무역강국으로 기업 대통령 지킬 우뚝 한국"
     ],
@@ -162,12 +158,17 @@
     [
      "2026-12-05T06:25:22.034487+09:00",
      "복합제 유유 단일제 주목 은행엽 방어 지킨 240억"
+    ],
+    [
+     "2026-12-05T06:35:21.295463+09:00",
+     "안성시장 총력 유입 해소 방류수 우려 고삼저수지 김보라 반도체산단"
+    ],
+    [
+     "2026-12-05T06:35:21.295463+09:00",
+     "겨울 비데 위생 겨울철 스팀 욕실 전쟁 품은 물청소"
     ]
    ],
    "seen_urls": [
-    "https://www.hg-times.com/news/articleView.html?idxno=307595",
-    "https://www.getnews.co.kr/news/articleView.html?idxno=889544",
-    "https://www.impacton.net/news/articleView.html?idxno=30978",
     "https://www.edaily.co.kr/News/Read?newsId=02204166645675240&mediaCodeNo=257",
     "https://news.unn.net/news/articleView.html?idxno=601610",
     "https://www.kfenews.co.kr/news/articleView.html?idxno=669359",
@@ -1664,12 +1665,12 @@
     "https://news.einfomax.co.kr/news/articleView.html?idxno=4448159",
     "https://www.newspim.com/news/view/20261205000018",
     "https://www.hitnews.co.kr/news/articleView.html?idxno=81395",
-    "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8730833"
+    "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8730833",
+    "https://www.newscj.com/news/articleView.html?idxno=3454868",
+    "https://www.ajunews.com/view/20261205061227576",
+    "https://www.news1.kr/industry/sb-founded/6376547"
    ],
    "seen_titles": [
-    "팀스파르타,‘KDTAI캠퍼스’첫해모집목표초과달성…내년지방진...",
-    "[KBL]LG,'연승가도'정관장제압..소노5연승질주",
-    "[인사]SK에코플랜트머티리얼즈등임원",
     "【데일리ESG정책브리핑】녹색채권발행확대·에너지효율우수기업...",
     "日아사히\"韓증시카지노化\"…코스피급락에닛케이도동반하락",
     "[2027정시/한국항공대학교]전공의경계허물어'항공우주융합인재시...",
@@ -3166,10 +3167,13 @@
     "[뉴욕증시]오픈AI·비트코인에발목잡힌연말랠리…필리6.4%↓",
     "한-메르코수르무역협상5년만에재개…2.7억명거대남미시장열린다",
     "단일제지킨SK·유유,240억은행엽복합제방어주목",
-    "“SK하이닉스,미뉴욕주반도체공장건설계획철회”"
+    "“SK하이닉스,미뉴욕주반도체공장건설계획철회”",
+    "로이터\"SK하이닉스,美뉴욕60조원낸드공장계획철회\"(종합)",
+    "김보라안성시장,반도체산단방류수우려해소총력...고삼저수지유입...",
+    "겨울철욕실위생전쟁…물청소·스팀품은겨울비데[강추아이템]"
    ],
    "initialized": true,
-   "last_run": "2026-12-05T06:30:35.636725+09:00"
+   "last_run": "2026-12-05T06:35:21.295463+09:00"
   }
  },
  "press_names": {
