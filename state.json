@@ -4,14 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-04T08:15:27.962372+09:00",
-     "ESS 삼성SDI 데이터센터가 전력시장 바꾸는 기회 LG에너지솔루션"
-    ],
-    [
-     "2026-12-04T08:15:27.962372+09:00",
-     "빅테크 전담팀 현대차 SK하이닉스 꾸린 EV공장 6조"
-    ],
-    [
      "2026-12-04T08:20:29.801295+09:00",
      "머스크 통합 제국 테슬라 가시권 스페이스X"
     ],
@@ -1198,17 +1190,25 @@
     [
      "2026-12-04T14:15:27.326758+09:00",
      "시장 최신 피부 데일리 선케어 스킨케어 동향 에서 보호 중국"
+    ],
+    [
+     "2026-12-04T14:20:26.599573+09:00",
+     "매도 SK하이닉스 코스닥 사이드카 급락"
+    ],
+    [
+     "2026-12-04T14:20:26.599573+09:00",
+     "새롭게하소서 공백 길잡이 44일 MC 인생의 복귀 깨고 송지은"
+    ],
+    [
+     "2026-12-04T14:20:26.599573+09:00",
+     "종목 상승 사이 약세 7만1800원 SK텔레콤"
+    ],
+    [
+     "2026-12-04T14:20:26.599573+09:00",
+     "제주서 신재생에너지 견학 부트캠프사업단 충북보건과학대 현장"
     ]
    ],
    "seen_urls": [
-    "https://www.polinews.co.kr/news/articleView.html?idxno=749890",
-    "https://www.getnews.co.kr/news/articleView.html?idxno=889485",
-    "https://www.newsis.com/view/NISX20261203_0003895039",
-    "https://weekly.hankooki.com/news/articleView.html?idxno=7197132",
-    "https://news.bizwatch.co.kr/article/healthcare/2026/12/03/0034",
-    "https://www.topdaily.kr/articles/113305",
-    "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/03/2026120380202.html",
-    "https://www.news1.kr/industry/general-industry/6375505",
     "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612030192&t=NN",
     "https://www.asiatoday.co.kr/kn/view.php?key=20261203010001612",
     "https://www.asiatoday.co.kr/kn/view.php?key=20261203010001515",
@@ -2700,17 +2700,17 @@
     "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091390",
     "https://www.eroun.net/news/articleView.html?idxno=97587",
     "http://www.srtimes.kr/news/articleView.html?idxno=219494",
-    "http://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?SITE_NO=3&MENU_ID=180&CONTENTS_NO=1&bbsGbn=243&bbsSn=243&pNttSn=245549"
+    "http://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?SITE_NO=3&MENU_ID=180&CONTENTS_NO=1&bbsGbn=243&bbsSn=243&pNttSn=245549",
+    "http://www.beyondpost.co.kr/view.php?ud=2026120414062997292aaae0046f_30",
+    "https://dhnews.co.kr/news/view/1065587547590186",
+    "https://dhnews.co.kr/news/view/1065589588682801",
+    "https://www.newspim.com/news/view/20261204000739",
+    "https://www.seoul.co.kr/news/economy/securities/2026/12/04/20261204500145?wlog_tag3=naver",
+    "https://www.newdaily.co.kr/site/data/html/2026/12/04/2026120450118.html",
+    "https://www.job-post.co.kr/news/articleView.html?idxno=243104",
+    "https://www.gukjenews.com/news/articleView.html?idxno=3772517"
    ],
    "seen_titles": [
-    "다산경영상최고의CEO,'변화의설계자'최태원",
-    "코레일,'모두의AI'에승차권예매연동···대화형예약추진",
-    "SK바이오팜,오파칼림라이선스거래종결...뇌전증신약포트폴리오강...",
-    "SK바이오팜,뇌전증신약'오파칼림'독점권확보",
-    "SK바이오팜,'오파칼림'도입계약종결…글로벌독점권확보",
-    "SK바이오팜,美바이오텍과1조원뇌전증신약도입마무리",
-    "SK바이오팜,7.95억달러규모'오파칼림'기술도입완료",
-    "SK바이오팜,부분임상보류속‘오파칼림’기술도입완료…3억5000만...",
     "IFA,2027년반도체·로봇전시확대…\"韓기업에더많은기회\"",
     "SK바이오팜,뇌전증신약라이선스거래종결",
     "가스공사,'KC-1화물창'소송대법원간다",
@@ -4202,10 +4202,18 @@
     "'무역의날'수출1조달러시대…이재명대통령참석,무협차기수장주...",
     "경북국립의대설립본격화…6300억원투입·500병상교육병원건립추진",
     "정진완우리은행장,수출금융활성화공로대통령표창수상",
-    "‘피부보호’에서‘데일리스킨케어’로,중국선케어시장최신동향"
+    "‘피부보호’에서‘데일리스킨케어’로,중국선케어시장최신동향",
+    "\"중국IT기업들,미국의대중반도체수출규제강화로연200억달러내...",
+    "세종대세종뮤지엄갤러리1관,조동원기획초대전",
+    "충북보건과학대,신재생에너지·첨단전력인프라기술이해도높였다",
+    "[특징주]오픈AI성장둔화우려에삼성전자·SK하이닉스하락전환",
+    "[속보]코스닥매도사이드카…SK하이닉스-5%급락",
+    "송지은,44일공백깨고새롭게하소서'MC복귀…\"제인생의길잡이\"",
+    "SK텔레콤7만1800원…약세종목사이0.98%상승",
+    "충북보건과학대부트캠프사업단,제주서신재생에너지현장견학"
    ],
    "initialized": true,
-   "last_run": "2026-12-04T14:15:27.326758+09:00"
+   "last_run": "2026-12-04T14:20:26.599573+09:00"
   }
  },
  "press_names": {
