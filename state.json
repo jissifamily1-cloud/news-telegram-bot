@@ -4,14 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-04T18:25:21.648907+09:00",
-     "아닌 증폭 ELS 부른 쏠림 변동성이 완충판"
-    ],
-    [
-     "2026-12-04T18:25:21.648907+09:00",
-     "결실 A팀 2차 대곡초 노력의 자체대회에서 맺은 강남"
-    ],
-    [
      "2026-12-04T18:30:35.985174+09:00",
      "그대로 배치 키워드 삼성 미래사업 수장은 LG 인재는 인사 전진"
     ],
@@ -206,14 +198,17 @@
     [
      "2026-12-05T00:20:36.689802+09:00",
      "국민주식 쏠림 공화국의"
+    ],
+    [
+     "2026-12-05T00:25:24.363897+09:00",
+     "ETN SK하이닉스 강세 인버스 ETF"
+    ],
+    [
+     "2026-12-05T00:25:24.363897+09:00",
+     "혼조 엔비디아 출발 나스닥 부진에 뉴욕증시"
     ]
    ],
    "seen_urls": [
-    "https://www.yna.co.kr/view/AKR20261204041300008?input=1195m",
-    "http://www.the-biz.co.kr/news/articleView.html?idxno=732783",
-    "https://www.newspim.com/news/view/20261204000105",
-    "https://www.joongangenews.com/news/articleView.html?idxno=568808",
-    "https://www.newsis.com/view/NISX20261204_0003895495",
     "https://www.joongangenews.com/news/articleView.html?idxno=568807",
     "https://www.etoday.co.kr/news/view/2656839",
     "https://view.asiae.co.kr/article/2026120409252856416",
@@ -1708,14 +1703,14 @@
     "https://biz.heraldcorp.com/article/10959853",
     "https://www.cbci.co.kr/news/articleView.html?idxno=633545",
     "http://www.kjdaily.com/article.php?aid=1796396942694518276",
-    "https://www.hankyung.com/article/2026120406221"
+    "https://www.hankyung.com/article/2026120406221",
+    "https://www.yna.co.kr/view/AKR20261204175051072?input=1195m",
+    "http://www.kjdaily.com/article.php?aid=1796397625694511276",
+    "https://www.eroun.net/news/articleView.html?idxno=97696",
+    "http://www.kjdaily.com/article.php?aid=1796397744694512276",
+    "https://www.newsis.com/view/NISX20261205_0003896850"
    ],
    "seen_titles": [
-    "SK해운,'K-LNG'로변신…\"글로벌3위권LNG선사\"향해새출발",
-    "[특징주]삼전·닉스장초반2∼4%대상승…7거래일연속강세",
-    "코스피,美반도체주강세에1%대상승…코스닥은750선이탈",
-    "[모닝리포트]\"엠플러스,전고체배터리·방산장비수주확대기대\"",
-    "3분기AI發글로벌낸드매출400%폭증'역대최대'…삼성전자·SK하이닉...",
     "SK네트웍스,2027년조직개편·임원인사…\"AI전담조직신설\"",
     "[개장시황]코스피7거래일연속상승출발…장초반5620선터치",
     "AI수요에낸드매출사상최대…삼성전자1위수성",
@@ -3210,10 +3205,15 @@
     "삼전닉스주가떠받치다내대출금리상승?…증안펀드의독한청구서[...",
     "[속보]AMD8%대추락,마이크론도비상...반도체관련주비상,뉴욕증시...",
     "한국정보인증상한가…코스피급락에도양자·보안주강세",
-    "[최정봉의호모인베스티쿠스]쏠림공화국의국민주식"
+    "[최정봉의호모인베스티쿠스]쏠림공화국의국민주식",
+    "\"SK하이닉스,美뉴욕주60조원규모낸드공장계획철회\"(종합)",
+    "코스피200ETF9.6조원거래…인버스·레버리지급증",
+    "안성시\"용인반도체산단방류수우회로농업피해막는다\"",
+    "인버스ETF·ETN강세…SK하이닉스인버스12.31%↑",
+    "뉴욕증시,엔비디아부진에혼조출발…나스닥2%↓"
    ],
    "initialized": true,
-   "last_run": "2026-12-05T00:20:36.689802+09:00"
+   "last_run": "2026-12-05T00:25:24.363897+09:00"
   }
  },
  "press_names": {
