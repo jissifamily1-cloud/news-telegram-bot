@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-04T19:25:19.933739+09:00",
-     "수출 삼성전자 2000억달러 SK하이닉스 700억달러"
-    ],
-    [
      "2026-12-04T19:45:28.289501+09:00",
      "선투자로 정부 반도체 기반 호남 클러스터 다져야"
     ],
@@ -165,7 +161,6 @@
     ]
    ],
    "seen_urls": [
-    "https://www.wolyo.co.kr/news/articleView.html?idxno=321513",
     "https://www.cbci.co.kr/news/articleView.html?idxno=633306",
     "https://www.mt.co.kr/stock/2026/12/04/2026120409330765487",
     "https://www.m-i.kr/news/articleView.html?idxno=2027103",
@@ -1664,10 +1659,10 @@
     "https://www.jasm.co.kr/news/view/327486/?sc=Naver",
     "https://www.jasm.co.kr/news/view/327487/?sc=Naver",
     "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878617&plink=ORI&cooper=NAVER",
-    "https://www.viva100.com/article/20261205500008"
+    "https://www.viva100.com/article/20261205500008",
+    "https://www.joongang.co.kr/article/25484833"
    ],
    "seen_titles": [
-    "[개장시황]코스피,반도체주강세에1.3%상승…코스닥은약보합",
     "엔비디아넘어빅테크자체AI칩확산…삼성·하이닉스HBM전략바뀐다",
     "화학상장기업브랜드평판2026년12월빅데이터…1위에코프로·2위LG화...",
     "[속보]SK하이닉스,5%대상승하며140만원대회복…22일거래일만",
@@ -3166,10 +3161,11 @@
     "SK온,중국창저우법인690억에매각…생산능력최적화일환",
     "SK하이닉스,60조규모미국낸드플래시공장건설계획철회",
     "\"SK하이닉스,미뉴욕주'450억달러규모'반도체공장계획철회\"",
-    "“SK하이닉스,450억달러규모美뉴욕낸드공장건설계획철회”"
+    "“SK하이닉스,450억달러규모美뉴욕낸드공장건설계획철회”",
+    "美언론“SK하이닉스,뉴욕주60조낸드공장건설계획철회”"
    ],
    "initialized": true,
-   "last_run": "2026-12-05T01:20:25.745335+09:00"
+   "last_run": "2026-12-05T01:25:21.604066+09:00"
   }
  },
  "press_names": {
