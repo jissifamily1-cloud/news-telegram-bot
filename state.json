@@ -286,12 +286,17 @@
     [
      "2026-12-05T08:05:21.851900+09:00",
      "무슨 활동 지적 2명 내용 마지막 의견 7건 11월"
+    ],
+    [
+     "2026-12-05T08:10:31.770463+09:00",
+     "블랙 먼데이 코인 공포 확산 증시 폭락"
+    ],
+    [
+     "2026-12-05T08:10:31.770463+09:00",
+     "KRX 거래증거금률 인상 상향 최대폭 기초자산 반도체"
     ]
    ],
    "seen_urls": [
-    "https://www.newsis.com/view/NISX20261204_0003895447",
-    "https://www.newsis.com/view/NISX20261204_0003895600",
-    "https://www.newsis.com/view/NISX20261204_0003895388",
     "https://www.hankyung.com/article/2026120491276",
     "https://www.ajunews.com/view/20261204093824900",
     "https://www.yna.co.kr/view/AKR20261203171900530?input=1195m",
@@ -1788,12 +1793,12 @@
     "https://basketkorea.com/news/newsview.php?ncode=1065543778391102",
     "https://it.chosun.com/news/articleView.html?idxno=3000000002641",
     "https://www.yna.co.kr/view/AKR20261204143400008?input=1195m",
-    "https://www.womaneconomy.co.kr/news/articleView.html?idxno=261938"
+    "https://www.womaneconomy.co.kr/news/articleView.html?idxno=261938",
+    "https://www.g-enews.com/view.php?ud=20261205080434505fbbec65dfb_1",
+    "http://www.newskr.kr/news/articleView.html?idxno=108587",
+    "https://news.einfomax.co.kr/news/articleView.html?idxno=4448169"
    ],
    "seen_titles": [
-    "수출1조달러유공자에628점포상…삼전닉스부사장금탑훈장",
-    "산업부,무역의날맞아수출1조弗주역628명포상",
-    "이대통령,무역의날기념식참석…'수출1조달러'무역인격려",
     "삼성·SK등10대그룹,내년청년5만명키운다…'K-뉴딜아카데미'5배...",
     "'젠슨황악재'끝났나…\"정책發업종순환매주목\"[분석+]",
     "정부-10대그룹,내년K-뉴딜아카데미확대운영위해머리맞대",
@@ -3290,10 +3295,13 @@
     "[BK프리뷰]이겨도불안한소노,정관장은그틈을파고들까?",
     "ESS로살아나는K배터리…美보조금빼도돈벌까",
     "[머니플로우]최근증시반등에예탁금90조원회복…추가증가는미지수",
-    "[여경코멘토]11월마지막주2명활동···지적·의견7건무슨내용..."
+    "[여경코멘토]11월마지막주2명활동···지적·의견7건무슨내용...",
+    "솔리다임,59조원규모뉴욕낸드공장철회…SK하이닉스미국낸드투...",
+    "美증시·코인폭락…'블랙먼데이'공포확산",
+    "'KRX반도체'거래증거금률2.8%p인상…전기초자산중최대폭상향"
    ],
    "initialized": true,
-   "last_run": "2026-12-05T08:05:21.851900+09:00"
+   "last_run": "2026-12-05T08:10:31.770463+09:00"
   }
  },
  "press_names": {
