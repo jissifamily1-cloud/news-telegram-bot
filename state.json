@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-05T01:50:34.730180+09:00",
-     "증시 매도 코스닥 충격 사이드카 오픈AI 덮쳤다 코스피"
-    ],
-    [
      "2026-12-05T01:55:32.845648+09:00",
      "암초 오픈AI 이번엔 덜컹 가나싶더니"
     ],
@@ -246,11 +242,13 @@
     [
      "2026-12-05T07:25:19.896513+09:00",
      "이벤트 SKT 체험 진행 갤럭시 스마트폰 연말"
+    ],
+    [
+     "2026-12-05T07:55:20.397934+09:00",
+     "SK이터닉스 애프터마켓서는 300원 3만2 하락"
     ]
    ],
    "seen_urls": [
-    "https://www.sedaily.com/article/20122709",
-    "https://biz.newdaily.co.kr/site/data/html/2026/12/04/2026120450069.html",
     "https://view.asiae.co.kr/article/2026120410025782675",
     "https://www.joongangenews.com/news/articleView.html?idxno=568829",
     "https://www.ajunews.com/view/20261204090510766",
@@ -1748,11 +1746,11 @@
     "http://www.joseilbo.com/news/news_read.php?uid=581166&class=17",
     "https://www.slist.kr/news/articleView.html?idxno=787326",
     "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065566293887918",
-    "https://m.sports.naver.com/basketball/article/065/0000305580"
+    "https://m.sports.naver.com/basketball/article/065/0000305580",
+    "https://www.etoday.co.kr/news/view/2657209",
+    "https://www.cbci.co.kr/news/articleView.html?idxno=633606"
    ],
    "seen_titles": [
-    "SK텔레콤·삼성전자,연말맞아갤럭시최신제품체험프로모션실시",
-    "SK해운,‘K-LNG’로사명변경…“아시아최대LNG선사목표”",
     "수출1조달러시대연무역인628명포상…삼성전자'2000억불탑'",
     "정부·10대그룹,K-뉴딜아카데미확대…내년청년5만명지원",
     "SK하이닉스주가,12월4일장중1,409,000원5.39퍼센트상승",
@@ -3250,10 +3248,12 @@
     "솔리다임,美60조낸드공장접었다…SK하이닉스,대중규제에발목",
     "\"SK하이닉스,美뉴욕주60조원규모낸드공장계획철회\"",
     "엔비디아7%대급락·비트코인5만달러붕괴…AI악재에위험자산흔들...",
-    "희한하게3쿼터에약한KCC,25점차역전패빌미"
+    "희한하게3쿼터에약한KCC,25점차역전패빌미",
+    "SK하이닉스,60조원규모美뉴욕낸드공장백지화…다롄장비수출허가...",
+    "SK이터닉스6%대하락…애프터마켓서는3만2,300원"
    ],
    "initialized": true,
-   "last_run": "2026-12-05T07:50:25.989576+09:00"
+   "last_run": "2026-12-05T07:55:20.397934+09:00"
   }
  },
  "press_names": {
