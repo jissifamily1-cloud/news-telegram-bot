@@ -389,9 +389,6 @@
     ]
    ],
    "seen_urls": [
-    "https://www.mediapen.com/news/view/1142356",
-    "http://www.hansbiz.co.kr/news/articleView.html?idxno=890397",
-    "https://www.yna.co.kr/view/AKR20261204037400003?input=1195m",
     "http://www.4th.kr/news/articleView.html?idxno=2123398",
     "http://www.newskr.kr/news/articleView.html?idxno=108545",
     "https://www.ezyeconomy.com/news/articleView.html?idxno=242491",
@@ -1888,12 +1885,12 @@
     "https://www.newspim.com/news/view/20261204001180",
     "http://www.newskr.kr/news/articleView.html?idxno=108585",
     "https://www.mt.co.kr/world/2026/12/04/2026120422493971885",
-    "http://www.yonhapnewstv.co.kr/news/AKR20261204230059xDu"
+    "http://www.yonhapnewstv.co.kr/news/AKR20261204230059xDu",
+    "https://www.chosun.com/economy/int_economy/2026/12/04/WHXC4EUKJBEPPBRALBOQ23DKNA/",
+    "https://www.sedaily.com/article/20123086",
+    "https://www.khan.co.kr/article/202612042305001"
    ],
    "seen_titles": [
-    "코스피,외인'사자'에7일째상승…장초반5600선회복[개장시황]",
-    "[미르의알기쉬운비즈니스]GPU만빨라선안된다…AI데이터센터가‘빛...",
-    "SK이노베이션,핵심경영진46%교체…에너지솔루션조직신설",
     "\"글로벌낸드3분기매출23%증가,역대최고…삼성전자1위\"",
     "[산업소식]NCAI,글로벌AI게임플랫폼'Verse8'과협력",
     "반도체가끌어올린코스피5600선…코스닥은'찬바람'",
@@ -3390,10 +3387,13 @@
     "SK하이닉스美자회사,뉴욕낸드공장건설계획철회…美대중수출통...",
     "코스피5%·코스닥6%폭락…반도체·로봇주'검은금요일'",
     "SK하이닉스60조원美공장백지화…\"트럼프中때리려다일자리날렸다...",
-    "로이터\"SK하이닉스,美뉴욕주450억달러낸드공장계획철회\""
+    "로이터\"SK하이닉스,美뉴욕주450억달러낸드공장계획철회\"",
+    "SK하이닉스,뉴욕주450억달러낸드공장계획철회…中다롄장비반입...",
+    "SK하이닉스,美뉴욕주450억달러낸드공장계획철회",
+    "로이터“SK하이닉스,뉴욕주450억달러낸드플래시공장계획철회”"
    ],
    "initialized": true,
-   "last_run": "2026-12-04T23:05:25.708004+09:00"
+   "last_run": "2026-12-04T23:10:25.798492+09:00"
   }
  },
  "press_names": {
