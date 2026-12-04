@@ -102,11 +102,17 @@
     [
      "2026-12-05T03:20:29.073645+09:00",
      "상장 2조 최대주주 간접 키옥시아 SK하이닉스 되는"
+    ],
+    [
+     "2026-12-05T04:05:21.036803+09:00",
+     "산업 바라는 당국 육성보다 금융 사고 치기만"
+    ],
+    [
+     "2026-12-05T04:05:21.036803+09:00",
+     "공급망 노사 대만 협상 결렬에 격화 갈등 마이크론 메모리 3차 긴장"
     ]
    ],
    "seen_urls": [
-    "http://www.kdfnews.com/news/articleView.html?idxno=191804",
-    "https://new.dailypharm.com/user/news/345366?REFERER=NP",
     "https://www.newsis.com/view/NISX20261204_0003895512",
     "http://www.beyondpost.co.kr/view.php?ud=202612040931472564be44c0aacd_30",
     "https://www.seoulfn.com/news/articleView.html?idxno=644916",
@@ -1604,11 +1610,11 @@
     "https://www.joongangenews.com/news/articleView.html?idxno=569026",
     "https://www.the-today.com/news/articleView.html?idxno=94580",
     "http://www.issuenbiz.com/news/articleView.html?idxno=82353",
-    "https://www.the-today.com/news/articleView.html?idxno=94582"
+    "https://www.the-today.com/news/articleView.html?idxno=94582",
+    "https://biz.chosun.com/opinion/desk_column/2026/12/05/J5VII2TTBBFFZHBELTXA4ZOQT4/",
+    "https://www.jemin.com/news/articleView.html?idxno=850020"
    ],
    "seen_titles": [
-    "코스피,반도체강세에5,600선돌파...삼전·닉스7거래일연속상승",
-    "진학사캐치,겨울방학직무교육모집정보공개…AI∙로봇∙보안실무...",
     "SK바팜,오파칼림도입거래종결…\"뇌전증신약포트폴리오강화\"",
     "코스피,美반도체훈풍에5600선탈환…7거래일연속상승",
     "코스피,美반도체주훈풍에장초반1%대상승…5600선회복",
@@ -3106,10 +3112,12 @@
     "[종합]SK하이닉스,美뉴욕낸드공장계획철회…인디애나HBM투자는지...",
     "[투데이온]솔리다임,뉴욕낸드60조투자접었다…다롄장비불허에I...",
     "[뉴스이슈&비즈]부천~강남18분·서울~고흥141분…103조원철도망대개...",
-    "[투데이온]SK하이닉스간접최대주주되는날…키옥시아,美상장·2.2조..."
+    "[투데이온]SK하이닉스간접최대주주되는날…키옥시아,美상장·2.2조...",
+    "[데스크칼럼]산업육성보다사고안치기만바라는금융당국",
+    "마이크론,대만노사갈등격화…3차협상결렬에메모리공급망긴장"
    ],
    "initialized": true,
-   "last_run": "2026-12-05T04:00:44.237649+09:00"
+   "last_run": "2026-12-05T04:05:21.036803+09:00"
   }
  },
  "press_names": {
