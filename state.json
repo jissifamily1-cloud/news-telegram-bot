@@ -297,10 +297,6 @@
     ]
    ],
    "seen_urls": [
-    "https://www.hankyung.com/article/2026120491276",
-    "https://www.ajunews.com/view/20261204093824900",
-    "https://www.yna.co.kr/view/AKR20261203171900530?input=1195m",
-    "https://www.chosun.com/economy/industry-company/2026/12/04/4RSKIKKQYFG5FJHRW7THOEXA6Y/",
     "https://www.womentimes.co.kr/news/articleView.html?idxno=108524",
     "https://www.edaily.co.kr/News/Read?newsId=02292726645675240&mediaCodeNo=257",
     "https://www.hankyung.com/article/2026120492446",
@@ -1796,13 +1792,13 @@
     "https://www.womaneconomy.co.kr/news/articleView.html?idxno=261938",
     "https://www.g-enews.com/view.php?ud=20261205080434505fbbec65dfb_1",
     "http://www.newskr.kr/news/articleView.html?idxno=108587",
-    "https://news.einfomax.co.kr/news/articleView.html?idxno=4448169"
+    "https://news.einfomax.co.kr/news/articleView.html?idxno=4448169",
+    "https://www.jasm.co.kr/news/view/327488/?sc=Naver",
+    "https://www.yna.co.kr/view/AKR20261205018400007?input=1195m",
+    "https://www.getnews.co.kr/news/articleView.html?idxno=889641",
+    "http://www.choicenews.co.kr/news/articleView.html?idxno=173801"
    ],
    "seen_titles": [
-    "삼성·SK등10대그룹,내년청년5만명키운다…'K-뉴딜아카데미'5배...",
-    "'젠슨황악재'끝났나…\"정책發업종순환매주목\"[분석+]",
-    "정부-10대그룹,내년K-뉴딜아카데미확대운영위해머리맞대",
-    "정부,삼성·SK등10대그룹과'K-뉴딜'간담회…운영확대요청",
     "수출1조달러韓,‘중상주의’벗어나‘상생성장’닻올린다",
     "SKT,즐거운성탄·연말앞두고즐거운갤럭시체험이벤트진행",
     "李대통령,오늘무역의날기념식참석…수출1조달러·세계4강도약격...",
@@ -3298,10 +3294,14 @@
     "[여경코멘토]11월마지막주2명활동···지적·의견7건무슨내용...",
     "솔리다임,59조원규모뉴욕낸드공장철회…SK하이닉스미국낸드투...",
     "美증시·코인폭락…'블랙먼데이'공포확산",
-    "'KRX반도체'거래증거금률2.8%p인상…전기초자산중최대폭상향"
+    "'KRX반도체'거래증거금률2.8%p인상…전기초자산중최대폭상향",
+    "[부동산캘린더]다음주전국9666가구분양…세종스마트시티엘수자인...",
+    "'이한범선발'브루게,베베런에1-2패배…벨기에컵16강탈락",
+    "AI인프라주,오픈AI·엔비디아악재여파로급락",
+    "SK솔리다임,59조원대美뉴욕주공장계획철회"
    ],
    "initialized": true,
-   "last_run": "2026-12-05T08:10:31.770463+09:00"
+   "last_run": "2026-12-05T08:15:26.185574+09:00"
   }
  },
  "press_names": {
