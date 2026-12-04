@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-04T14:15:27.326758+09:00",
-     "시장 최신 피부 데일리 선케어 스킨케어 동향 에서 보호 중국"
-    ],
-    [
      "2026-12-04T14:20:26.599573+09:00",
      "매도 SK하이닉스 코스닥 사이드카 급락"
     ],
@@ -898,11 +894,17 @@
     [
      "2026-12-04T20:10:27.284827+09:00",
      "136억원 멕시코 자회사 수주 혈액제제 SK디스커버리 SK플라즈마"
+    ],
+    [
+     "2026-12-04T20:15:33.431358+09:00",
+     "쇼크 뛰다 오픈AI 수익성 급반전"
+    ],
+    [
+     "2026-12-04T20:15:33.431358+09:00",
+     "양준혁 배트까지 헐크 유니폼에 야구 발달장애인 이만수 1500만"
     ]
    ],
    "seen_urls": [
-    "https://www.jasm.co.kr/news/view/327377/?sc=Naver",
-    "https://www.news2day.co.kr/article/20261204500044",
     "https://www.kmib.co.kr/article/20261204500032",
     "http://www.hansbiz.co.kr/news/articleView.html?idxno=890373",
     "http://www.worktoday.co.kr/news/articleView.html?idxno=93176",
@@ -2400,11 +2402,11 @@
     "https://www.mydaily.co.kr/page/view/2026120418395392403",
     "https://www.edaily.co.kr/News/Read?newsId=04293526645675240&mediaCodeNo=257",
     "https://www.etoday.co.kr/news/view/2657179",
-    "https://www.financialpost.co.kr/news/articleView.html?idxno=305133"
+    "https://www.financialpost.co.kr/news/articleView.html?idxno=305133",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878441&plink=ORI&cooper=NAVER",
+    "https://www.nbntv.co.kr/news/articleView.html?idxno=4028486"
    ],
    "seen_titles": [
-    "“눈이즐거운날되길”SK가손꼽아기다리는D-DAY",
-    "SK해운,'K-LNG'로사명변경…'글로벌3위권LNG선사'목표",
     "“코스피,추가상승시험대…5,700선추세전환분기점”<신한證>",
     "골드만삭스‘마이크론’투자의견상향에…메모리반도체주급반등",
     "SK해운,'K-LNG'로사명변경…가스선43척체제로",
@@ -3902,10 +3904,12 @@
     "'미쳤다'구자욱308억초대형투자→FA박성한놓친다고?'NO'...SSG의'치...",
     "SK온,中창저우합작법인지분매각…옌청에생산집중",
     "SK온,中창저우법인지분매각⋯생산거점3곳서1곳으로",
-    "SK디스커버리자회사SK플라즈마㈜,멕시코136억원혈액제제수주"
+    "SK디스커버리자회사SK플라즈마㈜,멕시코136억원혈액제제수주",
+    "3%뛰다-5%급반전…오픈AI수익성'쇼크'",
+    "'헐크'이만수유니폼에양준혁배트까지…발달장애인야구,1500만원..."
    ],
    "initialized": true,
-   "last_run": "2026-12-04T20:10:27.284827+09:00"
+   "last_run": "2026-12-04T20:15:33.431358+09:00"
   }
  },
  "press_names": {
