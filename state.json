@@ -4,14 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-04T11:55:19.594350+09:00",
-     "단계부터 SK바사 동반 분산 재무 투자 BD 부담 발탁 개발 책임자"
-    ],
-    [
-     "2026-12-04T11:55:19.594350+09:00",
-     "취약점 국내 12년간 잠복한 커널 NFS 리눅스 피해는 서버"
-    ],
-    [
      "2026-12-04T12:00:41.819275+09:00",
      "일주일 ETF 수익률 질주 삼성자산운용 AI전력"
     ],
@@ -1018,16 +1010,17 @@
     [
      "2026-12-04T17:50:26.969174+09:00",
      "삼성전자 2000불 역사 메모리로"
+    ],
+    [
+     "2026-12-04T17:55:19.908793+09:00",
+     "오픈AI 투자생태계 검은 악재 불러온 시험대에 금요일"
+    ],
+    [
+     "2026-12-04T17:55:19.908793+09:00",
+     "하학열 무인기종합타운 조성해 고성군수 기업유치"
     ]
    ],
    "seen_urls": [
-    "https://www.etoday.co.kr/news/view/2656753",
-    "https://www.etoday.co.kr/news/view/2656754",
-    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511045",
-    "https://www.youthdaily.co.kr/news/article.html?no=230730",
-    "https://www.youthdaily.co.kr/news/article.html?no=230709",
-    "https://www.edaily.co.kr/News/Read?newsId=01833526645675240&mediaCodeNo=257",
-    "https://view.asiae.co.kr/article/2026120408010018041",
     "https://www.rcast.co.kr/news/articleView.html?idxno=32242",
     "http://www.newsdream.kr/news/articleView.html?idxno=123472",
     "https://biz.newdaily.co.kr/site/data/html/2026/12/04/2026120450018.html",
@@ -2520,16 +2513,16 @@
     "https://www.hankyung.com/article/2026120406361",
     "https://www.mk.co.kr/article/12226445",
     "https://www.mk.co.kr/article/12226431",
-    "https://www.sedaily.com/article/20122995"
+    "https://www.sedaily.com/article/20122995",
+    "https://www.interfootball.co.kr/news/articleView.html?idxno=699933",
+    "https://www.wikileaks-kr.org/news/articleView.html?idxno=195798",
+    "http://www.yonhapnewstv.co.kr/news/MYH20261204175233vbs",
+    "https://www.onews.tv/news/articleView.html?idxno=293267",
+    "http://www.00news.co.kr/news/articleView.html?idxno=108650",
+    "https://www.peoplewatch.co.kr/article/view/ppw202612040006",
+    "https://www.idomin.com/news/articleView.html?idxno=2021367"
    ],
    "seen_titles": [
-    "골드만삭스'마이크론중립→매수'상향...메모리주급반등",
-    "[오늘의투자전략]젠슨황리스크에도美반도체강세…\"국내증시수...",
-    "밸류파인더“엠플러스,전고체배터리양산장비수주성과…글로벌방...",
-    "위성영상AI안보가치커진다…쎄트렉아이·한화시스템수혜'촉각'",
-    "주가는'반등',거래는'뒷걸음'…증안펀드發증권주들,실적기반주주...",
-    "공개매수이어주식교환\"속도\"...SK,SK에코플랜트완전자회사편입\"막...",
-    "메모리호황지속되나…월가,마이크론투자의견상향",
     "[클릭e종목]\"엠플러스,방산·전고체배터리로수주다변화…글로벌공...",
     "'용인반도체클러스터라온프라이빗파크원'SK하이닉스최인접입지'눈...",
     "최태원의'뚝심'이바꿔놓은SK'글로벌위상'…AI·에너지로시장더...",
@@ -4022,10 +4015,17 @@
     "소원을말해봐…AI지니'피클'돌풍",
     "반도체벨트~강남잇는광역철도신설…성남·용인집값'호재'",
     "\"반도체오염수99.999%제거해초순수만들죠\"",
-    "삼성전자첫‘2000불탑’AI메모리로새역사"
+    "삼성전자첫‘2000불탑’AI메모리로새역사",
+    "'K리그1첫시즌유종의미거둔다!'부천,제주상대리그첫승도전…...",
+    "[뱅크NOW]KB국민은행·신한은행·하나금융·하나은행·우리금융·우리...",
+    "코스피·코스닥,오픈AI쇼크에5%대급락마감",
+    "세종뮤지엄갤러리,'돌'로우주·생명의근원탐구한조동원개인전개...",
+    "['클릭'증시]오픈AI매출정체충격...코스피5%대급락",
+    "'검은금요일'불러온오픈AI악재…AI투자생태계또시험대에",
+    "하학열고성군수\"무인기종합타운조성해기업유치\""
    ],
    "initialized": true,
-   "last_run": "2026-12-04T17:50:26.969174+09:00"
+   "last_run": "2026-12-04T17:55:19.908793+09:00"
   }
  },
  "press_names": {
