@@ -4,14 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-05T01:35:21.905847+09:00",
-     "매달리다 한국 생산성 30년 저성장 돈풀기 일본 접어든 잃어버린"
-    ],
-    [
-     "2026-12-05T01:40:29.820982+09:00",
-     "다들 낸대요 4만 상가는 텅텅 눈물 시대에도 달러 월세도"
-    ],
-    [
      "2026-12-05T01:45:26.268432+09:00",
      "금자탑 수출 삼성전자 세운 2000억"
     ],
@@ -261,8 +253,6 @@
     ]
    ],
    "seen_urls": [
-    "https://www.econovill.com/news/articleView.html?idxno=759590",
-    "https://www.newsian.co.kr/news/articleView.html?idxno=102621",
     "https://www.news2day.co.kr/article/20261204500079",
     "https://www.pointe.co.kr/news/articleView.html?idxno=88876",
     "https://www.sedaily.com/article/20122709",
@@ -1760,11 +1750,11 @@
     "http://www.breaknews.com/1257054",
     "https://sports.khan.co.kr/article/202612050727003?pt=nv",
     "https://www.munhwa.com/article/11636439",
-    "http://www.4th.kr/news/articleView.html?idxno=2123489"
+    "http://www.4th.kr/news/articleView.html?idxno=2123489",
+    "http://www.joseilbo.com/news/news_read.php?uid=581166&class=17",
+    "https://www.slist.kr/news/articleView.html?idxno=787326"
    ],
    "seen_titles": [
-    "[JB프리뷰]안방서강한KCC,칸터봉쇄해야홈5연승노릴수있다",
-    "SK네트웍스,AI전환조직개편…나무엑스개발자인텔리전스랩합류",
     "[핫스톡]마이크론훈풍에삼성전자4%·SK하이닉스6%↑",
     "[N2증시풍향계]라닉스·엑스게이트등양자보안株급등…삼성에스디...",
     "SK텔레콤·삼성전자,연말맞아갤럭시최신제품체험프로모션실시",
@@ -3262,10 +3252,12 @@
     "SKT,연말갤럭시스마트폰체험이벤트진행",
     "팀스파르타,‘AI캠퍼스’모집목표초과달성···2027년지방진출...",
     "“SK하이닉스,美60조원규모낸드공장계획철회”",
-    "SK하이닉스,美60조원낸드공장건설철회…中장비반입규제여파"
+    "SK하이닉스,美60조원낸드공장건설철회…中장비반입규제여파",
+    "솔리다임,美60조낸드공장접었다…SK하이닉스,대중규제에발목",
+    "\"SK하이닉스,美뉴욕주60조원규모낸드공장계획철회\""
    ],
    "initialized": true,
-   "last_run": "2026-12-05T07:35:19.947163+09:00"
+   "last_run": "2026-12-05T07:40:30.131719+09:00"
   }
  },
  "press_names": {
