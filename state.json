@@ -4,14 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-04T14:50:25.885644+09:00",
-     "4일 일정 순위 프로농구 경기 채널 현재 중계"
-    ],
-    [
-     "2026-12-04T14:50:25.885644+09:00",
-     "10대 신입생 그룹의 직업대학 5만 내년에 삼성"
-    ],
-    [
      "2026-12-04T14:55:22.173256+09:00",
      "전국보일러설비협회 봉사활동 주거환경 성남지부 개선 취약계층"
     ],
@@ -830,10 +822,13 @@
     [
      "2026-12-04T20:40:25.474616+09:00",
      "7일만 과도하게 반영 꺾여 삼전닉스 상승세 현재 시장 비관론 주가"
+    ],
+    [
+     "2026-12-04T20:50:28.407047+09:00",
+     "비즈니스포스트 아침의 주요기사"
     ]
    ],
    "seen_urls": [
-    "https://www.pointe.co.kr/news/articleView.html?idxno=88872",
     "https://www.newsian.co.kr/news/articleView.html?idxno=102610",
     "https://www.ajunews.com/view/20261204085234727",
     "https://www.news1.kr/industry/general-industry/6375868",
@@ -2332,10 +2327,10 @@
     "https://imnews.imbc.com/replay/2026/nwdesk/article/6871079_37004.html",
     "https://www.sentv.co.kr/article/view/sentv202612030032",
     "http://www.newsfc.co.kr/news/articleView.html?idxno=82983",
-    "https://www.mediaus.co.kr/news/articleView.html?idxno=319389"
+    "https://www.mediaus.co.kr/news/articleView.html?idxno=319389",
+    "https://www.businesspost.co.kr/BP?command=article_view&num=453779"
    ],
    "seen_titles": [
-    "SK네트웍스,AI사업추진부문신설…AI중심사업지주회사전환속도",
     "SK네트웍스,AI사업추진부문·인텔리전스랩신설…2027년조직개편·임...",
     "겨울방학교육생모집활발…KBS미디어·SK쉴더스·한화로보틱스등참...",
     "[마켓프리뷰]美반도체훈풍에코스피상승출발전망…7거래일연속...",
@@ -3834,10 +3829,11 @@
     "\"앵커도책내셨죠?미안하지만‥\"딸깍한번에신뢰'우르르'",
     "안성고삼저수지우회방류가닥…갈등새국면",
     "삼전닉스,7일만상승세꺾여...시장\"현재주가,비관론과도하게반영...",
-    "코스피5%급락…오픈AI성장둔화에반도체주직격탄"
+    "코스피5%급락…오픈AI성장둔화에반도체주직격탄",
+    "[12월5일자]비즈니스포스트아침의주요기사"
    ],
    "initialized": true,
-   "last_run": "2026-12-04T20:45:31.293671+09:00"
+   "last_run": "2026-12-04T20:50:28.407047+09:00"
   }
  },
  "press_names": {
