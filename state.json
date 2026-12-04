@@ -114,11 +114,17 @@
     [
      "2026-12-05T04:55:21.494691+09:00",
      "매출 급락 반도체 부진 엔비디아 쇼크에 오픈AI"
+    ],
+    [
+     "2026-12-05T05:05:20.188298+09:00",
+     "철회 뉴욕주 450억달러 계획 낸드 SK하이닉스 공장"
+    ],
+    [
+     "2026-12-05T05:05:20.188298+09:00",
+     "정부보다 부진 소비 고용 정부"
     ]
    ],
    "seen_urls": [
-    "https://www.seoulfn.com/news/articleView.html?idxno=644916",
-    "https://www.newsis.com/view/NISX20261204_0003895475",
     "https://www.newscj.com/news/articleView.html?idxno=3454621",
     "https://ditoday.com/%ed%8c%80%ec%8a%a4%ed%8c%8c%eb%a5%b4%ed%83%80-ai-%ec%ba%a0%ed%8d%bc%ec%8a%a4-%ec%b2%ab%ed%95%b4-%eb%aa%a8%ec%a7%91%eb%a5%a0-121-1/",
     "https://www.sentv.co.kr/article/view/sentv202612040045",
@@ -1616,11 +1622,11 @@
     "https://biz.chosun.com/opinion/desk_column/2026/12/05/J5VII2TTBBFFZHBELTXA4ZOQT4/",
     "https://www.jemin.com/news/articleView.html?idxno=850020",
     "http://www.newsmp.com/news/articleView.html?idxno=259748",
-    "https://www.mediapen.com/news/view/1142601"
+    "https://www.mediapen.com/news/view/1142601",
+    "https://www.asiatoday.co.kr/kn/view.php?key=20261205010001989",
+    "https://www.ekn.kr/web/view.php?key=20261204021128360"
    ],
    "seen_titles": [
-    "코스피,美반도체주훈풍에장초반1%대상승…5600선회복",
-    "코스피,美반도체주강세에1%대상승출발···장초반5600선탈환",
     "역대급실적에도주가하락…삼전·닉스경영진,자사주매입으로'책임...",
     "[통신View]'AI글로벌확장'부터'체험·나눔'까지3색행보",
     "팀스파르타,'AI캠퍼스'첫해모집률121.1%",
@@ -3118,10 +3124,12 @@
     "[데스크칼럼]산업육성보다사고안치기만바라는금융당국",
     "마이크론,대만노사갈등격화…3차협상결렬에메모리공급망긴장",
     "KOSPIPharmaceuticalIndexMarketCapRisesbyKRW6.5TrillioninNove",
-    "[美증시특징주]반도체,오픈AI매출부진쇼크에급락…엔비디아·브..."
+    "[美증시특징주]반도체,오픈AI매출부진쇼크에급락…엔비디아·브...",
+    "SK하이닉스,뉴욕주450억달러낸드공장계획철회",
+    "[집중분석]李정부소비·고용尹정부보다부진"
    ],
    "initialized": true,
-   "last_run": "2026-12-05T05:00:42.119597+09:00"
+   "last_run": "2026-12-05T05:05:20.188298+09:00"
   }
  },
  "press_names": {
