@@ -118,11 +118,17 @@
     [
      "2026-12-05T05:15:38.216770+09:00",
      "SK에코플랜트머티리얼즈 강화한다 2027년 조직개편 성장동력"
+    ],
+    [
+     "2026-12-05T05:55:20.586107+09:00",
+     "SK에너지 논란 기름값 결정 국감에 섰나 과정"
+    ],
+    [
+     "2026-12-05T05:55:20.586107+09:00",
+     "SK하이닉스 삼성 투자 132조 긴장 TSMC 추가 기대"
     ]
    ],
    "seen_urls": [
-    "https://www.greened.kr/news/articleView.html?idxno=356414",
-    "https://www.straightnews.co.kr/news/articleView.html?idxno=316952",
     "https://www.smartbizn.com/news/articleView.html?idxno=161504",
     "https://wemakenews.co.kr/news/view.php?no=27011",
     "https://www.dailian.co.kr/news/view/1723393/?sc=Naver",
@@ -1620,11 +1626,11 @@
     "https://www.edaily.co.kr/News/Read?newsId=01203766645675568&mediaCodeNo=257",
     "https://www.joongangenews.com/news/articleView.html?idxno=569027",
     "https://biz.sbs.co.kr/article_hub/20000350975?division=NAVER",
-    "https://www.starnewskorea.com/sports/2026/12/05/2026120505443961067"
+    "https://www.starnewskorea.com/sports/2026/12/05/2026120505443961067",
+    "http://www.rightknow.co.kr/news/articleView.html?idxno=35529",
+    "https://www.edaily.co.kr/News/Read?newsId=01213606645675568&mediaCodeNo=257"
    ],
    "seen_titles": [
-    "SK해운,'K-LNG'로새출발…\"친환경가스선사로도약\"",
-    "코스피,반도체주강세에5600선회복…7거래일연속상승",
     "SK이노베이션,미래성장사업조직보강…임원46%교체",
     "코스피,반도체주강세에5600선돌파···7거래일연속상승",
     "SK네트웍스,AI사업추진부문신설…2027년조직개편·임원인사단행",
@@ -3122,10 +3128,12 @@
     "오직매출…IPO앞둔오픈AI,목표밑돌자AI주'흔들'",
     "[윤기자의뉴스툰]대한민국수출1조달러시대…삼성전자·SK하이닉스가...",
     "로이터\"SK하이닉스,美뉴욕주60조원규모낸드공장계획철회\"",
-    "\"최준용영입,기다리던희소식\"이현중떠나고고전한日챔피언,또한..."
+    "\"최준용영입,기다리던희소식\"이현중떠나고고전한日챔피언,또한...",
+    "[기획]SK에너지,왜국감에섰나…기름값결정과정논란",
+    "TSMC,美에132조추가투자…삼성'긴장'SK하이닉스'기대'"
    ],
    "initialized": true,
-   "last_run": "2026-12-05T05:50:29.788491+09:00"
+   "last_run": "2026-12-05T05:55:20.586107+09:00"
   }
  },
  "press_names": {
