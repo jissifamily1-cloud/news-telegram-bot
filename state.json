@@ -802,13 +802,17 @@
     [
      "2026-12-04T20:50:28.407047+09:00",
      "비즈니스포스트 아침의 주요기사"
+    ],
+    [
+     "2026-12-04T21:05:20.696908+09:00",
+     "코스피 동안 악몽 아침에 깨고 희망 꾼건가 6일 보니 꿈을"
+    ],
+    [
+     "2026-12-04T21:05:20.696908+09:00",
+     "오너 약진 젊은 시대 70년대 후반"
     ]
    ],
    "seen_urls": [
-    "https://www.news1.kr/industry/general-industry/6375868",
-    "https://www.g-enews.com/view.php?ud=202612040836085893fbbec65dfb_1",
-    "https://news.einfomax.co.kr/news/articleView.html?idxno=4448019",
-    "https://www.medipana.com/news/articleView.html?idxno=423340",
     "https://www.gukjenews.com/news/articleView.html?idxno=3772001",
     "https://www.getnews.co.kr/news/articleView.html?idxno=889530",
     "https://economist.co.kr/article/view/ecn202611300056",
@@ -2304,13 +2308,13 @@
     "https://www.mediaus.co.kr/news/articleView.html?idxno=319389",
     "https://www.businesspost.co.kr/BP?command=article_view&num=453779",
     "http://www.kjdaily.com/article.php?aid=1796385029694517276",
-    "http://www.yonhapnewstv.co.kr/news/MYH202612042055495wb"
+    "http://www.yonhapnewstv.co.kr/news/MYH202612042055495wb",
+    "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612040072&t=NN",
+    "http://www.enewstoday.co.kr/news/articleView.html?idxno=2501112",
+    "https://www.etnews.com/20261204000340",
+    "https://www.mk.co.kr/article/12220097"
    ],
    "seen_titles": [
-    "[마켓프리뷰]美반도체훈풍에코스피상승출발전망…7거래일연속...",
-    "SK네트웍스,AI전담조직신설…사업전환속도낸다",
-    "한국조선업3817만CGT수주…1만~1만3000명인력난",
-    "[증권가이모저모]'함구령'속시간번증안펀드",
     "코스피제약사에쏠리는기대감…코스닥바이오텍은새동력절실",
     "\"지역에서키운의사가지역을지킨다\"…경북도,국립의대시대활짝",
     "[인사]SK(주)임원",
@@ -3806,10 +3810,14 @@
     "코스피5%급락…오픈AI성장둔화에반도체주직격탄",
     "[12월5일자]비즈니스포스트아침의주요기사",
     "삼성전자·SK하이닉스거래대금70.5%급증…합산12.8조원",
-    "상승세였는데…오픈AI쇼크에코스피5%급락"
+    "상승세였는데…오픈AI쇼크에코스피5%급락",
+    "젠슨황의달라진입…중국밀수인정하고규제비판접었다",
+    "안성시,용인반도체클러스터방류수주민설명회개최…우회방류추진",
+    "6일동안꿈을꾼건가,깨고보니악몽…“아침에팔걸”코스피희망...",
+    "젊은오너시대…‘70년대후반’약진"
    ],
    "initialized": true,
-   "last_run": "2026-12-04T21:00:44.552220+09:00"
+   "last_run": "2026-12-04T21:05:20.696908+09:00"
   }
  },
  "press_names": {
