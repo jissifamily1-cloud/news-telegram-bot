@@ -4,14 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-05T08:10:31.770463+09:00",
-     "블랙 먼데이 코인 공포 확산 증시 폭락"
-    ],
-    [
-     "2026-12-05T08:10:31.770463+09:00",
-     "KRX 거래증거금률 인상 상향 최대폭 기초자산 반도체"
-    ],
-    [
      "2026-12-05T08:20:36.806542+09:00",
      "증권주 기대에 여력이 증안펀드 반등한 수혜 자금 가른다 수익구조"
     ],
@@ -366,10 +358,13 @@
     [
      "2026-12-05T14:05:20.416056+09:00",
      "현판 인증서 창출 일자리 수여 우수기업 용인특례시"
+    ],
+    [
+     "2026-12-05T14:15:24.290429+09:00",
+     "파크원 품은 용인반도체클러스터 라온프라이빗 하이닉스"
     ]
    ],
    "seen_urls": [
-    "https://www.ddaily.co.kr/page/view/2026120410283349659",
     "https://www.mediapen.com/news/view/1142413",
     "https://weeklytrade.co.kr/news/view.html?section=1&category=3&no=102573",
     "https://www.eroun.net/news/articleView.html?idxno=97572",
@@ -1868,10 +1863,10 @@
     "https://www.sedaily.com/article/20123029",
     "https://daily.hankooki.com/news/articleView.html?idxno=1432438",
     "https://www.joongangenews.com/news/articleView.html?idxno=569096",
-    "https://www.hidomin.com/news/articleView.html?idxno=732379"
+    "https://www.hidomin.com/news/articleView.html?idxno=732379",
+    "https://www.smartbizn.com/news/articleView.html?idxno=161612"
    ],
    "seen_titles": [
-    "SK해운,10조원규모가스선대구축...'K-LNG'로새출발",
     "SK해운,'K-LNG'로새출발…\"글로벌LNG운송시장선도하겠다\"",
     "코스피,외국인매수에5640선상승…SK하이닉스140만원돌파",
     "수출1조달러시대연K-무역…삼성전자,단일기업첫‘2000억불탑’",
@@ -3370,10 +3365,11 @@
     "모닝콜부터저녁식당예약까지…AI에이전트로어디까지해봤니?",
     "AI투심급변에상승세꺾인코스피...다음주FOMC향방'촉각'",
     "용인특례시,'일자리창출우수기업'인증서·현판수여",
-    "트럼프\"美에공장안지으면300%관세...SK하이닉스공장철회보도'오..."
+    "트럼프\"美에공장안지으면300%관세...SK하이닉스공장철회보도'오...",
+    "[현장]하이닉스품은용인반도체클러스터···라온프라이빗파크원견..."
    ],
    "initialized": true,
-   "last_run": "2026-12-05T14:10:26.070726+09:00"
+   "last_run": "2026-12-05T14:15:24.290429+09:00"
   }
  },
  "press_names": {
