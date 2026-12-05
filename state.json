@@ -470,10 +470,13 @@
     [
      "2026-12-05T12:15:30.792885+09:00",
      "주요뉴스 시각 12시"
+    ],
+    [
+     "2026-12-05T12:25:21.491045+09:00",
+     "공습 폭락했는데 24시간 코스피 증시 거래"
     ]
    ],
    "seen_urls": [
-    "https://tk.newdaily.co.kr/site/data/html/2026/12/04/2026120450097.html",
     "https://www.newscj.com/news/articleView.html?idxno=3454650",
     "http://www.hansbiz.co.kr/news/articleView.html?idxno=890462",
     "https://www.khan.co.kr/article/202612041040001",
@@ -1972,10 +1975,10 @@
     "http://www.kjdaily.com/article.php?aid=1796440387694513276",
     "http://www.kjdaily.com/article.php?aid=1796440321694531276",
     "https://www.fnnews.com/news/202612051149182683",
-    "https://www.ktv.go.kr/content/view?content_id=765127"
+    "https://www.ktv.go.kr/content/view?content_id=765127",
+    "https://www.ekn.kr/web/view.php?key=20261205021439177"
    ],
    "seen_titles": [
-    "[오늘증시]돌아온외인,다시반도체주워담는다…코스피7일째상승",
     "경북국립의대신설확정···안동,의료·바이오거점도약시동",
     "[농구]이정현결장한소노,안영준빠진SK와연장접전끝승리",
     "SK그룹,에너지계열임원전진배치…SK이노핵심보직46%교체",
@@ -3474,10 +3477,11 @@
     "반도체·AI전력ETF거래급증…SK하이닉스관련2.4조원",
     "삼성전자·SK하이닉스거래대금25%·66%↑…주간52조원육박",
     "\"손절·물타기하지말고버텨야\"…삼전닉스물린개미들에조언\"더빠...",
-    "이시각주요뉴스(26.12.05.12시)"
+    "이시각주요뉴스(26.12.05.12시)",
+    "“코스피5%폭락했는데”…美증시‘24시간거래’의공습[머니+]"
    ],
    "initialized": true,
-   "last_run": "2026-12-05T12:20:33.168681+09:00"
+   "last_run": "2026-12-05T12:25:21.491045+09:00"
   }
  },
  "press_names": {
