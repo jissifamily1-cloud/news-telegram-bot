@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-05T13:20:27.307957+09:00",
-     "관세 겨냥했나 안지으면 트럼프 공장 하이닉스"
-    ],
-    [
      "2026-12-05T13:40:27.356273+09:00",
      "루머로만 들었다 전북 세르지우 벤투 감독 부임설에 제주SK"
     ],
@@ -277,7 +273,6 @@
     ]
    ],
    "seen_urls": [
-    "https://www.news2day.co.kr/article/20261204500166",
     "https://www.mediawatch.kr/news/article.html?no=262008",
     "https://en.yna.co.kr/view/AEN20261204003500320?input=2106m",
     "https://www.yna.co.kr/view/AKR20261204075600008?input=1195m",
@@ -1776,10 +1771,10 @@
     "https://m.sports.naver.com/basketball/article/065/0000305657",
     "https://m.sports.naver.com/basketball/article/065/0000305659",
     "https://m.sports.naver.com/basketball/article/065/0000305658",
-    "http://www.rookie.co.kr/news/articleView.html?idxno=131794"
+    "http://www.rookie.co.kr/news/articleView.html?idxno=131794",
+    "https://m.sports.naver.com/basketball/article/065/0000305660"
    ],
    "seen_titles": [
-    "[공시Pick]테크윙,삼성전자와85억규모HBM검사장비공급계약에1%대...",
     "SK하이닉스,1개월만에140만선돌파...‘150만원·시총1000조’눈앞",
     "Seoulsharesupover1pctlateFri.morningonstrongtechgains",
     "코스피,7거래일째오르며5,600선안착시도…상승탄력다소둔화",
@@ -3278,10 +3273,11 @@
     "‘첫경기에5반칙퇴장’이채형의혹독한데뷔",
     "[오늘의농구장여신]DB치어리더'승리의함성을외쳐요'",
     "‘4쿼터의아쉬움’3연패수렁에빠진이규섭감독",
-    "원정길에서승리챙긴전희철감독\"준비했던대로잘풀었다\""
+    "원정길에서승리챙긴전희철감독\"준비했던대로잘풀었다\"",
+    "'4쿼터26-7'전희철감독\"김명진,잘했다\""
    ],
    "initialized": true,
-   "last_run": "2026-12-05T19:15:32.378726+09:00"
+   "last_run": "2026-12-05T19:20:28.573694+09:00"
   }
  },
  "press_names": {
