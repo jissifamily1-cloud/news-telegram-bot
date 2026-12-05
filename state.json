@@ -406,11 +406,13 @@
     [
      "2026-12-05T09:50:24.372195+09:00",
      "적으로 수석코치 포르투갈 만난다 K리그서 매체 국대 한국 감독과"
+    ],
+    [
+     "2026-12-05T09:55:20.523940+09:00",
+     "기술주 AMD 하락 미국 급락 줄줄이 마이크론"
     ]
    ],
    "seen_urls": [
-    "http://www.newsbrite.net/news/articleView.html?idxno=201929",
-    "https://www.koreaittimes.com/news/articleView.html?idxno=159762",
     "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612031723146930935",
     "https://www.webeconomy.co.kr/news/articleView.html?idxno=2402338",
     "https://www.seoulfn.com/news/articleView.html?idxno=644938",
@@ -1908,11 +1910,11 @@
     "https://view.asiae.co.kr/article/2026120509441050577",
     "https://www.financialpost.co.kr/news/articleView.html?idxno=305168",
     "https://www.mediapen.com/news/view/1142591",
-    "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=101794"
+    "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=101794",
+    "https://www.kukinews.com/article/view/kuk202612050001",
+    "https://www.cbci.co.kr/news/articleView.html?idxno=633680"
    ],
    "seen_titles": [
-    "상승세탄코스피…돌아온외국인7조원'폭풍매수'",
-    "SK에코플랜트,AI인프라확장위한조직개편실시",
     "SK해운,'K-LNG'로새출발…글로벌가스수송전문기업도약",
     "내년‘K-뉴딜아카데미’5만명규모확대…예산올해比5배",
     "SK그룹,2027년조직개편·임원인사…AI·에너지솔루션역량집중",
@@ -3410,10 +3412,12 @@
     "오픈AI성장둔화에AI인프라주급락…뉴욕증시기술주투매",
     "[FPnews]Fed'sInflationFightOvershadowsU.S.JobsShock,PuttingK",
     "널뛰는코스피,다음주美FOMC에쏠린눈",
-    "전한국국대감독과수석코치,K리그서적으로만난다…포르투갈매체..."
+    "전한국국대감독과수석코치,K리그서적으로만난다…포르투갈매체...",
+    "SK하이닉스,美59조원낸드공장투자접나…뉴욕주“철회”·회사“확...",
+    "[속보]마이크론4.47%·AMD8.01%급락…미국기술주줄줄이하락"
    ],
    "initialized": true,
-   "last_run": "2026-12-05T09:50:24.372195+09:00"
+   "last_run": "2026-12-05T09:55:20.523940+09:00"
   }
  },
  "press_names": {
