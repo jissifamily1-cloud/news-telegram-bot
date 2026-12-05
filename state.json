@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-05T18:35:26.484510+09:00",
-     "GS의 무려 30조 투입 승부수"
-    ],
-    [
      "2026-12-05T18:40:26.525059+09:00",
      "2191가구 분양 공급절벽 나서 세종 대단지"
     ],
@@ -126,10 +122,13 @@
     [
      "2026-12-06T00:10:25.968241+09:00",
      "순보유잔고 공매도 11월 2조원 증가 코스닥"
+    ],
+    [
+     "2026-12-06T00:35:26.926089+09:00",
+     "ETF 개인은 매수 회복 90조원 인버스 투자자예탁금 집중"
     ]
    ],
    "seen_urls": [
-    "https://www.straightnews.co.kr/news/articleView.html?idxno=316977",
     "https://www.pointdaily.co.kr/news/articleView.html?idxno=328696",
     "http://www.enewstoday.co.kr/news/articleView.html?idxno=2500730",
     "https://www.sisajournal.com/news/articleView.html?idxno=396359",
@@ -1628,10 +1627,10 @@
     "https://www.newsis.com/view/NISX20261202_0003892087",
     "https://www.newsis.com/view/NISX20261204_0003895772",
     "http://www.kjdaily.com/article.php?aid=1796483014694507276",
-    "http://www.hansbiz.co.kr/news/articleView.html?idxno=890809"
+    "http://www.hansbiz.co.kr/news/articleView.html?idxno=890809",
+    "http://www.kjdaily.com/article.php?aid=1796484621694524276"
    ],
    "seen_titles": [
-    "코스피,5550대로…반도체올랐지만하락종목더많아",
     "이상일용인특례시장\"세계최대반도체도시조성...청년이미래성장...",
     "세종서신축아파트공급가뭄···스마트시티첫대규모공급어디?",
     "우상호·이원택·신용한지사,공직선거법위반혐의불구속기소",
@@ -3130,10 +3129,11 @@
     "“삼전닉스지금들어가도될까”…AI거품론속전문가가내놓은해법",
     "삼전·닉스가흔들리는진짜이유…AI거품정말터진걸까",
     "11월공매도순보유잔고22.2조원…코스닥17%증가",
-    "승강PO앞둔광주,5경기무패마감…제주·김천승리"
+    "승강PO앞둔광주,5경기무패마감…제주·김천승리",
+    "투자자예탁금90조원회복…개인은인버스ETF집중매수"
    ],
    "initialized": true,
-   "last_run": "2026-12-06T00:30:34.631265+09:00"
+   "last_run": "2026-12-06T00:35:26.926089+09:00"
   }
  },
  "press_names": {
