@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-05T21:20:26.335338+09:00",
-     "매기면 한국 반도체에 트럼프 관세 경고 엔비디아는"
-    ],
-    [
      "2026-12-05T21:35:19.961485+09:00",
      "400여 교류회 옌청서 기업인 경제무역협력 참석 한중"
     ],
@@ -82,10 +78,13 @@
     [
      "2026-12-06T03:05:19.805606+09:00",
      "미국 낸드 둔화 SK하이닉스 시장 유감에도 우려에 60조"
+    ],
+    [
+     "2026-12-06T03:25:19.518072+09:00",
+     "피클 경쟁력의 묻다 기업 깊은 본질을 작지만 시대"
     ]
    ],
    "seen_urls": [
-    "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612041137500870997",
     "https://www.aitimes.com/news/articleView.html?idxno=218096",
     "https://www.todayenergy.kr/news/articleView.html?idxno=306507",
     "http://www.digitalbizon.com/news/articleView.html?idxno=2344430",
@@ -1584,10 +1583,10 @@
     "https://www.cbci.co.kr/news/articleView.html?idxno=633838",
     "http://www.hansbiz.co.kr/news/articleView.html?idxno=890811",
     "https://m.sports.naver.com/basketball/article/065/0000305668",
-    "http://www.issuenbiz.com/news/articleView.html?idxno=82357"
+    "http://www.issuenbiz.com/news/articleView.html?idxno=82357",
+    "https://www.newsverse.kr/news/articleView.html?idxno=12152"
    ],
    "seen_titles": [
-    "[AI딥다이브]SKT,성수서한해기억담는‘시드볼트26’전시",
     "해남400MW태양광발전소에AI도입…부지확보10년만에1500억원구축...",
     "기후부,'자발적효율개선'산업계정착위한저변확대",
     "[인사]SK네트웍스,2027정기조직개편및임원인사",
@@ -3086,10 +3085,11 @@
     "코스피주간6.6%상승뒤금요일5%급락…뉴욕증시주간보합",
     "프로농구정관장,소노잡고선두추격…SK·한국가스공사승리",
     "\"자신감을갖고,성장의밑바탕되길\"2년차김명진의알찬20분,사령탑...",
-    "[뉴스이슈&비즈]미국유감에도시장둔화우려에…SK하이닉스60조낸드..."
+    "[뉴스이슈&비즈]미국유감에도시장둔화우려에…SK하이닉스60조낸드...",
+    "작지만깊은기업'피클'…AI시대경쟁력의본질을묻다"
    ],
    "initialized": true,
-   "last_run": "2026-12-06T03:20:25.974016+09:00"
+   "last_run": "2026-12-06T03:25:19.518072+09:00"
   }
  },
  "press_names": {
