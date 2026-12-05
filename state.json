@@ -4,14 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-05T12:45:24.992632+09:00",
-     "전면 용수사업 뿔났다 2차 여주시의원들 촉구 중단"
-    ],
-    [
-     "2026-12-05T12:45:24.992632+09:00",
-     "MATCH 상원 승인 Act 장비 대중 반도체 차단 국방수권법 편입"
-    ],
-    [
      "2026-12-05T12:55:19.236615+09:00",
      "김태환 선발 제주SK 최종전 발표 전역 라인업 부천전"
     ],
@@ -294,12 +286,17 @@
     [
      "2026-12-05T18:40:26.525059+09:00",
      "DB 탈출 시즌 4쿼터 지배하며 힉스 꺾고 5연패 원정"
+    ],
+    [
+     "2026-12-05T18:50:35.257770+09:00",
+     "노린 소노 변준형 완파 정관장 프로농구 21점 5연승"
+    ],
+    [
+     "2026-12-05T18:50:35.257770+09:00",
+     "생겼다고 해주라 비서 차단당한 부작용 네가 좋아했는데 잇달자"
     ]
    ],
    "seen_urls": [
-    "https://www.insight.co.kr/news/584811",
-    "https://www.yna.co.kr/view/AKR20261204074400064?input=1195m",
-    "https://biz.newdaily.co.kr/site/data/html/2026/12/04/2026120450134.html",
     "https://www.pointdaily.co.kr/news/articleView.html?idxno=328731",
     "https://news.cpbc.co.kr/article/1177473?division=NAVER",
     "https://www.1conomynews.co.kr/news/articleView.html?idxno=51840",
@@ -1796,12 +1793,12 @@
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511386",
     "https://www.yna.co.kr/view/AKR20261205048100007?input=1195m",
     "http://www.rookie.co.kr/news/articleView.html?idxno=131775",
-    "https://www.newscj.com/news/articleView.html?idxno=3454989"
+    "https://www.newscj.com/news/articleView.html?idxno=3454989",
+    "http://www.stoo.com/article.php?aid=110236492882",
+    "https://www.yna.co.kr/view/AKR20261205040851007?input=1195m",
+    "https://www.mk.co.kr/article/12226921"
    ],
    "seen_titles": [
-    "대학간판대신AI실력본다...무신사·하이닉스까지바꾼'학벌의종...",
-    "진천산업단지'봇물'…테크노폴리스완공·3곳추가추진",
-    "KAI김종출號'고공비행'…창사이후최대실적가시화[이슈메이커]",
     "계열사는줄이고임원은늘리고···SK의'AI승부'",
     "청년직업훈련'K-뉴딜아카데미'확대…내년5만명지원",
     "SK네트웍스,AI중심조직개편…황용민부문장발탁",
@@ -3298,10 +3295,13 @@
     "세종공급절벽속2191가구대단지분양나서",
     "[프로농구원주전적]SK82-65DB",
     "'힉스시즌첫20-10'SK,4쿼터지배하며DB꺾고원정5연패탈출",
-    "[축구]K리그1꼴찌광주,최종전서안양에0-1패배"
+    "[축구]K리그1꼴찌광주,최종전서안양에0-1패배",
+    "'힉스시즌첫20-10'SK,4쿼터지배하며DB꺾고연패탈출",
+    "프로농구정관장,5연승노린소노완파…변준형21점(종합)",
+    "“네가다해주라”비서생겼다고좋아했는데…부작용잇달자차단당한..."
    ],
    "initialized": true,
-   "last_run": "2026-12-05T18:45:24.959510+09:00"
+   "last_run": "2026-12-05T18:50:35.257770+09:00"
   }
  },
  "press_names": {
