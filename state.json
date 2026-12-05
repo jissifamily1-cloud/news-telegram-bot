@@ -362,11 +362,17 @@
     [
      "2026-12-05T14:15:24.290429+09:00",
      "파크원 품은 용인반도체클러스터 라온프라이빗 하이닉스"
+    ],
+    [
+     "2026-12-05T14:20:24.244183+09:00",
+     "엔비디아 주가 젠슨황 이전 폭락 복귀 수준"
+    ],
+    [
+     "2026-12-05T14:20:24.244183+09:00",
+     "기여 납품대금 2년 연속 연동제 공정거래위 SK인텔릭스 공로로 확산"
     ]
    ],
    "seen_urls": [
-    "https://www.mediapen.com/news/view/1142413",
-    "https://weeklytrade.co.kr/news/view.html?section=1&category=3&no=102573",
     "https://www.eroun.net/news/articleView.html?idxno=97572",
     "https://www.busan.com/view/busan/view.php?code=2026120410182195941",
     "http://www.epj.co.kr/news/articleView.html?idxno=39941",
@@ -1864,11 +1870,11 @@
     "https://daily.hankooki.com/news/articleView.html?idxno=1432438",
     "https://www.joongangenews.com/news/articleView.html?idxno=569096",
     "https://www.hidomin.com/news/articleView.html?idxno=732379",
-    "https://www.smartbizn.com/news/articleView.html?idxno=161612"
+    "https://www.smartbizn.com/news/articleView.html?idxno=161612",
+    "https://www.viewsnnews.com/article?q=240158",
+    "http://www.bizwnews.com/news/articleView.html?idxno=153735"
    ],
    "seen_titles": [
-    "SK해운,'K-LNG'로새출발…\"글로벌LNG운송시장선도하겠다\"",
-    "코스피,외국인매수에5640선상승…SK하이닉스140만원돌파",
     "수출1조달러시대연K-무역…삼성전자,단일기업첫‘2000억불탑’",
     "SK네트웍스,AI사업추진부문신설…AI전환속도높인다",
     "‘수출1조달러시대’유공자에628점포상…삼성전자·SK하이닉스부...",
@@ -3366,10 +3372,12 @@
     "AI투심급변에상승세꺾인코스피...다음주FOMC향방'촉각'",
     "용인특례시,'일자리창출우수기업'인증서·현판수여",
     "트럼프\"美에공장안지으면300%관세...SK하이닉스공장철회보도'오...",
-    "[현장]하이닉스품은용인반도체클러스터···라온프라이빗파크원견..."
+    "[현장]하이닉스품은용인반도체클러스터···라온프라이빗파크원견...",
+    "엔비디아주가,젠슨황복귀이전수준폭락",
+    "SK인텔릭스,'납품대금연동제확산기여'공로로2년연속공정거래위..."
    ],
    "initialized": true,
-   "last_run": "2026-12-05T14:15:24.290429+09:00"
+   "last_run": "2026-12-05T14:20:24.244183+09:00"
   }
  },
  "press_names": {
