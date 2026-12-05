@@ -389,8 +389,6 @@
     ]
    ],
    "seen_urls": [
-    "https://www.gosiweek.com/article/1065575741899147",
-    "https://biz.heraldcorp.com/article/10959030",
     "https://www.yna.co.kr/view/AKR20261204057900003?input=1195m",
     "https://m.sports.naver.com/basketball/article/065/0000305522",
     "http://www.efnews.co.kr/news/articleView.html?idxno=134535",
@@ -1888,11 +1886,11 @@
     "https://www.sentv.co.kr/article/view/sentv202612050007",
     "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000563105",
     "https://www.theguru.co.kr/news/article.html?no=110659",
-    "https://www.segye.com/newsView/20261205502352?OutUrl=naver"
+    "https://www.segye.com/newsView/20261205502352?OutUrl=naver",
+    "https://www.financialpost.co.kr/news/articleView.html?idxno=305167",
+    "https://www.youthdaily.co.kr/news/article.html?no=230824"
    ],
    "seen_titles": [
-    "AMD·브로드컴추격에엔비디아초비상…한미반도체·이수페타시스주목",
-    "SK-II,첫프레스티지핸드크림‘피테라핸드크림’선보여",
     "무협,수출의탑1847곳선정…삼성전자첫‘2000억불’달성",
     "\"1∼10월배터리3사글로벌사용량작년보다12%줄어\"",
     "휴식기전출전했던유기상,휴식기후에는왜결장했나?",
@@ -3390,10 +3388,12 @@
     "로이터“SK하이닉스,美뉴욕주59조원규모낸드공장건설계획철회...",
     "\"SK하이닉스,59조원뉴욕공장건설계획철회\"",
     "[통신리뷰]KT,국내추론AI모델로글로벌AI토큰시장서성과(12월1주...",
-    "찬변좌데우는게전부인줄알았는데…100도스팀까지등장한비데경..."
+    "찬변좌데우는게전부인줄알았는데…100도스팀까지등장한비데경...",
+    "[분석]美고용쇼크속'금리인상'전망…K-반도체,긴축경로촉각",
+    "코스피급등에예탁금90조원'회복'…개인투자자는'하락베팅'"
    ],
    "initialized": true,
-   "last_run": "2026-12-05T09:25:23.880588+09:00"
+   "last_run": "2026-12-05T09:30:41.704007+09:00"
   }
  },
  "press_names": {
