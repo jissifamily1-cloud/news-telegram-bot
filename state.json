@@ -441,7 +441,6 @@
     ]
    ],
    "seen_urls": [
-    "https://www.m-i.kr/news/articleView.html?idxno=2027178",
     "https://www.eroun.net/news/articleView.html?idxno=97560",
     "http://www.enewstoday.co.kr/news/articleView.html?idxno=2500711",
     "https://magazine.hankyung.com/business/article/202612049341b",
@@ -1940,10 +1939,10 @@
     "https://www.cbci.co.kr/news/articleView.html?idxno=633675",
     "https://www.ppss.kr/news/articleView.html?idxno=325032",
     "https://www.mediapen.com/news/view/1142564",
-    "https://www.yna.co.kr/view/AKR20261205026100011?input=1195m"
+    "https://www.yna.co.kr/view/AKR20261205026100011?input=1195m",
+    "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612050019&t=NN"
    ],
    "seen_titles": [
-    "SK그룹,대대적조직개편과임원인사단행",
     "SKT,삼성전자와연말맞이갤럭시체험행사진행",
     "SKT,갤럭시체험이벤트'메리티마스'진행…연말경품풍성",
     "이상일용인시장,경희대서청년에게미래비전제시",
@@ -3442,10 +3441,11 @@
     "[속보]뉴욕증시급락…엔비디아7.81%추락,AI산업신뢰위기확산",
     "한국증시덮친AI충격,뉴욕까지강타…글로벌반도체주동반급락",
     "건설업계'숙련공쟁탈전'…중견사는현장·대형사는첨단사업인재찾...",
-    "[연합뉴스이시각헤드라인]-10:30"
+    "[연합뉴스이시각헤드라인]-10:30",
+    "'연말국장에산타오실까'...과거'랠리'확률봤더니"
    ],
    "initialized": true,
-   "last_run": "2026-12-05T10:35:29.099907+09:00"
+   "last_run": "2026-12-05T10:40:26.315597+09:00"
   }
  },
  "press_names": {
