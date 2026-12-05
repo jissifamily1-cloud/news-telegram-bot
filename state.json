@@ -378,12 +378,13 @@
     [
      "2026-12-05T09:15:23.801686+09:00",
      "꺾이나 오른 8개월 현물가는 상승세 D램값 드디어 급락"
+    ],
+    [
+     "2026-12-05T09:20:25.107461+09:00",
+     "마이크로소프트 순매수 엔비디아 5배 순매도"
     ]
    ],
    "seen_urls": [
-    "http://www.newsdream.kr/news/articleView.html?idxno=123669",
-    "http://www.opinionnews.co.kr/news/articleView.html?idxno=147923",
-    "https://www.newsquest.co.kr/news/articleView.html?idxno=306526",
     "https://biz.heraldcorp.com/article/10959024",
     "https://www.mt.co.kr/industry/2026/12/04/2026120410050847597",
     "https://view.asiae.co.kr/article/2026120409320016521",
@@ -1880,12 +1881,12 @@
     "https://www.thepublic.kr/news/articleView.html?idxno=330046",
     "https://www.thepublic.kr/news/articleView.html?idxno=330001",
     "https://www.thepublic.kr/news/articleView.html?idxno=329936",
-    "https://www.thepublic.kr/news/articleView.html?idxno=329980"
+    "https://www.thepublic.kr/news/articleView.html?idxno=329980",
+    "https://www.the-today.com/news/articleView.html?idxno=94590",
+    "https://www.hankookilbo.com/news/article/A2026120509090002624?did=NA",
+    "http://www.kjdaily.com/article.php?aid=1796429704694521276"
    ],
    "seen_titles": [
-    "SK오션플랜트,국내외ESG평가서성과…한국ESG기준원·서스틴베스트...",
-    "[특징주]SK하이닉스,6%급등…한달만에140만원선회복",
-    "코스피,장초반2%올라5600회복...'양자내성암호전환'이슈에반도체...",
     "SK오션플랜트,국내외ESG평가서종합A등급…수자원A-",
     "무려7일째달리는코스피,장중5600선회복…‘140만닉스’도돌아왔...",
     "무협·산업부,수출1조달러기념식…삼성전자,첫'2000억달러탑'",
@@ -3382,10 +3383,13 @@
     "[집중분석]주가는한겨울,수출은사상최대…반도체슈퍼사이클,2028...",
     "SK하닉낸드단가평균이하로'뚝'…솔리다임에발목,中YMTC는추격",
     "화려한빅테크MOU이면의현실적장벽…AI데이터센터'착공문턱'높다",
-    "8개월오른D램값,현물가는한달새7%급락…드디어상승세꺾이나"
+    "8개월오른D램값,현물가는한달새7%급락…드디어상승세꺾이나",
+    "엔비디아·오픈AI겹악재에기술주'휘청'…뉴욕증시나스닥2.37%급락",
+    "로이터“SK하이닉스,美60조원규모낸드공장계획철회”",
+    "엔비디아순매수55.4%↑…마이크로소프트순매도3.5배"
    ],
    "initialized": true,
-   "last_run": "2026-12-05T09:15:23.801686+09:00"
+   "last_run": "2026-12-05T09:20:25.107461+09:00"
   }
  },
  "press_names": {
