@@ -122,10 +122,13 @@
     [
      "2026-12-06T06:20:23.225883+09:00",
      "영건에게 메시 전한 감독이 당장 엔트리 전희철 들어오더라도"
+    ],
+    [
+     "2026-12-06T06:30:32.631211+09:00",
+     "인버스에 5천피 공매도 되찾았지만 믿지 못하는 몰린 증시"
     ]
    ],
    "seen_urls": [
-    "https://www.koreatimes.co.kr/path/A2026120411300005821",
     "https://www.yna.co.kr/view/AKR20261204031800530?input=1195m",
     "https://www.newsis.com/view/NISX20261204_0003895539",
     "https://www.munhwa.com/article/11636357",
@@ -1624,10 +1627,10 @@
     "http://www.4th.kr/news/articleView.html?idxno=2123507",
     "https://www.yna.co.kr/view/AKR20261205043200003?input=1195m",
     "https://www.yna.co.kr/view/AKR20261205024200008?input=1195m",
-    "http://www.rookie.co.kr/news/articleView.html?idxno=131814"
+    "http://www.rookie.co.kr/news/articleView.html?idxno=131814",
+    "https://www.moneystorm.kr/news/articleView.html?idxno=9243"
    ],
    "seen_titles": [
-    "Koreamarks$1tril.inannualexportsonDayofTrade",
     "내일부터연말자원봉사주간…우수봉사자에'나눔패스'혜택",
     "2026시간봉사하면고궁·미술관무료…5~11일'나눔패스'",
     "‘AI대전환’속M리더십부상…‘80년대생임원시대’도활짝",
@@ -3126,10 +3129,11 @@
     "[4th리포트]AI시대,전력인프라가국가경쟁력을좌우한다",
     "SK하이닉스,일본조직도격상…메모리개발부터현지밀착",
     "최근코스피상승에도하락장베팅늘어…공매도잔고증가",
-    "\"당장엔트리못들어오더라도...\"전희철감독이SK영건에게전한메시..."
+    "\"당장엔트리못들어오더라도...\"전희철감독이SK영건에게전한메시...",
+    "[마켓뷰]5천피되찾았지만믿지못하는증시…공매도·인버스에몰린..."
    ],
    "initialized": true,
-   "last_run": "2026-12-06T06:25:27.663056+09:00"
+   "last_run": "2026-12-06T06:30:32.631211+09:00"
   }
  },
  "press_names": {
