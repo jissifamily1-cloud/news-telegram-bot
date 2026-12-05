@@ -454,10 +454,13 @@
     [
      "2026-12-05T10:50:31.003778+09:00",
      "청약 부산 9666가구 지방 세종 대단지 주목 전국 둘째 12월"
+    ],
+    [
+     "2026-12-05T10:55:19.442155+09:00",
+     "반도체클러스터 안성시 우회 주민설명회 방안 방류수 용인"
     ]
    ],
    "seen_urls": [
-    "https://www.newsis.com/view/NISX20261204_0003895581",
     "https://www.econovill.com/news/articleView.html?idxno=759608",
     "https://www.sedaily.com/article/20122725",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511137",
@@ -1956,10 +1959,10 @@
     "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043161",
     "https://www.sidae.com/article/2026120510280494224",
     "https://www.joongangenews.com/news/articleView.html?idxno=569032",
-    "http://www.worktoday.co.kr/news/articleView.html?idxno=93249"
+    "http://www.worktoday.co.kr/news/articleView.html?idxno=93249",
+    "https://www.m-i.kr/news/articleView.html?idxno=2027434"
    ],
    "seen_titles": [
-    "SK,회사채수요예측에1.6조뭉칫돈",
     "\"반도체던지고인버스샀는데\"…개미'역베팅'비명,외국인은웃었다",
     "대기업장애인고용,삼성전자'최다'",
     "정년65세연장법발의…당정,청년고용대책은뒷북",
@@ -3458,10 +3461,11 @@
     "(단독)용인SK하이닉스직방류,수달보호환경·농민단체반발확산",
     "SK하이닉스솔리다임,60조원미국낸드공장건설백지화",
     "12월1주간SK하이닉스주가변동현황",
-    "12월둘째주전국9666가구청약…세종·부산등지방대단지주목"
+    "12월둘째주전국9666가구청약…세종·부산등지방대단지주목",
+    "안성시,용인반도체클러스터방류수우회방안등주민설명회"
    ],
    "initialized": true,
-   "last_run": "2026-12-05T10:50:31.003778+09:00"
+   "last_run": "2026-12-05T10:55:19.442155+09:00"
   }
  },
  "press_names": {
