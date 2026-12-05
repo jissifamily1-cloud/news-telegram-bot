@@ -362,16 +362,25 @@
     [
      "2026-12-05T09:10:26.543051+09:00",
      "한일 쌓인 먹고 식탁에 커플 함께 마셨다 30년을 이야기"
+    ],
+    [
+     "2026-12-05T09:15:23.801686+09:00",
+     "수출은 반도체 주가는 사상 슈퍼사이클 한겨울"
+    ],
+    [
+     "2026-12-05T09:15:23.801686+09:00",
+     "솔리다임에 평균 YMTC는 낸드 이하로 발목 단가 SK하닉 추격"
+    ],
+    [
+     "2026-12-05T09:15:23.801686+09:00",
+     "MOU 빅테크 현실적 문턱 이면의 데이터센터 화려한 높다 착공 장벽"
+    ],
+    [
+     "2026-12-05T09:15:23.801686+09:00",
+     "꺾이나 오른 8개월 현물가는 상승세 D램값 드디어 급락"
     ]
    ],
    "seen_urls": [
-    "https://www.etnews.com/20261204000076",
-    "https://www.ajunews.com/view/20261204095921948",
-    "https://magazine.hankyung.com/business/article/202612049288b",
-    "https://news.einfomax.co.kr/news/articleView.html?idxno=4448045",
-    "http://www.rightknow.co.kr/news/articleView.html?idxno=35520",
-    "https://biz.heraldcorp.com/article/10959034",
-    "https://www.redian.org/news/articleView.html?idxno=257768",
     "http://www.newsdream.kr/news/articleView.html?idxno=123669",
     "http://www.opinionnews.co.kr/news/articleView.html?idxno=147923",
     "https://www.newsquest.co.kr/news/articleView.html?idxno=306526",
@@ -1864,16 +1873,16 @@
     "https://www.ebn.co.kr/news/articleView.html?idxno=1734013",
     "https://www.thepublic.kr/news/articleView.html?idxno=329893",
     "https://www.wolyo.co.kr/news/articleView.html?idxno=321565",
-    "https://www.khan.co.kr/article/202612050900011"
+    "https://www.khan.co.kr/article/202612050900011",
+    "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000563104",
+    "https://www.thepublic.kr/news/articleView.html?idxno=330070",
+    "https://www.aitimes.com/news/articleView.html?idxno=218130",
+    "https://www.thepublic.kr/news/articleView.html?idxno=330046",
+    "https://www.thepublic.kr/news/articleView.html?idxno=330001",
+    "https://www.thepublic.kr/news/articleView.html?idxno=329936",
+    "https://www.thepublic.kr/news/articleView.html?idxno=329980"
    ],
    "seen_titles": [
-    "코스피,외인매수에2%상승...5600선회복",
-    "2027년기업이놓쳐서는안될UX·UI인사이트,'AI동료와함께일하는...",
-    "10대증권사6곳'투톱경영'…덩치커진증권사,대세는각자대표체제",
-    "“낸드초호황”삼성전자도날았다",
-    "불확실성에도5천500억베팅한SK바이오팜…리스크는절반씩분담",
-    "[남기두의눈]코스닥첫ESG대상…영예만큼무거워진책임",
-    "경영보폭넓히는‘오너家3세’SK최윤정·롯데신유열…그룹전략...",
     "SK오션플랜트,국내외ESG평가서성과…한국ESG기준원·서스틴베스트...",
     "[특징주]SK하이닉스,6%급등…한달만에140만원선회복",
     "코스피,장초반2%올라5600회복...'양자내성암호전환'이슈에반도체...",
@@ -3366,10 +3375,17 @@
     "로이터\"SK하이닉스,뉴욕주낸드공장2곳건설계획철회\"",
     "AI반도체'설계경계'허물어졌다…해외팹리스의HBM영토침투본격화",
     "재계오너3·4세경영보폭확대...그룹미래전략·신사업총괄",
-    "30년을함께먹고마셨다…한일커플,식탁에쌓인이야기"
+    "30년을함께먹고마셨다…한일커플,식탁에쌓인이야기",
+    "\"SK하이닉스솔리다임,59조원美반도체공장계획철회\"",
+    "정진완우리은행장,수출금융활성화공로'대통령표창'수상",
+    "오픈AI매출부진에글로벌AI주급락…반도체·네오클라우드직격탄",
+    "[집중분석]주가는한겨울,수출은사상최대…반도체슈퍼사이클,2028...",
+    "SK하닉낸드단가평균이하로'뚝'…솔리다임에발목,中YMTC는추격",
+    "화려한빅테크MOU이면의현실적장벽…AI데이터센터'착공문턱'높다",
+    "8개월오른D램값,현물가는한달새7%급락…드디어상승세꺾이나"
    ],
    "initialized": true,
-   "last_run": "2026-12-05T09:10:26.543051+09:00"
+   "last_run": "2026-12-05T09:15:23.801686+09:00"
   }
  },
  "press_names": {
