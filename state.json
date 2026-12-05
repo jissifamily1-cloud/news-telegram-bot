@@ -226,10 +226,13 @@
     [
      "2026-12-05T21:15:30.781440+09:00",
      "217억 주가 달러 시험대 슈퍼위크 브로드컴"
+    ],
+    [
+     "2026-12-05T21:20:26.335338+09:00",
+     "매기면 한국 반도체에 트럼프 관세 경고 엔비디아는"
     ]
    ],
    "seen_urls": [
-    "https://www.g-enews.com/view.php?ud=20261204112257355427fa31d75c_1",
     "https://www.widedaily.com/news/articleView.html?idxno=305675",
     "https://www.joongang.co.kr/article/25484630",
     "https://biz.newdaily.co.kr/site/data/html/2026/12/04/2026120450112.html",
@@ -1728,10 +1731,10 @@
     "https://imnews.imbc.com/replay/2026/nwdesk/article/6871231_37004.html",
     "https://www.mk.co.kr/article/12220177",
     "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8731007",
-    "http://coinreaders.com/276256"
+    "http://coinreaders.com/276256",
+    "https://www.topstarnews.net/news/articleView.html?idxno=16294511"
    ],
    "seen_titles": [
-    "정부,수출1조달러유공자628명포상…삼전닉스부사장금탑산업훈장",
     "SK네트웍스,AI중심사업지주회사도약위한2027년조직개편·임원인사...",
     "카타르월드컵16강이끈벤투,전북현대사령탑부임임박",
     "FDA제동에도4800억…SK바이오팜,미래성장에통큰베팅[성재용의...",
@@ -3230,10 +3233,11 @@
     "2년차빅맨의'슈퍼블록슛'‥SK리그3위도약",
     "한국형AI비서‘피클’2주간써보니",
     "트럼프또압박…“미국에공장안지으면300%관세”",
-    "[서학개미레이더]브로드컴주가,217억달러AI시험대…슈퍼위크개..."
+    "[서학개미레이더]브로드컴주가,217억달러AI시험대…슈퍼위크개...",
+    "트럼프300%관세경고…한국반도체에매기면엔비디아는?"
    ],
    "initialized": true,
-   "last_run": "2026-12-05T21:15:30.781440+09:00"
+   "last_run": "2026-12-05T21:20:26.335338+09:00"
   }
  },
  "press_names": {
