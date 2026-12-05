@@ -333,7 +333,6 @@
     ]
    ],
    "seen_urls": [
-    "https://www.obsnews.co.kr/news/articleView.html?idxno=1545986",
     "https://www.businesspost.co.kr/BP?command=article_view&num=453699",
     "https://www.widedaily.com/news/articleView.html?idxno=305669",
     "https://www.fnnews.com/news/202612041108441776",
@@ -1832,10 +1831,10 @@
     "http://www.footballist.co.kr/news/articleView.html?idxno=217612",
     "https://www.mk.co.kr/article/12226888",
     "https://www.thebigdata.co.kr/view.php?ud=202612040920577425570d99e4c8_23",
-    "http://www.hansbiz.co.kr/news/articleView.html?idxno=890766"
+    "http://www.hansbiz.co.kr/news/articleView.html?idxno=890766",
+    "https://economist.co.kr/article/view/ecn202612050010"
    ],
    "seen_titles": [
-    "SK하이닉스,美벤처투자조직에로봇애널·펀드운용전문가영입",
     "삼전닉스포함수출1조달러유공자에628점포상",
     "SK하이닉스주가장중5%대상승,미국반도체주훈풍에삼성전자도강...",
     "역대급실적에도주가40~50%급락…삼성전자·SK하이닉스경영진,자사...",
@@ -3334,10 +3333,11 @@
     "\"도전과정속실패있었다,더강한안양으로돌아올것\"유병훈감독의...",
     "2시즌연속잔류+8위,안양의‘1부도전기’는계속…유병훈감독“...",
     "새주인맞는SK오션플랜트,국내외ESG평가서우수성과입증",
-    "오픈AI수익화제동에AI투자우려…삼전닉스도흔들"
+    "오픈AI수익화제동에AI투자우려…삼전닉스도흔들",
+    "로이터\"SK하이닉스,'60조원규모'美뉴욕공장계획철회\""
    ],
    "initialized": true,
-   "last_run": "2026-12-05T16:45:29.271303+09:00"
+   "last_run": "2026-12-05T16:50:26.072585+09:00"
   }
  },
  "press_names": {
