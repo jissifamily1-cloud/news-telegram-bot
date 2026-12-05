@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-05T09:35:20.117230+09:00",
-     "우주 동맹 올라타야 스페이스X 이유 강경주 엔비디아 삼전닉스"
-    ],
-    [
      "2026-12-05T09:45:26.168549+09:00",
      "중고차 수출 대체단지는 인천항 업체 이전할 표류중 국내"
     ],
@@ -298,11 +294,13 @@
     [
      "2026-12-05T15:25:21.157112+09:00",
      "5일 일정 VS DB 채널 중계 프로농구 현재 순위 경기"
+    ],
+    [
+     "2026-12-05T15:35:22.073328+09:00",
+     "예산 기반 8095억원 정부 수요 전기차 ESS 전력망으로 K배터리 넘어"
     ]
    ],
    "seen_urls": [
-    "https://www.edaily.co.kr/News/Read?newsId=02548566645675240&mediaCodeNo=257",
-    "http://www.hansbiz.co.kr/news/articleView.html?idxno=890476",
     "https://www.munhwa.com/article/11636260",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511163",
     "https://www.mstoday.co.kr/news/articleView.html?idxno=200690",
@@ -1800,11 +1798,11 @@
     "https://www.newsverse.kr/news/articleView.html?idxno=12151",
     "https://www.the-today.com/news/articleView.html?idxno=94470",
     "http://coinreaders.com/276198",
-    "https://www.topstarnews.net/news/articleView.html?idxno=16294329"
+    "https://www.topstarnews.net/news/articleView.html?idxno=16294329",
+    "https://www.viva100.com/article/20261205500198",
+    "https://www.autodaily.co.kr/news/articleView.html?idxno=602767"
    ],
    "seen_titles": [
-    "바이오연구원에서그룹미래전략으로…SK최윤정의넓어지는경영보폭",
-    "삼성전자'2000억불탑'수상…무역의날산업훈장·산업포장수상식개...",
     "SK오션플랜트,3년연속ESGA등급이상…수자원관리도A-",
     "[속보]SK하이닉스5%↑,140만원대회복…삼성전자도3%↑",
     "20조원한국판국부펀드뜬다…삼성전자·SK하이닉스투자확대기대",
@@ -3302,10 +3300,12 @@
     "[신간서평]AI는제갈공명이될것인가,십상시가될것인가",
     "[NZSIINDEX]2026년11월30일…코스피6.21%급등,시가총액270조원증...",
     "[서학개미레이더]코스피5%급락여진…비트코인4만4,000달러대로",
-    "프로농구오늘(5일)경기일정…DBVSSK,중계채널→현재순위?"
+    "프로농구오늘(5일)경기일정…DBVSSK,중계채널→현재순위?",
+    "게이츠재단서울사무소마련…“한국바이오·R&D·제약역량글로벌보...",
+    "전기차넘어전력망으로⋯정부ESS예산8095억원,K배터리새수요기반"
    ],
    "initialized": true,
-   "last_run": "2026-12-05T15:30:32.435034+09:00"
+   "last_run": "2026-12-05T15:35:22.073328+09:00"
   }
  },
  "press_names": {
