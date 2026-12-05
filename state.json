@@ -297,7 +297,6 @@
     ]
    ],
    "seen_urls": [
-    "https://www.koreaherald.com/article/10959192",
     "https://www.insight.co.kr/news/584811",
     "https://www.yna.co.kr/view/AKR20261204074400064?input=1195m",
     "https://biz.newdaily.co.kr/site/data/html/2026/12/04/2026120450134.html",
@@ -1796,10 +1795,10 @@
     "https://m.sports.naver.com/basketball/article/065/0000305654",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511386",
     "https://www.yna.co.kr/view/AKR20261205048100007?input=1195m",
-    "http://www.rookie.co.kr/news/articleView.html?idxno=131775"
+    "http://www.rookie.co.kr/news/articleView.html?idxno=131775",
+    "https://www.newscj.com/news/articleView.html?idxno=3454989"
    ],
    "seen_titles": [
-    "Leepledgesmoregovt.muscleforKoreanexportsin‘warwithoutgunfir",
     "대학간판대신AI실력본다...무신사·하이닉스까지바꾼'학벌의종...",
     "진천산업단지'봇물'…테크노폴리스완공·3곳추가추진",
     "KAI김종출號'고공비행'…창사이후최대실적가시화[이슈메이커]",
@@ -3298,10 +3297,11 @@
     "'4쿼터득점10위'SK,4쿼터1위DB를4쿼터에잡았다",
     "세종공급절벽속2191가구대단지분양나서",
     "[프로농구원주전적]SK82-65DB",
-    "'힉스시즌첫20-10'SK,4쿼터지배하며DB꺾고원정5연패탈출"
+    "'힉스시즌첫20-10'SK,4쿼터지배하며DB꺾고원정5연패탈출",
+    "[축구]K리그1꼴찌광주,최종전서안양에0-1패배"
    ],
    "initialized": true,
-   "last_run": "2026-12-05T18:40:26.525059+09:00"
+   "last_run": "2026-12-05T18:45:24.959510+09:00"
   }
  },
  "press_names": {
