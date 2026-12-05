@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-05T14:15:24.290429+09:00",
-     "파크원 품은 용인반도체클러스터 라온프라이빗 하이닉스"
-    ],
-    [
      "2026-12-05T14:20:24.244183+09:00",
      "엔비디아 주가 젠슨황 이전 폭락 복귀 수준"
     ],
@@ -246,12 +242,13 @@
     [
      "2026-12-05T19:25:22.244757+09:00",
      "공수 필요하다 에너지가 많이 느꼈다 완벽했던 양면 아이재아 힉스"
+    ],
+    [
+     "2026-12-05T20:15:25.921774+09:00",
+     "방류수 개편 취수 물길 나선 변경 SK하이닉스 농업용수 안성시"
     ]
    ],
    "seen_urls": [
-    "https://www.sedaily.com/article/20122774",
-    "https://biz.heraldcorp.com/article/10959237",
-    "https://www.sedaily.com/article/20122775",
     "http://www.joseilbo.com/news/news_read.php?uid=581111&class=17",
     "https://www.newsis.com/view/NISX20261204_0003895839",
     "https://www.hani.co.kr/arti/economy/global/1290533.html",
@@ -1748,12 +1745,12 @@
     "https://www.newspim.com/news/view/20261205000118",
     "https://www.newspim.com/news/view/20261205000120",
     "http://www.inews24.com/view/2034268",
-    "https://www.apnews.kr/news/articleView.html?idxno=3053858"
+    "https://www.apnews.kr/news/articleView.html?idxno=3053858",
+    "https://www.jemin.com/news/articleView.html?idxno=850132",
+    "https://www.jemin.com/news/articleView.html?idxno=850129",
+    "https://www.jemin.com/news/articleView.html?idxno=850131"
    ],
    "seen_titles": [
-    "급등한삼전닉스,상위1%는추가베팅…우선주까지‘폭풍매수’[주...",
-    "일주일새30%…급등하는전력ETF",
-    "용인철도망확충구상,국가계획반영기대",
     "美·中바이오규제파장…SK바이오팜차세대뇌전증신약후보확보",
     "민형배시장\"기업에특혜주저말라\"…투자유치연일강조",
     "낸드시장최대매출찍었지만…소비자용값은꺾여",
@@ -3250,10 +3247,13 @@
     "[AI상보]'워니·힉스50점합작'SK,DB82-65완파...단독3위등극",
     "[AI그래픽]5일KBLDB-SK전기록,SK2점슛성공률56%우위",
     "\"SK하이닉스,美60조원낸드공장계획철회\"",
-    "세종,전년아파트인허가0…'BS한양2191가구'갈증해소한다"
+    "세종,전년아파트인허가0…'BS한양2191가구'갈증해소한다",
+    "삼성전자AI메모리로수출2000억달러첫돌파,국내기업최초",
+    "SK하이닉스공급망전략,강진수부사장금탑산업훈장에담겨",
+    "농업용수취수개편나선안성시·SK하이닉스,방류수'물길변경'추진"
    ],
    "initialized": true,
-   "last_run": "2026-12-05T20:10:28.676609+09:00"
+   "last_run": "2026-12-05T20:15:25.921774+09:00"
   }
  },
  "press_names": {
