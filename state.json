@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-06T00:55:20.278460+09:00",
-     "한국가스공사 정관장 소노 선두 추격 잡고 승리 프로농구"
-    ],
-    [
      "2026-12-06T03:05:19.805606+09:00",
      "미국 낸드 둔화 SK하이닉스 시장 유감에도 우려에 60조"
     ],
@@ -142,11 +138,17 @@
     [
      "2026-12-06T06:45:24.531792+09:00",
      "SK해운에서 부산에서 LNG선사 간판 바꾼 천명 아시아 LNG"
+    ],
+    [
+     "2026-12-06T06:55:27.555734+09:00",
+     "전망 생산 4분기 내년 웨이퍼 양쯔메모리 추월 SK하이닉스"
+    ],
+    [
+     "2026-12-06T06:55:27.555734+09:00",
+     "6개월 끌어온 종지부 용도변경 부지 1년 분쟁 SK하이닉스"
     ]
    ],
    "seen_urls": [
-    "http://www.e2news.com/news/articleView.html?idxno=336779",
-    "https://www.public25.com/news/articleView.html?idxno=59707",
     "https://basketkorea.com/news/newsview.php?ncode=1065574580003882",
     "http://www.koreastocknews.com/news/articleView.html?idxno=122672",
     "https://basketkorea.com/news/newsview.php?ncode=1065616194937598",
@@ -1644,11 +1646,11 @@
     "https://www.yna.co.kr/view/AKR20261205034600003?input=1195m",
     "https://www.kbmaeil.com/article/20261206500032",
     "http://www.bizwnews.com/news/articleView.html?idxno=154204",
-    "https://www.kbmaeil.com/article/20261206500035"
+    "https://www.kbmaeil.com/article/20261206500035",
+    "https://www.g-enews.com/view.php?ud=202612060642221045fbbec65dfb_1",
+    "https://www.the-today.com/news/articleView.html?idxno=94618"
    ],
    "seen_titles": [
-    "식스티헤르츠,올해매출100억원돌파전망",
-    "행안부,내년1월까지'자원봉사집중기간'운영…겨울한파녹이는나...",
     "[BK프리뷰]브레이크이후첫경기를치르는KCC와삼성,경기후웃을...",
     "SK네트웍스,'AI컴퍼니'전환속도···전담부문신설로승부수",
     "[수비수의시선]임플란트도한계는있다,SK도마찬가지였다",
@@ -3146,10 +3148,12 @@
     "잘나가던K방산'고비'…수주급감·시총약100조원감소",
     "SK하이닉스,일본조직격상…AI메모리협력확대",
     "SK해운에서간판바꾼'K-LNG',아시아최대LNG선사천명…\"부산에서글...",
-    "코스피5%급락에도주간6.6%↑…이번주FOMC촉각"
+    "코스피5%급락에도주간6.6%↑…이번주FOMC촉각",
+    "양쯔메모리,내년4분기웨이퍼생산SK하이닉스추월전망",
+    "[단독]\"1년6개월끌어온부지용도변경분쟁종지부\"…SK하이닉스美..."
    ],
    "initialized": true,
-   "last_run": "2026-12-06T06:50:25.154644+09:00"
+   "last_run": "2026-12-06T06:55:27.555734+09:00"
   }
  },
  "press_names": {
