@@ -138,11 +138,13 @@
     [
      "2026-12-06T06:40:24.700667+09:00",
      "감소 100조원 급감 수주 K방산 잘나가던 고비 시총"
+    ],
+    [
+     "2026-12-06T06:45:24.531792+09:00",
+     "SK해운에서 부산에서 LNG선사 간판 바꾼 천명 아시아 LNG"
     ]
    ],
    "seen_urls": [
-    "https://www.nocutnews.co.kr/news/6617063",
-    "https://biz.heraldcorp.com/article/10958855",
     "https://www.junggi.co.kr/news/articleView.html?idxno=38777",
     "http://www.e2news.com/news/articleView.html?idxno=336779",
     "https://www.public25.com/news/articleView.html?idxno=59707",
@@ -1640,11 +1642,11 @@
     "https://www.yna.co.kr/view/AKR20261205045300003?input=1195m",
     "https://biz.heraldcorp.com/article/10959731",
     "https://it.chosun.com/news/articleView.html?idxno=3000000002643",
-    "https://www.yna.co.kr/view/AKR20261205034600003?input=1195m"
+    "https://www.yna.co.kr/view/AKR20261205034600003?input=1195m",
+    "https://www.kbmaeil.com/article/20261206500032",
+    "http://www.bizwnews.com/news/articleView.html?idxno=154204"
    ],
    "seen_titles": [
-    "연말자원봉사주간개시…우수봉사자는고궁·놀이공원우대",
-    "2026시간이상봉사하면고궁·미술관무료…5000시간이상은에버랜드...",
     "[오전시황]코스피2%대오름폭반납…코스닥은상한가6개",
     "식스티헤르츠,올해매출100억원돌파전망",
     "행안부,내년1월까지'자원봉사집중기간'운영…겨울한파녹이는나...",
@@ -3142,10 +3144,12 @@
     "AI메모리로쏠리는삼성·SK…구형D램파고드는중국",
     "삼성·SK‘과잉생산’낙인에300%관세까지…美대선앞두고투자압박...",
     "렌탈비·기름값할인…카드사,고정지출에초점",
-    "잘나가던K방산'고비'…수주급감·시총약100조원감소"
+    "잘나가던K방산'고비'…수주급감·시총약100조원감소",
+    "SK하이닉스,일본조직격상…AI메모리협력확대",
+    "SK해운에서간판바꾼'K-LNG',아시아최대LNG선사천명…\"부산에서글..."
    ],
    "initialized": true,
-   "last_run": "2026-12-06T06:40:24.700667+09:00"
+   "last_run": "2026-12-06T06:45:24.531792+09:00"
   }
  },
  "press_names": {
