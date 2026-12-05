@@ -477,9 +477,6 @@
     ]
    ],
    "seen_urls": [
-    "https://www.dt.co.kr/article/12098898",
-    "https://www.newsis.com/view/NISX20261204_0003895689",
-    "https://www.news1.kr/local/gwangju-jeonnam/6376113",
     "https://biz.chosun.com/industry/company/2026/12/04/VFHWQUTUHNGIRFVQ6BUJSMJ4Y4/",
     "http://www.ferrotimes.com/news/articleView.html?idxno=51878",
     "https://www.cctoday.co.kr/news/articleView.html?idxno=2241512",
@@ -1976,12 +1973,12 @@
     "https://www.mediapen.com/news/view/1142652",
     "https://www.sidae.com/article/2026120510120962397",
     "http://www.econonews.co.kr/news/articleView.html?idxno=448235",
-    "https://www.pointe.co.kr/news/articleView.html?idxno=88924"
+    "https://www.pointe.co.kr/news/articleView.html?idxno=88924",
+    "https://weekly.hankooki.com/news/articleView.html?idxno=7197422",
+    "http://www.econonews.co.kr/news/articleView.html?idxno=448237",
+    "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720872"
    ],
    "seen_titles": [
-    "K배터리수익성높은ESS로",
-    "‘용인반도체클러스터’6만일자리시대…반도체직주근접아파트견...",
-    "라이트·게이츠재단\"한국기업과국제보건논의\"",
     "전남광주시,호남권반도체산단추진상황점검정례화…협업강화",
     "825兆슈퍼예산에너지분야보니…재생에너지금융지원줄고풍력·수...",
     "페로타임즈손바닥뉴스12월4일(금)",
@@ -3478,10 +3475,13 @@
     "이한범모처럼선발출전,64분뛰고교체…브뤼헤,벨기에컵16강전서...",
     "김보라안성시장\"용인클러스터방류수,한천하류로우회배출\"",
     "산업부-노동부,'K-뉴딜아카데미간담회'...삼성·SK등AI·반도체부...",
-    "[오늘일본은]메일제목까지광고분석업체로…라인야후,5년9개월간..."
+    "[오늘일본은]메일제목까지광고분석업체로…라인야후,5년9개월간...",
+    "美대중국규제에발목잡힌SK하이닉스…결국60조뉴욕투자접어",
+    "로이터\"SK하이닉스,美뉴욕주450억달러규모낸드공장건설계획철...",
+    "美수출통제에中반도체자립가속…CXMT,엣지AI칩설계투자"
    ],
    "initialized": true,
-   "last_run": "2026-12-05T11:35:19.831824+09:00"
+   "last_run": "2026-12-05T11:40:24.649280+09:00"
   }
  },
  "press_names": {
