@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-05T10:25:20.522171+09:00",
-     "덮친 강타 급락 증시 뉴욕까지 한국 충격 동반 글로벌 반도체주"
-    ],
-    [
      "2026-12-05T10:30:34.633319+09:00",
      "첨단사업 인재 숙련공 쟁탈전 중견사는 건설업계 현장 대형사는"
     ],
@@ -318,17 +314,21 @@
     [
      "2026-12-05T16:15:27.411815+09:00",
      "앞둔 광주 안양에 K리그1 석패 꼴찌 최종전서 승강PO"
+    ],
+    [
+     "2026-12-05T16:25:20.796151+09:00",
+     "반등하며 꿈틀 증시 거래대금도"
+    ],
+    [
+     "2026-12-05T16:25:20.796151+09:00",
+     "회복에도 역주행 개미 인버스 파킹 예탁금 자금은 90조"
+    ],
+    [
+     "2026-12-05T16:25:20.796151+09:00",
+     "금융 약탈적 개혁 맡긴 논란 자본시장 김용범에 메리츠"
     ]
    ],
    "seen_urls": [
-    "https://www.mk.co.kr/article/12226034",
-    "https://zdnet.co.kr/view/?no=20261204103722",
-    "https://view.asiae.co.kr/article/2026120114382585364",
-    "https://www.etoday.co.kr/news/view/2656940",
-    "https://www.sportsseoul.com/news/read/1654326",
-    "http://www.ftoday.co.kr/news/articleView.html?idxno=371263",
-    "https://www.sedaily.com/article/20122765",
-    "https://www.ebn.co.kr/news/articleView.html?idxno=1733929",
     "https://idsn.co.kr/news/view/1065578694430516",
     "https://economist.co.kr/article/view/ecn202612040012",
     "http://www.efnews.co.kr/news/articleView.html?idxno=134537",
@@ -1820,17 +1820,17 @@
     "https://www.yna.co.kr/view/GYH20261205000200044?input=1363m",
     "https://www.gukjenews.com/news/articleView.html?idxno=3773294",
     "http://www.rookie.co.kr/news/articleView.html?idxno=131742",
-    "https://www.yna.co.kr/view/AKR20261205040900007?input=1195m"
+    "https://www.yna.co.kr/view/AKR20261205040900007?input=1195m",
+    "https://sports.khan.co.kr/article/202612051622003?pt=nv",
+    "https://m.sports.naver.com/basketball/article/065/0000305606",
+    "http://www.stoo.com/article.php?aid=110235740192",
+    "https://www.topstarnews.net/news/articleView.html?idxno=16294381",
+    "https://www.etnews.com/20261205000088",
+    "http://www.enewstoday.co.kr/news/articleView.html?idxno=2501159",
+    "https://www.ebn.co.kr/news/articleView.html?idxno=1734028",
+    "https://www.the-today.com/news/articleView.html?idxno=94599"
    ],
    "seen_titles": [
-    "“생각은LLM이,일은CPU가”…AWS그래비톤개발주역“CPU수요폭발...",
-    "SamsungleadsNANDmarketasglobalrevenuehitsrecordinQ3",
-    "젠슨황發거세지는中수출통제…삼성·SK도영향권",
-    "[TheView]폭락장앞의두가지착각,'유동성만능론'과'남탓의경제학...",
-    "에어큐브,AI해킹대응위한FIDO인증전략공개…기업패스워드리스...",
-    "소유본명까지도용당했다…주식대박에사칭등장,‘리딩방’언급...",
-    "SK네트웍스,AI사업추진부문·인텔리전스랩신설…인공지능중심조직개...",
-    "하이닉스로14억날렸지만…“주식은‘이시간’노려라”단타고수의...",
     "바이오에힘싣는셀트·SK·롯데…'오너家'서진석·최윤정·신유열전...",
     "SK그룹,2027년조직개편·임원인사...신규임원112명선임",
     "세종분양물량감소속‘세종스마트시티엘수자인’2,191가구공급",
@@ -3322,10 +3322,18 @@
     "[그래픽]SK하이닉스미국반도체공장건설계획",
     "SK하이닉스손자회사솔리다임,59조뉴욕투자백지화",
     "부상에어려움겪는전희철감독\"오재현복귀,시간은조절\"",
-    "승강PO앞둔K리그1'꼴찌'광주,최종전서안양에0-1석패"
+    "승강PO앞둔K리그1'꼴찌'광주,최종전서안양에0-1석패",
+    "변준형,2경기연속20득점+α···소노5연승저지한정관장,정상까지...",
+    "[웜업터뷰]'신인이채형선발출전!'이규섭감독\"우리팀에가장잘...",
+    "김천상무,구단역사마지막경기서포항에4-1대승…안양·제주도승...",
+    "승강PO앞둔광주FC,안양에0-1패…K리그1최종전도웃지못했다",
+    "안성시·SK하이닉스,반도체방류수'물길변경'추진…농업용수취수도...",
+    "[증시동향]증시반등하며거래대금도'꿈틀'",
+    "예탁금90조회복에도…개미자금은'인버스·파킹'으로역주행",
+    "김용범에맡긴자본시장개혁…메리츠'약탈적금융'논란"
    ],
    "initialized": true,
-   "last_run": "2026-12-05T16:20:34.950062+09:00"
+   "last_run": "2026-12-05T16:25:20.796151+09:00"
   }
  },
  "press_names": {
