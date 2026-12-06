@@ -102,10 +102,13 @@
     [
      "2026-12-07T04:15:28.754392+09:00",
      "매수 HD 효성중공업 집중 삼성전자 SK하이닉스"
+    ],
+    [
+     "2026-12-07T04:20:27.637475+09:00",
+     "반도체 기관 폭풍매수 대덕전자 전력기기에"
     ]
    ],
    "seen_urls": [
-    "https://www.khan.co.kr/article/202612041557001",
     "https://www.financialpost.co.kr/news/articleView.html?idxno=305069",
     "https://www.kbsm.net/news/view.php?idx=544611",
     "https://www.womentimes.co.kr/news/articleView.html?idxno=108541",
@@ -1604,10 +1607,10 @@
     "https://www.news2day.co.kr/article/20261206500048",
     "https://www.sidae.com/article/2026120111100638285",
     "http://www.beyondpost.co.kr/view.php?ud=2026120615352710384c878f8fa1_30",
-    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511427"
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511427",
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511428"
    ],
    "seen_titles": [
-    "다시‘찬바람’코스피-5%,비트코인도-14%",
     "되살아난AI수익성우려…코스피5241.55마감",
     "5700선넘보던코스피,하루만에5240선으로곤두박질",
     "하나이호성은탑훈장·우리정진완대통령표창...무역의날정부포상",
@@ -3106,10 +3109,11 @@
     "[ESG리더증권사④]현대차증권,탄소감축에선제투자…기후변화대...",
     "[시대광장/김화진]SK의솔리다임상장중단이남긴질문",
     "[통찰추호]조주환이천시의회의장,시민의목소리에서이천의미래를...",
-    "[주간거래소외국인]삼성전자·SK하이닉스집중매수…효성중공업·HD..."
+    "[주간거래소외국인]삼성전자·SK하이닉스집중매수…효성중공업·HD...",
+    "[주간거래소기관]AI반도체·전력기기에기관폭풍매수...대덕전자·..."
    ],
    "initialized": true,
-   "last_run": "2026-12-07T04:15:28.754392+09:00"
+   "last_run": "2026-12-07T04:20:27.637475+09:00"
   }
  },
  "press_names": {
