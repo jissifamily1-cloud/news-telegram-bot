@@ -526,11 +526,17 @@
     [
      "2026-12-06T19:30:36.211043+09:00",
      "희귀 복잡 희귀암 케이스"
+    ],
+    [
+     "2026-12-06T19:35:21.720565+09:00",
+     "기반 온디바이스 문서"
+    ],
+    [
+     "2026-12-06T19:35:21.720565+09:00",
+     "연못 Pond 성장 아티스트의"
     ]
    ],
    "seen_urls": [
-    "https://www.viva100.com/article/20261204500703",
-    "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5234589",
     "https://www.asiatime.co.kr/article/20261204500230",
     "https://www.joongangenews.com/news/articleView.html?idxno=568839",
     "https://www.meconomynews.com/news/articleView.html?idxno=204508",
@@ -2028,11 +2034,11 @@
     "https://www.newsis.com/view/NISX20261206_0003897677",
     "http://www.4th.kr/news/articleView.html?idxno=2123547",
     "https://www.joongangenews.com/news/articleView.html?idxno=569197",
-    "https://magazine.hankyung.com/job-joy/article/202612062544d"
+    "https://magazine.hankyung.com/job-joy/article/202612062544d",
+    "https://magazine.hankyung.com/job-joy/article/202612062547d",
+    "https://magazine.hankyung.com/job-joy/article/202612062545d"
    ],
    "seen_titles": [
-    "[마감시황]오픈AI매출우려에코스피5%대급락…양대시장매도사이...",
-    "코스닥이어코스피도매도사이드카발동…5%대급락",
     "[분양캘린더]12월둘째주전국9666가구청약…세종·용인대단지주...",
     "[ESG]SK오션플랜트,국내외ESG평가서우수성과...KCGS3년연속A등급...",
     "SK네트웍스,황용민·배병찬부문장승진...AI전환가속",
@@ -3530,10 +3536,12 @@
     "핸드볼SK,H리그개막전서인천도시공사격파…두산도승리",
     "최태원의사회성과보상실험…정부정책으로확대",
     "'체육행정달인'이내응경기도체육회장후보,'균형·자립'패러다임전...",
-    "[2026고려대학교캠퍼스타운스타트업CEO]희귀암·희귀케이스·복잡..."
+    "[2026고려대학교캠퍼스타운스타트업CEO]희귀암·희귀케이스·복잡...",
+    "[2026고려대학교캠퍼스타운스타트업CEO]온디바이스AI기반문서검...",
+    "[2026고려대학교캠퍼스타운스타트업CEO]아티스트의성장연못(Pond)..."
    ],
    "initialized": true,
-   "last_run": "2026-12-06T19:30:36.211043+09:00"
+   "last_run": "2026-12-06T19:35:21.720565+09:00"
   }
  },
  "press_names": {
