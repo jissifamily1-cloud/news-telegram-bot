@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-06T12:45:26.507154+09:00",
-     "참석 구글 ACC2026 MS 열린다"
-    ],
-    [
      "2026-12-06T12:55:18.834260+09:00",
      "삼전닉스 간밤 이젠 울고 대낮에도 웃던 엔비디아에"
     ],
@@ -526,14 +522,21 @@
     [
      "2026-12-06T18:45:26.309931+09:00",
      "Regional Economy for Ulsan Creative Center Innovation Transformati"
+    ],
+    [
+     "2026-12-06T18:50:27.448474+09:00",
+     "내년 SK하이닉스 중단 24GB LPDDR5X 생산"
+    ],
+    [
+     "2026-12-06T18:50:27.448474+09:00",
+     "하향 SK하이닉스 성장률 주가 삼성전자 전망 서버"
+    ],
+    [
+     "2026-12-06T18:50:27.448474+09:00",
+     "TSMC 관세 압박 트럼프 SK는 투자 확대 철회"
     ]
    ],
    "seen_urls": [
-    "https://www.nocutnews.co.kr/news/6617292",
-    "https://en.yna.co.kr/view/AEN20261204005500320?input=2106m",
-    "https://www.handmk.com/news/articleView.html?idxno=45789",
-    "https://news.mtn.co.kr/article/2026120414093087830",
-    "https://www.s-journal.co.kr/news/articleView.html?idxno=45975",
     "https://www.fetv.co.kr/news/articleView.html?idxno=314829",
     "https://www.sisaon.co.kr/news/articleView.html?idxno=206693",
     "https://www.mhns.co.kr/news/articleView.html?idxno=771676",
@@ -2028,14 +2031,14 @@
     "https://www.fnnews.com/news/202612061828470971",
     "https://www.kmib.co.kr/article/20261206500701",
     "http://www.kjdaily.com/article.php?aid=1796549922694647277",
-    "https://magazine.hankyung.com/job-joy/article/202612062499d"
+    "https://magazine.hankyung.com/job-joy/article/202612062499d",
+    "http://www.kjdaily.com/article.php?aid=1796549927694650002",
+    "https://www.yna.co.kr/view/AKR20261206039051007?input=1195m",
+    "https://www.etnews.com/20261206000097",
+    "https://www.topstarnews.net/news/articleView.html?idxno=16294934",
+    "https://www.segye.com/newsView/20261206508564?OutUrl=naver"
    ],
    "seen_titles": [
-    "오픈AI발충격에다시꺾인코스피…동반매도사이드카발동",
-    "SamsungElectronicswinsrecordUS$200blnexportawardamidAImemory",
-    "AI안전시장선도넘어기술력입증하다-코너스김동오대표",
-    "中앞서가는'소금배터리'…K배터리도개발경쟁본격화",
-    "하나증권\"정책·대외변수에서수급찾아야\"…12월제약·바이오코스...",
     "SK네트웍스,AI전담'AI사업추진부문'신설…황용민부문장선임",
     "SKT,'사업총괄'신설조직개편…40대임원전진배치",
     "제미나이제치고3위오른AI비서'피클'…플랫폼빗장속국내안착까...",
@@ -3530,10 +3533,15 @@
     "\"반도체,축복이자리스크…노동시장·서비스업규제풀어야\"['반도체...",
     "대한상의,제주서첫‘찾아가는사회적가치페스타’",
     "지역미래‘반도체팹’…호남형산업생태계만들자",
-    "[UlsanCenterforCreativeEconomy&Innovation:RegionalAITransfor"
+    "[UlsanCenterforCreativeEconomy&Innovation:RegionalAITransfor",
+    "‘2030년첫양산’호남반도체클러스터실행채비",
+    "SK호크스,핸드볼H리그개막전서챔피언인천도시공사제압(종합)",
+    "SK하이닉스,24GBLPDDR5X내년생산중단",
+    "삼성전자·SK하이닉스주가전망…AI서버성장률하향",
+    "트럼프관세압박속TSMC“투자확대”SK는“철회”"
    ],
    "initialized": true,
-   "last_run": "2026-12-06T18:45:26.309931+09:00"
+   "last_run": "2026-12-06T18:50:27.448474+09:00"
   }
  },
  "press_names": {
