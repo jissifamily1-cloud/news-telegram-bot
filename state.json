@@ -482,12 +482,13 @@
     [
      "2026-12-06T10:10:30.455202+09:00",
      ""
+    ],
+    [
+     "2026-12-06T10:20:25.079238+09:00",
+     "시장 급등락 상시화된"
     ]
    ],
    "seen_urls": [
-    "https://www.edaily.co.kr/News/Read?newsId=02863446645675240&mediaCodeNo=257",
-    "https://www.kpinews.kr/newsView/1065586137401135",
-    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511204",
     "https://www.news1.kr/finance/general-finance/6376334",
     "https://www.etnews.com/20261204000199",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511202",
@@ -1984,12 +1985,12 @@
     "https://www.m-i.kr/news/articleView.html?idxno=2027507",
     "https://www.wikitree.co.kr/articles/1179768",
     "https://jp.yna.co.kr/view/AJP20261206000200882?input=1728m",
-    "https://www.sportschosun.com/basketball/2026-12-06/202612060100035910002585"
+    "https://www.sportschosun.com/basketball/2026-12-06/202612060100035910002585",
+    "https://m.sports.naver.com/basketball/article/065/0000305683",
+    "https://www.sedaily.com/article/20123187",
+    "https://www.mediapen.com/news/view/1142694"
    ],
    "seen_titles": [
-    "'오픈AI'매출부진소식에…잘나가던코스피,하락전환",
-    "민형배시장사과에전경선의원도화답…협치복원물꼬",
-    "한화투자증권\"자회사보다지주사가더오른다…기업지배구조개혁수혜...",
     "정진완우리은행장,무역의날'대통령표창'…\"경제성장에기여\"",
     "中YMTC,낸드출하량2분기연속3위…매출은5위그쳐",
     "하나증권\"악재보다호재에반응하는전기전자\"…삼성전기·대덕전자상...",
@@ -3486,10 +3487,13 @@
     "12월둘째주전국9666가구청약…세종등대단지3곳공급",
     "복잡했던KTX예매,이제이렇게도할수있다",
     "SKハイニックスが日本の組織を格上げ次世代製品巡る協力体制強化へ",
-    "최준용결국B.리그로간다.윈-윈이었다.나가사키는이현중공백메우..."
+    "최준용결국B.리그로간다.윈-윈이었다.나가사키는이현중공백메우...",
+    "[화보]DB루키이채형,SK전으로원주홈팬들앞프로무대데뷔",
+    "코스피상승하자하락베팅늘어…공매도잔액15조넘겨[마켓시그널]",
+    "[김이코의시장분석]급등락상시화된시장…왜?"
    ],
    "initialized": true,
-   "last_run": "2026-12-06T10:15:25.249626+09:00"
+   "last_run": "2026-12-06T10:20:25.079238+09:00"
   }
  },
  "press_names": {
