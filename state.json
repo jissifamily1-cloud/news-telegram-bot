@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-06T15:55:18.988052+09:00",
-     "삼전닉스 마무리 조직개편 반도체 달라진 1년 전략은"
-    ],
-    [
      "2026-12-06T16:05:20.204964+09:00",
      "삼성 낙수효과 확산 SK하닉 메모리 범용 올린다 기판값"
     ],
@@ -442,10 +438,13 @@
     [
      "2026-12-06T21:45:35.444006+09:00",
      "대장정 핸드볼 승리 6개월 SK호크스 개막전 H리그 시작"
+    ],
+    [
+     "2026-12-06T21:55:22.256412+09:00",
+     "근로자에 겨울철 협력사 인천상의 방한용품 SK인천석유화학 지원"
     ]
    ],
    "seen_urls": [
-    "https://www.hidomin.com/news/articleView.html?idxno=732346",
     "https://imnews.imbc.com/news/2026/econo/article/6871009_36932.html",
     "https://www.seoul.co.kr/news/economy/finance/2026/12/04/20261204500197?wlog_tag3=naver",
     "https://www.insight.co.kr/news/584884",
@@ -1944,10 +1943,10 @@
     "http://www.ujeil.com/news/articleView.html?idxno=396498",
     "https://www.ulsanpress.net/news/articleView.html?idxno=588378",
     "https://econotimes.com/Robinhood-Chain-Snapshot-Shows-Coinbase-at-87-32-4-4-Below-Close-1783902",
-    "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8731277"
+    "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8731277",
+    "https://www.etnews.com/20261206000113"
    ],
    "seen_titles": [
-    "5700선넘보던코스피5200선으로…오픈AI발충격에5%급락마감",
     "'상승출발'코스피,'AI수익성우려'재차불거지자5%급락마감",
     "코스피5%급락…‘산타랠리기대감’찬물",
     "'삼전·닉스대박'소유본명'강지현'내건SNS사칭계정까지등장......",
@@ -3446,10 +3445,11 @@
     "울산수출기업43개사'수출의탑'…HD현대重100억달러탑영예",
     "HD현대중공업100억달러'수출의탑'",
     "RobinhoodChainSnapshotShowsCoinbaseat$87.32,4.4%BelowClose.",
-    "핸드볼H리그6개월대장정시작SK호크스개막전승리"
+    "핸드볼H리그6개월대장정시작SK호크스개막전승리",
+    "인천상의,SK인천석유화학협력사근로자에'방한용품'겨울철지원"
    ],
    "initialized": true,
-   "last_run": "2026-12-06T21:50:25.625199+09:00"
+   "last_run": "2026-12-06T21:55:22.256412+09:00"
   }
  },
  "press_names": {
