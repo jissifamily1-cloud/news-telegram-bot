@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-07T00:25:21.745997+09:00",
-     "대주주인가 모범 정부는"
-    ],
-    [
      "2026-12-07T00:35:19.649559+09:00",
      "일정 풋옵션 변경 연장 2029년 합작계약 대정화금 말까지"
     ],
@@ -262,11 +258,13 @@
     [
      "2026-12-07T06:25:21.342741+09:00",
      "가전 40만 내라고 2개월 보일러 고쳤는데 AS 보증기간 주고"
+    ],
+    [
+     "2026-12-07T06:30:42.279579+09:00",
+     "현장 페달 제조 자동화에 집중하는 AX 밟는다 이유"
     ]
    ],
    "seen_urls": [
-    "https://daily.hankooki.com/news/articleView.html?idxno=1432396",
-    "https://www.koreabiomed.com/news/articleView.html?idxno=34099",
     "https://www.jbnews.com/news/articleView.html?idxno=1517623",
     "https://www.lawissue.co.kr/view.php?ud=20261204160945135067191f6c6e_12",
     "http://www.ftoday.co.kr/news/articleView.html?idxno=371296",
@@ -1764,11 +1762,11 @@
     "https://www.yna.co.kr/view/AKR20261206008000007?input=1195m",
     "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612041704323500057",
     "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065611414447823",
-    "http://www.consumernews.co.kr/news/articleView.html?idxno=769685"
+    "http://www.consumernews.co.kr/news/articleView.html?idxno=769685",
+    "https://biz.sbs.co.kr/article_hub/20000351086?division=NAVER",
+    "https://www.goodkyung.com/news/articleView.html?idxno=294212"
    ],
    "seen_titles": [
-    "공공SW문턱완화에금융AX까지…IT서비스업계성장기대감",
-    "GatesFoundationlookstodeepentieswithKoreanbiotechindustry",
     "창원LG양준석-양홍석듀오맹활약정관장7연승저지",
     "세종아파트공급급감…기관이전·기업투자에수급불균형우려",
     "오픈AI수익성쇼크,무너진증시…코스피·코스닥5%대↓",
@@ -3266,10 +3264,12 @@
     "◇오늘의경기(7일)",
     "[2026년을빛낸건축사사무소]한미글로벌",
     "착한기업이수익창출모델…SK표사회적가치5644억,글로벌공유",
-    "40만원주고고쳤는데또돈내라고?...보일러·가전AS보증기간2개월..."
+    "40만원주고고쳤는데또돈내라고?...보일러·가전AS보증기간2개월...",
+    "[외신헤드라인]비트코인4만달러대급락…한달새반토막",
+    "'AX페달밟는다'…SKAX,제조현장자동화에집중하는이유"
    ],
    "initialized": true,
-   "last_run": "2026-12-07T06:25:21.342741+09:00"
+   "last_run": "2026-12-07T06:30:42.279579+09:00"
   }
  },
  "press_names": {
