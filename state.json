@@ -486,12 +486,17 @@
     [
      "2026-12-06T10:20:25.079238+09:00",
      "시장 급등락 상시화된"
+    ],
+    [
+     "2026-12-06T10:25:20.108165+09:00",
+     "K리그1 FC안양 승리 기분좋은 시즌 최종전서"
+    ],
+    [
+     "2026-12-06T10:25:20.108165+09:00",
+     "블랙 매출부진 엔비디아 회계쇼크 증시 악재 오픈AI 더블"
     ]
    ],
    "seen_urls": [
-    "https://www.news1.kr/finance/general-finance/6376334",
-    "https://www.etnews.com/20261204000199",
-    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511202",
     "https://www.news1.kr/finance/general-finance/6376333",
     "https://www.sidae.com/article/2026120408574779605",
     "https://www.kado.net/news/articleView.html?idxno=2089253",
@@ -1988,12 +1993,12 @@
     "https://www.sportschosun.com/basketball/2026-12-06/202612060100035910002585",
     "https://m.sports.naver.com/basketball/article/065/0000305683",
     "https://www.sedaily.com/article/20123187",
-    "https://www.mediapen.com/news/view/1142694"
+    "https://www.mediapen.com/news/view/1142694",
+    "http://www.4th.kr/news/articleView.html?idxno=2123526",
+    "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043184",
+    "https://biz.newdaily.co.kr/site/data/html/2026/12/06/2026120650021.html"
    ],
    "seen_titles": [
-    "정진완우리은행장,무역의날'대통령표창'…\"경제성장에기여\"",
-    "中YMTC,낸드출하량2분기연속3위…매출은5위그쳐",
-    "하나증권\"악재보다호재에반응하는전기전자\"…삼성전기·대덕전자상...",
     "이호성하나은행장,수출금융공로'무역의날'은탑산업훈장수훈",
     "테크리더불러들인SK텔레콤,기업용AI사업화속도전",
     "이대통령\"수출1조달러빛나는성취,무역인노고에존경과감사\"",
@@ -3490,10 +3495,13 @@
     "최준용결국B.리그로간다.윈-윈이었다.나가사키는이현중공백메우...",
     "[화보]DB루키이채형,SK전으로원주홈팬들앞프로무대데뷔",
     "코스피상승하자하락베팅늘어…공매도잔액15조넘겨[마켓시그널]",
-    "[김이코의시장분석]급등락상시화된시장…왜?"
+    "[김이코의시장분석]급등락상시화된시장…왜?",
+    "호남반도체클러스터'속도전'…6.3GW전력망구축본격화",
+    "K리그1FC안양,시즌최종전서기분좋은승리",
+    "엔비디아회계쇼크+오픈AI매출부진'더블악재…韓증시,또'블랙먼..."
    ],
    "initialized": true,
-   "last_run": "2026-12-06T10:20:25.079238+09:00"
+   "last_run": "2026-12-06T10:25:20.108165+09:00"
   }
  },
  "press_names": {
