@@ -522,11 +522,13 @@
     [
      "2026-12-06T11:15:26.016934+09:00",
      "들썩 시장 수주 전력저장 ESS 배터리 부진 커지는"
+    ],
+    [
+     "2026-12-06T11:20:25.398131+09:00",
+     "통신 최고 통신사 우리가 경쟁도"
     ]
    ],
    "seen_urls": [
-    "https://www.tfmedia.co.kr/news/article.html?no=209466",
-    "https://www.khan.co.kr/article/202612041339001",
     "https://www.newsis.com/view/NISX20261204_0003896055",
     "https://www.greened.kr/news/articleView.html?idxno=356422",
     "https://www.newsis.com/view/NISX20261204_0003895980",
@@ -2024,11 +2026,11 @@
     "https://www.edaily.co.kr/News/Read?newsId=01377606645675896&mediaCodeNo=257",
     "https://www.ajunews.com/view/20261206105526199",
     "https://www.g-enews.com/view.php?ud=202612061107128953112616b072_1",
-    "https://www.edaily.co.kr/News/Read?newsId=01371046645675896&mediaCodeNo=257"
+    "https://www.edaily.co.kr/News/Read?newsId=01371046645675896&mediaCodeNo=257",
+    "https://www.munhwa.com/article/11636581",
+    "https://www.techm.kr/news/articleView.html?idxno=158108"
    ],
    "seen_titles": [
-    "정진완우리은행장,수출공급망전반상생금융확대…대통령표창",
-    "수출1조달러기념‘무역의날’…양극화·통상보복우려에마냥웃지...",
     "민형배특별시장,의회에고개숙이고'연대·협력'요청(종합)",
     "코스피바닥찍었나…돌아온외국인,떠나는개인,선별매수하는기관",
     "국민관심행사무료방송하면가점…방미통위,내년지상파·종편재허가...",
@@ -3526,10 +3528,12 @@
     "코스피·코스닥반등에도공매도잔고1.7조원증가…경계감여전",
     "코스피,단기간너무급등했나…공매도잔고1조증가",
     "삼성전자·SK하이닉스,AI메모리집중…中구형D램시장공략",
-    "배터리株부진속ESS수주株‘들썩’…커지는전력저장시장"
+    "배터리株부진속ESS수주株‘들썩’…커지는전력저장시장",
+    "국민주‘삼전·닉스’어디로…“지금안사면후회”vs“AI거품붕...",
+    "통신사,통신경쟁도AI경쟁도'우리가최고'"
    ],
    "initialized": true,
-   "last_run": "2026-12-06T11:15:26.016934+09:00"
+   "last_run": "2026-12-06T11:20:25.398131+09:00"
   }
  },
  "press_names": {
