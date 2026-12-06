@@ -470,15 +470,21 @@
     [
      "2026-12-06T10:05:21.317715+09:00",
      "영역 랩장 부동산도 함영진 보유보 우리은행 자산관리"
+    ],
+    [
+     "2026-12-06T10:10:30.455202+09:00",
+     "청약 9666가구 12월 공급 세종 전국 둘째 3곳 대단지"
+    ],
+    [
+     "2026-12-06T10:10:30.455202+09:00",
+     "이렇게도 예매 있다 복잡했던 KTX 이제"
+    ],
+    [
+     "2026-12-06T10:10:30.455202+09:00",
+     ""
     ]
    ],
    "seen_urls": [
-    "https://biz.sbs.co.kr/article_hub/20000350868?division=NAVER",
-    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511200",
-    "https://www.koreaherald.com/article/10959358",
-    "https://www.ddaily.co.kr/page/view/2026120411371998928",
-    "http://www.popcornnews.net/news/articleView.html?idxno=142844",
-    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511198",
     "https://www.thebigdata.co.kr/view.php?ud=202612041216594915d0a8833aad_23",
     "https://www.edaily.co.kr/News/Read?newsId=02863446645675240&mediaCodeNo=257",
     "https://www.kpinews.kr/newsView/1065586137401135",
@@ -1972,15 +1978,15 @@
     "https://www.bloter.net/news/articleView.html?idxno=680525",
     "https://www.m-i.kr/news/articleView.html?idxno=2027319",
     "https://view.asiae.co.kr/article/2026120414005899821",
-    "https://www.newsfreezone.co.kr/news/articleView.html?idxno=723018"
+    "https://www.newsfreezone.co.kr/news/articleView.html?idxno=723018",
+    "https://m.sports.naver.com/general/article/065/0000305683",
+    "https://www.sportsseoul.com/news/read/1654495",
+    "http://www.metroseoul.co.kr/article/20261206500084",
+    "https://www.m-i.kr/news/articleView.html?idxno=2027507",
+    "https://www.wikitree.co.kr/articles/1179768",
+    "https://jp.yna.co.kr/view/AJP20261206000200882?input=1728m"
    ],
    "seen_titles": [
-    "\"CXMT,HBM생산확대·中AI칩지출,내수로전환가능성\"노무라",
-    "정진완우리은행장,'무역의날'대통령표창수상",
-    "AIstorageboomliftsNANDsalestorecord,locksup2028supply",
-    "“어디로튈지모른다”AI에이전트피클에기업들잇따라‘빗장’",
-    "잘나가던증권사,순익석달새'3조'증발…4분기도거래위축전망",
-    "한국전자인증·이니텍까지상승…블록체인보안주에돈몰린다",
     "이호성하나은행장,‘무역의날’은탑산업훈장수훈...11월'수출'관심...",
     "'오픈AI'매출부진소식에…잘나가던코스피,하락전환",
     "민형배시장사과에전경선의원도화답…협치복원물꼬",
@@ -3474,10 +3480,16 @@
     "SK㈜,단기차입부담에만기구조장기화속도",
     "기업대출우량중소기업외면속대기업에집중",
     "[이슈인터뷰]712명중5명…우리은행생산적금융'최정예요원'을만나...",
-    "[밸류메이커]함영진우리은행랩장\"부동산도자산관리영역···보유보..."
+    "[밸류메이커]함영진우리은행랩장\"부동산도자산관리영역···보유보...",
+    "[화보]DB루키이채형,SK전으로원주홈팬들앞에서프로무대데뷔",
+    "올해도이어집니다!삼성,31일까지‘제27회김현준농구장학금’추천...",
+    "[분양캘린더]12월둘째주‘세종스마트시티엘수자인’등9666가구",
+    "12월둘째주전국9666가구청약…세종등대단지3곳공급",
+    "복잡했던KTX예매,이제이렇게도할수있다",
+    "SKハイニックスが日本の組織を格上げ次世代製品巡る協力体制強化へ"
    ],
    "initialized": true,
-   "last_run": "2026-12-06T10:05:21.317715+09:00"
+   "last_run": "2026-12-06T10:10:30.455202+09:00"
   }
  },
  "press_names": {
