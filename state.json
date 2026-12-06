@@ -418,10 +418,13 @@
     [
      "2026-12-06T13:40:24.899775+09:00",
      "단기 앤트 10일 회복 조정 닮았다 CPI 코스피 반등 과거"
+    ],
+    [
+     "2026-12-06T13:45:25.580579+09:00",
+     "장애인 2146명 고용 최다 연속 삼성전자 대기업 2년 상승"
     ]
    ],
    "seen_urls": [
-    "http://www.smedaily.co.kr/news/articleView.html?idxno=367089",
     "https://www.cstimes.com/news/articleView.html?idxno=730718",
     "https://www.businesskorea.co.kr/news/articleView.html?idxno=282948",
     "https://sateconomy.co.kr/news/view/1065585203616396",
@@ -1920,10 +1923,10 @@
     "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091803",
     "https://www.econovill.com/news/articleView.html?idxno=759746",
     "http://www.metroseoul.co.kr/article/20261206500181",
-    "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065587534840836"
+    "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065587534840836",
+    "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612031104498530815"
    ],
    "seen_titles": [
-    "김정관\"반도체쏠림풀고수출성과지역·영세업체로\"",
     "SKT,갤럭시기능체험프로모션진행…T다이렉트샵·T월드고객대상",
     "[개장시황]코스피,반도체랠리에5680선돌파…SK하이닉스142만원·삼...",
     "하나은행이호성·우리은행정진완,무역의날정부포상…수출금융확대",
@@ -3422,10 +3425,11 @@
     "대한상의,제주서'사회적가치페스타'…민관산학지역문제해결협력",
     "SKTㆍKTㆍLG유플내년비즈니스준비는?",
     "대한상의,제주서첫'찾아가는사회적가치페스타'…지역협력확산",
-    "코스피20%반등후단기조정,과거회복공식닮았다…10일美CPI·앤트..."
+    "코스피20%반등후단기조정,과거회복공식닮았다…10일美CPI·앤트...",
+    "대기업,장애인고용2년연속상승…삼성전자2146명‘최다’"
    ],
    "initialized": true,
-   "last_run": "2026-12-06T13:40:24.899775+09:00"
+   "last_run": "2026-12-06T13:45:25.580579+09:00"
   }
  },
  "press_names": {
