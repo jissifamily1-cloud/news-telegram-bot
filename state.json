@@ -4,18 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-06T13:10:26.179221+09:00",
-     "아니라 변화는 낳고 조직론 기본이다 예외가 낳는 생생"
-    ],
-    [
-     "2026-12-06T13:10:26.179221+09:00",
-     "정부 825조 예산 2027년 잔치"
-    ],
-    [
-     "2026-12-06T13:10:26.179221+09:00",
-     "장비 투자 솔리다임 공장 백지화 막히자 뉴욕 무산"
-    ],
-    [
      "2026-12-06T13:30:33.990233+09:00",
      "준비는 KT SKT 내년 LG유플 비즈니스"
     ],
@@ -522,12 +510,21 @@
     [
      "2026-12-06T19:10:26.090473+09:00",
      "SK하닉 접었다 낸드 투자 60조"
+    ],
+    [
+     "2026-12-06T19:15:26.064311+09:00",
+     "엘런슨 놀라웠다 지배하며 스펠맨의 쇼다운 터프샷 4Q 승리한"
+    ],
+    [
+     "2026-12-06T19:15:26.064311+09:00",
+     "텐큐 삼전닉스는 엔비디아 덮친 폭탄 안전한가"
+    ],
+    [
+     "2026-12-06T19:15:26.064311+09:00",
+     "2026년 코스피 오픈AI발 4일 급락 12월 엔비디아"
     ]
    ],
    "seen_urls": [
-    "https://www.ajunews.com/view/20261204151807882",
-    "https://www.news2day.co.kr/article/20261204500259",
-    "https://www.asiatime.co.kr/article/20261204500300",
     "https://www.sisaon.co.kr/news/articleView.html?idxno=206692",
     "https://www.sisaon.co.kr/news/articleView.html?idxno=206695",
     "https://www.esquirekorea.co.kr/article/1914330",
@@ -2024,12 +2021,12 @@
     "https://www.incheonilbo.com/news/articleView.html?idxno=1338701",
     "https://www.incheonilbo.com/news/articleView.html?idxno=1338700",
     "https://www.dt.co.kr/article/12099163",
-    "https://www.dt.co.kr/article/12099164"
+    "https://www.dt.co.kr/article/12099164",
+    "http://www.rookie.co.kr/news/articleView.html?idxno=131904",
+    "https://www.pennmike.com/news/articleView.html?idxno=133628",
+    "https://www.the-today.com/news/articleView.html?idxno=94651"
    ],
    "seen_titles": [
-    "[종합]'수출1조달러'새이정표…K-반도체·수출주역한자리에",
-    "[JOB현장에선]‘역설’에빠진한국노동시장…청년은취업난VS중소기...",
-    "[분양A]용인반도체클러스터품은동일하이빌…직주근접수요공략",
     "SK그룹,조직개편·임원인사단행…미래성장·내실경영에방점",
     "SKAX,제조AI·'AXFDE'전면에…2027년조직개편",
     "계란한알보다가벼운50g안팎'초경량시계'추천6",
@@ -3526,10 +3523,13 @@
     "[항동에서]롤러코스터탄반도체주가'AI버블'때문일까?",
     "[경기반도체RE100의길]1.외부의전력의존한계…사회적비용분담...",
     "[기획]월급200만원으로근근이…갈곳잃은청년들",
-    "SK하닉,美60조낸드투자접었다"
+    "SK하닉,美60조낸드투자접었다",
+    "4Q지배하며쇼다운승리한엘런슨\"스펠맨의터프샷,좀놀라웠다\"",
+    "[금융핫이슈]엔비디아덮친'텐큐폭탄'…삼전닉스는안전한가?",
+    "[NZSIINDEX]2026년12월4일…코스피5.01%급락…엔비디아·오픈AI발..."
    ],
    "initialized": true,
-   "last_run": "2026-12-06T19:10:26.090473+09:00"
+   "last_run": "2026-12-06T19:15:26.064311+09:00"
   }
  },
  "press_names": {
