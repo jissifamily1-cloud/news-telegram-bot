@@ -509,9 +509,6 @@
     ]
    ],
    "seen_urls": [
-    "https://biz.sbs.co.kr/article_hub/20000350865?division=NAVER",
-    "https://biz.sbs.co.kr/article_hub/20000350863?division=NAVER",
-    "https://www.mstoday.co.kr/news/articleView.html?idxno=200696",
     "https://www.fnnews.com/news/202612041515308615",
     "https://www.greened.kr/news/articleView.html?idxno=356476",
     "http://www.the-biz.co.kr/news/articleView.html?idxno=732821",
@@ -2008,12 +2005,12 @@
     "http://www.jndn.com/article.php?aid=1796548109444456001",
     "https://www.ngonews.kr/news/articleView.html?idxno=245254",
     "https://www.sedaily.com/article/20123345",
-    "https://www.fnnews.com/news/202612061814043471"
+    "https://www.fnnews.com/news/202612061814043471",
+    "https://m.sports.naver.com/basketball/article/065/0000305717",
+    "https://www.kfenews.co.kr/news/articleView.html?idxno=669483",
+    "https://www.financialpost.co.kr/news/articleView.html?idxno=305229"
    ],
    "seen_titles": [
-    "[셀럽의한수]기관투자자가보는2027년코스피밴드는?",
-    "[오후장체크포인트]트럼프젠슨황지지철회?\"뉴욕타임스의희망사항...",
-    "정부,AI에이전트장터연다…여행예약까지",
     "증권가'원톱시대'저문다…각자대표전성시대왜?[fn마켓워치]",
     "[SK하이닉스굴기]HBM판흔든김종환,선행기술'시계당긴다'",
     "SK네트웍스,AI사업강화위한조직개편·임원인사단행",
@@ -3510,10 +3507,13 @@
     "변방서반도체심장으로…전남광주,산업지도새로쓴다",
     "왜장관을안하겠다할까?",
     "삼성·SK,AIDC등기업용낸드집중…마이크론은“모바일용낸드시장...",
-    "제약바이오업계인사키워드는'젊은피·AX인재'"
+    "제약바이오업계인사키워드는'젊은피·AX인재'",
+    "'오로지엘런슨의1대1'팀농구없이이긴DB,일단4쿼터악몽벗었다",
+    "우리은행,수출금융활성화공로대통령표창",
+    "최태원회장기조구체화…SK하이닉스,미·일·대만AI메모리체계완..."
    ],
    "initialized": true,
-   "last_run": "2026-12-06T18:20:25.961370+09:00"
+   "last_run": "2026-12-06T18:25:22.114739+09:00"
   }
  },
  "press_names": {
