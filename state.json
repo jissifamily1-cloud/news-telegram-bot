@@ -4,14 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-06T07:30:30.813553+09:00",
-     "12월 첫째주 추천 10종목 CJ KB증권 매수"
-    ],
-    [
-     "2026-12-06T07:30:30.813553+09:00",
-     "괜찮 접종 한국 미뤄져 일본에선 백신 수급 독감 보류 198억 출시"
-    ],
-    [
      "2026-12-06T07:35:19.075295+09:00",
      "종속 리스크 소버린 커져 성능 속도 모델"
     ],
@@ -422,10 +414,13 @@
     [
      "2026-12-06T13:10:26.179221+09:00",
      "장비 투자 솔리다임 공장 백지화 막히자 뉴욕 무산"
+    ],
+    [
+     "2026-12-06T13:30:33.990233+09:00",
+     "준비는 KT SKT 내년 LG유플 비즈니스"
     ]
    ],
    "seen_urls": [
-    "https://www.ddaily.co.kr/page/view/2026120410275105737",
     "https://www.businesskorea.co.kr/news/articleView.html?idxno=282951",
     "https://biz.chosun.com/industry/company/2026/12/04/ZUDMZGMNN5FTNKJKEGOODVMPNQ/",
     "http://www.smedaily.co.kr/news/articleView.html?idxno=367089",
@@ -1924,10 +1919,10 @@
     "https://www.ngonews.kr/news/articleView.html?idxno=245245",
     "https://www.econovill.com/news/articleView.html?idxno=759742",
     "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553760678",
-    "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091803"
+    "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091803",
+    "https://www.econovill.com/news/articleView.html?idxno=759746"
    ],
    "seen_titles": [
-    "정부,모두의AI출시앞두고AI에이전트협의체구축…“규제보다협력...",
     "SKBiopharmaceuticalsFinalizes$795MillionDealforBiohaven'sEpi",
     "삼성전자·SK하이닉스·HD현대重등,‘무역의날’기념수상",
     "김정관\"반도체쏠림풀고수출성과지역·영세업체로\"",
@@ -3426,10 +3421,11 @@
     "[김상민의세상을보는눈]2027년정부예산825조원…'돈잔치'에정...",
     "中장비막히자美공장무산…솔리다임,뉴욕투자백지화",
     "\"완전히실패한영입\"이한범대굴욕!韓국가대표의추락…'150억'에명...",
-    "대한상의,제주서'사회적가치페스타'…민관산학지역문제해결협력"
+    "대한상의,제주서'사회적가치페스타'…민관산학지역문제해결협력",
+    "SKTㆍKTㆍLG유플내년비즈니스준비는?"
    ],
    "initialized": true,
-   "last_run": "2026-12-06T13:25:26.778546+09:00"
+   "last_run": "2026-12-06T13:30:33.990233+09:00"
   }
  },
  "press_names": {
