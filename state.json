@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-07T01:20:26.249940+09:00",
-     "SK스퀘어 코스피 3146억원 기관 2위 5거래일 순매수"
-    ],
-    [
      "2026-12-07T02:15:27.815516+09:00",
      "임시주총서 이종은 선임안 다룬다 11일 티케이케미칼"
     ],
@@ -374,10 +370,13 @@
     [
      "2026-12-07T07:15:27.115625+09:00",
      "5000피 시험대 악재에 오픈AI 주간 출렁 증시 회복에도 코스피"
+    ],
+    [
+     "2026-12-07T07:20:29.099117+09:00",
+     "금리 필요하다 인하 대폭 미국"
     ]
    ],
    "seen_urls": [
-    "https://www.kbmaeil.com/article/20261204500177",
     "https://www.hg-times.com/news/articleView.html?idxno=307623",
     "https://www.sidae.com/article/2026120415534764344",
     "https://www.thereport.co.kr/news/articleView.html?idxno=94053",
@@ -1876,10 +1875,10 @@
     "http://www.queen.co.kr/news/articleView.html?idxno=467465",
     "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720685",
     "https://www.safetimes.co.kr/news/articleView.html?idxno=248282",
-    "https://www.sedaily.com/article/20123373"
+    "https://www.sedaily.com/article/20123373",
+    "https://www.financialpost.co.kr/news/articleView.html?idxno=305244"
    ],
    "seen_titles": [
-    "오픈AI성장둔화에코스피5%급락…6일랠리끝",
     "정진완우리은행장,'제63회무역의날'대통령표창수상",
     "오픈AI성장둔화우려에코스피5%급락…5200선후퇴",
     "코스피'오픈AI쇼크'에5%급락···5240선후퇴",
@@ -3378,10 +3377,11 @@
     "서울집값2년8개월만에하락…전문가\"장기하락가능성작아\"",
     "STO시장개막두달앞으로...증권사'인프라·상품'경쟁시작",
     "[오늘의주요일정·7일]서울중앙지법\"단독판사,부장판사회의\"",
-    "‘5000피’회복에도오픈AI악재에출렁…코스피시험대[주간증시전..."
+    "‘5000피’회복에도오픈AI악재에출렁…코스피시험대[주간증시전...",
+    "[밤사이세계는]\"미국금리,대폭인하필요하다\"外"
    ],
    "initialized": true,
-   "last_run": "2026-12-07T07:15:27.115625+09:00"
+   "last_run": "2026-12-07T07:20:29.099117+09:00"
   }
  },
  "press_names": {
