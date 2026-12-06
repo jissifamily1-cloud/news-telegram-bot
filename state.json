@@ -4,14 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-06T12:55:18.834260+09:00",
-     "삼전닉스 간밤 이젠 울고 대낮에도 웃던 엔비디아에"
-    ],
-    [
-     "2026-12-06T12:55:18.834260+09:00",
-     "홍보 SK그룹 언론인 수장에 부사장 권로미 출신"
-    ],
-    [
      "2026-12-06T13:00:38.954294+09:00",
      "현금성 전국민 보너스 높이겠다더니 잠재성장률 민주당"
     ],
@@ -534,10 +526,13 @@
     [
      "2026-12-06T18:50:27.448474+09:00",
      "TSMC 관세 압박 트럼프 SK는 투자 확대 철회"
+    ],
+    [
+     "2026-12-06T18:55:22.913356+09:00",
+     "버블 반도체 롤러코스터 때문일까 주가"
     ]
    ],
    "seen_urls": [
-    "https://www.fetv.co.kr/news/articleView.html?idxno=314829",
     "https://www.sisaon.co.kr/news/articleView.html?idxno=206693",
     "https://www.mhns.co.kr/news/articleView.html?idxno=771676",
     "https://www.newsis.com/view/NISX20261204_0003896359",
@@ -2036,10 +2031,10 @@
     "https://www.yna.co.kr/view/AKR20261206039051007?input=1195m",
     "https://www.etnews.com/20261206000097",
     "https://www.topstarnews.net/news/articleView.html?idxno=16294934",
-    "https://www.segye.com/newsView/20261206508564?OutUrl=naver"
+    "https://www.segye.com/newsView/20261206508564?OutUrl=naver",
+    "https://www.incheonilbo.com/news/articleView.html?idxno=1338701"
    ],
    "seen_titles": [
-    "SK네트웍스,AI전담'AI사업추진부문'신설…황용민부문장선임",
     "SKT,'사업총괄'신설조직개편…40대임원전진배치",
     "제미나이제치고3위오른AI비서'피클'…플랫폼빗장속국내안착까...",
     "[속보]삼성전자·SK하이닉스6%대동반급락마감",
@@ -3538,10 +3533,11 @@
     "SK호크스,핸드볼H리그개막전서챔피언인천도시공사제압(종합)",
     "SK하이닉스,24GBLPDDR5X내년생산중단",
     "삼성전자·SK하이닉스주가전망…AI서버성장률하향",
-    "트럼프관세압박속TSMC“투자확대”SK는“철회”"
+    "트럼프관세압박속TSMC“투자확대”SK는“철회”",
+    "[항동에서]롤러코스터탄반도체주가'AI버블'때문일까?"
    ],
    "initialized": true,
-   "last_run": "2026-12-06T18:50:27.448474+09:00"
+   "last_run": "2026-12-06T18:55:22.913356+09:00"
   }
  },
  "press_names": {
