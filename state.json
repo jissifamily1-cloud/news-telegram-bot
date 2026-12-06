@@ -4,14 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-06T06:55:27.555734+09:00",
-     "전망 생산 4분기 내년 웨이퍼 양쯔메모리 추월 SK하이닉스"
-    ],
-    [
-     "2026-12-06T06:55:27.555734+09:00",
-     "6개월 끌어온 종지부 용도변경 부지 1년 분쟁 SK하이닉스"
-    ],
-    [
      "2026-12-06T07:05:19.978335+09:00",
      "반도체 부지 밑그림 그렸다 용수 협약 입주 초읽기 삼전닉스 전력"
     ],
@@ -462,11 +454,13 @@
     [
      "2026-12-06T12:55:18.834260+09:00",
      "홍보 SK그룹 언론인 수장에 부사장 권로미 출신"
+    ],
+    [
+     "2026-12-06T13:00:38.954294+09:00",
+     "현금성 전국민 보너스 높이겠다더니 잠재성장률 민주당"
     ]
    ],
    "seen_urls": [
-    "https://www.financialpost.co.kr/news/articleView.html?idxno=305025",
-    "https://www.vegannews.co.kr/news/article.html?no=416176",
     "https://www.kmib.co.kr/article/20261204500284",
     "https://economist.co.kr/article/view/ecn202612030053",
     "https://www.joongangenews.com/news/articleView.html?idxno=568798",
@@ -1964,11 +1958,11 @@
     "https://zdnet.co.kr/view/?no=20261206123836",
     "https://www.etnews.com/20261206000072",
     "https://www.m-i.kr/news/articleView.html?idxno=2027477",
-    "https://www.livesnews.com/news/article.html?no=66724"
+    "https://www.livesnews.com/news/article.html?no=66724",
+    "http://www.newstomato.com/ReadNews.aspx?no=1323133&inflow=N",
+    "http://www.metroseoul.co.kr/article/20261206500145"
    ],
    "seen_titles": [
-    "정진완우리은행장,제63회무역의날'대통령표창'",
-    "SK스퀘어,11번가재매각설에확정된사안없다고공시",
     "“대체불가의무역강국”수출1조달러금자탑",
     "레드랜즈·페이스튼,담양에700명규모국제학교설립추진…2027년하...",
     "SK텔레콤,삼성전자와연말고객감사이벤트…갤럭시체험혜택풍성",
@@ -3466,10 +3460,12 @@
     "[ZD브리핑]델-구글-MS참석ACC2026열린다",
     "“참관객83%가수도권”…대한상의,사회적가치페스타제주로갔다",
     "[기획]간밤엔비디아에울고웃던삼전닉스…이젠대낮에도",
-    "[인사]SK그룹새홍보수장에언론인출신권로미부사장"
+    "[인사]SK그룹새홍보수장에언론인출신권로미부사장",
+    "미국서몸집키우는TSMC…삼성‘긴장’·SK‘기회’",
+    "민주당,잠재성장률높이겠다더니'전국민현금성보너스?'"
    ],
    "initialized": true,
-   "last_run": "2026-12-06T12:55:18.834260+09:00"
+   "last_run": "2026-12-06T13:00:38.954294+09:00"
   }
  },
  "press_names": {
