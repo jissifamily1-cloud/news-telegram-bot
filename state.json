@@ -297,8 +297,6 @@
     ]
    ],
    "seen_urls": [
-    "http://www.weeklytoday.com/news/articleView.html?idxno=804229",
-    "https://www.etnews.com/20261204000310",
     "https://www.news2day.co.kr/article/20261204500272",
     "https://www.hanyangeconomy.com/news/articleView.html?idxno=80107",
     "https://www.sedaily.com/article/20122941",
@@ -1796,11 +1794,11 @@
     "https://www.g-enews.com/view.php?ud=202612070631278859fbbec65dfb_1",
     "http://www.newsmp.com/news/articleView.html?idxno=259752",
     "https://www.greened.kr/news/articleView.html?idxno=356568",
-    "https://news.bizwatch.co.kr/article/industry/2026/12/04/0032"
+    "https://news.bizwatch.co.kr/article/industry/2026/12/04/0032",
+    "https://biz.sbs.co.kr/article_hub/20000351079?division=NAVER",
+    "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612070003&t=NN"
    ],
    "seen_titles": [
-    "[위클리오늘]산업일반소식_SK매직,KCC(12.3)",
-    "50년전韓경제무시하던日…자국언론도“이제파트너로받아들일각...",
     "(마감시황)코스피,7거래일만에급락…‘오픈AI쇼크’에양시장매도...",
     "[마감시황]코스피,'오픈AI쇼크'·외국인매도폭탄에5.01%급락…5240...",
     "‘피클논란’에에이전트AI업계간담회…정부“규제보단협력해야”",
@@ -3298,10 +3296,12 @@
     "아시아낮시간열린뉴욕증시23시간거래…5944조원아시아자금에...",
     "유가증권제약지수시총TOP3,11월거래대금50위진입",
     "'착한기업에현금보상'최태원회장의실험,10년만에글로벌표준으...",
-    "조직신설1달후6년치일감'잭팟'…OCI,반도체·태양광양날개펼칠..."
+    "조직신설1달후6년치일감'잭팟'…OCI,반도체·태양광양날개펼칠...",
+    "[증시전략]올해마지막FOMC·AI수익성우려…뉴욕증시는?",
+    "엔비디아·오픈AI겹악재에뉴욕증시일제히하락-[글로벌마감시황]"
    ],
    "initialized": true,
-   "last_run": "2026-12-07T06:55:20.228406+09:00"
+   "last_run": "2026-12-07T07:00:41.351578+09:00"
   }
  },
  "press_names": {
