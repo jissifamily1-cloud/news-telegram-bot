@@ -418,12 +418,17 @@
     [
      "2026-12-06T09:40:24.484903+09:00",
      "vs KT 도전 5할 KCC 복귀 승률 25점 역전패"
+    ],
+    [
+     "2026-12-06T09:45:24.614186+09:00",
+     "재무보고까지 확산 엔비디아 차질 젠슨 복귀에도 위기"
+    ],
+    [
+     "2026-12-06T09:45:24.614186+09:00",
+     "안성시 고삼저수지 방류수 주민설명회 반도체산단 우회 용인"
     ]
    ],
    "seen_urls": [
-    "https://www.viva100.com/article/20261204500460",
-    "http://www.inews24.com/view/2033968",
-    "https://www.insight.co.kr/news/584844",
     "https://www.etnews.com/20261204000185",
     "http://www.issuenbiz.com/news/articleView.html?idxno=82335",
     "http://www.iminju.net/news/articleView.html?idxno=173612",
@@ -1920,12 +1925,12 @@
     "http://www.kjdaily.com/article.php?aid=1796517130694538276",
     "https://www.newsis.com/view/NISX20261204_0003896400",
     "https://news.ifm.kr/news/articleView.html?idxno=486483",
-    "https://basketkorea.com/news/newsview.php?ncode=1065553939493637"
+    "https://basketkorea.com/news/newsview.php?ncode=1065553939493637",
+    "https://biz.sbs.co.kr/article_hub/20000351022?division=NAVER",
+    "https://www.asiatime.co.kr/article/20261206500012",
+    "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091679"
    ],
    "seen_titles": [
-    "김정관장관수출1조달러후구상‘신무역·통상비전’발표",
-    "SKT\"15%공제받는기업하나도없다⋯임대형AIDC도세제지원필요\"",
-    "임상불확실성에도1조베팅...SK바이오팜이오파칼림을택한이유",
     "[ET특징주]오전까진'불기둥',오후되자'털썩'…삼성전자·SK하이닉스...",
     "연말연시자원봉사확산…행안부,우수봉사자예우강화",
     "정부,'K-뉴딜아카데미'예산5배확대…10대그룹참여",
@@ -3422,10 +3427,13 @@
     "[이번주증시전망]美FOMC·반도체실적에촉각",
     "길음서미아로,서울서김포로…전셋값에밀려나는세입자",
     "국민AI는공짜일까…'모두의AI'2500억원계산서,누가부담하나[머니...",
-    "[BK프리뷰]‘승률5할복귀도전’KTvs‘25점차역전패’KCC"
+    "[BK프리뷰]‘승률5할복귀도전’KTvs‘25점차역전패’KCC",
+    "AI메모리쏠리는삼성·SK…구형D램,중국이'싹쓸이'",
+    "젠슨황복귀에도엔비디아위기확산…재무보고까지차질",
+    "용인반도체산단방류수,고삼저수지우회추진…안성시주민설명회개..."
    ],
    "initialized": true,
-   "last_run": "2026-12-06T09:40:24.484903+09:00"
+   "last_run": "2026-12-06T09:45:24.614186+09:00"
   }
  },
  "press_names": {
