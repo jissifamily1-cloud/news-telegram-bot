@@ -106,10 +106,13 @@
     [
      "2026-12-07T02:30:42.980123+09:00",
      "주간 종가 SK바이오팜 9만300원 4일 하락"
+    ],
+    [
+     "2026-12-07T02:40:26.665721+09:00",
+     "SK텔레콤 4일 5거래일간 올라 마감 7만200원"
     ]
    ],
    "seen_urls": [
-    "http://www.smedaily.co.kr/news/articleView.html?idxno=367102",
     "https://www.newstopkorea.com/ko-kr/articles/49529",
     "https://www.seoulfn.com/news/articleView.html?idxno=644993",
     "https://www.fnnews.com/news/202612041538460624",
@@ -1608,10 +1611,10 @@
     "https://www.vegannews.co.kr/news/article.html?no=417665",
     "https://www.vegannews.co.kr/news/article.html?no=417692",
     "https://www.vegannews.co.kr/news/article.html?no=417699",
-    "https://sports.khan.co.kr/article/202612070230006?pt=nv"
+    "https://sports.khan.co.kr/article/202612070230006?pt=nv",
+    "https://www.vegannews.co.kr/news/article.html?no=417705"
    ],
    "seen_titles": [
-    "다시불거진AI우려에코스피급락오픈AI성장둔화…삼전닉스6%↓",
     "박정윤인터엑스대표\"스스로생산하는AI자율제조,우리가선도\"",
     "삼성SDI,한·미ESS배터리영토확장가속···중장기성장기반강화",
     "코스피반등'6일천하'…동반매도사이드카발동[fn마감시황]",
@@ -3110,10 +3113,11 @@
     "SK스퀘어기관순매수3146억원…5거래일코스피2위",
     "티케이케미칼,11일임시주총서이종은선임안다룬다",
     "SK바이오팜4일종가9만300원…주간7.38%하락",
-    "KCC,서울서뺨맞고수원서화풀이"
+    "KCC,서울서뺨맞고수원서화풀이",
+    "SK텔레콤,4일7만200원마감…5거래일간7.67%올라"
    ],
    "initialized": true,
-   "last_run": "2026-12-07T02:35:21.755725+09:00"
+   "last_run": "2026-12-07T02:40:26.665721+09:00"
   }
  },
  "press_names": {
