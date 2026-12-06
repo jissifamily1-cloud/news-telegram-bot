@@ -529,8 +529,6 @@
     ]
    ],
    "seen_urls": [
-    "https://www.newsis.com/view/NISX20261204_0003896055",
-    "https://www.greened.kr/news/articleView.html?idxno=356422",
     "https://www.newsis.com/view/NISX20261204_0003895980",
     "https://www.newsis.com/view/NISX20261204_0003896061",
     "https://weeklytrade.co.kr/news/view.html?section=1&category=3&no=102576",
@@ -2028,11 +2026,11 @@
     "https://www.g-enews.com/view.php?ud=202612061107128953112616b072_1",
     "https://www.edaily.co.kr/News/Read?newsId=01371046645675896&mediaCodeNo=257",
     "https://www.munhwa.com/article/11636581",
-    "https://www.techm.kr/news/articleView.html?idxno=158108"
+    "https://www.techm.kr/news/articleView.html?idxno=158108",
+    "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043199",
+    "http://www.metroseoul.co.kr/article/20261205500003"
    ],
    "seen_titles": [
-    "민형배특별시장,의회에고개숙이고'연대·협력'요청(종합)",
-    "코스피바닥찍었나…돌아온외국인,떠나는개인,선별매수하는기관",
     "국민관심행사무료방송하면가점…방미통위,내년지상파·종편재허가...",
     "코스피,오픈AI악재에5300선후퇴…7거래일랠리'급제동'",
     "수출1조달러다음은‘더불어성장’…정부,‘지속·상생·체감’비...",
@@ -3530,10 +3528,12 @@
     "삼성전자·SK하이닉스,AI메모리집중…中구형D램시장공략",
     "배터리株부진속ESS수주株‘들썩’…커지는전력저장시장",
     "국민주‘삼전·닉스’어디로…“지금안사면후회”vs“AI거품붕...",
-    "통신사,통신경쟁도AI경쟁도'우리가최고'"
+    "통신사,통신경쟁도AI경쟁도'우리가최고'",
+    "안성시,용인반도체산단폐수방류관련주민설명회열고해결책모색",
+    "안성시,용인반도체산단방류수주민설명회개최…고삼저수지우회방..."
    ],
    "initialized": true,
-   "last_run": "2026-12-06T11:20:25.398131+09:00"
+   "last_run": "2026-12-06T11:25:19.941608+09:00"
   }
  },
  "press_names": {
