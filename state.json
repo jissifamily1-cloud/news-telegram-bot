@@ -342,11 +342,17 @@
     [
      "2026-12-06T08:55:22.534434+09:00",
      "연말 체험 경품 이벤트 받아가세요 SKT 갤럭시 미션 수행하고"
+    ],
+    [
+     "2026-12-06T09:00:42.190019+09:00",
+     "사활 걸어야 예산 호남 반도체 선투자"
+    ],
+    [
+     "2026-12-06T09:00:42.190019+09:00",
+     "우려 주가 다시 매입이 자사주 돌아온 SK하이닉스 떠받칠까"
     ]
    ],
    "seen_urls": [
-    "http://www.kjdaily.com/article.php?aid=1796355893694497276",
-    "https://www.edaily.co.kr/News/Read?newsId=02807686645675240&mediaCodeNo=257",
     "https://www.mt.co.kr/stock/2026/12/04/2026120412461332088",
     "https://www.polinews.co.kr/news/articleView.html?idxno=749975",
     "https://www.pointdaily.co.kr/news/articleView.html?idxno=328738",
@@ -1844,11 +1850,11 @@
     "http://www.inews24.com/view/2034284",
     "https://www.edaily.co.kr/News/Read?newsId=01197206645675896&mediaCodeNo=257",
     "https://www.thepublic.kr/news/articleView.html?idxno=330033",
-    "https://www.thepublic.kr/news/articleView.html?idxno=330028"
+    "https://www.thepublic.kr/news/articleView.html?idxno=330028",
+    "https://www.seoul.co.kr/news/society/2026/12/06/20261206500014?wlog_tag3=naver",
+    "https://news.einfomax.co.kr/news/articleView.html?idxno=4448199"
    ],
    "seen_titles": [
-    "삼성전자·SK하이닉스오전거래5.9조원…전날比92%급증",
-    "삼성전자,3분기글로벌낸드시장1위…AI수요에매출‘역대최대’",
     "코스피장중5400반납…'오픈AI매출부진'에하락전환",
     "[재계포커스]통신·AI다시묶은SK텔레콤…AI수익화시험대오른다",
     "삼성·하이닉스가이끈수출1조달러...커지는쏠림",
@@ -3346,10 +3352,12 @@
     "\"피클,가입자본인확인과권한위임범위파악어려워\"",
     "SK하닉레버리지일주일간65%급등…수익률1~5위싹쓸이[펀드와치]",
     "정진완우리은행장,수출금융활성화공로로대통령표창",
-    "SKT,연말갤럭시체험이벤트…\"미션수행하고경품받아가세요\""
+    "SKT,연말갤럭시체험이벤트…\"미션수행하고경품받아가세요\"",
+    "“호남반도체‘법·예산선투자’에사활걸어야”",
+    "다시돌아온AI우려…SK하이닉스주가,자사주매입이떠받칠까"
    ],
    "initialized": true,
-   "last_run": "2026-12-06T08:55:22.534434+09:00"
+   "last_run": "2026-12-06T09:00:42.190019+09:00"
   }
  },
  "press_names": {
