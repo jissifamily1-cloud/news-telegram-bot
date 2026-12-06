@@ -526,14 +526,17 @@
     [
      "2026-12-07T08:05:22.637628+09:00",
      "수준 저가 반도체 투심 다운사이클 갈대 매집 필요 낙폭"
+    ],
+    [
+     "2026-12-07T08:10:27.353345+09:00",
+     "감소 신호 방산에 시총 급감 100조원 수주 승승장구"
+    ],
+    [
+     "2026-12-07T08:10:27.353345+09:00",
+     "프리마켓서 약세에도 삼전닉스 강세"
     ]
    ],
    "seen_urls": [
-    "https://www.etnews.com/20261204000314",
-    "https://www.mydaily.co.kr/page/view/2026120416084609997",
-    "https://www.goodkyung.com/news/articleView.html?idxno=294218",
-    "https://hbnpress.com/news/view/1065598667049158",
-    "https://www.seoulfn.com/news/articleView.html?idxno=645009",
     "https://www.donga.com/news/Economy/article/all/20261204/135144425/1",
     "https://www.seoulfn.com/news/articleView.html?idxno=644996",
     "http://www.enewstoday.co.kr/news/articleView.html?idxno=2500960",
@@ -2028,14 +2031,14 @@
     "https://www.datasom.co.kr/news/articleView.html?idxno=211148",
     "https://economist.co.kr/article/view/ecn202611300045",
     "https://view.asiae.co.kr/article/2026120416282574783",
-    "https://news.einfomax.co.kr/news/articleView.html?idxno=4448236"
+    "https://news.einfomax.co.kr/news/articleView.html?idxno=4448236",
+    "https://www.ajunews.com/view/20261207080417218",
+    "https://biz.newdaily.co.kr/site/data/html/2026/12/07/2026120750017.html",
+    "https://www.yna.co.kr/view/AKR20261207015000008?input=1195m",
+    "https://www.getnews.co.kr/news/articleView.html?idxno=889727",
+    "https://www.newsis.com/view/NISX20261207_0003897870"
    ],
    "seen_titles": [
-    "연말산타랠리이어질까…'금리·AI·외국인'변수로",
-    "[공식발표]美도전했던최준용의특별한선택!日이현중소속구단입...",
-    "오픈AI성장둔화우려에코스피5%급락…양시장매도사이드카발동",
-    "AI기대감에웃고수익성우려에울고...널뛰는코스피",
-    "\"수출1조달러'쾌거'\"···산업부,지속·상생·체감'新통상비전'제...",
     "수출1조달러시대…삼성전자,첫‘2000억불수출의탑’",
     "'전강후약'코스피,오픈AI쇼크에5200선까지후퇴···삼전닉스6~8%↓",
     "아픈AI에증시도몸살···코스피5%급락",
@@ -3530,10 +3533,15 @@
     "[분석]AI데이터센터전력안정화···기업들의선택은",
     "343명애널리스트분석·예측력…AI가평가했다[2026AI애널리스트어...",
     "양자보안株무더기상한가…진짜기술PQC보유기업은일부",
-    "반도체투심'갈대'…\"낙폭다운사이클수준,저가매집필요\""
+    "반도체투심'갈대'…\"낙폭다운사이클수준,저가매집필요\"",
+    "대신證\"티엘비,4분기깜짝실적전망…목표가6만3000원으로상향\"",
+    "[속보]AI주급락딛고소폭상승세인반도체투톱…금리부담덜자프...",
+    "[마켓뷰]코스피,'오픈AI악재'떨치고반등동력회복할까",
+    "승승장구K-방산에'赤신호'...수주급감·시총약100조원감소",
+    "美AI약세에도프리마켓서삼전닉스1%대강세"
    ],
    "initialized": true,
-   "last_run": "2026-12-07T08:05:22.637628+09:00"
+   "last_run": "2026-12-07T08:10:27.353345+09:00"
   }
  },
  "press_names": {
