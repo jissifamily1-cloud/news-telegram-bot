@@ -402,15 +402,21 @@
     [
      "2026-12-06T09:20:26.725239+09:00",
      "경제지도 바뀐다 하이닉스 청주 기숙사 신세계 북청주역 송절동"
+    ],
+    [
+     "2026-12-06T09:35:19.806307+09:00",
+     "촉각 실적에 반도체 FOMC"
+    ],
+    [
+     "2026-12-06T09:35:19.806307+09:00",
+     "세입자 미아로 전셋값에 밀려나는 길음서 서울서 김포로"
+    ],
+    [
+     "2026-12-06T09:35:19.806307+09:00",
+     "AI는 누가 모두의 머니 2500억원 국민 공짜일까 계산서 부담하나"
     ]
    ],
    "seen_urls": [
-    "https://www.businesskorea.co.kr/news/articleView.html?idxno=282931",
-    "https://www.naeil.com/news/read/611223",
-    "https://www.naeil.com/news/read/611225",
-    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511191",
-    "https://www.g-enews.com/view.php?ud=202612041307093864923c501012_1",
-    "https://www.news1.kr/industry/general-industry/6376174",
     "https://www.etoday.co.kr/news/view/2656990",
     "https://www.viva100.com/article/20261204500460",
     "http://www.inews24.com/view/2033968",
@@ -1904,15 +1910,15 @@
     "http://www.kjdaily.com/article.php?aid=1796516059694530276",
     "https://www.asiatoday.co.kr/kn/view.php?key=20261206010002027",
     "https://www.sentv.co.kr/article/view/sentv202612060006",
-    "https://www.g-enews.com/view.php?ud=202612060917584241fbbec65dfb_1"
+    "https://www.g-enews.com/view.php?ud=202612060917584241fbbec65dfb_1",
+    "https://m.sports.naver.com/basketball/article/065/0000305678",
+    "https://www.straightnews.co.kr/news/articleView.html?idxno=317018",
+    "https://www.ekn.kr/web/view.php?key=20261206027379306",
+    "http://www.kjdaily.com/article.php?aid=1796517130694538276",
+    "https://www.newsis.com/view/NISX20261204_0003896400",
+    "https://news.ifm.kr/news/articleView.html?idxno=486483"
    ],
    "seen_titles": [
-    "SamsungElectronicsBecomesFirstCompanytoWin$200BillionExportA",
-    "SK네트웍스,AI사업전담조직신설",
-    "SK그룹임원인사…미래성장조직강화",
-    "AI가암호기술까지분석한다…라온시큐어·케이씨에스에'시선집중'",
-    "코스피,전일상승분반납…2.5%하락5300선으로후퇴",
-    "수장'유임'임원'세대교체'기술인재'전진배치'…재계인사끝",
     "코스피,6거래일상승피로·오픈AI매출미달전망에2.7%하락전환",
     "김정관장관수출1조달러후구상‘신무역·통상비전’발표",
     "SKT\"15%공제받는기업하나도없다⋯임대형AIDC도세제지원필요\"",
@@ -3406,10 +3412,16 @@
     "美주식11월엔비디아순매수41배…속슬(SOXL)1위",
     "하이닉스기숙사·북청주역·신세계…청주송절동경제지도바뀐다",
     "SK하이닉스,美이어일본조직도격상…AI메모리현지협력강화",
-    "5년만에주가10배뛴SK하이닉스,왜수익배수는반도체평균3분의..."
+    "5년만에주가10배뛴SK하이닉스,왜수익배수는반도체평균3분의...",
+    "“꼭가고싶었어요”미국서카타르·사우디전지켜본이현중·여준석...",
+    "삼성D램투자2.9배늘때생산증가는1.5배…제조효율시험대",
+    "“V자반등은착각이었나”…코스피5%폭락,공매도잔고도증가[머니...",
+    "[이번주증시전망]美FOMC·반도체실적에촉각",
+    "길음서미아로,서울서김포로…전셋값에밀려나는세입자",
+    "국민AI는공짜일까…'모두의AI'2500억원계산서,누가부담하나[머니..."
    ],
    "initialized": true,
-   "last_run": "2026-12-06T09:30:32.817516+09:00"
+   "last_run": "2026-12-06T09:35:19.806307+09:00"
   }
  },
  "press_names": {
