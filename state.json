@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-06T20:25:29.982613+09:00",
-     "건의 F까지 5개 철도 용인 모두 올랐다 국가계획안에 GTX"
-    ],
-    [
      "2026-12-06T20:35:21.413929+09:00",
      "느는데 난방 LPG가격 심상찮은 수요"
     ],
@@ -110,10 +106,13 @@
     [
      "2026-12-07T02:15:27.815516+09:00",
      "임시주총서 이종은 선임안 다룬다 11일 티케이케미칼"
+    ],
+    [
+     "2026-12-07T02:30:42.980123+09:00",
+     "주간 종가 SK바이오팜 9만300원 4일 하락"
     ]
    ],
    "seen_urls": [
-    "http://www.inews24.com/view/2034022",
     "https://www.sedaily.com/article/20122924",
     "http://www.smedaily.co.kr/news/articleView.html?idxno=367102",
     "https://www.newstopkorea.com/ko-kr/articles/49529",
@@ -1612,10 +1611,10 @@
     "https://www.apnews.kr/news/articleView.html?idxno=3053871",
     "https://www.g-enews.com/view.php?ud=2026120621080257129a1f309431_1",
     "https://www.vegannews.co.kr/news/article.html?no=417665",
-    "https://www.vegannews.co.kr/news/article.html?no=417692"
+    "https://www.vegannews.co.kr/news/article.html?no=417692",
+    "https://www.vegannews.co.kr/news/article.html?no=417699"
    ],
    "seen_titles": [
-    "충북보건과학대부트캠프사업단,제주에너지산업현장견학",
     "3%상승하다5%급락한롤러코스피…양시장매도사이드카[코주부]",
     "다시불거진AI우려에코스피급락오픈AI성장둔화…삼전닉스6%↓",
     "박정윤인터엑스대표\"스스로생산하는AI자율제조,우리가선도\"",
@@ -3114,10 +3113,11 @@
     "최태원發SPC,글로벌사회혁신이끈다…텐센트·BYD등도'주목'",
     "SK하이닉스,엔비디아의존도낮춘다…HBM고객다변화속도",
     "SK스퀘어기관순매수3146억원…5거래일코스피2위",
-    "티케이케미칼,11일임시주총서이종은선임안다룬다"
+    "티케이케미칼,11일임시주총서이종은선임안다룬다",
+    "SK바이오팜4일종가9만300원…주간7.38%하락"
    ],
    "initialized": true,
-   "last_run": "2026-12-07T02:25:27.687458+09:00"
+   "last_run": "2026-12-07T02:30:42.980123+09:00"
   }
  },
  "press_names": {
