@@ -610,18 +610,17 @@
     [
      "2026-12-08T08:25:21.140299+09:00",
      "탑픽 업종 통신서비스 SK텔레콤 하나 제시"
+    ],
+    [
+     "2026-12-08T08:30:35.644064+09:00",
+     "LIG 롯데렌탈 코오롱티슈진 배럴"
+    ],
+    [
+     "2026-12-08T08:30:35.644064+09:00",
+     "데이 제6회 제논 익스피리언스 23일 개최"
     ]
    ],
    "seen_urls": [
-    "https://news.tf.co.kr/read/national/2397643.htm",
-    "https://m.sports.naver.com/basketball/article/065/0000305775",
-    "http://www.hansbiz.co.kr/news/articleView.html?idxno=891048",
-    "https://www.yna.co.kr/view/AKR20261207074200062?input=1195m",
-    "https://www.mk.co.kr/article/12227622",
-    "https://www.news1.kr/local/kangwon/6378185",
-    "https://www.financialpost.co.kr/news/articleView.html?idxno=305345",
-    "http://www.metroseoul.co.kr/article/20261207500162",
-    "http://www.ftoday.co.kr/news/articleView.html?idxno=371425",
     "https://www.fnnews.com/news/202612071039343999",
     "http://www.datanews.co.kr/news/article.html?no=148027",
     "https://biz.heraldcorp.com/article/10961154",
@@ -2112,18 +2111,18 @@
     "https://www.newsquest.co.kr/news/articleView.html?idxno=306661",
     "https://www.news1.kr/finance/market-exr/6379118",
     "http://www.hansbiz.co.kr/news/articleView.html?idxno=890952",
-    "http://www.newsdream.kr/news/articleView.html?idxno=123844"
+    "http://www.newsdream.kr/news/articleView.html?idxno=123844",
+    "https://www.donga.com/news/Economy/article/all/20261208/135159723/2",
+    "https://www.edaily.co.kr/News/Read?newsId=01889286645676552&mediaCodeNo=257",
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511919",
+    "https://biz.chosun.com/stock/stock_general/2026/12/08/OP2PX7BGP5CL3CZYEPJJEKI4NU/",
+    "https://www.m-i.kr/news/articleView.html?idxno=2028189",
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511912",
+    "http://www.inews24.com/view/2034874",
+    "https://www.g-enews.com/view.php?ud=202612080819385251923c501012_1",
+    "http://www.beyondpost.co.kr/view.php?ud=20261208082309781646a9e4dd7f_30"
    ],
    "seen_titles": [
-    "서울아파트상승거래5개월연속↓…경기남부는‘꿋꿋’",
-    "전남광주시,반도체산업지원실장에주은기전삼성전자부사장",
-    "[JB프리뷰]‘부상병동’SK,흔들리는LG상대로연승달릴까?",
-    "딥핑소스,SK2곳과AI실증협약",
-    "우상호지사\"강원대전환시작\"…예산갈등·기소엔작심발언",
-    "“관리체계고도화인정”…SK에코플랜트,CDP기후변화평가‘A’",
-    "'허위사실공표혐의'우상호강원지사\"고의성없어…무죄받도록노력...",
-    "SK에코플랜트,ESG잇단성과...2026년기후평가'최고등급'",
-    "SK바이오팜,세노바메이트글로벌성장판키운다…美학회서전략논의",
     "삼성운용,퇴직연금투자방안채권혼합·초단기채권총5종추천",
     "코스피,상승출발뒤1%대하락…삼성전자·SK하이닉스약세[fn오전시...",
     "SK에코플랜트,기후변화대응·지역사회공헌평가서최고등급받아",
@@ -3614,10 +3613,19 @@
     "[굿모닝!글로벌뉴욕증시]엔비디아,오픈AI,테슬라-스페이스X등악재...",
     "美반도체지수4%약세…삼전닉스프리마켓서1~2%하락",
     "SK매직의통큰연말선물…100%당첨고객감사제진행",
-    "[키-리포트]하나\"SK텔레콤,통신서비스업종탑픽제시\""
+    "[키-리포트]하나\"SK텔레콤,통신서비스업종탑픽제시\"",
+    "뉴욕증시,테슬라·엔비디아급락에3대지수모두하락마감…나스닥...",
+    "\"번스타인,메모리피크아웃전망…코스피,반도체중심약세출발\"",
+    "달러강세2027년하반기까지…삼성전자·현대차·SK하이닉스수혜받나",
+    "번스타인,삼성전자·SK하이닉스목표가대폭하향",
+    "엔비디아·테슬라급락에뉴욕증시하락...나스닥1.49%↓[뉴욕증시]",
+    "삼표시멘트,'KEEP30'에너지효율혁신우수기업선정…클링커냉각기...",
+    "뉴욕증시,AI·반도체주급락⋯FOMC금리인상경계",
+    "[개장전주요공시]롯데렌탈·코오롱티슈진·배럴·LIGD&A등",
+    "제논,23일‘제6회AI익스피리언스데이’개최"
    ],
    "initialized": true,
-   "last_run": "2026-12-08T08:25:21.140299+09:00"
+   "last_run": "2026-12-08T08:30:35.644064+09:00"
   }
  },
  "press_names": {
