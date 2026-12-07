@@ -1210,13 +1210,13 @@
     [
      "2026-12-07T20:20:26.294841+09:00",
      "외부 원태인 영입 FA 계속되나 NC 놓친"
+    ],
+    [
+     "2026-12-07T20:25:21.696231+09:00",
+     "셧다운 보호해야 넘어 파장 핵심 우려 기능 산업계 전체로"
     ]
    ],
    "seen_urls": [
-    "https://news.bizwatch.co.kr/article/market/2026/12/07/0003",
-    "https://www.newspost.kr/news/articleView.html?idxno=228144",
-    "http://www.newsprime.co.kr/news/article.html?no=757941",
-    "https://dealsite.co.kr/articles/173958",
     "http://www.srtimes.kr/news/articleView.html?idxno=219507",
     "https://www.polinews.co.kr/news/articleView.html?idxno=750115",
     "https://www.econovill.com/news/articleView.html?idxno=759782",
@@ -2712,13 +2712,13 @@
     "https://www.venturesquare.net/1134717/",
     "https://www.vegannews.co.kr/news/article.html?no=418067",
     "https://www.edaily.co.kr/News/Read?newsId=04037686645676224&mediaCodeNo=257",
-    "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8732262"
+    "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8732262",
+    "https://www.kfenews.co.kr/news/articleView.html?idxno=669571",
+    "https://www.livebiz.today/news/articleView.html?idxno=207332",
+    "https://www.khan.co.kr/article/202612072018015",
+    "https://www.khan.co.kr/article/202612072018005"
    ],
    "seen_titles": [
-    "“정책자금마중물삼아민간투자확대”…머리맞댄금융·산업계",
-    "증권가\"12월긴축끝자락,시장금리에주목\"",
-    "NH·KB·삼성證,AA+…증권사신용도안정속개별사격차",
-    "호남권반도체클러스터①…'왜광주인가'",
     "[핀셋+][SK하이닉스]재고20조육박…창고보다생산라인서늘어",
     "신약개발전면나선제약오너家…'퍼스트인클래스'신화쏠까",
     "폴리뉴스모닝브리핑12월7일월요일",
@@ -4214,10 +4214,14 @@
     "마크로젠,송도글로벌지놈센터데이터생산량50%증가…AI·로봇기반...",
     "SK스퀘어외국인·기관7일동반순매도",
     "[미리보는이데일리신문]묘기경쟁하는로봇들…10%만일터갔다",
-    "[스포츠있데이]원태인놓친NC,외부FA영입계속되나?"
+    "[스포츠있데이]원태인놓친NC,외부FA영입계속되나?",
+    "현대해상,SK와청년인재육성'트레일마크프론티어'1기모집",
+    "\"중국CXMT,11월부터HBM3E양산시작\"...삼전닉스아성위협하나",
+    "미증시‘23시간거래’첫날…서학개미투자늘었다",
+    "셧다운넘어산업계전체로파장우려…“핵심기능보호해야”"
    ],
    "initialized": true,
-   "last_run": "2026-12-07T20:20:26.294841+09:00"
+   "last_run": "2026-12-07T20:25:21.696231+09:00"
   }
  },
  "press_names": {
