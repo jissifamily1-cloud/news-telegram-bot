@@ -569,12 +569,6 @@
     ]
    ],
    "seen_urls": [
-    "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612070070&t=NN",
-    "https://www.newsis.com/view/NISX20261207_0003898332",
-    "https://sateconomy.co.kr/news/view/1065573617698280",
-    "https://zdnet.co.kr/view/?no=20261207110428",
-    "https://www.fnnews.com/news/202612071102063277",
-    "http://www.4th.kr/news/articleView.html?idxno=2123559",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511617",
     "https://www.mk.co.kr/article/12227570",
     "https://www.chosun.com/economy/tech_it/2026/12/07/RUYFN4Z7TRCALPLJPC33FHKYNY/",
@@ -2068,15 +2062,15 @@
     "https://www.youthdaily.co.kr/news/article.html?no=230799",
     "https://www.jasm.co.kr/news/view/327663/?sc=Naver",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511896",
-    "https://www.ppss.kr/news/articleView.html?idxno=325358"
+    "https://www.ppss.kr/news/articleView.html?idxno=325358",
+    "https://www.etoday.co.kr/news/view/2657977",
+    "https://www.dt.co.kr/article/12099411",
+    "http://www.popcornnews.net/news/articleView.html?idxno=143147",
+    "http://www.opinionnews.co.kr/news/articleView.html?idxno=148040",
+    "https://biz.newdaily.co.kr/site/data/html/2026/12/08/2026120850021.html",
+    "https://www.newsis.com/view/NISX20261208_0003899522"
    ],
    "seen_titles": [
-    "최태원회장제안‘사회적성과인센티브’성과중국서공유",
-    "김치사업승승장구하더니…홍진경,주식투자'반전고백'",
-    "민형배시장\"호남반도체산단입주협약,머지않았다\"",
-    "삼성자산운용,퇴직연금안전자산ETF5종제시…주식·채권·환율별위...",
-    "딥핑소스,SK에코플랜트·SK이노베이션과산업안전AI실증협약",
-    "\"서명해야예산통과?처음봐\"…우상호강원지사도의회비판",
     "[유통소식]쿠팡,소외아동도서·장난감50만개기부",
     "미국발반도체쇼크국내증시덮쳤다…이수페타시스·원익IPS향방은?",
     "CorporatefundslifttermdepositsatKorea’stopfivebanksby$5.5bn",
@@ -3570,10 +3564,16 @@
     "순차입금3조줄였다지만…SK이노,SK온투자자손실보전에부채감소\"헛...",
     "하나증권\"SKT,비과세배당매력부각…목표가유지\"",
     "모건스탠리\"FOMC가연말증시반등계기\"…삼성전자·SK하이닉스에볕...",
-    "BNK금융·SK에어플러스,산업금융업무협약…지역공급망금융확대"
+    "BNK금융·SK에어플러스,산업금융업무협약…지역공급망금융확대",
+    "뉴욕증시,테슬라ㆍ스페이스X합병무산에하락[글로벌마켓모닝브리...",
+    "[속보]프리마켓삼전-2.05%,SK하이닉스-2.76%하락출발",
+    "KB증권\"글로벌AI투자,2029년2조달러넘어…삼성전자·SK하이닉스최...",
+    "번스타인\"메모리값정점임박\"...마이크론목표주가낮춰",
+    "[속보]삼전닉스프리장2%↓…테슬라-10%·엔비디아-5%폭락에美증...",
+    "번스타인,삼전23만원·SK하닉160만원으로목표가↓…\"메모리값정점..."
    ],
    "initialized": true,
-   "last_run": "2026-12-08T08:05:26.864374+09:00"
+   "last_run": "2026-12-08T08:10:25.902003+09:00"
   }
  },
  "press_names": {
