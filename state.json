@@ -646,17 +646,21 @@
     [
      "2026-12-08T08:35:20.710695+09:00",
      "반도체에 규제 영향은 AI칩 미칠"
+    ],
+    [
+     "2026-12-08T08:40:25.864459+09:00",
+     "공포에 반도체 롤러코스피 발목 여전"
+    ],
+    [
+     "2026-12-08T08:40:25.864459+09:00",
+     "우려 메모리 재점화 완화 iM증권 피크아웃 불확실성 필요"
+    ],
+    [
+     "2026-12-08T08:40:25.864459+09:00",
+     "다올투자 어려워 코스피 내년 반도체주 견인"
     ]
    ],
    "seen_urls": [
-    "http://www.kwangju.co.kr/article.php?aid=1796610300806074277",
-    "https://biz.heraldcorp.com/article/10961214",
-    "https://biz.heraldcorp.com/article/10961197",
-    "https://www.yna.co.kr/view/AKR20261207065300003?input=1195m",
-    "https://www.businesskorea.co.kr/news/articleView.html?idxno=283047",
-    "https://www.mydaily.co.kr/page/view/2026120711291246925",
-    "https://www.newspim.com/news/view/20261207000557",
-    "https://www.news1.kr/finance/insurance-card/6378237",
     "http://www.gjdream.com/news/articleView.html?idxno=674936",
     "https://en.yna.co.kr/view/AEN20261207004500320?input=2106m",
     "https://www.businesskorea.co.kr/news/articleView.html?idxno=283049",
@@ -2148,17 +2152,17 @@
     "https://news.einfomax.co.kr/news/articleView.html?idxno=4448435",
     "https://www.bloter.net/news/articleView.html?idxno=680600",
     "http://www.newswell.co.kr/news/articleView.html?idxno=24279",
-    "https://news.tvchosun.com/site/data/html_dir/2026/12/08/2026120890044.html"
+    "https://news.tvchosun.com/site/data/html_dir/2026/12/08/2026120890044.html",
+    "https://www.straightnews.co.kr/news/articleView.html?idxno=317153",
+    "https://weekly.hankooki.com/news/articleView.html?idxno=7197719",
+    "https://www.mk.co.kr/article/12228476",
+    "https://www.smarttoday.co.kr/ko-kr/articles/114399",
+    "http://www.ftoday.co.kr/news/articleView.html?idxno=371465",
+    "https://biz.sbs.co.kr/article_hub/20000351356?division=NAVER",
+    "https://news.einfomax.co.kr/news/articleView.html?idxno=4448439",
+    "https://www.yna.co.kr/view/AKR20261208030300008?input=1195m"
    ],
    "seen_titles": [
-    "대한상의,첨단전략산업금융지원논의…민간투자확대방안모색",
-    "삼성·SK출신‘투톱’영입…호남반도체클러스터조성속도",
-    "사이버해킹에흔들리는증시…배터리주충격…보안주급등[LG엔솔사이...",
-    "관세300%까지경고…美,삼성·SK겨냥투자압박강화",
-    "트럼프300%관세압박에삼성·SK고심…미국추가투자나서나",
-    "SKBiopharmaExpandsCenobamateGlobalPush",
-    "대표유임이대세라지만…유통가,성적표나쁜수장은바꿨다",
-    "코스피'줄다리기'…개인순매수전환에5200선회복",
     "현대해상·SK,청년사회문제해결인재육성…'트레일마크'1기모집",
     "전남광주,'삼전·하이닉스'출신에반도체맡겼다",
     "SeoulstockstrimearliergainslateMon.morning",
@@ -3650,10 +3654,18 @@
     "[뉴욕마켓워치]AI불안에기름부은테슬라…주식·달러↓채권↑",
     "[디깅노트]티맵매각이던진'데이터안보기준세분화'과제",
     "외인들의반도체매도,언제쯤마무리될까[오인경의그·말·이]",
-    "[뉴스뷰]AI칩규제,韓반도체에미칠영향은?"
+    "[뉴스뷰]AI칩규제,韓반도체에미칠영향은?",
+    "코스피,美반도체급락·테슬라합병무산에약세출발?",
+    "삼표시멘트,'KEEP30'우수기업선정…에너지효율개선성과인정",
+    "테슬라·엔비디아급락에나스닥휘청[뉴욕증시]",
+    "번스타인\"메모리값정점임박\"..삼전닉스목표가싹둑",
+    "스타링크가온다...전세계통신·인터넷시장공략나선일론머스크",
+    "[어제장오늘장]롤러코스피여전…AI공포에반도체또발목",
+    "iM증권\"메모리피크아웃우려재점화…AI'불확실성'완화필요\"",
+    "다올투자,내년코스피4,710∼6,850…\"반도체주견인어려워\""
    ],
    "initialized": true,
-   "last_run": "2026-12-08T08:35:20.710695+09:00"
+   "last_run": "2026-12-08T08:40:25.864459+09:00"
   }
  },
  "press_names": {
