@@ -658,19 +658,21 @@
     [
      "2026-12-08T08:40:25.864459+09:00",
      "다올투자 어려워 코스피 내년 반도체주 견인"
+    ],
+    [
+     "2026-12-08T08:45:24.033967+09:00",
+     "내년 신영증권 순발행 회사채 가능성"
+    ],
+    [
+     "2026-12-08T08:45:24.033967+09:00",
+     "변심 가까이 외국인 벌써 삼전닉스 이틀 사더니 5조 팔았"
+    ],
+    [
+     "2026-12-08T08:45:24.033967+09:00",
+     "서비스 국산 40대 서버 적용 NPU 도입 SKT 확대"
     ]
    ],
    "seen_urls": [
-    "http://www.gjdream.com/news/articleView.html?idxno=674936",
-    "https://en.yna.co.kr/view/AEN20261207004500320?input=2106m",
-    "https://www.businesskorea.co.kr/news/articleView.html?idxno=283049",
-    "http://www.hansbiz.co.kr/news/articleView.html?idxno=891094",
-    "https://www.ddaily.co.kr/page/view/2026120710393375808",
-    "http://www.metroseoul.co.kr/article/20261207500184",
-    "https://www.moneystorm.kr/news/articleView.html?idxno=9284",
-    "https://view.asiae.co.kr/article/2026120710232121846",
-    "https://news.tf.co.kr/read/economy/2397617.htm",
-    "https://www.ddaily.co.kr/page/view/2026120710183281157",
     "https://biz.sbs.co.kr/article_hub/20000351180?division=NAVER",
     "https://biz.sbs.co.kr/article_hub/20000351167?division=NAVER",
     "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612071002009360186",
@@ -2160,19 +2162,19 @@
     "http://www.ftoday.co.kr/news/articleView.html?idxno=371465",
     "https://biz.sbs.co.kr/article_hub/20000351356?division=NAVER",
     "https://news.einfomax.co.kr/news/articleView.html?idxno=4448439",
-    "https://www.yna.co.kr/view/AKR20261208030300008?input=1195m"
+    "https://www.yna.co.kr/view/AKR20261208030300008?input=1195m",
+    "https://m.sports.naver.com/basketball/article/065/0000305803",
+    "https://www.kbmaeil.com/article/20261208500041",
+    "https://www.ajunews.com/view/20261208082626288",
+    "https://view.asiae.co.kr/article/2026120808414303178",
+    "https://www.sentv.co.kr/article/view/sentv202612080008",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008882133&plink=ORI&cooper=NAVER",
+    "https://kpenews.com/View.aspx?No=4347728",
+    "https://www.joongangenews.com/news/articleView.html?idxno=569535",
+    "https://www.mk.co.kr/article/12228480",
+    "http://www.press9.kr/news/articleView.html?idxno=87848"
    ],
    "seen_titles": [
-    "현대해상·SK,청년사회문제해결인재육성…'트레일마크'1기모집",
-    "전남광주,'삼전·하이닉스'출신에반도체맡겼다",
-    "SeoulstockstrimearliergainslateMon.morning",
-    "SKecoplantEarnsCDPClimateAGrade",
-    "KBL역대급데뷔전활약...신인이주영의화려한신고식",
-    "“IB승부수통했다”…남기천우리투자證대표‘1년더’",
-    "방미통위,일본총무성과통신취약계층보호방안공동논의",
-    "[증시프리즘]코스피엎치락뒤치락혼조세,장중반등해5,300선탈환...",
-    "'피클'논란에…정부,AI에이전트안전장치마련나선다",
-    "AI메모리집중하는삼성·SK…中범용D램추격가속",
     "초고령사회통신소비자어떻게지킬까…韓·日머리맞댄다",
     "한국경제연구원\"내년韓경제3.9%성장…반도체제외시1.6%\"",
     "5100찍고반등…코스피상승전환",
@@ -3662,10 +3664,20 @@
     "스타링크가온다...전세계통신·인터넷시장공략나선일론머스크",
     "[어제장오늘장]롤러코스피여전…AI공포에반도체또발목",
     "iM증권\"메모리피크아웃우려재점화…AI'불확실성'완화필요\"",
-    "다올투자,내년코스피4,710∼6,850…\"반도체주견인어려워\""
+    "다올투자,내년코스피4,710∼6,850…\"반도체주견인어려워\"",
+    "전희철감독가바라본고찬유“농구알고하는BQ가좋다”",
+    "美반도체·테슬라급락…코스피약세출발전망",
+    "美번스타인\"메모리가격고점임박\"…마이크론·삼성·SK하이닉스목표...",
+    "인지컨트롤스\"내년사업경쟁력강화및시장소통확대\"",
+    "뉴욕증시,기술주약세에3대지수하락…테슬라10%↓",
+    "뉴욕증시,일제히하락…기술주약세테슬라10.4%↓",
+    "국산NPU,추론현장투입확대..SKT,‘리벨서버’40대도입",
+    "신영증권\"내년회사채순발행전환가능성\"",
+    "“5조가까이사더니벌써변심?”외국인,삼전닉스이틀새1.5조팔았...",
+    "SKT,국산NPU서버40대도입…AI서비스적용확대"
    ],
    "initialized": true,
-   "last_run": "2026-12-08T08:40:25.864459+09:00"
+   "last_run": "2026-12-08T08:45:24.033967+09:00"
   }
  },
  "press_names": {
