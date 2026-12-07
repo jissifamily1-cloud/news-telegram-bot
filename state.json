@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-07T12:25:21.098701+09:00",
-     "Opens Japanese Firms Materials Reliance Push China Chip Doors Self for"
-    ],
-    [
      "2026-12-07T12:35:21.690342+09:00",
      "SK온 영예 IP개발팀 판례연구논문 6편 최우수상 공개 특허심판원"
     ],
@@ -1326,14 +1322,13 @@
     [
      "2026-12-07T18:25:19.654116+09:00",
      "지분 제동 중복상장 매입 비싼 4배값 LS 뒷수습"
+    ],
+    [
+     "2026-12-07T18:30:44.641862+09:00",
+     "용수 전력 순항 2030년 3GW 공급 양산 65만톤"
     ]
    ],
    "seen_urls": [
-    "https://www.dailian.co.kr/news/view/1723445/?sc=Naver",
-    "http://www.newsprime.co.kr/news/article.html?no=757954",
-    "http://www.kwangju.co.kr/article.php?aid=1796596800806054277",
-    "https://www.slist.kr/news/articleView.html?idxno=787620",
-    "https://slownews.kr/170719",
     "https://view.asiae.co.kr/article/2026120707453359107",
     "https://www.etoday.co.kr/news/view/2657396",
     "https://www.hankyung.com/article/2026120728496",
@@ -2828,14 +2823,14 @@
     "https://sports.hankooki.com/news/articleView.html?idxno=6944927",
     "https://www.gokorea.kr/news/articleView.html?idxno=888451",
     "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612070183&t=NN",
-    "https://biz.sbs.co.kr/article_hub/20000351286?division=NAVER"
+    "https://biz.sbs.co.kr/article_hub/20000351286?division=NAVER",
+    "https://www.fnnews.com/news/202612071828060984",
+    "https://www.thepublic.kr/news/articleView.html?idxno=330163",
+    "https://www.fnnews.com/news/202612071825179676",
+    "https://www.fnnews.com/news/202612071825097335",
+    "http://www.jndn.com/article.php?aid=1796635562444515001"
    ],
    "seen_titles": [
-    "지방부동산침체에도집값오르는곳은따로있었다…비결은‘일자리...",
-    "티엘비,소캠2출하에SSD·서버향ASP상승까지…\"역대최고실적경신...",
-    "세계반도체내년2.6조달러전망…글로벌생산기지주목",
-    "코스피,FOMC·옵션만기앞두고변동성가능성↑…반도체주·외국인수...",
-    "‘명픽’한준호,낙마사유아닌데지지율크게흔들수도:슬로우레터...",
     "\"얼마투자했나보다,무엇을바꿨느냐\"…대한상의·산업은행,첨단산업...",
     "[증시키워드]실적은탄탄한데AI불안여전…삼전·SK하닉반등시험대",
     "\"오픈AI쇼크는착시…삼성전자·SK하이닉스지금이매수기회\"",
@@ -4330,10 +4325,15 @@
     "[건설소식]대우건설·현대건설·SK에코플랜트·CJ대한통운건설부문·대...",
     "美증시야간거래첫날…엔비디아에4억6천만달러몰렸다",
     "\"요즘주가떨어져서얼마나좋냐\"…존리가말한부자되는법",
-    "'중복상장제동'LS,4배값지분매입…비싼뒷수습"
+    "'중복상장제동'LS,4배값지분매입…비싼뒷수습",
+    "'반도체굴기'무섭네…5년간논문수中은두배,韓은찔끔늘어",
+    "SK매직,29일까지연말감사페스타…구독고객에매트리스·호텔숙박권...",
+    "HD현대·GS등지주사주가일제히강세",
+    "나스닥하루23시간거래시대...韓반도체주변동성더커지나",
+    "‘2030년양산’용수65만톤·전력6.3GW공급순항"
    ],
    "initialized": true,
-   "last_run": "2026-12-07T18:25:19.654116+09:00"
+   "last_run": "2026-12-07T18:30:44.641862+09:00"
   }
  },
  "press_names": {
