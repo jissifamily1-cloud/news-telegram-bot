@@ -218,12 +218,17 @@
     [
      "2026-12-08T05:05:24.238153+09:00",
      "경기남부 화요일 12월8일"
+    ],
+    [
+     "2026-12-08T05:10:27.122801+09:00",
+     "확대 하이닉스 의존 글로벌 자체 TSMC 엔비디아 줄어 빅테크"
+    ],
+    [
+     "2026-12-08T05:10:27.122801+09:00",
+     "N페이 해외여행객에 포인트 SKT 지급 1만"
     ]
    ],
    "seen_urls": [
-    "https://www.jemin.com/news/articleView.html?idxno=850563",
-    "https://www.smarttoday.co.kr/ko-kr/articles/114361",
-    "https://www.g-enews.com/view.php?ud=202612070953157974fbbec65dfb_1",
     "https://www.globalepic.co.kr/view.php?ud=2026120709522957774ee4ea3d05_29",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511573",
     "https://www.theguru.co.kr/news/article.html?no=110668",
@@ -1720,12 +1725,12 @@
     "https://www.nocutnews.co.kr/news/6618360",
     "https://www.newsis.com/view/NISX20261207_0003899163",
     "https://www.mt.co.kr/tech/2026/12/08/2026111514451966979",
-    "https://www.newsis.com/view/NISX20261207_0003899149"
+    "https://www.newsis.com/view/NISX20261207_0003899149",
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511871",
+    "https://www.seoul.co.kr/news/economy/industry/2026/12/08/20261208030002?wlog_tag3=naver",
+    "https://www.seoul.co.kr/news/economy/industry/2026/12/08/20261208031005?wlog_tag3=naver"
    ],
    "seen_titles": [
-    "코스피,5%급락하루만에반등…삼성전자·SK하이닉스강세",
-    "코스피,5,300선회복하자마자하락전환…장중5,177선까지추락",
-    "코스피,상승출발뒤하락...외국인매도",
     "삼성전자·SK하이닉스,D램66.5%쥐고장기계약승부…AI서버둔화맞...",
     "SK매직,‘연말감사페스타’29일까지…워커힐매트리스등100%당첨경...",
     "삼성바이오로직스·에스티팜주가기세등등…CDMO·올리고시장성장기...",
@@ -3222,10 +3227,13 @@
     "'AIDC'공급망갖춘韓통신업계…'속도전'생명인데또규제리스크",
     "전기차구입문턱낮추는'배터리구독제'시범도입…국내셀업계'기...",
     "[알림]'K-성장엔진,AI인프라'국민소통포럼오늘개최",
-    "[오늘의주요일정]경기남부(12월8일화요일)"
+    "[오늘의주요일정]경기남부(12월8일화요일)",
+    "앤트로픽CEO의AI속도조절론…SK하이닉스·삼성전자기회와부담",
+    "하이닉스·TSMC엔비디아의존줄어…글로벌빅테크‘자체칩확대’가...",
+    "SKT,해외여행객에N페이1만포인트지급"
    ],
    "initialized": true,
-   "last_run": "2026-12-08T05:05:24.238153+09:00"
+   "last_run": "2026-12-08T05:10:27.122801+09:00"
   }
  },
  "press_names": {
