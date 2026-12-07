@@ -190,10 +190,13 @@
     [
      "2026-12-08T04:40:34.596292+09:00",
      "반도체 급락에 앤트로픽 엔비디아 마이크 휘청"
+    ],
+    [
+     "2026-12-08T04:45:27.991321+09:00",
+     "벌써 CXMT 지난달 HBM3E 아니 양산 시작"
     ]
    ],
    "seen_urls": [
-    "https://news.tf.co.kr/read/economy/2397491.htm",
     "https://www.kyosu.net/news/articleView.html?idxno=213274",
     "http://www.newsprime.co.kr/news/article.html?no=757981",
     "https://www.mdtoday.co.kr/news/articleView.html?idxno=629499",
@@ -1692,10 +1695,10 @@
     "https://www.donga.com/news/Society/article/all/20261207/135157981/2",
     "https://www.newsverse.kr/news/articleView.html?idxno=12166",
     "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612071801404940325",
-    "https://www.mediapen.com/news/view/1143079"
+    "https://www.mediapen.com/news/view/1143079",
+    "https://biz.sbs.co.kr/article_hub/20000351316?division=NAVER"
    ],
    "seen_titles": [
-    "AI공포여전했나…코스피,상승분토해내고5100선으로",
     "3일간1만명방문한'동일하이빌파크밸리2단지'…7일특별공급시작",
     "세종대세종뮤지엄갤러리,조동원기획초대전개최",
     "[신간]'머니맵2027',사모펀드·M&A로읽는자본시장지도",
@@ -3194,10 +3197,11 @@
     "울산AI데이터센터에‘SK가스에너지공급시설’활용",
     "AI속도조절론재점화...삼성전자·SK하이닉스의반도체전략은?",
     "[사설]건설기능인력양성,기업넘어산업차원에서다뤄야한다",
-    "[美증시특징주]반도체,엔비디아·앤트로픽급락에또'휘청'…마이크..."
+    "[美증시특징주]반도체,엔비디아·앤트로픽급락에또'휘청'…마이크...",
+    "아니벌써?...\"中CXMT,지난달HBM3E양산시작\""
    ],
    "initialized": true,
-   "last_run": "2026-12-08T04:40:34.596292+09:00"
+   "last_run": "2026-12-08T04:45:27.991321+09:00"
   }
  },
  "press_names": {
