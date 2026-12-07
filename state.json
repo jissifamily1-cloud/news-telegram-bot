@@ -502,10 +502,13 @@
     [
      "2026-12-07T23:10:33.936435+09:00",
      "SK리츠 전자단기사채 차환에 1800억원 조달"
+    ],
+    [
+     "2026-12-07T23:45:28.293585+09:00",
+     "사태 반도체도 속으로 폭풍 젠슨 한국"
     ]
    ],
    "seen_urls": [
-    "https://www.g-enews.com/view.php?ud=202612070936079059153ddfb15a_1",
     "https://www.cstimes.com/news/articleView.html?idxno=730864",
     "http://www.worktoday.co.kr/news/articleView.html?idxno=93318",
     "https://www.news1.kr/bio/pharmaceutical-bio/6377932",
@@ -2004,10 +2007,10 @@
     "https://www.vegannews.co.kr/news/article.html?no=418147",
     "https://m.sports.naver.com/basketball/article/065/0000305796",
     "https://news.sbs.co.kr/news/endPage.do?news_id=N1008881829&plink=ORI&cooper=NAVER",
-    "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436430"
+    "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436430",
+    "https://www.chosun.com/opinion/specialist_column/2026/12/07/46NYZNQI7JEQZJ75RMJNU3WVZM/"
    ],
    "seen_titles": [
-    "코스피,강보합세...5250선기록",
     "\"퇴직연금안전자산30%어떻게굴릴까\"…삼성운용,ETF5종추천",
     "SK매직,29일까지'연말감사페스타'…구독고객에추첨·포인트혜택",
     "SKT,해외여행객로밍혜택강화…일정등록하면포인트·경품쏟아진다",
@@ -3506,10 +3509,11 @@
     "SK리츠,전자단기사채차환에1800억원조달",
     "[기록]‘4028리바운드’워니,함지훈따돌리고통산리바운드6위",
     "프로농구LG,SK완파하고단독5위로",
-    "'생일자축포'양준석3점슛3방·마레이더블더블…창원LG,서울SK완파..."
+    "'생일자축포'양준석3점슛3방·마레이더블더블…창원LG,서울SK완파...",
+    "[손재권의변곡점]젠슨황사태,한국반도체도‘폭풍속으로’"
    ],
    "initialized": true,
-   "last_run": "2026-12-07T23:40:25.272349+09:00"
+   "last_run": "2026-12-07T23:45:28.293585+09:00"
   }
  },
  "press_names": {
