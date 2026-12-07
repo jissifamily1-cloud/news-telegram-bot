@@ -414,16 +414,21 @@
     [
      "2026-12-08T07:20:25.972689+09:00",
      "보안주로 급락 SK하닉 삼전 쏠린 반도체 약세"
+    ],
+    [
+     "2026-12-08T07:25:22.903335+09:00",
+     "회장 말처럼 미래 바꿔서 이건희"
+    ],
+    [
+     "2026-12-08T07:25:22.903335+09:00",
+     "종목 추천 올라 6개월"
+    ],
+    [
+     "2026-12-08T07:25:22.903335+09:00",
+     "급락 12개월 정점 메모리값 마이크론 샌디스크"
     ]
    ],
    "seen_urls": [
-    "https://www.getnews.co.kr/news/articleView.html?idxno=889758",
-    "https://www.itbiznews.com/news/articleView.html?idxno=233862",
-    "https://www.wolyo.co.kr/news/articleView.html?idxno=321670",
-    "https://biz.newdaily.co.kr/site/data/html/2026/12/07/2026120750094.html",
-    "https://www.businesspost.co.kr/BP?command=article_view&num=453820",
-    "https://www.theguru.co.kr/news/article.html?no=110694",
-    "https://www.ezyeconomy.com/news/articleView.html?idxno=242547",
     "https://www.businesskorea.co.kr/news/articleView.html?idxno=283036",
     "https://www.ziksir.com/news/articleView.html?idxno=155976",
     "https://www.joongangenews.com/news/articleView.html?idxno=569329",
@@ -1916,16 +1921,16 @@
     "https://www.getnews.co.kr/news/articleView.html?idxno=889886",
     "https://www.yna.co.kr/view/AKR20261208010751072?input=1195m",
     "https://www.public25.com/news/articleView.html?idxno=59885",
-    "https://www.etoday.co.kr/news/view/2657952"
+    "https://www.etoday.co.kr/news/view/2657952",
+    "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005979019",
+    "https://it.chosun.com/news/articleView.html?idxno=3000000002813",
+    "https://www.cbci.co.kr/news/articleView.html?idxno=634284",
+    "https://www.edaily.co.kr/News/Read?newsId=01672806645676552&mediaCodeNo=257",
+    "https://www.news1.kr/local/gwangju-jeonnam/6378553",
+    "https://www.bigtanews.co.kr/article/view/big202612080001",
+    "https://biz.sbs.co.kr/article_hub/20000351350?division=NAVER"
    ],
    "seen_titles": [
-    "'호남반도체지원총괄'에주은기삼성전자고문임명",
-    "SK바이오팜,세노바메이트글로벌성장전략논의",
-    "SK네트웍스서비스,시선AI와AI풀스택공동사업'맞손'",
-    "연말구독고객확보나서는SK메직…최대계약기간전체구독료지원",
-    "통신3사,정기인사·조직개편공통키워드‘AI’…내년에도수익화...",
-    "SK스퀘어주가장중5%대내려,AI수익화관련우려에반도체관련주투...",
-    "LG엔솔·SK온·삼성SDI韓배터리3사,글로벌시장점유율10%넘게하락",
     "[통신家단신]SK텔레콤·KT·LG유플러스",
     "SK바이오팜,뇌전증신약'세노바메이트'글로벌성장판키운다",
     "반도체꺾이면K경제성장세도급락…낸드하락·D램둔화경고등",
@@ -3418,10 +3423,17 @@
     "뉴욕증시,대형기술주투매에하락마감...테슬라,합병무산에10%↓",
     "뉴욕증시,기술주약세에일제히하락…테슬라10.4%↓(종합)",
     "뉴욕증시,테슬라·스페이스X합병무산나스닥1.49%↓...국제유가WTI1...",
-    "[증시키워드]美반도체또급락…삼전·SK하닉약세속보안주로쏠린..."
+    "[증시키워드]美반도체또급락…삼전·SK하닉약세속보안주로쏠린...",
+    "월가리서치번스타인\"메모리고점임박\"…마이크론목표가41%하향",
+    "마이크론,6.7%급락…번스타인,목표주가42%하향",
+    "[속보]스페이스X와합병무산여파…테슬라10.36%·엔비디아5.72%급락",
+    "번스타인,'D램변수'마이크론투자의견하향..삼성·하이닉스는유지",
+    "[호남반도체제언]\"이건희회장말처럼다바꿔서미래열것\"",
+    "[증권리포트분석]②추천종목6개월뒤13%만올라",
+    "메모리값6~12개월내정점?…마이크론·샌디스크급락"
    ],
    "initialized": true,
-   "last_run": "2026-12-08T07:20:25.972689+09:00"
+   "last_run": "2026-12-08T07:25:22.903335+09:00"
   }
  },
  "press_names": {
