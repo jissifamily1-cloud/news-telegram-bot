@@ -4,18 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-07T14:45:28.692862+09:00",
-     "압박에 트럼프 K반도체 다음 TSMC 타깃은 백기"
-    ],
-    [
-     "2026-12-07T14:45:28.692862+09:00",
-     "진행 프로그램 휴젤 전국 의료진 학술"
-    ],
-    [
-     "2026-12-07T14:45:28.692862+09:00",
-     "변동성 내내 코스피 장세 오르내려 코스닥"
-    ],
-    [
      "2026-12-07T14:50:26.756704+09:00",
      "경고 금리 각오했는데 나온 인상은 다른 월가서"
     ],
@@ -1157,7 +1145,6 @@
     ]
    ],
    "seen_urls": [
-    "https://www.businesskorea.co.kr/news/articleView.html?idxno=283007",
     "https://www.epnc.co.kr/news/articleView.html?idxno=410786",
     "https://view.asiae.co.kr/article/2026120709110070182",
     "https://www.ajunews.com/view/20261207090625395",
@@ -2656,10 +2643,10 @@
     "http://www.kjdaily.com/article.php?aid=1796643602694783276",
     "https://kjmbc.co.kr/NewsArticle/1549121",
     "https://www.incheonilbo.com/news/articleView.html?idxno=1338819",
-    "https://www.topstarnews.net/news/articleView.html?idxno=16295487"
+    "https://www.topstarnews.net/news/articleView.html?idxno=16295487",
+    "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612070194&t=NN"
    ],
    "seen_titles": [
-    "박상진산은회장\"정책금융·민간금융결합...글로벌AI강국앞당겨질...",
     "SK'SPC'모델,베이징서사회적가치글로벌성과입증",
     "과기정통부,오픈AI·구글·피클등과AI에이전트협력방안논의",
     "SK바이오팜\"세노바메이트,\"",
@@ -4158,10 +4145,11 @@
     "삼성전자·SK하이닉스거래대금47%↓…정보보안주비중확대",
     "삼성·SK전문가영입한통합특별시…입주협약·팹배치초읽기",
     "[경기반도체RE100의길]2.대만재생에너지확보전략,기업전력구매...",
-    "'솔로라서2'오늘(7일)첫방송,조윤희·클라라출연"
+    "'솔로라서2'오늘(7일)첫방송,조윤희·클라라출연",
+    "\"CXMT,지난달HBM3E양산시작…수율기대이상\""
    ],
    "initialized": true,
-   "last_run": "2026-12-07T20:45:26.939313+09:00"
+   "last_run": "2026-12-07T20:50:26.571974+09:00"
   }
  },
  "press_names": {
