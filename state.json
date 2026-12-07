@@ -242,11 +242,17 @@
     [
      "2026-12-08T05:25:21.268123+09:00",
      "보안 멈춘 사이버 산업계 비상 LG엔솔 강화 공격에 걸린 수준"
+    ],
+    [
+     "2026-12-08T05:35:23.273620+09:00",
+     "SMR 선점 수주 없는 경계해야 설비투자 K기업 확정 뛰어든"
+    ],
+    [
+     "2026-12-08T05:35:23.273620+09:00",
+     "권리 기준일 정기주총 확정 연말로 제3기 SK이터닉스"
     ]
    ],
    "seen_urls": [
-    "https://www.medigatenews.com/news/1917621550",
-    "https://economist.co.kr/article/view/ecn202612070004",
     "https://www.bigtanews.co.kr/article/view/big202612070006",
     "https://www.seoulfn.com/news/articleView.html?idxno=645063",
     "https://www.seoultimes.news/news/article.html?no=2000103171",
@@ -1744,11 +1750,11 @@
     "https://www.geconomy.co.kr/news/article.html?no=326668",
     "https://www.thesportstimes.co.kr/news/articleView.html?idxno=378218",
     "https://www.sedaily.com/article/20123717",
-    "https://www.jasm.co.kr/news/view/327627/?sc=Naver"
+    "https://www.jasm.co.kr/news/view/327627/?sc=Naver",
+    "https://www.mt.co.kr/industry/2026/12/08/2026120713483283205",
+    "https://www.vegannews.co.kr/news/article.html?no=418323"
    ],
    "seen_titles": [
-    "통신3사,AI인프라투자확대…전력망선점경쟁가속",
-    "SK바이오팜,美AES서글로벌파트너사미팅·뇌전증전문가자문회의개...",
     "SK매직,‘연말감사페스타’진행…구독고객전원사은혜택",
     "<빅터뉴스주가예측>코스피시가총액상위15선_12월7일",
     "[제약브리핑]SK바이오팜,'2026미국뇌전증학회'서중장기전략논의외",
@@ -3246,10 +3252,12 @@
     "美금리인상초읽기,흔들리는AI신화…글로벌금융시장‘성장의대...",
     "'창원홈에서완승'LG,SK85-61완파하고단독5위",
     "딥핑소스,매장분석넘어산업안전AI로…SK와현장실증",
-    "사이버공격에멈춘LG엔솔…비상걸린산업계\"보안수준강화\""
+    "사이버공격에멈춘LG엔솔…비상걸린산업계\"보안수준강화\"",
+    "'SMR선점'뛰어든K기업…\"확정수주없는설비투자경계해야\"",
+    "SK이터닉스,제3기정기주총권리기준일연말로확정"
    ],
    "initialized": true,
-   "last_run": "2026-12-08T05:30:34.160763+09:00"
+   "last_run": "2026-12-08T05:35:23.273620+09:00"
   }
  },
  "press_names": {
