@@ -4,14 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-08T01:10:29.461209+09:00",
-     "윤병석 매도 지분 최대주주 800주 SK가스"
-    ],
-    [
-     "2026-12-08T01:10:29.461209+09:00",
-     "있는데 반등 기다리고 뜻밖의 전망 삼전닉스"
-    ],
-    [
      "2026-12-08T01:15:36.671890+09:00",
      "Sets on South Market Korea Its Sights Trillion America"
     ],
@@ -406,17 +398,25 @@
     [
      "2026-12-08T07:10:28.851937+09:00",
      "최태원 경제 대구 찾아 상생 간담회 추경호와 행보 8일"
+    ],
+    [
+     "2026-12-08T07:15:33.062017+09:00",
+     "독주 구직자가 깨고 가고 싶은 달라졌다 IT 반도체 기업 플랫폼 5년"
+    ],
+    [
+     "2026-12-08T07:15:33.062017+09:00",
+     "최대폭 그래도 필요 금통위원 역대 상향 김진일 점도표 전망 성장률"
+    ],
+    [
+     "2026-12-08T07:15:33.062017+09:00",
+     "1위 LG전자렌탈은 지켰다 코웨이 렌탈 브랜드평판 급등"
+    ],
+    [
+     "2026-12-08T07:15:33.062017+09:00",
+     "은행 쇼핑몰 해킹에 않았다 공장 뚫린 한국 가리지"
     ]
    ],
    "seen_urls": [
-    "https://www.joongangenews.com/news/articleView.html?idxno=569289",
-    "https://www.mt.co.kr/world/2026/12/07/2026120709373858612",
-    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511581",
-    "https://www.newspim.com/news/view/20261207000377",
-    "https://news.tvchosun.com/site/data/html_dir/2026/12/07/2026120790104.html",
-    "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085785",
-    "https://www.seoul.co.kr/news/economy/securities/2026/12/07/20261207500048?wlog_tag3=naver",
-    "http://www.hansbiz.co.kr/news/articleView.html?idxno=891036",
     "http://www.choicenews.co.kr/news/articleView.html?idxno=173830",
     "https://www.ajunews.com/view/20261207103050844",
     "https://www.etnews.com/20261207000151",
@@ -1908,17 +1908,17 @@
     "https://www.ebn.co.kr/news/articleView.html?idxno=1734088",
     "https://www.topstarnews.net/news/articleView.html?idxno=16296100",
     "https://www.m-i.kr/news/articleView.html?idxno=2028120",
-    "https://www.news1.kr/local/daegu-gyeongbuk/6379059"
+    "https://www.news1.kr/local/daegu-gyeongbuk/6379059",
+    "http://coinreaders.com/276790",
+    "https://www.gokorea.kr/news/articleView.html?idxno=888480",
+    "http://www.econonews.co.kr/news/articleView.html?idxno=448317",
+    "http://www.press9.kr/news/articleView.html?idxno=87829",
+    "https://www.gosiweek.com/article/1065564702060039",
+    "https://www.sedaily.com/article/20123892",
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511885",
+    "https://www.econovill.com/news/articleView.html?idxno=759913"
    ],
    "seen_titles": [
-    "[2026세계시장성적표①]반도체세계1위·배터리후퇴…韓기업엇갈렸...",
-    "SK하이닉스주가,12월7일장중1,231,000원1.76퍼센트하락",
-    "월가23시간거래개막…아시아증시와정면승부",
-    "동일하이빌파크밸리2단지모델하우스'북적'…사흘간1만여명몰려",
-    "삼성운용,퇴직연금안전자산30%활용위한채권혼합·초단기채권추천",
-    "방미통위,'초고령사회'맞아고령층통신이용자보호논의",
-    "[김윤호칼럼]주식손실세금으로메워주자고?",
-    "2%오르더니돌연‘빨간불’켠삼전닉스…코스피5200깨졌다",
     "SK에코플랜트,CDP기후변화평가최고등급획득",
     "현대차그룹·구몬학습,'수소스토리'로공공브랜드대상…의미는?",
     "SK바이오팜,美·유럽뇌전증전문가첫자문회의…세노바메이트성장...",
@@ -3410,10 +3410,18 @@
     "\"미국압승\"…SK하이닉스ADR,국내주가보다40%비싸",
     "코스피야간선물1.10%하락…삼성전자·SK하이닉스추가하락부담",
     "전남광주통합특별시,호남권반도체클러스터위해삼성·SK출신영입",
-    "최태원,추경호와경제간담회…8일대구찾아경제·상생행보"
+    "최태원,추경호와경제간담회…8일대구찾아경제·상생행보",
+    "SK하이닉스,HBM에연산기능까지넣는다…AI반도체판도바뀌나?",
+    "마이크론·샌디스크급락…번스타인\"낸드6개월·D램12개월안에고점...",
+    "뉴욕증시,대형기술주약세영향하락⋯엔비디아5%대,테슬라10%대급...",
+    "SKT,AI악재선반영…배당확대·요금제개편기대-하나證",
+    "구직자가가고싶은기업5년새달라졌다…IT플랫폼독주깨고반도체...",
+    "김진일금통위원“성장률전망역대최대폭상향…그래도점도표필요...",
+    "코웨이렌탈브랜드평판1위지켰다…LG전자렌탈은한달새41%급등",
+    "AI해킹에뚫린한국\"은행·공장·쇼핑몰가리지않았다\""
    ],
    "initialized": true,
-   "last_run": "2026-12-08T07:10:28.851937+09:00"
+   "last_run": "2026-12-08T07:15:33.062017+09:00"
   }
  },
  "press_names": {
