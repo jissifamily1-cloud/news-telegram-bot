@@ -286,13 +286,21 @@
     [
      "2026-12-09T06:35:22.092669+09:00",
      "주문 5대 방안 개선 협력사 정부 수익성 초점 그룹에 상생"
+    ],
+    [
+     "2026-12-09T06:45:25.955052+09:00",
+     "뒤쫓 1위 LG유플러스 상장기업 12월 SK텔레콤 KT 통신"
+    ],
+    [
+     "2026-12-09T06:45:25.955052+09:00",
+     "코스피 상승폭 경계감 반등에도 제한 기술주 FOMC"
+    ],
+    [
+     "2026-12-09T06:45:25.955052+09:00",
+     "다지는 코스피에 뉴욕증시 반등한 우군될듯 MS 바닥"
     ]
    ],
    "seen_urls": [
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008882242&plink=ORI&cooper=NAVER",
-    "https://it.chosun.com/news/articleView.html?idxno=3000000002824",
-    "https://www.newspim.com/news/view/20261208000170",
-    "https://www.businesskorea.co.kr/news/articleView.html?idxno=283135",
     "https://www.lcnews.co.kr/news/articleView.html?idxno=212705",
     "https://basketkorea.com/news/newsview.php?ncode=1065572992476942",
     "https://news.tf.co.kr/read/economy/2398058.htm",
@@ -1788,13 +1796,13 @@
     "https://www.news2day.co.kr/article/20261208500249",
     "http://www.inews24.com/view/2035324",
     "https://www.sedaily.com/article/20124419",
-    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512295"
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512295",
+    "http://www.inews24.com/view/2035325",
+    "https://www.enetnews.co.kr/news/articleView.html?idxno=57237",
+    "https://www.ebn.co.kr/news/articleView.html?idxno=1734230",
+    "https://www.moneystorm.kr/news/articleView.html?idxno=9341"
    ],
    "seen_titles": [
-    "[서울데이터랩]개장직후인기검색종목20選",
-    "코스피,장중약보합…코스닥은1%대↓",
-    "(LEAD)SeoulstocksopensharplyloweronlingeringAIwoessparkedbyN",
-    "삼성자산운용,만기매칭형회사채ETF2종합산1조돌파...경쟁사들은?",
     "\"내년AI투자속도조절…코스피4710~6850전망\"[오늘의보고서]",
     "코스피,미국기술주급락여파에5100선하락출발",
     "SK하이닉스,소부장협력사금융지원확대…공급망강화",
@@ -3290,10 +3298,14 @@
     "[N2포커스]류진‘3연임’vs최태원‘후임찾기’…양대경제단체리...",
     "정부,5대그룹에새상생방안주문…협력사수익성개선초점",
     "뉴욕증시,기술주저가매수에반등...반도체는하락[데일리국제금융...",
-    "뉴욕증시3거래일만에반등…SK하이닉스·이수페타시스상승동력될까"
+    "뉴욕증시3거래일만에반등…SK하이닉스·이수페타시스상승동력될까",
+    "이재용·최태원,내년1월7일광주行유력…호남반도체드라이브",
+    "[브랜드평판]SK텔레콤,통신상장기업12월1위...KT,LG유플러스뒤쫓...",
+    "美기술주반등에도FOMC경계감…코스피상승폭제한",
+    "[글로벌마켓뷰]반등한뉴욕증시,바닥다지는코스피에우군될듯…MS..."
    ],
    "initialized": true,
-   "last_run": "2026-12-09T06:40:29.266811+09:00"
+   "last_run": "2026-12-09T06:45:25.955052+09:00"
   }
  },
  "press_names": {
