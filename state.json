@@ -1117,8 +1117,6 @@
     ]
    ],
    "seen_urls": [
-    "https://www.smartbizn.com/news/articleView.html?idxno=161734",
-    "http://www.newstomato.com/ReadNews.aspx?no=1323280&inflow=N",
     "https://www.getnews.co.kr/news/articleView.html?idxno=889840",
     "https://www.peoplewatch.co.kr/article/view/ppw202612070011",
     "https://www.dt.co.kr/article/12099326",
@@ -2616,11 +2614,11 @@
     "https://www.naeil.com/news/read/611567",
     "http://www.kjdaily.com/article.php?aid=1796702480694798276",
     "https://weekly.hankooki.com/news/articleView.html?idxno=7197280",
-    "https://www.energy-news.co.kr/news/articleView.html?idxno=230411"
+    "https://www.energy-news.co.kr/news/articleView.html?idxno=230411",
+    "https://www.financialpost.co.kr/news/articleView.html?idxno=305625",
+    "https://www.naeil.com/news/read/611602"
    ],
    "seen_titles": [
-    "10대그룹올해공모회사채15.6조원순상환...회사채대신은행대출...",
-    "김도영MVP수비상골든글러브석권?허인서36년만의주인공되나…8...",
     "AI우려·외국인매도에코스피0.3%하락",
     "코스피,등락후0.3%↓5,200대마감…코스닥도하락",
     "경영난SKIET다시품는SK이노베이션..3500억매수청구권이'복병'",
@@ -4118,10 +4116,12 @@
     "6G가구현할미래생활미리본다",
     "빅웨이브로보틱스·인스피언·카페24상한가…로봇·보안주강세",
     "내년'혁신형제약기업'재인증35社,탈락하면적용기준불투명?",
-    "글로벌자원안보위협,자원부족보다공급망이문제"
+    "글로벌자원안보위협,자원부족보다공급망이문제",
+    "[AI트렌드]SKT,'리벨서버'40대투입…소버린인프라키운다",
+    "LG엔솔‘재가동’…제조업해킹우려여전"
    ],
    "initialized": true,
-   "last_run": "2026-12-08T13:05:29.438486+09:00"
+   "last_run": "2026-12-08T13:10:26.061277+09:00"
   }
  },
  "press_names": {
