@@ -225,7 +225,6 @@
     ]
    ],
    "seen_urls": [
-    "http://www.opinionnews.co.kr/news/articleView.html?idxno=148043",
     "https://biz.chosun.com/stock/stock_general/2026/12/08/YL4ATT4BBBGIRIVF4KV3DX5TRU/",
     "http://www.inews24.com/view/2034898",
     "https://news.einfomax.co.kr/news/articleView.html?idxno=4448465",
@@ -1724,10 +1723,10 @@
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512292",
     "https://www.jasm.co.kr/news/view/327741/?sc=Naver",
     "https://www.seoul.co.kr/news/economy/industry/2026/12/09/20261209032002?wlog_tag3=naver",
-    "https://www.shinailbo.co.kr/news/articleView.html?idxno=5092341"
+    "https://www.shinailbo.co.kr/news/articleView.html?idxno=5092341",
+    "https://www.ajunews.com/view/20261208225611038"
    ],
    "seen_titles": [
-    "엔비디아쇼크·점도표·AI실적…연말美증시‘3대고비’넘길까[박...",
     "SouthKorea’sKOSPIFallsMoreThan2%asSamsung,SKHynixSlide",
     "수출대기업정보보호인력,전체IT'10%미만'수준",
     "반년만에꺾인노무라의초강세론…\"'67만전자·470만닉스'철회\"",
@@ -3226,10 +3225,11 @@
     "스타링크가바꾸는통신시장…인텔리안테크·AP위성수혜'촉각'",
     "\"내가할일을'피클'에게\"…AI에이전트시장'토종·외산'격돌",
     "국산반도체확대…검증마친SKT‘모두의AI’",
-    "'대한상의차기회장은?'…구자열LS의장물망,한-일경협확대'강점'"
+    "'대한상의차기회장은?'…구자열LS의장물망,한-일경협확대'강점'",
+    "AI로대구경제·인재유출문제돌파…추경호대구시장·최태원대한상..."
    ],
    "initialized": true,
-   "last_run": "2026-12-09T05:15:27.310360+09:00"
+   "last_run": "2026-12-09T05:20:26.660057+09:00"
   }
  },
  "press_names": {
