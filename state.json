@@ -4,18 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-08T05:55:20.310342+09:00",
-     "경기남부광역철도 국가계획안 반영 GTX 3개 철도 연결 용인시"
-    ],
-    [
-     "2026-12-08T05:55:20.310342+09:00",
-     "이천시 경기광주시 성남시 여주시 용인시"
-    ],
-    [
-     "2026-12-08T05:55:20.310342+09:00",
-     "대책없는 낮췄다 목표가 삼성전자 긍정왕 노무라마저"
-    ],
-    [
      "2026-12-08T06:05:21.050523+09:00",
      "HBM 설계 전력효율 잡는다 연산 SK하이닉스 자체 발열 문제 검토"
     ],
@@ -1258,14 +1246,21 @@
     [
      "2026-12-08T11:50:29.296694+09:00",
      "소통 대학과 나선 지역 최태원"
+    ],
+    [
+     "2026-12-08T12:00:39.732018+09:00",
+     "용적률 대구 있나 브랜드 지역 p로 바람 건설사 정비사업"
+    ],
+    [
+     "2026-12-08T12:00:39.732018+09:00",
+     "혼자 골드만 스윙국가 만든다 누구도 한국 꼽았다"
+    ],
+    [
+     "2026-12-08T12:00:39.732018+09:00",
+     "올인 버리고 접은 SSD 솔리다임 구형 상장"
     ]
    ],
    "seen_urls": [
-    "https://www.junggi.co.kr/news/articleView.html?idxno=38800",
-    "https://www.businessplus.kr/news/articleView.html?idxno=121070",
-    "http://www.ikoreanspirit.com/news/articleView.html?idxno=88646",
-    "https://biz.heraldcorp.com/article/10961568",
-    "https://www.dt.co.kr/article/12099321",
     "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721096",
     "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085829",
     "https://en.yna.co.kr/view/AEN20261207006351320?input=2106m",
@@ -2760,14 +2755,14 @@
     "https://biz.sbs.co.kr/article_hub/20000351447?division=NAVER",
     "https://www.sedaily.com/article/20124050",
     "https://www.aitimes.com/news/articleView.html?idxno=218206",
-    "https://sateconomy.co.kr/news/view/1065580115526023"
+    "https://sateconomy.co.kr/news/view/1065580115526023",
+    "https://www.munhwa.com/article/11637123",
+    "https://www.topstarnews.net/news/articleView.html?idxno=16296399",
+    "https://www.gokorea.kr/news/articleView.html?idxno=888552",
+    "https://www.newsis.com/view/NISX20261208_0003900140",
+    "https://biz.sbs.co.kr/article_hub/20000351449?division=NAVER"
    ],
    "seen_titles": [
-    "코스피상승분반납0.34%하락",
-    "중국반도체장비막으려던美,동맹반발속'속도조절'",
-    "[금융권이모저모]한화자산운용,미국상장ETF토큰화·해외유통검토...",
-    "서울역사박물관,개관25주년맞아박물관정체성담은문화상품선보여",
-    "울산시-SK그룹,친환경에너지·AI산업생태계조성",
     "연말전세수요몰린다‘힐스테이트동탄르센텀’특별전세소진빨라...",
     "[데일리픽]TSMC,1나노공정조기추진…증권사블록체인상품경쟁",
     "[CJ그룹인사추적]①박린·김대현부문대표발탁…이석준은미디어...",
@@ -4262,10 +4257,15 @@
     "SK하이닉스가동목전…환경카드꺼낸안성시",
     "글로벌IB목표가하향에도삼성전자담았다…SK하이닉스는순매도1위...",
     "SKT,국산NPU'리벨서버'40대도입…'모두의AI'에투입",
-    "울산시,\"지역건설업체하도급률37.02%…전년대비1.86%p상승\""
+    "울산시,\"지역건설업체하도급률37.02%…전년대비1.86%p상승\"",
+    "SKT,국산AI반도체도입",
+    "미국변호사서동주,하이닉스손실",
+    "용적률23%p로'브랜드'를살수있나…대구정비사업'지역건설사바람...",
+    "미·중누구도AI혼자못만든다…골드만,한국'AI스윙국가'로꼽았다",
+    "상장접은솔리다임,구형SSD버리고AI올인"
    ],
    "initialized": true,
-   "last_run": "2026-12-08T11:55:20.204526+09:00"
+   "last_run": "2026-12-08T12:00:39.732018+09:00"
   }
  },
  "press_names": {
