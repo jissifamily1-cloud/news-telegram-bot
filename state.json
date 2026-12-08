@@ -4,22 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-08T07:10:28.851937+09:00",
-     "ADR 미국 압승 비싸 주가보다 국내 SK하이닉스"
-    ],
-    [
-     "2026-12-08T07:10:28.851937+09:00",
-     "코스피 야간선물 추가 삼성전자 하락 부담 SK하이닉스"
-    ],
-    [
-     "2026-12-08T07:10:28.851937+09:00",
-     "영입 반도체 출신 전남광주통합특별시 삼성 호남권 클러스터"
-    ],
-    [
-     "2026-12-08T07:10:28.851937+09:00",
-     "최태원 경제 대구 찾아 상생 간담회 추경호와 행보 8일"
-    ],
-    [
      "2026-12-08T07:15:33.062017+09:00",
      "독주 구직자가 깨고 가고 싶은 달라졌다 IT 반도체 기업 플랫폼 5년"
     ],
@@ -1114,12 +1098,17 @@
     [
      "2026-12-08T13:05:29.438486+09:00",
      "공급망이 부족보다 자원안보 위협 자원 문제 글로벌"
+    ],
+    [
+     "2026-12-08T13:15:26.973795+09:00",
+     "5200선 낙폭 회복 매수세에 되돌림 강보합 코스피 기관"
+    ],
+    [
+     "2026-12-08T13:15:26.973795+09:00",
+     "원클럽팬 참여한 담긴 K리그1 공인구 4경기 캠페인 사인이 팬들의"
     ]
    ],
    "seen_urls": [
-    "https://www.getnews.co.kr/news/articleView.html?idxno=889840",
-    "https://www.peoplewatch.co.kr/article/view/ppw202612070011",
-    "https://www.dt.co.kr/article/12099326",
     "http://www.newsfc.co.kr/news/articleView.html?idxno=83025",
     "https://www.thereport.co.kr/news/articleView.html?idxno=94107",
     "https://www.newspim.com/news/view/20261207001010",
@@ -2616,12 +2605,12 @@
     "https://weekly.hankooki.com/news/articleView.html?idxno=7197280",
     "https://www.energy-news.co.kr/news/articleView.html?idxno=230411",
     "https://www.financialpost.co.kr/news/articleView.html?idxno=305625",
-    "https://www.naeil.com/news/read/611602"
+    "https://www.naeil.com/news/read/611602",
+    "http://www.techholic.co.kr/news/articleView.html?idxno=223972",
+    "https://www.g-enews.com/view.php?ud=202612081307368529923c501012_1",
+    "https://www.besteleven.com/news/articleView.html?idxno=314734"
    ],
    "seen_titles": [
-    "AI우려·외국인매도에코스피0.3%하락",
-    "코스피,등락후0.3%↓5,200대마감…코스닥도하락",
-    "경영난SKIET다시품는SK이노베이션..3500억매수청구권이'복병'",
     "AI수익성우려·외인‘팔자’에…코스피5223.94‘약보합’마감",
     "금리상승에10대그룹사중9곳올해회사채16조순상환",
     "코스피·코스닥이틀연속↓···반도체매도에하락전환,사이버보안...",
@@ -4118,10 +4107,13 @@
     "내년'혁신형제약기업'재인증35社,탈락하면적용기준불투명?",
     "글로벌자원안보위협,자원부족보다공급망이문제",
     "[AI트렌드]SKT,'리벨서버'40대투입…소버린인프라키운다",
-    "LG엔솔‘재가동’…제조업해킹우려여전"
+    "LG엔솔‘재가동’…제조업해킹우려여전",
+    "SKT,국산NPU'리벨서버'도입-풀스택소버린AI강화",
+    "코스피,기관매수세에낙폭되돌림…5200선회복후강보합",
+    "'원클럽팬캠페인'참여한팬들의사인이담긴공인구,K리그14경기누..."
    ],
    "initialized": true,
-   "last_run": "2026-12-08T13:10:26.061277+09:00"
+   "last_run": "2026-12-08T13:15:26.973795+09:00"
   }
  },
  "press_names": {
