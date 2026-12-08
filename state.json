@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-08T05:45:33.234527+09:00",
-     "미국 딜레마 K반도체 통상 정책 빠진 오락가락"
-    ],
-    [
      "2026-12-08T05:55:20.310342+09:00",
      "경기남부광역철도 국가계획안 반영 GTX 3개 철도 연결 용인시"
     ],
@@ -1250,13 +1246,21 @@
     [
      "2026-12-08T11:45:31.019787+09:00",
      "웨이브 합병지연 다시 티빙 구독료 오를까"
+    ],
+    [
+     "2026-12-08T11:50:29.296694+09:00",
+     "인천바이오과학고 바이오업체 학생 2곳 참여 학부모 송도 방문"
+    ],
+    [
+     "2026-12-08T11:50:29.296694+09:00",
+     "지역사회에 나누며 우수 멘토 배움 SK행복멘토링 보탬 문종현"
+    ],
+    [
+     "2026-12-08T11:50:29.296694+09:00",
+     "소통 대학과 나선 지역 최태원"
     ]
    ],
    "seen_urls": [
-    "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003292132&CMPT_CD=P0010",
-    "http://www.segyebiz.com/newsView/20261207513690?OutUrl=naver",
-    "https://www.nocutnews.co.kr/news/6618166",
-    "https://www.newsfreezone.co.kr/news/articleView.html?idxno=723266",
     "http://news.lghellovision.net/news/articleView.html?idxno=565110",
     "https://www.hankyung.com/article/202612074481h",
     "https://www.sisaon.co.kr/news/articleView.html?idxno=206747",
@@ -2752,13 +2756,13 @@
     "http://www.4th.kr/news/articleView.html?idxno=2123694",
     "https://www.gukjenews.com/news/articleView.html?idxno=3775553",
     "https://www.goodnews1.com/news/articleView.html?idxno=467151",
-    "https://biz.heraldcorp.com/article/10962440"
+    "https://biz.heraldcorp.com/article/10962440",
+    "http://www.worktoday.co.kr/news/articleView.html?idxno=93413",
+    "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043444",
+    "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043439",
+    "https://www.imaeil.com/page/view/2026120811454373127"
    ],
    "seen_titles": [
-    "코스피,외국인·기관매도에5300회복실패…삼전닉스1%대하락",
-    "전남광주시,'삼전닉스'출신반도체전문가2명임명",
-    "[마감시황]코스피,수급부담속약보합마감…반도체약세에이틀째...",
-    "오락가락코스피…2%대상승하다하락마감,코스닥도↓",
     "SK바이오팜,세노바메이트글로벌상업화확대···의료자문체계구축",
     "'AIDC허위사실공표혐의'우상호강원지사\"고의성없었다\"",
     "전남광주,삼성전자·SK하이닉스출신임원영입…반도체투자지원속...",
@@ -4254,10 +4258,14 @@
     "'답변하는AI'서'행동하는AI'로…일상·금융파고드는에이전트",
     "HBM핵심부품생산늘리는에이맥솔루션오세현아산시장현장소통",
     "방한'미셸강'美조지아주상원의원당선인,비전·한반도정세논의",
-    "‘합병지연’티빙·웨이브,구독료다시오를까"
+    "‘합병지연’티빙·웨이브,구독료다시오를까",
+    "SK하이닉스,협력사금융지원확대…2조원규모수출공급망보증구축",
+    "인천바이오과학고,송도바이오업체2곳방문…학생·학부모등참여",
+    "\"배움나누며지역사회에보탬\"...SK행복멘토링우수멘토문종현",
+    "[포토뉴스]지역대학과소통나선최태원"
    ],
    "initialized": true,
-   "last_run": "2026-12-08T11:45:31.019787+09:00"
+   "last_run": "2026-12-08T11:50:29.296694+09:00"
   }
  },
  "press_names": {
