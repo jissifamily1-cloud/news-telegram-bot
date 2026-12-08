@@ -1197,9 +1197,6 @@
     ]
    ],
    "seen_urls": [
-    "https://www.segye.com/newsView/20261207513807?OutUrl=naver",
-    "https://www.sisaon.co.kr/news/articleView.html?idxno=206736",
-    "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8731957",
     "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005978672",
     "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005978671",
     "https://www.ytn.co.kr/_ln/0115_202612071616116097",
@@ -2696,12 +2693,12 @@
     "https://www.autodaily.co.kr/news/articleView.html?idxno=602850",
     "https://www.sedaily.com/article/20124061",
     "http://www.yonhapnewstv.co.kr/news/MYH20261208122217BJC",
-    "https://www.news1.kr/local/daegu-gyeongbuk/6379644"
+    "https://www.news1.kr/local/daegu-gyeongbuk/6379644",
+    "https://www.sedaily.com/article/20124064",
+    "https://www.lawissue.co.kr/view.php?ud=202612081225166102204ead0791_12",
+    "https://www.businesskorea.co.kr/news/articleView.html?idxno=283160"
    ],
    "seen_titles": [
-    "중국현지사업재정비나선K배터리···효율성제고에방점",
-    "상위1%순매수1위는‘곱버스’…삼전·닉스는팔았다[주식고수]",
-    "현대건설,80주년앞두고해외사업새판짠다[건설·분양오늘]",
     "통상교섭본부장“미국관세15%가핵심…25%큰염려안해도돼”",
     "외국인사는데개인은하락베팅…반등장에레버리지팔고인버스로",
     "[AI대전환의해①]'100조실적'에나스닥입성까지…K메모리새역사...",
@@ -4198,10 +4195,13 @@
     "中창신메모리,HBM3E양산개시⋯무서운속도로K반도체추격",
     "“메모리값곧정점”...번스타인,삼성전자목표가절반하향",
     "코스피,장중5,200선돌파…코스닥도상승",
-    "최태원대구방문에쏠린눈…AI협력넘어지역투자물꼬틀까"
+    "최태원대구방문에쏠린눈…AI협력넘어지역투자물꼬틀까",
+    "대·중견기업현업과제푼스타트업들…부산창경실증성과만개",
+    "제논,23일기업AI전환전략·산업적용사례공유행사개최",
+    "[개장시황]코스피,2.11%급락출발후5,260선회복…외국인5,100억원..."
    ],
    "initialized": true,
-   "last_run": "2026-12-08T12:25:21.011297+09:00"
+   "last_run": "2026-12-08T12:30:32.285296+09:00"
   }
  },
  "press_names": {
