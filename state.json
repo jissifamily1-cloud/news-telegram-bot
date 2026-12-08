@@ -154,11 +154,17 @@
     [
      "2026-12-09T04:35:20.964814+09:00",
      "IPO의 지수 앤트로픽 초대형 자금 전쟁 편입과 ETF 변수"
+    ],
+    [
+     "2026-12-09T04:40:27.058509+09:00",
+     "급락 무산에 스페이스X 한숨 커진 테슬라 합병 서학개미"
+    ],
+    [
+     "2026-12-09T04:40:27.058509+09:00",
+     "공장 곳만 양날의 뚫려도 전체 셧다운"
     ]
    ],
    "seen_urls": [
-    "https://m.sports.naver.com/basketball/article/065/0000305805",
-    "https://www.mk.co.kr/article/12228518",
     "https://www.pointe.co.kr/news/articleView.html?idxno=88998",
     "https://www.etnews.com/20261208000053",
     "https://www.lcnews.co.kr/news/articleView.html?idxno=212704",
@@ -1656,11 +1662,11 @@
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512285",
     "https://www.hankookilbo.com/news/article/A2026120819290000980?did=NA",
     "https://www.hankookilbo.com/news/article/A2026120710250001787?did=NA",
-    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512287"
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512287",
+    "https://www.donga.com/news/Economy/article/all/20261209/135165513/2",
+    "https://www.donga.com/news/Economy/article/all/20261209/135165733/2"
    ],
    "seen_titles": [
-    "코스피,美AI주급락에5130선후퇴",
-    "코스피,2.11%급락한5113.64개장…美반도체·테슬라급락직격탄",
     "SK텔레콤,국산AI반도체기반'리벨서버'40대도입",
     "삼전·SK하닉,장초반2%대동반하락…\"메모리값정점우려\"[핫스탁]",
     "SKT,AIDC에국산NPU도입…AI컴퓨팅자원효율증대",
@@ -3158,10 +3164,12 @@
     "AI데이터센터가바꾼미국수입지도…이수페타시스·삼성전기눈길가...",
     "이재용·최태원내달7일광주行…호남반도체산단변전소도첫삽",
     "청년취업,직무교육에달렸다…첫발뗀K뉴딜아카데미\"내년5배확...",
-    "AI초대형IPO의새변수…앤트로픽지수편입과ETF자금전쟁"
+    "AI초대형IPO의새변수…앤트로픽지수편입과ETF자금전쟁",
+    "테슬라,스페이스X합병무산에10%대급락…한숨커진서학개미",
+    "한곳만뚫려도전체공장셧다운…‘양날의검’된AI전환"
    ],
    "initialized": true,
-   "last_run": "2026-12-09T04:35:20.964814+09:00"
+   "last_run": "2026-12-09T04:40:27.058509+09:00"
   }
  },
  "press_names": {
