@@ -310,11 +310,13 @@
     [
      "2026-12-09T00:10:28.455846+09:00",
      "산유국 됐다 한국은 반도체"
+    ],
+    [
+     "2026-12-09T00:25:22.000136+09:00",
+     "급등 이글루 상한가 강세 이차전지 솔트룩스 소재주도"
     ]
    ],
    "seen_urls": [
-    "http://www.fieldnews.kr/news/articleView.html?idxno=33712",
-    "https://www.womaneconomy.co.kr/news/articleView.html?idxno=261959",
     "https://www.mt.co.kr/industry/2026/12/08/2026120714372150581",
     "https://www.ajunews.com/view/20261208090524474",
     "https://www.etnews.com/20261208000035",
@@ -1812,11 +1814,11 @@
     "https://tk.newdaily.co.kr/site/data/html/2026/12/08/2026120850383.html",
     "http://www.kjdaily.com/article.php?aid=1796742326694801276",
     "https://www.joongang.co.kr/article/25485825",
-    "https://sports.khan.co.kr/article/202612090010006?pt=nv"
+    "https://sports.khan.co.kr/article/202612090010006?pt=nv",
+    "http://www.osen.co.kr/article/G1112920946",
+    "http://www.kjdaily.com/article.php?aid=1796743293694916276"
    ],
    "seen_titles": [
-    "유디임팩트,‘2026제주사회적가치페스타’서귀농·귀촌청년지원...",
-    "오픈AI·엔비디아·MS·노션,AI에이전트연결표준만든다[글로벌AI브...",
     "[핀셋+][SK하이닉스]두고객서매출59조…안현사장\"발주서받기전...",
     "SK증권,경영진성과관리에탄소감축반영해책임강화",
     "KB자산운용,차별화상품혁신으로연금투자자선택지늘려",
@@ -3314,10 +3316,12 @@
     "추경호대구시장,최태원회장과회동…‘AI산업대전환·기업투자’...",
     "美주식23시간거래첫날아시아수요몰려…엔비디아거래대금1위",
     "[김한진의마켓나우]한국은‘반도체산유국’이됐다",
-    "3%아쉽지만…김도영,3관왕위업"
+    "3%아쉽지만…김도영,3관왕위업",
+    "FA300억시대,14억초라할지라도…2차드래프트최고신화,'롯데→키...",
+    "이글루상한가·솔트룩스27%급등…이차전지소재주도강세"
    ],
    "initialized": true,
-   "last_run": "2026-12-09T00:20:36.922816+09:00"
+   "last_run": "2026-12-09T00:25:22.000136+09:00"
   }
  },
  "press_names": {
