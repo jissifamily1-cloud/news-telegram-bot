@@ -254,15 +254,29 @@
     [
      "2026-12-09T06:05:27.140300+09:00",
      "은탑산업훈장 삼성디스플레이에 코리아테크페스티벌서"
+    ],
+    [
+     "2026-12-09T06:10:26.567456+09:00",
+     "골든글러브 김도영 득표율 압도적"
+    ],
+    [
+     "2026-12-09T06:10:26.567456+09:00",
+     "반도체지수 SK하닉 하락 ADR 마이크론"
+    ],
+    [
+     "2026-12-09T06:10:26.567456+09:00",
+     "찔끔 기술도입의 이중잣대 K제약바이오 펑펑 해외엔 국내엔"
+    ],
+    [
+     "2026-12-09T06:10:26.567456+09:00",
+     "뇌기능 통과 은행엽엑스 시장 장악하는 고함량 급여재평가도"
+    ],
+    [
+     "2026-12-09T06:10:26.567456+09:00",
+     "중심 10년간 급증 임원 기술 연구 30대그룹 재편"
     ]
    ],
    "seen_urls": [
-    "http://www.popcornnews.net/news/articleView.html?idxno=143180",
-    "https://www.hankyung.com/article/2026120857796",
-    "http://www.finomy.com/news/articleView.html?idxno=269211",
-    "https://www.cstimes.com/news/articleView.html?idxno=730982",
-    "http://www.ftoday.co.kr/news/articleView.html?idxno=371492",
-    "https://www.viva100.com/article/20261207500448",
     "https://www.ilovepc.co.kr/news/articleView.html?idxno=61600",
     "http://www.kdfnews.com/news/articleView.html?idxno=191919",
     "https://www.etoday.co.kr/news/view/2658070",
@@ -1756,14 +1770,15 @@
     "https://www.news1.kr/finance/general-stock/6380170",
     "https://www.pharmnews.com/news/articleView.html?idxno=308732",
     "https://www.news1.kr/economy/idustry-trade/6380341",
-    "https://www.yna.co.kr/view/AKR20261208148500003?input=1195m"
+    "https://www.yna.co.kr/view/AKR20261208148500003?input=1195m",
+    "https://www.news1.kr/world/international-economy/6380431",
+    "https://www.bntnews.co.kr/article/view/bnt202612090008",
+    "https://www.hankyung.com/article/2026120978657",
+    "https://www.ebn.co.kr/news/articleView.html?idxno=1734179",
+    "https://www.medipana.com/news/articleView.html?idxno=423687",
+    "https://www.yna.co.kr/view/AKR20261208171500003?input=1195m"
    ],
    "seen_titles": [
-    "AI투자전망도,마이크론목표가도'뚝'…삼전닉스또휘청",
-    "SK하이닉스,협력사자금숨통틔운다…4대금융지원가동",
-    "[비즈뉴스룸]SK프로보노,ADT캡스와4년째돌봄종사자부터아동까지맞...",
-    "모바일서TV홈쇼핑까지…SK스토아,우수소상공인브랜드판로확대",
-    "KT냅냅정식출시\"요금제고르는수고덜어준다\"",
     "코스피,메모리가격정점우려속하락출발",
     "[서울데이터랩]코스피,외국인순매도에1%넘게하락출발…반도체약...",
     "美기술주급락에코스피2%대하락출발…삼전닉스동반약세",
@@ -3258,10 +3273,15 @@
     "이틀새20%넘게뛴지주株…'자본시장대전환'에기관러브콜",
     "[아듀2026]'비만·암·CAR-T'신약허가풍년...관세는과제",
     "산업부'코리아테크페스티벌'…산업기술혁신성과한자리에",
-    "2026코리아테크페스티벌서삼성디스플레이에은탑산업훈장"
+    "2026코리아테크페스티벌서삼성디스플레이에은탑산업훈장",
+    "[속보]美반도체지수0.65%↓…마이크론1.93%하락·SK하닉ADR2.47%상...",
+    "김도영골든글러브…97%압도적득표율",
+    "해외엔'펑펑',국내엔'찔끔'…K제약바이오기술도입의이중잣대",
+    "뇌기능시장장악하는은행엽엑스고함량…급여재평가도통과",
+    "30대그룹기술·연구임원10년간42%급증…R&D중심재편"
    ],
    "initialized": true,
-   "last_run": "2026-12-09T06:05:27.140300+09:00"
+   "last_run": "2026-12-09T06:10:26.567456+09:00"
   }
  },
  "press_names": {
