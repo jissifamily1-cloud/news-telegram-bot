@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-08T14:20:25.274465+09:00",
-     "강보합 SK시그넷 17일 교환 기준일 반대 58만4000원"
-    ],
-    [
      "2026-12-08T14:25:19.935986+09:00",
      "HBM 엔비디아 넘어 아마존 SK하이닉스 공급 차세대 협상 고객사"
     ],
@@ -1158,12 +1154,13 @@
     [
      "2026-12-08T20:15:26.858362+09:00",
      "협의 않았지만 최태원의 추경호와 만남 창구는 시원하진 후속 마련"
+    ],
+    [
+     "2026-12-08T20:20:28.625884+09:00",
+     "때까지 유지 성장 확신 반영 긴축 장기금리 물가 상승 신현송"
     ]
    ],
    "seen_urls": [
-    "http://www.newswell.co.kr/news/articleView.html?idxno=24279",
-    "https://news.tvchosun.com/site/data/html_dir/2026/12/08/2026120890044.html",
-    "https://www.straightnews.co.kr/news/articleView.html?idxno=317153",
     "https://weekly.hankooki.com/news/articleView.html?idxno=7197719",
     "https://www.mk.co.kr/article/12228476",
     "https://www.smarttoday.co.kr/ko-kr/articles/114399",
@@ -2660,12 +2657,12 @@
     "http://www.yonhapnewstv.co.kr/news/MYH2026120820103070Z",
     "https://www.gnnews.co.kr/news/articleView.html?idxno=651176",
     "http://www.4th.kr/news/articleView.html?idxno=2123744",
-    "http://www.breaknews.com/1257969"
+    "http://www.breaknews.com/1257969",
+    "http://www.cctimes.kr/news/articleView.html?idxno=941345",
+    "http://www.cctimes.kr/news/articleView.html?idxno=941362",
+    "https://news.einfomax.co.kr/news/articleView.html?idxno=4448613"
    ],
    "seen_titles": [
-    "삼표시멘트,에너지효율혁신우수기업선정",
-    "[뉴욕증시]테슬라·엔비디아악재에하락마감",
-    "구직자선호기업5년간변화…IT플랫폼에서반도체·K뷰티로",
     "SK바이오팜,글로벌파트너사들과'세노바메이트'중장기성장전략논...",
     "[Special]'2026기업법무결산'",
     "[온체인주식선물]SK하이닉스,정규장종가보다2.64%할인",
@@ -4162,10 +4159,13 @@
     "美기준금리인상수순…AI반도체실적에주목",
     "창원LG,SK에85-61승단독5위올라",
     "자사주소각의무화9개월…상장사4곳중3곳'0주'",
-    "추경호와최태원의만남\"시원하진않았지만후속협의창구는마련\""
+    "추경호와최태원의만남\"시원하진않았지만후속협의창구는마련\"",
+    "`미국투자철회'SK하이닉스낸드청주시설구축가속페달",
+    "반도체훈풍vs입주한파...청주집값전망갑론을박",
+    "신현송\"물가2%확신때까지긴축유지…장기금리상승,성장반영\""
    ],
    "initialized": true,
-   "last_run": "2026-12-08T20:15:26.858362+09:00"
+   "last_run": "2026-12-08T20:20:28.625884+09:00"
   }
  },
  "press_names": {
