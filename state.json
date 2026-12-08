@@ -294,11 +294,13 @@
     [
      "2026-12-09T06:25:27.762875+09:00",
      "5일 만에 연속 반등 하락 엔비디아 기술주 나흘"
+    ],
+    [
+     "2026-12-09T06:30:36.205769+09:00",
+     "SK그룹 만났다 최태원 대구시장 회장 추경호"
     ]
    ],
    "seen_urls": [
-    "https://www.seoul.co.kr/news/economy/securities/2026/12/08/20261208500040?wlog_tag3=naver",
-    "https://view.asiae.co.kr/article/2026120809274785815",
     "https://en.yna.co.kr/view/AEN20261208001451320?input=2106m",
     "http://www.choicenews.co.kr/news/articleView.html?idxno=173858",
     "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005979129",
@@ -1796,11 +1798,11 @@
     "https://www.yna.co.kr/view/AKR20261208150800007?input=1195m",
     "https://www.seoul.co.kr/news/economy/2026/12/09/20261209500004?wlog_tag3=naver",
     "https://www.news1.kr/world/usa-canada/6380434",
-    "https://www.fnnews.com/news/202612090621333979"
+    "https://www.fnnews.com/news/202612090621333979",
+    "https://www.news1.kr/world/usa-canada/6380435",
+    "https://www.pressian.com/pages/articles/2026120906250820382"
    ],
    "seen_titles": [
-    "[H-스톡]삼성전자·SK하이닉스,美반도체주급락에동반약세",
-    "SKT,리벨리온2세대NPU탑재AI추론용'리벨서버'40대도입…'모두의...",
     "신한운용,'SOL마이크론커버드콜채권혼합'신규상장...11일까지매수하...",
     "[개장시황]코스피0.7%내린5180선⋯외국인1100억원대순매도",
     "[디지털포스트모닝픽]테슬라·스페이스X'세기의합병'무산",
@@ -3298,10 +3300,12 @@
     "◇내일의경기(10일)",
     "[서울데이터랩]미국증시,기술주강세에상승마감…나스닥0.84%·다우...",
     "美반도체지수0.65%하락…마이크론2%↓·SK하이닉스ADR2.45%↑",
-    "[뉴욕증시]기술주,나흘만에반등…엔비디아,5일연속하락"
+    "[뉴욕증시]기술주,나흘만에반등…엔비디아,5일연속하락",
+    "[뉴욕마감]연준금리결정앞두고기술주반등…나스닥0.84%상승",
+    "추경호대구시장·최태원SK그룹회장만났다"
    ],
    "initialized": true,
-   "last_run": "2026-12-09T06:25:27.762875+09:00"
+   "last_run": "2026-12-09T06:30:36.205769+09:00"
   }
  },
  "press_names": {
