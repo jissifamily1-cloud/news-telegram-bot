@@ -454,14 +454,21 @@
     [
      "2026-12-09T07:55:20.932737+09:00",
      "양고심장"
+    ],
+    [
+     "2026-12-09T08:00:42.134129+09:00",
+     "삼성전자 불똥 폭락 튀나 SK하이닉스까지 엔비디아"
+    ],
+    [
+     "2026-12-09T08:00:42.134129+09:00",
+     "부천 D센터 시동 건축허가 미래산업 대장산단"
+    ],
+    [
+     "2026-12-09T08:00:42.134129+09:00",
+     "네이버 구직자 선호 올리브영 바뀌는 올해는 해마다 직장 하이닉스"
     ]
    ],
    "seen_urls": [
-    "https://biz.newdaily.co.kr/site/data/html/2026/12/08/2026120850032.html",
-    "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612080049&t=NN",
-    "http://www.babytimes.co.kr/news/articleView.html?idxno=74922",
-    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511985",
-    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511988",
     "https://www.newdaily.co.kr/site/data/html/2026/12/08/2026120850067.html",
     "https://www.theguru.co.kr/news/article.html?no=110746",
     "https://www.hankyung.com/article/2026120858426",
@@ -1956,14 +1963,14 @@
     "https://kpenews.com/View.aspx?No=4349638",
     "https://www.businessplus.kr/news/articleView.html?idxno=121159",
     "https://view.asiae.co.kr/article/2026120816185438127",
-    "https://www.gasnews.com/news/articleView.html?idxno=128069"
+    "https://www.gasnews.com/news/articleView.html?idxno=128069",
+    "https://www.jnilbo.com/news/articleView.html?idxno=90000091359",
+    "https://www.thefairnews.co.kr/news/articleView.html?idxno=96995",
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512331",
+    "https://www.dailian.co.kr/news/view/1724843/?sc=Naver",
+    "https://www.news1.kr/society/general-society/6380458"
    ],
    "seen_titles": [
-    "“미국반도체주또급락”…코스피2%대하락출발후5200선회복",
-    "코스피,美반도체주급락에2%대하락출발···5200선",
-    "美기술주급락에코스피5100선후퇴…삼성전자·SK하이닉스약세",
-    "[신윤우의외환분석]네고드릴에1,310원시험대",
-    "LG에너지솔루션사이버공격여파…오창공장정상화언제쯤",
     "부산창조경제혁신센터,대기업의산업현장을스타트업의실증무대로…...",
     "KIA김도영,국내선수첫'MVP·수비상·골든글러브'석권도전",
     "통신3사,이제는AI로돈벌때…조직개편도'수익화'에방점",
@@ -3458,10 +3465,15 @@
     "삼성전자·SK하이닉스호남산단1월협약..미국G20압박변수",
     "30대그룹기술·연구임원10년새516명증가…네이버·SK하이닉스·SK...",
     "반도체흔들리자'종목장세'기대…코스닥중소형주볕드나",
-    "[고사성어에서배우는교훈-315]良賈深藏(양고심장)"
+    "[고사성어에서배우는교훈-315]良賈深藏(양고심장)",
+    "30대그룹기술·연구임원10년새42%증가…R&D무게중심",
+    "통신기지국이로봇·차량의'두뇌'로진화한다…SK텔레콤,'6G비전페스...",
+    "엔비디아두달새46%폭락…삼성전자·SK하이닉스까지불똥튀나",
+    "SKR&D센터건축허가…부천대장산단미래산업시동",
+    "네이버→하이닉스→올리브영,해마다바뀌는구직자선호직장…올해는..."
    ],
    "initialized": true,
-   "last_run": "2026-12-09T07:55:20.932737+09:00"
+   "last_run": "2026-12-09T08:00:42.134129+09:00"
   }
  },
  "press_names": {
