@@ -1190,10 +1190,13 @@
     [
      "2026-12-09T12:10:30.769231+09:00",
      "강등 단기간 5단계 파장 일파만파로 엔켐사태 신용등급"
+    ],
+    [
+     "2026-12-09T12:15:25.670980+09:00",
+     "삼전닉스 AA 뉴로모픽 iHW 개발 구동하는 출신 건전지로"
     ]
    ],
    "seen_urls": [
-    "https://www.financialpost.co.kr/news/articleView.html?idxno=305680",
     "https://www.ziksir.com/news/articleView.html?idxno=156230",
     "https://news.tf.co.kr/read/life/2398348.htm",
     "https://view.asiae.co.kr/article/2026120815500304762",
@@ -2692,10 +2695,10 @@
     "http://www.newslock.co.kr/news/articleView.html?idxno=142093",
     "https://zdnet.co.kr/view/?no=20261209110116",
     "https://www.thepublic.kr/news/articleView.html?idxno=330655",
-    "https://www.moneystorm.kr/news/articleView.html?idxno=9356"
+    "https://www.moneystorm.kr/news/articleView.html?idxno=9356",
+    "https://www.aitimes.com/news/articleView.html?idxno=218244"
    ],
    "seen_titles": [
-    "GS칼텍스,경영대상3년연속대상…\"AI로정유공장혁신\"",
     "BizlobbygroupchiefhighlightsDaegu'spotentialforAIhub",
     "美금리인상초읽기…한은'독자적긴축'이어가나",
     "상장사올해128조쏜다…NH투자·삼성증권·KT'배당맛집'",
@@ -4194,10 +4197,11 @@
     "이통3사,6G비전페스트서로봇·가전품은'피지컬AI'경쟁",
     "통신3사,AI결합한'6G통신'청사진띄웠다",
     "중국의eSSD주문축소가악재아닌이유…中이줄인물량,美빅테크가...",
-    "[이슈추적]단기간신용등급5단계강등'엔켐사태'파장일파만파로......"
+    "[이슈추적]단기간신용등급5단계강등'엔켐사태'파장일파만파로......",
+    "삼전닉스출신iHW,AA건전지로구동하는뉴로모픽AI칩개발"
    ],
    "initialized": true,
-   "last_run": "2026-12-09T12:10:30.769231+09:00"
+   "last_run": "2026-12-09T12:15:25.670980+09:00"
   }
  },
  "press_names": {
