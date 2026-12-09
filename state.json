@@ -4,18 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-09T18:25:22.981638+09:00",
-     "출시보다 시험대 모두의 진짜 AI는 어렵다 유지가"
-    ],
-    [
-     "2026-12-09T18:25:22.981638+09:00",
-     "이주형 은탑훈장 부사장 삼성D"
-    ],
-    [
-     "2026-12-09T18:25:22.981638+09:00",
-     "실질 한국은행 올해 성장 3분기 GDP"
-    ],
-    [
      "2026-12-09T18:30:48.148456+09:00",
      "담았다가 교공 사정권 리츠 이어 대기업집단으로 행공도"
     ],
@@ -378,13 +366,21 @@
     [
      "2026-12-10T00:25:22.667118+09:00",
      "주가 떨어질 P500에 투자 가려진 충격 테슬라 수도"
+    ],
+    [
+     "2026-12-10T00:30:40.389266+09:00",
+     "P500 거래 급증 ETF KODEX"
+    ],
+    [
+     "2026-12-10T00:30:40.389266+09:00",
+     "전력기기 3천억원 수익률 몰려 ETF 곱버스 반등"
+    ],
+    [
+     "2026-12-10T00:30:40.389266+09:00",
+     "SK스퀘어 하락 상승 코스피 삼성바이오로직스"
     ]
    ],
    "seen_urls": [
-    "https://www.ddaily.co.kr/page/view/2026120909150143288",
-    "https://biz.heraldcorp.com/article/10963457",
-    "http://www.kdfnews.com/news/articleView.html?idxno=191974",
-    "https://www.newsis.com/view/NISI20261209_0021561119",
     "https://www.dailian.co.kr/news/view/1724984/?sc=Naver",
     "https://www.meconomynews.com/news/articleView.html?idxno=204663",
     "https://www.g-enews.com/view.php?ud=202612090956478784d6c92cbcc5_1",
@@ -1880,13 +1876,13 @@
     "https://www.joongang.co.kr/article/25486203",
     "https://www.newsian.co.kr/news/articleView.html?idxno=102929",
     "http://www.newstown.co.kr/news/articleView.html?idxno=725101",
-    "https://www.hankyung.com/article/202612100414i"
+    "https://www.hankyung.com/article/202612100414i",
+    "http://www.kjdaily.com/article.php?aid=1796829661695040276",
+    "http://www.kjdaily.com/article.php?aid=1796829857694951276",
+    "http://www.kjdaily.com/article.php?aid=1796829867694931276",
+    "https://www.cbci.co.kr/news/articleView.html?idxno=634887"
    ],
    "seen_titles": [
-    "삼성전자,통신망부터휴머노이드까지…피지컬AI보폭확대",
-    "석유화학공장순찰하고선박안에서용접…삼성전자,AI통신망으로피...",
-    "K-배터리,국내생산3년새반토막…“한발늦은지원책에美·유럽으로...",
-    "SamsungValidatesPhysicalAIinIndustrialSiteswithSKTelecomandK",
     "화재의심지점으로출동하는로봇",
     "노키아·SKT·엔비디아,5G망‘디지털복제’로6G준비",
     "SKT,'6G비전페스트'서차세대네트워크공개...AI가통신망자율관...",
@@ -3382,10 +3378,14 @@
     "젠슨황여파,대중수출본격통제…미의회‘반도체3법’칼빼들었...",
     "뉴욕증시,반도체주강세에상승전환…마이크론9%급등",
     "수원특례시의회김미경의장,나눔·주거·안전현장서시민과소통",
-    "S&P500에가려진AI투자충격…“테슬라주가26%더떨어질수도”[박..."
+    "S&P500에가려진AI투자충격…“테슬라주가26%더떨어질수도”[박...",
+    "현대약품상한가·에스투더블유25%급등",
+    "美S&P500ETF거래급증…KODEXS&P50043%↑",
+    "AI전력기기ETF수익률반등…‘곱버스’에3천억원몰려",
+    "코스피1.27%하락5,260…삼성바이오로직스4.5%상승·SK스퀘어4.6%하..."
    ],
    "initialized": true,
-   "last_run": "2026-12-10T00:25:22.667118+09:00"
+   "last_run": "2026-12-10T00:30:40.389266+09:00"
   }
  },
  "press_names": {
