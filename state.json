@@ -222,12 +222,17 @@
     [
      "2026-12-10T04:10:28.881412+09:00",
      "표결 유보 조희대 삼성전자 탄핵안 철도파업"
+    ],
+    [
+     "2026-12-10T04:20:26.982565+09:00",
+     "이후 센카쿠 탄도미사일 발사 방중 갈등"
+    ],
+    [
+     "2026-12-10T04:20:26.982565+09:00",
+     "KT 카카오가 첫선 SKT 무료 14일 만든 오는"
     ]
    ],
    "seen_urls": [
-    "https://sateconomy.co.kr/news/view/1065574492492068",
-    "http://www.newslock.co.kr/news/articleView.html?idxno=142065",
-    "http://www.efnews.co.kr/news/articleView.html?idxno=134641",
     "https://www.news1.kr/entertain/broadcast-tv/6380667",
     "https://news.bizwatch.co.kr/article/finance/2026/12/09/0006",
     "https://www.newstree.kr/article/view/ntr202612090005",
@@ -1724,12 +1729,12 @@
     "https://www.mt.co.kr/tech/2026/12/10/2026120919260171281",
     "https://www.mt.co.kr/industry/2026/12/10/2026120919260972911",
     "https://www.mt.co.kr/tech/2026/12/10/2026120919260084466",
-    "http://kor.theasian.asia/archives/424695"
+    "http://kor.theasian.asia/archives/424695",
+    "https://biz.sbs.co.kr/article_hub/20000351831?division=NAVER",
+    "http://kor.theasian.asia/archives/424701",
+    "https://biz.sbs.co.kr/article_hub/20000351829?division=NAVER"
    ],
    "seen_titles": [
-    "삼성전자,AI네트워크로산업현장서피지컬AI실증...용접로봇작동...",
-    "부천시,SKR&D센터건축허가완료…내년착공목표",
-    "삼성전자,AI네트워크로산업용로봇지원...SKT·KT와실증",
     "최종현학술원\"한국AI반도체,선수는있지만팀이없다\"...도전자의전...",
     "장현승\"전재산넣었다\"→홍진경\"-97%\"…연예계개미들또비명[N이슈...",
     "금융사해킹책임강화한다더니…'전금법'개정해넘기나",
@@ -3226,10 +3231,13 @@
     "\"과징금과하다\"개인정보위상대취소訴1조원육박",
     "메모리'AI쏠림'에…폰·PC공급'비상'",
     "\"韓통신산업재도약기회…글로벌6G협력허브도전장\"",
-    "[오늘의신문]조희대탄핵안표결추진·철도파업유보·삼성전자美모..."
+    "[오늘의신문]조희대탄핵안표결추진·철도파업유보·삼성전자美모...",
+    "美국방수권법안에中견제'반도체3법'...삼성·SK기존中공장은예외",
+    "[동북아정세브리핑]北방중이후탄도미사일발사·中日센카쿠갈등...",
+    "SKT·KT·카카오가만든무료AI…오는14일첫선"
    ],
    "initialized": true,
-   "last_run": "2026-12-10T04:15:27.757185+09:00"
+   "last_run": "2026-12-10T04:20:26.982565+09:00"
   }
  },
  "press_names": {
