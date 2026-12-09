@@ -1370,14 +1370,21 @@
     [
      "2026-12-09T18:55:20.511128+09:00",
      "연결고리 GPU 기소 엔비디아 추가 밀반출"
+    ],
+    [
+     "2026-12-09T19:00:40.603775+09:00",
+     "연합회의 외교부 개최 15개 코리아데스크 참석"
+    ],
+    [
+     "2026-12-09T19:00:40.603775+09:00",
+     "7bp 제한된 주시 주가 10년 국고 거래량"
+    ],
+    [
+     "2026-12-09T19:00:40.603775+09:00",
+     "미착용 삼성 로봇 안전모 걸렸네 실증"
     ]
    ],
    "seen_urls": [
-    "https://biz.newdaily.co.kr/site/data/html/2026/12/09/2026120950070.html",
-    "https://www.ziksir.com/news/articleView.html?idxno=156281",
-    "https://www.fnnews.com/news/202612090913432050",
-    "https://theviewers.co.kr/View.aspx?No=4349297",
-    "https://www.koreajoongangdaily.com/bilingual-news/korea-has-become-a-semiconductor-oil-state-kor/13013384",
     "https://www.cnbnews.com/news/articleView.html?idxno=1027265",
     "https://en.yna.co.kr/view/AEN20261209001951320?input=2106m",
     "https://www.etoday.co.kr/news/view/2658643",
@@ -2872,14 +2879,14 @@
     "https://www.thepublic.kr/news/articleView.html?idxno=330762",
     "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043691",
     "https://www.edaily.co.kr/News/Read?newsId=04513286645676880&mediaCodeNo=257",
-    "http://www.00news.co.kr/news/articleView.html?idxno=108743"
+    "http://www.00news.co.kr/news/articleView.html?idxno=108743",
+    "https://www.dt.co.kr/article/12099868",
+    "http://www.ktnews.com/news/articleView.html?idxno=150802",
+    "https://www.news1.kr/diplomacy/defense-diplomacy/6381728",
+    "https://news.einfomax.co.kr/news/articleView.html?idxno=4448819",
+    "https://www.segye.com/newsView/20261209515746?OutUrl=naver"
    ],
    "seen_titles": [
-    "[특징주]삼전·닉스,장초반2%안팎하락…하루만에약세전환",
-    "\"FOMC경계감\"…코스피,美증시반등에도外人매도에1%대하락출발",
-    "코스피,삼성전자19조인수에도1%대하락출발…외인매도압박",
-    "반도체약세언제까지…삼전닉스장초반동반하락[종목NOW]",
-    "반도체쏠림에ETF4분의1증발…'비중제한'으로해소가능할까",
     "Koreahasbecomeasemiconductoroilstate(KOR)",
     "울산시,올해지역하도급률37.02%로전년대비1.86%p상승",
     "(LEAD)SeoulsharesopenloweraheadofNvidia'searnings,Fedratedec",
@@ -4374,10 +4381,15 @@
     "SK인텔릭스,폐플라스틱으로우산400개제작…아동시설에전달",
     "인천,차세대통신망으로성장엔진'시동'",
     "“고객님AI와는상담안합니다”…공연계도‘AI에이전트’경계령",
-    "['클릭'증시]엔비디아GPU中밀반출'연결고리'추가기소"
+    "['클릭'증시]엔비디아GPU中밀반출'연결고리'추가기소",
+    "6G주도권잡아라…통신3사,AI네트워크로‘피지컬AI’시대준비",
+    "FITI시험연구원,제주섬유자원순환체계구축나서",
+    "외교부,'코리아데스크'연합회의개최…美15개주참석",
+    "[채권-마감]제한된거래량속주가주시…국고10년6.7bp↓",
+    "안전모미착용딱걸렸네…삼성,AI로봇실증"
    ],
    "initialized": true,
-   "last_run": "2026-12-09T18:55:20.511128+09:00"
+   "last_run": "2026-12-09T19:00:40.603775+09:00"
   }
  },
  "press_names": {
