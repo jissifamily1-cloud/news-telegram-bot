@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-10T00:50:34.948098+09:00",
-     "대충격 쏟아졌다 저지른 맹비난 레전드 김민재 향해 작심 뮌헨 실책"
-    ],
-    [
      "2026-12-10T00:55:22.615593+09:00",
      "신설 고속도로 여수 선형 전남광주통합특별시의회 광주 순천"
     ],
@@ -310,13 +306,21 @@
     [
      "2026-12-10T06:45:29.345241+09:00",
      "브로드컴 반도체 매출 실적 예상 웃돌아 월가 4분기 급증"
+    ],
+    [
+     "2026-12-10T06:55:22.270646+09:00",
+     "강세 반도체주 마감 동반 마이크론"
+    ],
+    [
+     "2026-12-10T06:55:22.270646+09:00",
+     "SSD HDD 고공행진 삼성전자부터 서버주 수혜 동반 가능성 GST까지"
+    ],
+    [
+     "2026-12-10T06:55:22.270646+09:00",
+     "몰렸다 인상에도 연준 반도체로 마이크 금리"
     ]
    ],
    "seen_urls": [
-    "https://www.inthenews.co.kr/news/article.html?no=95673",
-    "https://www.dizzotv.com/site/data/html_dir/2026/12/09/2026120980041.html",
-    "https://www.thepowernews.co.kr/view.php?ud=202612091051443062de3f0aa1be_7",
-    "http://www.finomy.com/news/articleView.html?idxno=269349",
     "https://www.datanet.co.kr/news/articleView.html?idxno=301061",
     "http://www.4th.kr/news/articleView.html?idxno=2123770",
     "http://www.seouleconews.com/news/articleView.html?idxno=95537",
@@ -1812,13 +1816,13 @@
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512749",
     "https://biz.sbs.co.kr/article_hub/20000351853?division=NAVER",
     "https://www.viva100.com/article/20261209500939",
-    "https://www.chosun.com/economy/int_economy/2026/12/10/TSGRZWRJARA7LGSR5QVODQZPRY/"
+    "https://www.chosun.com/economy/int_economy/2026/12/10/TSGRZWRJARA7LGSR5QVODQZPRY/",
+    "https://www.sedaily.com/article/20124927",
+    "https://www.nocutnews.co.kr/news/6619703",
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512751",
+    "https://www.moneystorm.kr/news/articleView.html?idxno=9383"
    ],
    "seen_titles": [
-    "오픈AI,정기현한국대표선임…소비자·기업사업이원화",
-    "삼성전자,SKT·KT와AI네트워크기반피지컬AI실증",
-    "삼성전자,SKT·KT와AI네트워크기반피지컬AI서비스실증완료",
-    "SK인텔릭스,폐플라스틱으로우산400개제작…지역아동지원",
     "통신3사,6G시대'로봇의두뇌'경쟁···공장부터스마트홈까지",
     "노키아·SKT·엔비디아,RAN디지털트윈구현맞손",
     "AI반도체,칩성능넘어시스템경쟁…한국은'팀'이과제",
@@ -3314,10 +3318,14 @@
     "케빈워시매파선언에한미금리차1%p…KB금융·신한지주수혜볼까",
     "급성장냉각시장잡아라…삼성vs.LG,전략은'차이'",
     "‘희망고문’될라⋯“취업률꺾인‘KDT’전철밟지말라”경고",
-    "브로드컴4분기실적,월가예상웃돌아…AI반도체매출245%급증"
+    "브로드컴4분기실적,월가예상웃돌아…AI반도체매출245%급증",
+    "뉴욕증시,금리인상에‘출렁’...‘자사주매입기대’마이크론11%...",
+    "마이크론11%↑…美반도체주동반강세마감",
+    "HDD·SSD·서버주동반고공행진…삼성전자부터GST까지수혜가능성",
+    "[뉴욕증시마감시황]연준금리인상에도반도체로돈몰렸다…마이크..."
    ],
    "initialized": true,
-   "last_run": "2026-12-10T06:50:26.102290+09:00"
+   "last_run": "2026-12-10T06:55:22.270646+09:00"
   }
  },
  "press_names": {
