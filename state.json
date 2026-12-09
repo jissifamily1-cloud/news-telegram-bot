@@ -221,7 +221,6 @@
     ]
    ],
    "seen_urls": [
-    "https://www.newstree.kr/article/view/ntr202612090005",
     "https://www.lcnews.co.kr/news/articleView.html?idxno=212794",
     "https://www.ggilbo.com/news/articleView.html?idxno=1198322",
     "https://www.businessplus.kr/news/articleView.html?idxno=121174",
@@ -1720,10 +1719,10 @@
     "http://kor.theasian.asia/archives/424701",
     "https://biz.sbs.co.kr/article_hub/20000351829?division=NAVER",
     "https://www.the-today.com/news/articleView.html?idxno=94857",
-    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512733"
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512733",
+    "https://biz.sbs.co.kr/article_hub/20000351833?division=NAVER"
    ],
    "seen_titles": [
-    "금융사해킹책임강화한다더니…'전금법'개정해넘기나",
     "6G시장주도권은누가?…통신3사‘6G비전페스트’서기술경쟁",
     "삼성전자,AIRAN기반5GSA구축…산업현장서피지컬AI실증",
     "아톤주가,급등세...왜?",
@@ -3222,10 +3221,11 @@
     "[동북아정세브리핑]北방중이후탄도미사일발사·中日센카쿠갈등...",
     "SKT·KT·카카오가만든무료AI…오는14일첫선",
     "[핫이슈]EU블랙매스유해폐기물지정발효…헝가리선이미위반300건...",
-    "마이크론9.63%폭등…삼성전자·SK하이닉스에다시불붙은메모리기대"
+    "마이크론9.63%폭등…삼성전자·SK하이닉스에다시불붙은메모리기대",
+    "中미니맥스\"HBM없어도돼\"...비용99%줄이는신기술공개"
    ],
    "initialized": true,
-   "last_run": "2026-12-10T04:25:20.869055+09:00"
+   "last_run": "2026-12-10T04:30:35.569504+09:00"
   }
  },
  "press_names": {
