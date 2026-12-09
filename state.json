@@ -305,7 +305,6 @@
     ]
    ],
    "seen_urls": [
-    "https://www.viva100.com/article/20261209500388",
     "https://www.m-economynews.com/news/article.html?no=74164",
     "https://www.sidae.com/article/2026120908422384884",
     "https://www.yna.co.kr/view/AKR20261209054900008?input=1195m",
@@ -1804,10 +1803,10 @@
     "https://www.vegannews.co.kr/news/article.html?no=419402",
     "https://www.vegannews.co.kr/news/article.html?no=419406",
     "http://www.issuenbiz.com/news/articleView.html?idxno=82483",
-    "https://www.vegannews.co.kr/news/article.html?no=419423"
+    "https://www.vegannews.co.kr/news/article.html?no=419423",
+    "https://www.greened.kr/news/articleView.html?idxno=356999"
    ],
    "seen_titles": [
-    "삼성전자,AI통신망으로석유화학공장순찰·조선소용접로봇실증",
     "[통신업계소식]SKT·KT·LGU+,‘6G비전페스트’서AI·통신융합기...",
     "코스피,美금리결정앞두고1%가까이하락...NHN해킹여파10%급락",
     "오픈AI한국대표정기현전LG전자부사장선임",
@@ -3306,10 +3305,11 @@
     "외국인,9일SK하이닉스6293.6억원순매도",
     "[종목브리핑]SK스퀘어외국인248.8억원순매수",
     "[뉴스이슈&비즈]조원태,한진칼지분0.49%매입권리확보…호반과지...",
-    "SK케미칼,3년간자사주600억원매입…545억원소각"
+    "SK케미칼,3년간자사주600억원매입…545억원소각",
+    "엔비디아반등에도외국인나흘째'팔자'…코스피,FOMC·네마녀의날..."
    ],
    "initialized": true,
-   "last_run": "2026-12-10T02:20:36.143751+09:00"
+   "last_run": "2026-12-10T02:25:21.934510+09:00"
   }
  },
  "press_names": {
