@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-09T18:20:27.080125+09:00",
-     "발굴로 500년 출입문 달성 드나든 확인"
-    ],
-    [
      "2026-12-09T18:25:22.981638+09:00",
      "출시보다 시험대 모두의 진짜 AI는 어렵다 유지가"
     ],
@@ -370,13 +366,17 @@
     [
      "2026-12-10T00:15:29.640682+09:00",
      "펀드 일본에 와야 공동 가설을 한다 갖고 가려는지 준비하"
+    ],
+    [
+     "2026-12-10T00:20:29.055918+09:00",
+     "저격 자본위의 키운 공개 불확실성만"
+    ],
+    [
+     "2026-12-10T00:20:29.055918+09:00",
+     "의회 대중수출 본격 여파 젠슨 빼들었 3법 반도체 통제"
     ]
    ],
    "seen_urls": [
-    "http://www.popcornnews.net/news/articleView.html?idxno=143338",
-    "https://view.asiae.co.kr/article/2026120909062376805",
-    "https://www.shinailbo.co.kr/news/articleView.html?idxno=5092924",
-    "http://www.inews24.com/view/2035407",
     "https://www.besteleven.com/news/articleView.html?idxno=314760",
     "https://www.newspost.kr/news/articleView.html?idxno=228253",
     "https://www.news2day.co.kr/article/20261209500050",
@@ -1872,13 +1872,13 @@
     "https://www.thefairnews.co.kr/news/articleView.html?idxno=97107",
     "https://www.jnilbo.com/news/articleView.html?idxno=90000091175",
     "http://www.kjdaily.com/article.php?aid=1796828741695049276",
-    "https://platum.kr/archives/300687"
+    "https://platum.kr/archives/300687",
+    "http://www.kjdaily.com/article.php?aid=1796829384695047276",
+    "https://www.jnilbo.com/news/articleView.html?idxno=90000091737",
+    "https://www.hankyung.com/article/2026120901251",
+    "https://www.joongang.co.kr/article/25486203"
    ],
    "seen_titles": [
-    "코스피,FOMC경계감속5,290선하락…삼성전자·SK하이닉스도약세",
-    "삼성전자,SKT·KT와AI통신망검증…산업용로봇에적용",
-    "삼성전자,정유공장·조선소피지컬AI실증…SKT·KT맞손",
-    "네이버·SK하이닉스·SKT,'기술·연구임원'비중40%돌파",
     "ADB,韓올해성장률3.8%로상향…\"AI의존수출·투자취약\"경고",
     "\"정말창피한경기력이었다\"김민재풀타임에도안방서5실점…바이에...",
     "렌탈시장문넓히는여전사…롯데렌탈·SK렌터카,경쟁부담커져",
@@ -3374,10 +3374,14 @@
     "[증시프리즘]실적가시성·수주모멘텀겸비한주도주에시선쏠린다...",
     "9300억송전망첫발…호남반도체'24시간전기'관건",
     "대신증권공매도비중42.41%…LG엔솔330억원",
-    "\"왜일본에가려는지가설을갖고와야한다\"한·일공동펀드준비하..."
+    "\"왜일본에가려는지가설을갖고와야한다\"한·일공동펀드준비하...",
+    "美대중반도체수출통제강화추진…삼성전자·SK하이닉스中공장예...",
+    "'네마녀의날'코스피흔들까…FOMC·미국물가까지겹친10일주목",
+    "[취재수첩]불확실성만키운자본위의'공개저격'",
+    "젠슨황여파,대중수출본격통제…미의회‘반도체3법’칼빼들었..."
    ],
    "initialized": true,
-   "last_run": "2026-12-10T00:15:29.640682+09:00"
+   "last_run": "2026-12-10T00:20:29.055918+09:00"
   }
  },
  "press_names": {
