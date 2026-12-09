@@ -841,7 +841,6 @@
     ]
    ],
    "seen_urls": [
-    "https://www.news1.kr/world/international-economy/6380754",
     "https://www.segye.com/newsView/20261209504861?OutUrl=naver",
     "https://www.itdaily.kr/news/articleView.html?idxno=243552",
     "https://www.hidomin.com/news/articleView.html?idxno=732953",
@@ -2340,10 +2339,10 @@
     "http://www.the-biz.co.kr/news/articleView.html?idxno=733161",
     "https://www.thedailypost.kr/news/articleView.html?idxno=117789",
     "https://www.edaily.co.kr/News/Read?newsId=04821606645676880&mediaCodeNo=257",
-    "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8734674"
+    "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8734674",
+    "https://www.seoul.co.kr/news/sport/basketball/2026/12/09/20261209500306?wlog_tag3=naver"
    ],
    "seen_titles": [
-    "한화오션,LNG운반선10척3.2조수주…창사이래상선단일계약최대",
     "\"AI발메모리슈퍼사이클균열\"…1년내가격정점전망에목표가하향",
     "부천시,대장산단첨단산업조성본격화…SK이노베이션·SK하이닉스건...",
     "이통3사,6G청사진공개…산업현장·AI인프라·스마트홈에방점",
@@ -3842,10 +3841,11 @@
     "경기도예산42조1946억원인데…도청4분기인건비954억원빠졌다",
     "[TECHBOX]③기술을양산으로잇는금융…SK하이닉스의공급망상생전략",
     "[미리보는이데일리신문]“AI인프라95%내재화”…‘차이나풀스택...",
-    "사람뛰어넘는덩커SK김명진!한국농구의떠오르는샛별"
+    "사람뛰어넘는덩커SK김명진!한국농구의떠오르는샛별",
+    "허훈26득점,허웅쐐기3점포...KCC공동5위도약,삼성은2위로밀려나"
    ],
    "initialized": true,
-   "last_run": "2026-12-09T22:10:31.109235+09:00"
+   "last_run": "2026-12-09T22:15:27.006379+09:00"
   }
  },
  "press_names": {
