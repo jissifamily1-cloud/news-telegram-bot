@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-10T00:10:28.610699+09:00",
-     "비중 LG엔솔 대신증권 공매도 330억원"
-    ],
-    [
      "2026-12-10T00:15:29.640682+09:00",
      "펀드 일본에 와야 공동 가설을 한다 갖고 가려는지 준비하"
     ],
@@ -314,13 +310,25 @@
     [
      "2026-12-10T06:10:26.955711+09:00",
      "있지만 반도체 한국 없다 선수는 팀이"
+    ],
+    [
+     "2026-12-10T06:15:29.084697+09:00",
+     "마감 반도체 미국 나스닥 혼조 증시 나스닥100 강세에"
+    ],
+    [
+     "2026-12-10T06:15:29.084697+09:00",
+     "시작 반도체클러스터 절차 이르면 내주 지정 공모"
+    ],
+    [
+     "2026-12-10T06:15:29.084697+09:00",
+     "급등 SK하이닉스 마이크론 ADR 반도체지수"
+    ],
+    [
+     "2026-12-10T06:15:29.084697+09:00",
+     "제약사 주요 교체 3월 CEO 리더십 내년 변화 예고 커지나"
     ]
    ],
    "seen_urls": [
-    "https://www.hani.co.kr/arti/economy/economy_general/1291155.html",
-    "http://www.osen.co.kr/article/G1112921136",
-    "http://www.newstomato.com/ReadNews.aspx?no=1323524&inflow=N",
-    "https://www.lcnews.co.kr/news/articleView.html?idxno=212803",
     "https://biz.sbs.co.kr/article_hub/20000351660?division=NAVER",
     "http://www.newstomato.com/ReadNews.aspx?no=1323529&inflow=N",
     "https://www.polinews.co.kr/news/articleView.html?idxno=750315",
@@ -1816,13 +1824,13 @@
     "https://www.newspim.com/news/view/20261209000850",
     "https://biz.chosun.com/it-science/ict/2026/12/10/3GYZSSXUYVBS5DVMPYH23O6GMU/",
     "https://www.yna.co.kr/view/AKR20261209161800003?input=1195m",
-    "https://www.segye.com/newsView/20261209515683?OutUrl=naver"
+    "https://www.segye.com/newsView/20261209515683?OutUrl=naver",
+    "https://www.seoul.co.kr/news/economy/securities/2026/12/10/20261210500006?wlog_tag3=naver",
+    "https://www.yna.co.kr/view/AKR20261209178800003?input=1195m",
+    "https://www.news1.kr/world/international-economy/6381850",
+    "https://www.hitnews.co.kr/news/articleView.html?idxno=81525"
    ],
    "seen_titles": [
-    "[단독]SK하이닉스美증권집단소송확산…대형로펌포머란츠도가세",
-    "3분기GDP가계-기업분배몫격차뚜렷",
-    "삼성전자통신장비가'피지컬AI'구현에필수적인'하이퍼AI네트워크...",
-    "최종현학술원“한국AI반도체,시스템통합역량부족”",
     "이통3사,'6G비전페스트'총출동…AI-RAN·피지컬AI기술선보여",
     "'메모리정점더일찍찍을수있다'블룸버그\"호황균열\"",
     "삼성전자,AI통신망으로로봇실증…공장순찰·용접수행",
@@ -3318,10 +3326,14 @@
     "삼성·SK가키운반도체생태계…해외기업국내투자3배급증",
     "중동‘AI특수’잡아라…두바이서수주전나선엔비디아·AMD·인텔",
     "데이터센터냉각시장2.6배로…삼성은M&A·LG는자체기술",
-    "“한국AI반도체,선수는있지만팀이없다”"
+    "“한국AI반도체,선수는있지만팀이없다”",
+    "[서울데이터랩]미국증시혼조마감…반도체강세에나스닥·나스닥100...",
+    "반도체클러스터지정절차곧시작…이르면내주공모",
+    "[속보]美반도체지수3.29%급등…마이크론11%↑·SK하이닉스ADR4.7%↑",
+    "주요제약사리더십변화예고…내년3월CEO교체폭커지나"
    ],
    "initialized": true,
-   "last_run": "2026-12-10T06:10:26.955711+09:00"
+   "last_run": "2026-12-10T06:15:29.084697+09:00"
   }
  },
  "press_names": {
