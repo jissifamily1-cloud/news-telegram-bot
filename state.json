@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-10T00:55:22.615593+09:00",
-     "신설 고속도로 여수 선형 전남광주통합특별시의회 광주 순천"
-    ],
-    [
      "2026-12-10T01:10:40.051882+09:00",
      "놓고 농구 신인왕 4인방 격돌 나고야3대3"
     ],
@@ -318,16 +314,21 @@
     [
      "2026-12-10T06:55:22.270646+09:00",
      "몰렸다 인상에도 연준 반도체로 마이크 금리"
+    ],
+    [
+     "2026-12-10T07:00:46.540045+09:00",
+     "신원근 대표이사 카카오페이"
+    ],
+    [
+     "2026-12-10T07:00:46.540045+09:00",
+     "점도표상 고금리 이어지나 인상 차례 추가 내년에"
+    ],
+    [
+     "2026-12-10T07:00:46.540045+09:00",
+     "증권사 미래에셋증권 브랜드 유지 선두 빅데이터 감소"
     ]
    ],
    "seen_urls": [
-    "https://www.datanet.co.kr/news/articleView.html?idxno=301061",
-    "http://www.4th.kr/news/articleView.html?idxno=2123770",
-    "http://www.seouleconews.com/news/articleView.html?idxno=95537",
-    "https://www.econovill.com/news/articleView.html?idxno=760120",
-    "https://www.lcnews.co.kr/news/articleView.html?idxno=212806",
-    "https://www.sedaily.com/article/20124553",
-    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512448",
     "https://www.news1.kr/industry/general-industry/6380700",
     "https://www.eroun.net/news/articleView.html?idxno=98247",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512459",
@@ -1820,16 +1821,16 @@
     "https://www.sedaily.com/article/20124927",
     "https://www.nocutnews.co.kr/news/6619703",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512751",
-    "https://www.moneystorm.kr/news/articleView.html?idxno=9383"
+    "https://www.moneystorm.kr/news/articleView.html?idxno=9383",
+    "https://m.sports.naver.com/basketball/article/065/0000305927",
+    "https://www.newdaily.co.kr/site/data/html/2026/12/10/2026121050019.html",
+    "https://biz.chosun.com/international/international_economy/2026/12/10/5LJHZFCIIZHMPAD7IH6EN2MX4U/",
+    "https://www.womennews.co.kr/news/articleView.html?idxno=285519",
+    "https://www.businesspost.co.kr/BP?command=article_view&num=452597",
+    "https://biz.sbs.co.kr/article_hub/20000351849?division=NAVER",
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512755"
    ],
    "seen_titles": [
-    "통신3사,6G시대'로봇의두뇌'경쟁···공장부터스마트홈까지",
-    "노키아·SKT·엔비디아,RAN디지털트윈구현맞손",
-    "AI반도체,칩성능넘어시스템경쟁…한국은'팀'이과제",
-    "정부,16.4兆기업투자길터준다…AI·반도체·배터리지원",
-    "주연창전남광주시의원,여수~순천고속도로신설촉구",
-    "롯데홈쇼핑,가족친화기업인증11년연속유지",
-    "양세찬“더탈물도없다”90%손실에절규…야금야금더샀다가빠지...",
     "사용후배터리생태계개화기대…LG엔솔·파워로직스수급쏠림",
     "최종현학술원\"韓AI반도체,칩아닌시스템으로승부해야\"",
     "최종현학술원\"AI반도체,칩성능넘어시스템경쟁력확보해야\"",
@@ -3322,10 +3323,17 @@
     "뉴욕증시,금리인상에‘출렁’...‘자사주매입기대’마이크론11%...",
     "마이크론11%↑…美반도체주동반강세마감",
     "HDD·SSD·서버주동반고공행진…삼성전자부터GST까지수혜가능성",
-    "[뉴욕증시마감시황]연준금리인상에도반도체로돈몰렸다…마이크..."
+    "[뉴욕증시마감시황]연준금리인상에도반도체로돈몰렸다…마이크...",
+    "[정지욱의스토리텔러]작전타임성공률1위는?(반전있음)",
+    "자사주매입제한풀린마이크론11%폭등…반도체주일제히반등",
+    "뉴욕증시,美연준금리인상·추가긴축예고에혼조세마감",
+    "뉴욕증시,기준금리인상에도반도체강세에혼조...나스닥0.16%↑",
+    "[WhoIs?]신원근카카오페이대표이사",
+    "[증시전략]점도표상내년에추가두차례인상…고금리이어지나?",
+    "증권사브랜드빅데이터13.13%감소…미래에셋증권선두유지"
    ],
    "initialized": true,
-   "last_run": "2026-12-10T06:55:22.270646+09:00"
+   "last_run": "2026-12-10T07:00:46.540045+09:00"
   }
  },
  "press_names": {
