@@ -1062,15 +1062,21 @@
     [
      "2026-12-09T10:45:31.012197+09:00",
      "선택 재계의 투자 보상 빅딜 승계"
+    ],
+    [
+     "2026-12-09T10:50:25.210738+09:00",
+     "안전 요미우리 연대를 유사시 항행 대만 대비됐나"
+    ],
+    [
+     "2026-12-09T10:50:25.210738+09:00",
+     "700억에 시그넷 넣은 5년 손절 수업료 6000억"
+    ],
+    [
+     "2026-12-09T10:50:25.210738+09:00",
+     "아동 선물 산타원정대 초록우산 경남 900명에게"
     ]
    ],
    "seen_urls": [
-    "https://www.edaily.co.kr/News/Read?newsId=03056966645676552&mediaCodeNo=257",
-    "https://www.econovill.com/news/articleView.html?idxno=759977",
-    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512063",
-    "https://www.etnews.com/20261208000303",
-    "https://www.job-post.co.kr/news/articleView.html?idxno=243816",
-    "https://www.ngonews.kr/news/articleView.html?idxno=245452",
     "https://www.newsis.com/view/NISX20261208_0003899893",
     "https://www.yna.co.kr/view/AKR20261208113600053?input=1195m",
     "https://www.job-post.co.kr/news/articleView.html?idxno=243812",
@@ -2564,15 +2570,15 @@
     "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612090055&t=NN",
     "https://www.geconomy.co.kr/news/article.html?no=326744",
     "https://www.jejusori.net/news/articleView.html?idxno=509104",
-    "https://www.pointdaily.co.kr/news/articleView.html?idxno=329268"
+    "https://www.pointdaily.co.kr/news/articleView.html?idxno=329268",
+    "https://www.kgnews.co.kr/news/article.html?no=923038",
+    "https://zdnet.co.kr/view/?no=20261209084837",
+    "http://www.newstomato.com/ReadNews.aspx?no=1323523&inflow=N",
+    "https://www.yna.co.kr/view/AKR20261209071200073?input=1195m",
+    "https://biz.sbs.co.kr/article_hub/20000351642?division=NAVER",
+    "https://www.idomin.com/news/articleView.html?idxno=2021791"
    ],
    "seen_titles": [
-    "[증시프리즘]코스피,'전약후강'극적반전…장초반2%급락딛고1.1...",
-    "자사주소각의무화에도기업들'미적'…4곳중3곳소각전무",
-    "[이은진의생각이자라는영어②]35분안에보고서를쓰라는회사,우...",
-    "최태원·최창원·이태성등총수일가,경영진보수심의위원회참여…...",
-    "AXLABS,삼성·SK경영진AI교육수행…누적교육생10만명돌파",
-    "삼표시멘트,열회수효율향상으로‘KEEP30’우수기업",
     "[현장]해외자원개발활성화,정부·업계머리맞대",
     "최태원,대구서대학총장들만나…“미래교육,학교에만맡길수없어...",
     "\"소버린AI강화\"SKT,국산NPU리벨서버40대도입",
@@ -4066,10 +4072,16 @@
     "[속보]한동안맥못추더니…수익률상위권휩쓴ETF",
     "호남권반도체산업물류망확충…‘여수~순천고속도로’신설촉구",
     "제주도UAM공동사업단재편추진...내년1월목표",
-    "[2026결산-재계]재계의선택...보상·투자·승계·빅딜"
+    "[2026결산-재계]재계의선택...보상·투자·승계·빅딜",
+    "부천대장산단조성사업속도...SKR&D센터건축허가완료",
+    "삼성전자,SKT·KT와산업현장'피지컬AI'실증",
+    "기술인재중용하는재계…R&D임원10년새42%증가",
+    "日요미우리\"韓,대만유사시대비됐나…日과항행안전연대를\"",
+    "SK,6000억넣은시그넷700억에손절…5년수업료",
+    "초록우산산타원정대,경남아동900명에게선물"
    ],
    "initialized": true,
-   "last_run": "2026-12-09T10:45:31.012197+09:00"
+   "last_run": "2026-12-09T10:50:25.210738+09:00"
   }
  },
  "press_names": {
