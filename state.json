@@ -422,10 +422,13 @@
     [
      "2026-12-09T23:40:30.456314+09:00",
      "후공정 구축 SK하이닉스 대규모 말레이시아 페낭에 거점"
+    ],
+    [
+     "2026-12-09T23:50:29.378456+09:00",
+     "FOMC 가까이 미국증시 마이크론 급등 혼조"
     ]
    ],
    "seen_urls": [
-    "https://biz.newdaily.co.kr/site/data/html/2026/12/09/2026120950064.html",
     "https://www.aitimes.kr/news/articleView.html?idxno=43108",
     "https://www.kado.net/news/articleView.html?idxno=2090211",
     "https://biz.heraldcorp.com/article/10963526",
@@ -1924,10 +1927,10 @@
     "http://www.newstown.co.kr/news/articleView.html?idxno=725062",
     "https://www.betanews.net/article/view/beta202612090170",
     "https://www.thelec.kr/news/articleView.html?idxno=66621",
-    "https://www.edaily.co.kr/News/Read?newsId=04965926645676880&mediaCodeNo=257"
+    "https://www.edaily.co.kr/News/Read?newsId=04965926645676880&mediaCodeNo=257",
+    "https://www.topstarnews.net/news/articleView.html?idxno=16297608"
    ],
    "seen_titles": [
-    "삼성전자,AI네트워크활용해피지컬AI실증",
     "삼성전자,5GAI망으로로봇시대연다…석화·조선소서실증",
     "삼성전자,AI네트워크로피지컬AI실증…석유화학공장안전관제부터...",
     "[속보]코스피,미국금리결정앞두고1%가까이하락…삼전·닉스약세",
@@ -3426,10 +3429,11 @@
     "부산경제진흥원,사회연대경제200명한자리에…투자·협력모색",
     "코스피,FOMC앞둔경계심리에하락마감",
     "SK하이닉스,말레이시아페낭에대규모후공정거점구축추진",
-    "“삼전닉스,지금은꽉붙들어야?”…전문가가꼽은매도시점은"
+    "“삼전닉스,지금은꽉붙들어야?”…전문가가꼽은매도시점은",
+    "미국증시FOMC앞혼조…마이크론7%가까이급등"
    ],
    "initialized": true,
-   "last_run": "2026-12-09T23:45:28.300698+09:00"
+   "last_run": "2026-12-09T23:50:29.378456+09:00"
   }
  },
  "press_names": {
