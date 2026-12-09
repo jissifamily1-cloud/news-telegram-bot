@@ -382,16 +382,29 @@
     [
      "2026-12-09T23:50:29.378456+09:00",
      "FOMC 가까이 미국증시 마이크론 급등 혼조"
+    ],
+    [
+     "2026-12-10T00:05:22.176909+09:00",
+     "답해야 미래가 정부가 산업수도의 SOS 걸린"
+    ],
+    [
+     "2026-12-10T00:05:22.176909+09:00",
+     "전기에도 로컬푸드 있다"
+    ],
+    [
+     "2026-12-10T00:05:22.176909+09:00",
+     "반도체 전력기기 인프라 투자가 핵심 성장 실적 이끈다"
+    ],
+    [
+     "2026-12-10T00:05:22.176909+09:00",
+     "시선 수주 주도주에 가시성 모멘텀 쏠린다 겸비한 실적"
+    ],
+    [
+     "2026-12-10T00:05:22.176909+09:00",
+     "송전망 반도체 전기 9300억 호남 관건 24시간 첫발"
     ]
    ],
    "seen_urls": [
-    "https://www.aitimes.kr/news/articleView.html?idxno=43108",
-    "https://www.kado.net/news/articleView.html?idxno=2090211",
-    "https://biz.heraldcorp.com/article/10963526",
-    "http://www.inews24.com/view/2035365",
-    "https://www.wolyo.co.kr/news/articleView.html?idxno=321818",
-    "https://www.globale.co.kr/news/articleView.html?idxno=42130",
-    "https://www.g-enews.com/view.php?ud=20261209093006133927fa31d75c_1",
     "https://www.ngonews.kr/news/articleView.html?idxno=245525",
     "https://www.news2day.co.kr/article/20261209500075",
     "http://www.popcornnews.net/news/articleView.html?idxno=143338",
@@ -1884,16 +1897,16 @@
     "https://www.betanews.net/article/view/beta202612090170",
     "https://www.thelec.kr/news/articleView.html?idxno=66621",
     "https://www.edaily.co.kr/News/Read?newsId=04965926645676880&mediaCodeNo=257",
-    "https://www.topstarnews.net/news/articleView.html?idxno=16297608"
+    "https://www.topstarnews.net/news/articleView.html?idxno=16297608",
+    "https://news.tf.co.kr/read/baseball/2399180.htm",
+    "https://www.bntnews.co.kr/article/view/bnt202612090268",
+    "https://www.ksilbo.co.kr/news/articleView.html?idxno=1074807",
+    "https://www.ksilbo.co.kr/news/articleView.html?idxno=1074784",
+    "https://www.thefairnews.co.kr/news/articleView.html?idxno=97108",
+    "https://www.thefairnews.co.kr/news/articleView.html?idxno=97107",
+    "https://www.jnilbo.com/news/articleView.html?idxno=90000091175"
    ],
    "seen_titles": [
-    "삼성전자,5GAI망으로로봇시대연다…석화·조선소서실증",
-    "삼성전자,AI네트워크로피지컬AI실증…석유화학공장안전관제부터...",
-    "[속보]코스피,미국금리결정앞두고1%가까이하락…삼전·닉스약세",
-    "삼성,석화공장·조선소에AIRAN구축…피지컬AI실증‘본격화’",
-    "삼성전자,SKT·KT와손잡고산업현장에피지컬AI구현",
-    "삼성전자,SKT·KT손잡고산업현장피지컬AI실증",
-    "삼성전자,SKT·KT와AI통신망기반피지컬AI실증",
     "삼성전자,AI네트워크로산업현장바꾼다…순찰·용접로봇실증",
     "삼성전자,산업현장피지컬AI서비스실증성공",
     "코스피,FOMC경계감속5,290선하락…삼성전자·SK하이닉스도약세",
@@ -3386,10 +3399,17 @@
     "코스피,FOMC앞둔경계심리에하락마감",
     "SK하이닉스,말레이시아페낭에대규모후공정거점구축추진",
     "“삼전닉스,지금은꽉붙들어야?”…전문가가꼽은매도시점은",
-    "미국증시FOMC앞혼조…마이크론7%가까이급등"
+    "미국증시FOMC앞혼조…마이크론7%가까이급등",
+    "SSG,청라돔프로젝트의마지막퍼즐은‘박성한잡기’[김대호의야구...",
+    "쏠퀴즈정답12월10일",
+    "[사설]산업수도의미래가걸린SOS,정부가답해야",
+    "[맹소영의기후2050]전기에도'로컬푸드'가있다",
+    "[심층분석]AI인프라투자가실적성장이끈다…반도체·전력기기핵심...",
+    "[증시프리즘]실적가시성·수주모멘텀겸비한주도주에시선쏠린다...",
+    "9300억송전망첫발…호남반도체'24시간전기'관건"
    ],
    "initialized": true,
-   "last_run": "2026-12-10T00:00:48.732334+09:00"
+   "last_run": "2026-12-10T00:05:22.176909+09:00"
   }
  },
  "press_names": {
