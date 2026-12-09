@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-09T12:30:33.136714+09:00",
-     "OpenAI new Korea names as head LG executive former"
-    ],
-    [
      "2026-12-09T12:35:26.894383+09:00",
      "Uncertainty to KOSPI Amid Citigroup Cuts Earnings Target"
     ],
@@ -1370,18 +1366,17 @@
     [
      "2026-12-09T18:25:22.981638+09:00",
      "실질 한국은행 올해 성장 3분기 GDP"
+    ],
+    [
+     "2026-12-09T18:30:48.148456+09:00",
+     "담았다가 교공 사정권 리츠 이어 대기업집단으로 행공도"
+    ],
+    [
+     "2026-12-09T18:30:48.148456+09:00",
+     "전문가 AI홈 대표에 사업 싣나 기기 오픈AI"
     ]
    ],
    "seen_urls": [
-    "https://www.womentimes.co.kr/news/articleView.html?idxno=108645",
-    "https://www.newsis.com/view/NISX20261209_0003901204",
-    "https://www.newsis.com/view/NISX20261209_0003901176",
-    "https://www.edaily.co.kr/News/Read?newsId=02207446645676880&mediaCodeNo=257",
-    "https://www.yna.co.kr/view/AKR20261208081600546?input=1195m",
-    "https://www.sportschosun.com/baseball/2026-12-09/202612090100055390004190",
-    "http://www.worktoday.co.kr/news/articleView.html?idxno=93456",
-    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512389",
-    "https://www.econovill.com/news/articleView.html?idxno=760082",
     "https://www.ddaily.co.kr/page/view/2026120909214238495",
     "https://www.mt.co.kr/stock/2026/12/09/2026120909203565522",
     "https://www.etnews.com/20261209000056",
@@ -2872,18 +2867,18 @@
     "http://www.dailypop.kr/news/articleView.html?idxno=105610",
     "https://www.newsmap.co.kr/news/articleView.html?idxno=6576",
     "https://www.hankyung.com/article/2026120900621",
-    "https://futurechosun.com/?p=169179"
+    "https://futurechosun.com/?p=169179",
+    "https://www.eroun.net/news/articleView.html?idxno=98155",
+    "https://www.fnnews.com/news/202612091827164408",
+    "http://www.enewstoday.co.kr/news/articleView.html?idxno=2502635",
+    "http://www.enewstoday.co.kr/news/articleView.html?idxno=2502719",
+    "https://www.financialpost.co.kr/news/articleView.html?idxno=305952",
+    "https://www.kukinews.com/article/view/kuk202612090107?mtm_campaign=naver",
+    "https://www.dailian.co.kr/news/view/1725367/?sc=Naver",
+    "https://www.edaily.co.kr/News/Read?newsId=04457526645676880&mediaCodeNo=257",
+    "https://www.fnnews.com/news/202612091827210035"
    ],
    "seen_titles": [
-    "정부,16.4조기업투자길터준다…AI·반도체규제완화",
-    "SK인텔릭스,폐플라스틱우산400여개제작...지역아동센터지원",
-    "삼성,SKT·KT와피지컬AI실증…공장순찰·선박용접에로봇투입",
-    "기지국이공장순찰로봇지휘…SKT,AI융합6G핵심기술선봬",
-    "30대그룹기술·연구임원10년간42%늘었다",
-    "[시간들]정치인의학벌콤플렉스",
-    "\"초특급다년계약발표한다\"헛소문,308억쓴SSG는골글유격수어떻...",
-    "SKT,6G로피지컬AI시대연다…로봇움직이는'지능형네트워크'공개",
-    "코스피,장초반1%내려5270대...삼성전자·SK하이닉스동반하락",
     "오픈AI코리아새대표에정기현\"한국이용자목소리에귀기울이겠다...",
     "LG전자AI홈이끈25년IT전문가정기현,오픈AI한국대표선임",
     "브로드컴실적변수…美FOMC앞두고S7일제히'흔들'",
@@ -4374,10 +4369,19 @@
     "[줌인]SKT,6G무대서AI-RAN사업성시험대올렸다...\"기지국이로봇대...",
     "AI는출시보다유지가어렵다…'모두의AI'의진짜시험대",
     "이주형삼성D부사장은탑훈장",
-    "[더나은미래경제브리핑]3분기실질GDP1.1%성장,한국은행“올해1..."
+    "[더나은미래경제브리핑]3분기실질GDP1.1%성장,한국은행“올해1...",
+    "추경호대구시장,최태원SK그룹회장만나대구투자확대요청",
+    "AI기지국·로봇·스마트홈까지…통신3사'6G경쟁'본격화",
+    "삼성전자,SKT·KT와산업용AI-RAN실증···6G장비시장겨냥",
+    "[신간]조대근,'AI시대,인터넷패러다임의전환'출간",
+    "최태원회장\"국민경제에도움되는성장기업에규제를더완화해야\"",
+    "세번올려도끝아니다…신현송“물가2%확신까지긴축”",
+    "반도체산업핵심거점경기도...'반도체호황'에도심각한재정위기봉...",
+    "리츠담았다가대기업집단으로…교공이어행공도'사정권'[마켓인]",
+    "오픈AI韓대표에AI홈전문가…기기사업힘싣나"
    ],
    "initialized": true,
-   "last_run": "2026-12-09T18:25:22.981638+09:00"
+   "last_run": "2026-12-09T18:30:48.148456+09:00"
   }
  },
  "press_names": {
