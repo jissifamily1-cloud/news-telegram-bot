@@ -342,11 +342,17 @@
     [
      "2026-12-10T01:25:22.006096+09:00",
      "순매도 SK하이닉스 외국인 6억원 9일"
+    ],
+    [
+     "2026-12-10T01:35:21.375240+09:00",
+     "외국인 순매수 SK스퀘어 8억원"
+    ],
+    [
+     "2026-12-10T01:35:21.375240+09:00",
+     "지분 매입권리 한진칼 확보 조원태 호반과"
     ]
    ],
    "seen_urls": [
-    "https://www.seoultimes.news/news/article.html?no=2000103283",
-    "https://www.newsquest.co.kr/news/articleView.html?idxno=306774",
     "https://www.ziksir.com/news/articleView.html?idxno=156296",
     "https://www.viva100.com/article/20261209500388",
     "https://www.m-economynews.com/news/article.html?no=74164",
@@ -1844,11 +1850,11 @@
     "https://news.cpbc.co.kr/article/1177604?division=NAVER",
     "https://news.cpbc.co.kr/article/1177603?division=NAVER",
     "http://www.osen.co.kr/article/G1112921346",
-    "https://www.vegannews.co.kr/news/article.html?no=419402"
+    "https://www.vegannews.co.kr/news/article.html?no=419402",
+    "https://www.vegannews.co.kr/news/article.html?no=419406",
+    "http://www.issuenbiz.com/news/articleView.html?idxno=82483"
    ],
    "seen_titles": [
-    "코스피,美금리결정앞두고5,300선하회…외국인·기관동반매도",
-    "삼성전자,SKT·KT와산업현장피지컬AI실증…순찰·용접로봇에AIR...",
     "SK텔레콤,6G비전페스트참가…AI-RAN등11개전시",
     "삼성전자,AI통신망으로석유화학공장순찰·조선소용접로봇실증",
     "[통신업계소식]SKT·KT·LGU+,‘6G비전페스트’서AI·통신융합기...",
@@ -3346,10 +3352,12 @@
     "[시사천국]'AI민원인'부터올해의사자성어'무치지치'까지…풍자만...",
     "[시사천국]물가상승률둔화했지만…장바구니여전히무거운이유",
     "“재밌네”박성한,초대형연장계약소문은사실무근…내년FA최대어...",
-    "외국인,9일SK하이닉스6293.6억원순매도"
+    "외국인,9일SK하이닉스6293.6억원순매도",
+    "[종목브리핑]SK스퀘어외국인248.8억원순매수",
+    "[뉴스이슈&비즈]조원태,한진칼지분0.49%매입권리확보…호반과지..."
    ],
    "initialized": true,
-   "last_run": "2026-12-10T01:30:36.280632+09:00"
+   "last_run": "2026-12-10T01:35:21.375240+09:00"
   }
  },
  "press_names": {
