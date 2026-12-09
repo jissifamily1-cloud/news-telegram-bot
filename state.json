@@ -586,17 +586,17 @@
     [
      "2026-12-10T08:45:25.572925+09:00",
      "도쿄증시 맞불 검토 거래시간 23시간 연장"
+    ],
+    [
+     "2026-12-10T08:50:29.682068+09:00",
+     "5년 MSCI 최상위 AAA 정기평가서 ESG 연속"
+    ],
+    [
+     "2026-12-10T08:50:29.682068+09:00",
+     "불기둥 쏘아 훈풍 브로드컴이 삼전닉스 올린 넥스트레이드서"
     ]
    ],
    "seen_urls": [
-    "https://www.businesskorea.co.kr/news/articleView.html?idxno=283277",
-    "https://www.munhwa.com/article/11637398",
-    "https://www.news1.kr/finance/general-stock/6381038",
-    "http://www.inews24.com/view/2035455",
-    "https://www.wsobi.com/news/articleView.html?idxno=400291",
-    "https://www.viva100.com/article/20261209500020",
-    "https://www.getnews.co.kr/news/articleView.html?idxno=890088",
-    "https://www.dt.co.kr/article/12099711",
     "https://www.sedaily.com/article/20124588",
     "https://www.newsis.com/view/NISX20261209_0003901764",
     "https://biz.sbs.co.kr/article_hub/20000351696?division=NAVER",
@@ -2088,17 +2088,17 @@
     "https://www.g-enews.com/view.php?ud=202612100839425762153ddfb15a_1",
     "https://view.asiae.co.kr/article/2026120916212246844",
     "https://dealsite.co.kr/articles/174244",
-    "https://www.edaily.co.kr/News/Read?newsId=02000806645677208&mediaCodeNo=257"
+    "https://www.edaily.co.kr/News/Read?newsId=02000806645677208&mediaCodeNo=257",
+    "https://www.news2day.co.kr/article/20261210500032",
+    "http://www.hansbiz.co.kr/news/articleView.html?idxno=892424",
+    "https://view.asiae.co.kr/article/2026121008471498006",
+    "https://www.news1.kr/it-science/cc-newmedia/6381982",
+    "https://www.mt.co.kr/industry/2026/12/10/2026121008325742950",
+    "https://www.mt.co.kr/industry/2026/12/10/2026121008350643851",
+    "https://www.yna.co.kr/view/AKR20261210038200003?input=1195m",
+    "https://www.ntoday.co.kr/news/articleView.html?idxno=131530"
    ],
    "seen_titles": [
-    "﻿삼성전자,﻿SKT·KT와AI네트워크기반피지컬AI서비스실증",
-    "[개장시황]코스피,美금리결정앞두고5300선붕괴…외국인·기관동...",
-    "스토킹등범죄피해자50명선정…강북구,CCTV설치지원",
-    "삼전닉스2%하락,코스피5280선…코스닥상승전환[장중시황]",
-    "유철균경북연구원장“1조원인프라보다100억원R&D…TK생존전략바꿔...",
-    "삼성전자,AI네트워크활용피지컬AI실증·美냉각기업모덱서스인수",
-    "[장중시황]코스피5270선약세속코스닥상승전환⋯자동차부품주강...",
-    "삼성전자,SKT·KT와피지컬AI실증진행",
     "“선수는있지만팀이없다…韓AI반도체,통합생태계구축해야”",
     "삼전떨어지자또사는고수들…4거래일연속순매수1위[주식초고수...",
     "\"반도체공장짓기전지역기업참여설계해야\"",
@@ -3590,10 +3590,18 @@
     "[개장전주요공시]와이지-원·피노·OCI·SK케미칼등",
     "메모리호황에웃는中반도체…불황오면'적자부메랑'커진다",
     "AI반도체기판승부…심텍3000억조달3%이자비밀은",
-    "日,도쿄증시거래시간연장검토…美23시간맞불"
+    "日,도쿄증시거래시간연장검토…美23시간맞불",
+    "삼성물산,주거플랫폼'홈닉'…도입건설사2년만에25개사로확대",
+    "SK이노베이션\"인천석유화학지분매각결정된바없어\"",
+    "SK㈜,MSCIESG평가서5년연속최고등급'AAA'획득",
+    "SKT,노타와독자AI모델경량화…응답시간17.2%단축",
+    "'독거노인돌봄10년'SK어스온,복지부장관표창",
+    "SK㈜,MSCIESG평가5년연속최상위'AAA'",
+    "SK㈜,MSCIESG정기평가서5년연속최상위'AAA'",
+    "브로드컴이쏘아올린AI훈풍...넥스트레이드서삼전닉스'불기둥'"
    ],
    "initialized": true,
-   "last_run": "2026-12-10T08:45:25.572925+09:00"
+   "last_run": "2026-12-10T08:50:29.682068+09:00"
   }
  },
  "press_names": {
