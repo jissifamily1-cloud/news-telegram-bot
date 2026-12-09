@@ -230,18 +230,37 @@
     [
      "2026-12-10T05:00:40.938487+09:00",
      "반등 1분기 예탁금 증권가"
+    ],
+    [
+     "2026-12-10T05:05:21.754354+09:00",
+     "노후 전력까지 글로벌 원전 데이터센터 짓자 프랑스 원전에"
+    ],
+    [
+     "2026-12-10T05:05:21.754354+09:00",
+     "손잡은 개선 주거 정기선 취약아동 최태원"
+    ],
+    [
+     "2026-12-10T05:05:21.754354+09:00",
+     "삼성전자 지금 늦었다고 반토막 났는데 팔면 SK하이닉스"
+    ],
+    [
+     "2026-12-10T05:05:21.754354+09:00",
+     "폐지 우려에 자소서 가리는 기업 심층면접 옥석 대필"
+    ],
+    [
+     "2026-12-10T05:05:21.754354+09:00",
+     "조사 최태원도 비자금 노태우 대표 부를까 상장사"
+    ],
+    [
+     "2026-12-10T05:05:21.754354+09:00",
+     "코리아 프리미엄의 조건"
+    ],
+    [
+     "2026-12-10T05:05:21.754354+09:00",
+     "손잡은 대구 기회로 SK와 구축의 산업 생태계"
     ]
    ],
    "seen_urls": [
-    "https://news.bizwatch.co.kr/article/industry/2026/12/09/0011",
-    "http://www.weeklytoday.com/news/articleView.html?idxno=805067",
-    "https://www.pressman.kr/news/articleView.html?idxno=104894",
-    "https://www.gosiweek.com/article/1065575940248275",
-    "https://news.tf.co.kr/read/economy/2398699.htm",
-    "https://www.industrynews.co.kr/news/articleView.html?idxno=91104",
-    "https://www.nocutnews.co.kr/news/6619106",
-    "http://www.4th.kr/news/articleView.html?idxno=2123773",
-    "https://www.fnnews.com/news/202612091010140834",
     "https://www.joongboo.com/news/articleView.html?idxno=363744847",
     "https://it.chosun.com/news/articleView.html?idxno=3000000002914",
     "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043568",
@@ -1732,18 +1751,18 @@
     "https://biz.sbs.co.kr/article_hub/20000351836?division=NAVER",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512739",
     "https://biz.sbs.co.kr/article_hub/20000351841?division=NAVER",
-    "https://www.kfenews.co.kr/news/articleView.html?idxno=669684"
+    "https://www.kfenews.co.kr/news/articleView.html?idxno=669684",
+    "https://www.nocutnews.co.kr/news/6619561",
+    "https://www.mediapen.com/news/view/1143674",
+    "https://www.sedaily.com/article/20124875",
+    "https://www.seoul.co.kr/news/peoples/2026/12/10/20261210023004?wlog_tag3=naver",
+    "https://www.segye.com/newsView/20261210501326?OutUrl=naver",
+    "https://www.seoul.co.kr/news/plan/Recruitment-War-AgeAI/2026/12/10/20261210002001?wlog_tag3=naver",
+    "https://www.nocutnews.co.kr/news/6619665",
+    "https://www.etoday.co.kr/news/view/2658823",
+    "https://www.imaeil.com/page/view/2026120917351243080"
    ],
    "seen_titles": [
-    "6G,AI와만나산업·일상바꿀미래통신연다",
-    "최태원210억·최영근100억·최기원50억추가주식담보대출",
-    "[산업계동향]삼성전자ㆍLG전자(12.09)",
-    "공장순찰부터집안일까지…로봇의두뇌로진화하는통신망",
-    "올해지자체어학시험응시료지원사업막바지…지텔프(G-TELP)지원",
-    "최태원회장\"취약계층주거환경개선에기업들힘모아야\"",
-    "삼성전자,SKT·KT손잡고'피지컬AI'실증성공…\"6G·AI네트워크주도...",
-    "삼성전자,공장·조선소서AI로봇실증…현장활용성확인",
-    "전파로주변감지·위성으로연결..SKT·LGU+6G기술공개",
     "외인·기관동반매도에코스피5280선후퇴…반도체약세[fn오전시황]",
     "AI데이터센터유치경쟁본격화…김포시,첨단산업기반확충주목",
     "삼성전자,AI기지국활용산업용로봇실증",
@@ -3234,10 +3253,19 @@
     "메모리슈퍼사이클균열?...월가도'갸우뚱'",
     "젠슨황까지거론된美반도체안보논란…한미반도체·테크윙수혜가...",
     "[글로벌비즈브리핑]메모리슈퍼사이클균열?...월가도'갸우뚱'外",
-    "[기획]예탁금↑…증권가'1분기반등'?"
+    "[기획]예탁금↑…증권가'1분기반등'?",
+    "코스피떠받친SK하닉자사주매입끝물…수급'빨간불'",
+    "[美증시특징주]반도체마이크론급등훈풍에반등…엔비디아도강세",
+    "노후원전에데이터센터發전력까지…프랑스“원전더짓자”[글로벌...",
+    "취약아동주거개선손잡은최태원·정기선",
+    "삼성전자·SK하이닉스‘반토막’났는데…지금팔면늦었다고?",
+    "‘AI대필’우려에자소서폐지…‘심층면접’으로옥석가리는기업...",
+    "[단독]'노태우비자금'관련상장사대표조사…최태원도부를까",
+    "[마감후]코리아프리미엄의조건",
+    "[사설]SK와손잡은대구,AI산업생태계구축의기회로"
    ],
    "initialized": true,
-   "last_run": "2026-12-10T05:00:40.938487+09:00"
+   "last_run": "2026-12-10T05:05:21.754354+09:00"
   }
  },
  "press_names": {
