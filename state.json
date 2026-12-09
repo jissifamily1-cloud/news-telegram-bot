@@ -1150,19 +1150,17 @@
     [
      "2026-12-09T13:15:31.662123+09:00",
      "반드시 전남광주 의원 이재명 이현명 성공과 대도약 이뤄야 정부"
+    ],
+    [
+     "2026-12-09T13:20:28.227259+09:00",
+     "디지털광고대상 SKT 우수상 라우프"
+    ],
+    [
+     "2026-12-09T13:20:28.227259+09:00",
+     "이름 유사성 강세 실제 이삭엔지니어링 사업은 수급 유입에"
     ]
    ],
    "seen_urls": [
-    "http://www.segyebiz.com/newsView/20261208513864?OutUrl=naver",
-    "https://www.cstimes.com/news/articleView.html?idxno=731066",
-    "https://www.ngonews.kr/news/articleView.html?idxno=245467",
-    "https://www.news1.kr/finance/market-exr/6380013",
-    "https://imnews.imbc.com/news/2026/econo/article/6871833_36932.html",
-    "https://www.dt.co.kr/article/12099550",
-    "https://www.wikileaks-kr.org/news/articleView.html?idxno=195971",
-    "https://www.ebn.co.kr/news/articleView.html?idxno=1734213",
-    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512162",
-    "http://www.ftoday.co.kr/news/articleView.html?idxno=371538",
     "https://www.ajunews.com/view/20261208155415201",
     "http://www.breaknews.com/1257829",
     "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612080155&t=NN",
@@ -2652,19 +2650,19 @@
     "https://www.hidomin.com/news/articleView.html?idxno=732996",
     "https://www.incheonilbo.com/news/articleView.html?idxno=1338973",
     "https://www.enetnews.co.kr/news/articleView.html?idxno=57287",
-    "https://www.news1.kr/local/gwangju-jeonnam/6381129"
+    "https://www.news1.kr/local/gwangju-jeonnam/6381129",
+    "http://www.datanews.co.kr/news/article.html?no=148085",
+    "http://www.hansbiz.co.kr/news/articleView.html?idxno=892002",
+    "https://biz.sbs.co.kr/article_hub/20000351461?division=NAVER",
+    "https://www.ajunews.com/view/20261209113702426",
+    "https://www.siminsori.com/news/articleView.html?idxno=402752",
+    "https://www.etoday.co.kr/news/view/2658656",
+    "http://www.enewstoday.co.kr/news/articleView.html?idxno=2502387",
+    "https://www.sidae.com/article/2026120910454538305",
+    "http://www.hansbiz.co.kr/news/articleView.html?idxno=892009",
+    "https://www.widedaily.com/news/articleView.html?idxno=306043"
    ],
    "seen_titles": [
-    "\"산타는저점에서출발한다…코스피내년초랠리가능성\"",
-    "[거래소기관]삼성SDI부터한국전력까지담고…SK하이닉스·NAVER는폭풍...",
-    "[20261208]요약은더힘들다뉴스공장",
-    "[ETF시황]이차전지레버리지16%폭등…철강·태양광도'불기둥'",
-    "경상흑자4.3배늘어도가계실질소득2.1%감소⋯반도체낙수효과한계",
-    "코스피5300선탈환·코스닥3%급등…이차전지'불기둥'",
-    "[마감]코스피,상승반전5300선회복…비반도체순환매",
-    "[마감시황]코스피,장초반약세딛고반등…5300선회복",
-    "코스피,2%상승...5320선마감",
-    "SK하이닉스,금융지원으로소부장협력사와의상생협력실현",
     "코스피,비반도체순환매2%반등…외국인1조순매도[시황종합]",
     "'하락출발'코스피,비반도체강세에2%반등마감‥코스닥3%상승",
     "코스피,美반도체급락충격딛고2%반등…5320선회복",
@@ -4154,10 +4152,20 @@
     "유철균경북연구원장\"대구·경북이살길은AI시티…1조원인프라보다...",
     "박찬대,6G협력·실증거점활용제안…인천에AI커넥티드카생태구축...",
     "대전국비지원DW아카데미학원,현장형AIoT·드론실무교육주목",
-    "이현명의원\"이재명정부성공과전남광주대도약반드시이뤄야\""
+    "이현명의원\"이재명정부성공과전남광주대도약반드시이뤄야\"",
+    "오픈AI,한국사업수장에정기현전LG전자부사장발탁",
+    "iHW,초저전력AI반도체개발",
+    "[집중진단]\"메모리값정점6개월내온다\"…삼전닉스손절늦었다,지금...",
+    "배경훈부총리\"글로벌6G네트워크시장점유율20%목표…과감한투자...",
+    "인천시,'AI커넥티비티혁신도시'비전제시…6G실증거점제안",
+    "앵커PE,SK일렉링크·시그넷합병…전기차충전사업볼트온'가속'",
+    "SK인텔릭스,'업사이클링우산만들기'봉사활동진행",
+    "반도체다음은냉각…삼성전자19조'빅딜'",
+    "라우프·SKT,디지털광고대상우수상",
+    "[특징주]이삭엔지니어링,이름유사성수급유입에강세...실제사업은..."
    ],
    "initialized": true,
-   "last_run": "2026-12-09T13:15:31.662123+09:00"
+   "last_run": "2026-12-09T13:20:28.227259+09:00"
   }
  },
  "press_names": {
