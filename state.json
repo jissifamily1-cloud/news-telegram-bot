@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-09T12:25:20.600796+09:00",
-     "토큰증권 패브릭 증권사 베수 삼국지 메인넷 아발란체"
-    ],
-    [
      "2026-12-09T12:30:33.136714+09:00",
      "OpenAI new Korea names as head LG executive former"
     ],
@@ -1362,17 +1358,21 @@
     [
      "2026-12-09T18:20:27.080125+09:00",
      "발굴로 500년 출입문 달성 드나든 확인"
+    ],
+    [
+     "2026-12-09T18:25:22.981638+09:00",
+     "출시보다 시험대 모두의 진짜 AI는 어렵다 유지가"
+    ],
+    [
+     "2026-12-09T18:25:22.981638+09:00",
+     "이주형 은탑훈장 부사장 삼성D"
+    ],
+    [
+     "2026-12-09T18:25:22.981638+09:00",
+     "실질 한국은행 올해 성장 3분기 GDP"
     ]
    ],
    "seen_urls": [
-    "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8733875",
-    "https://www.vegannews.co.kr/news/article.html?no=418919",
-    "http://www.newscape.co.kr/news/articleView.html?idxno=126396",
-    "https://biz.chosun.com/stock/stock_general/2026/12/09/YKA6CH6BBZGWHBIW7WLKXVBTII/",
-    "https://news.einfomax.co.kr/news/articleView.html?idxno=4448683",
-    "https://www.donga.com/news/Economy/article/all/20261209/135166832/2",
-    "https://www.yna.co.kr/view/AKR20261209038200065?input=1195m",
-    "https://magazine.hankyung.com/job-joy/article/202612098276d",
     "https://www.womentimes.co.kr/news/articleView.html?idxno=108645",
     "https://www.newsis.com/view/NISX20261209_0003901204",
     "https://www.newsis.com/view/NISX20261209_0003901176",
@@ -2864,17 +2864,17 @@
     "https://www.cbci.co.kr/news/articleView.html?idxno=634861",
     "https://news.skbroadband.com/news/articleView.html?idxno=245577",
     "https://www.fnnews.com/news/202612091813346216",
-    "https://news.skbroadband.com/news/articleView.html?idxno=245578"
+    "https://news.skbroadband.com/news/articleView.html?idxno=245578",
+    "https://www.goodnews1.com/news/articleView.html?idxno=467254",
+    "https://www.fnnews.com/news/202612091821097679",
+    "https://www.industrynews.co.kr/news/articleView.html?idxno=91179",
+    "https://www.techm.kr/news/articleView.html?idxno=158217",
+    "http://www.dailypop.kr/news/articleView.html?idxno=105610",
+    "https://www.newsmap.co.kr/news/articleView.html?idxno=6576",
+    "https://www.hankyung.com/article/2026120900621",
+    "https://futurechosun.com/?p=169179"
    ],
    "seen_titles": [
-    "뉴욕증시반등에도코스피1%대하락출발…삼전·하이닉스'약세'",
-    "정부,AI데이터센터·반도체등16.4조원기업투자촉진",
-    "코스피,2.11%하락출발뒤2%상승마감",
-    "기술임원늘고영업임원줄고…기업인재지형바뀐다",
-    "올해마지막FOMC결과앞두고…코스피,1.5%하락세",
-    "코스피,FOMC경계감·외국인매도에하락출발",
-    "뉴욕증시,기술주강세에반등…나스닥0.84%상승",
-    "부천대장산단대기업입주'속도'…SKR&D센터건축허가",
     "정부,16.4조기업투자길터준다…AI·반도체규제완화",
     "SK인텔릭스,폐플라스틱우산400여개제작...지역아동센터지원",
     "삼성,SKT·KT와피지컬AI실증…공장순찰·선박용접에로봇투입",
@@ -4366,10 +4366,18 @@
     "로봇이순찰하고용접한다…삼성전자,AI네트워크로산업현장피지컬...",
     "추경호시장'러브콜'·최태원회장\"과감한도전필요\"",
     "SK이노,비톨에인천석화지분50%매각추진…공동경영협의",
-    "1,500년전달성드나든출입문…발굴로첫확인"
+    "1,500년전달성드나든출입문…발굴로첫확인",
+    "코스피,미금리결정·빅이벤트앞두고하락마감…5,260선후퇴",
+    "[강남視角]AI비서들의출입증을만들자",
+    "로봇의두뇌가된기지국…이통3사,AI품은6G기술경쟁",
+    "오픈AI,신임한국대표에정기현전LG전자부사장선임",
+    "[줌인]SKT,6G무대서AI-RAN사업성시험대올렸다...\"기지국이로봇대...",
+    "AI는출시보다유지가어렵다…'모두의AI'의진짜시험대",
+    "이주형삼성D부사장은탑훈장",
+    "[더나은미래경제브리핑]3분기실질GDP1.1%성장,한국은행“올해1..."
    ],
    "initialized": true,
-   "last_run": "2026-12-09T18:20:27.080125+09:00"
+   "last_run": "2026-12-09T18:25:22.981638+09:00"
   }
  },
  "press_names": {
