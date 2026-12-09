@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-09T12:55:20.440577+09:00",
-     "비상 뚫린 전산업 해커에 클라우드"
-    ],
-    [
      "2026-12-09T13:05:23.991043+09:00",
      "제조 영남권 인재육성센터 협의 추경호"
     ],
@@ -1362,15 +1358,21 @@
     [
      "2026-12-09T18:50:26.891356+09:00",
      "가교역할 외교부 당부 명예직 초청 한국담당관들 주정부별"
+    ],
+    [
+     "2026-12-09T18:55:20.511128+09:00",
+     "인천 시동 성장엔진 통신망으로 차세대"
+    ],
+    [
+     "2026-12-09T18:55:20.511128+09:00",
+     "경계령 공연계도 에이전트 AI와는 상담 합니다 고객님"
+    ],
+    [
+     "2026-12-09T18:55:20.511128+09:00",
+     "연결고리 GPU 기소 엔비디아 추가 밀반출"
     ]
    ],
    "seen_urls": [
-    "http://www.worktoday.co.kr/news/articleView.html?idxno=93457",
-    "https://www.mk.co.kr/article/12229596",
-    "https://www.newspim.com/news/view/20261209000212",
-    "https://biz.sbs.co.kr/article_hub/20000351625?division=NAVER",
-    "https://www.seoultimes.news/news/article.html?no=2000103274",
-    "https://www.yna.co.kr/view/AKR20261209041900008?input=1195m",
     "https://biz.newdaily.co.kr/site/data/html/2026/12/09/2026120950070.html",
     "https://www.ziksir.com/news/articleView.html?idxno=156281",
     "https://www.fnnews.com/news/202612090913432050",
@@ -2864,15 +2866,15 @@
     "https://www.newsis.com/view/NISX20261209_0003902647",
     "https://www.news1.kr/society/general-society/6381721",
     "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612090191&t=NN",
-    "https://www.yna.co.kr/view/AKR20261209171900504?input=1195m"
+    "https://www.yna.co.kr/view/AKR20261209171900504?input=1195m",
+    "https://www.thepublic.kr/news/articleView.html?idxno=330694",
+    "https://www.dt.co.kr/article/12099866",
+    "https://www.thepublic.kr/news/articleView.html?idxno=330762",
+    "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043691",
+    "https://www.edaily.co.kr/News/Read?newsId=04513286645676880&mediaCodeNo=257",
+    "http://www.00news.co.kr/news/articleView.html?idxno=108743"
    ],
    "seen_titles": [
-    "오픈AI,신임한국대표에정기현전LG전자부사장…김경훈전대표는...",
-    "국내30대그룹,기술·연구임원10년새42%증가…경영·영업인력...",
-    "코스피,FOMC경계감에1.6%내린5200선출발…삼전·닉스동반약세",
-    "SK텔레콤,로봇두뇌로진화하는통신망…6G핵심기술공개",
-    "한투증권\"삼성전자,배당금상향조정여지\"",
-    "HD현대정기선∙SK최태원회장이대구성림아동원을방문한까닭은?",
     "[특징주]삼전·닉스,장초반2%안팎하락…하루만에약세전환",
     "\"FOMC경계감\"…코스피,美증시반등에도外人매도에1%대하락출발",
     "코스피,삼성전자19조인수에도1%대하락출발…외인매도압박",
@@ -4366,10 +4368,16 @@
     "'모두의AI'14일선공개…전국민AI서비스베일벗는다",
     "최용철소방청장,'판교데이터센터'찾아화재대응체계점검",
     "“美소비는‘미래를갖다쓴’착시…저축률3%바닥났다”12월FOMC...",
-    "외교부,美주정부별명예직한국담당관들초청…가교역할당부"
+    "외교부,美주정부별명예직한국담당관들초청…가교역할당부",
+    "테슬라-스페이스X합병불발에'테라팹'불확실성↑…삼성·SK반사이...",
+    "최태원·정기선,‘주거복지사각지대개선’의기투합",
+    "SK인텔릭스,폐플라스틱으로우산400개제작…아동시설에전달",
+    "인천,차세대통신망으로성장엔진'시동'",
+    "“고객님AI와는상담안합니다”…공연계도‘AI에이전트’경계령",
+    "['클릭'증시]엔비디아GPU中밀반출'연결고리'추가기소"
    ],
    "initialized": true,
-   "last_run": "2026-12-09T18:50:26.891356+09:00"
+   "last_run": "2026-12-09T18:55:20.511128+09:00"
   }
  },
  "press_names": {
