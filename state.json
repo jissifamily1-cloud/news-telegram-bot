@@ -298,10 +298,13 @@
     [
      "2026-12-10T01:35:21.375240+09:00",
      "지분 매입권리 한진칼 확보 조원태 호반과"
+    ],
+    [
+     "2026-12-10T02:15:29.011147+09:00",
+     "자사주 매입 545억원 600억원 소각 SK케미칼 3년간"
     ]
    ],
    "seen_urls": [
-    "https://www.ziksir.com/news/articleView.html?idxno=156296",
     "https://www.viva100.com/article/20261209500388",
     "https://www.m-economynews.com/news/article.html?no=74164",
     "https://www.sidae.com/article/2026120908422384884",
@@ -1800,10 +1803,10 @@
     "http://www.osen.co.kr/article/G1112921346",
     "https://www.vegannews.co.kr/news/article.html?no=419402",
     "https://www.vegannews.co.kr/news/article.html?no=419406",
-    "http://www.issuenbiz.com/news/articleView.html?idxno=82483"
+    "http://www.issuenbiz.com/news/articleView.html?idxno=82483",
+    "https://www.vegannews.co.kr/news/article.html?no=419423"
    ],
    "seen_titles": [
-    "SK텔레콤,6G비전페스트참가…AI-RAN등11개전시",
     "삼성전자,AI통신망으로석유화학공장순찰·조선소용접로봇실증",
     "[통신업계소식]SKT·KT·LGU+,‘6G비전페스트’서AI·통신융합기...",
     "코스피,美금리결정앞두고1%가까이하락...NHN해킹여파10%급락",
@@ -3302,10 +3305,11 @@
     "“재밌네”박성한,초대형연장계약소문은사실무근…내년FA최대어...",
     "외국인,9일SK하이닉스6293.6억원순매도",
     "[종목브리핑]SK스퀘어외국인248.8억원순매수",
-    "[뉴스이슈&비즈]조원태,한진칼지분0.49%매입권리확보…호반과지..."
+    "[뉴스이슈&비즈]조원태,한진칼지분0.49%매입권리확보…호반과지...",
+    "SK케미칼,3년간자사주600억원매입…545억원소각"
    ],
    "initialized": true,
-   "last_run": "2026-12-10T02:10:29.702665+09:00"
+   "last_run": "2026-12-10T02:15:29.011147+09:00"
   }
  },
  "press_names": {
