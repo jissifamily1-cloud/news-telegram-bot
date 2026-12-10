@@ -4,14 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-10T16:35:23.426227+09:00",
-     "포상 보이스피싱 우수사례 소식 Sh수협은행 오늘의"
-    ],
-    [
-     "2026-12-10T16:35:23.426227+09:00",
-     "제주SK 맞대결 전북현대 잡는다 세르지우 감독과 파울루 지휘봉 벤투"
-    ],
-    [
      "2026-12-10T16:40:26.839023+09:00",
      "현금배당 올해 배당금 유니온바이오메트릭스 4년 주당110원 연속 상향"
     ],
@@ -593,7 +585,6 @@
     ]
    ],
    "seen_urls": [
-    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512755",
     "https://www.hankyung.com/article/2026121005576",
     "https://www.topstarnews.net/news/articleView.html?idxno=16297670",
     "https://www.insight.co.kr/news/585468",
@@ -2092,10 +2083,10 @@
     "https://www.moneystorm.kr/news/articleView.html?idxno=9430",
     "https://www.esgeconomy.com/news/articleView.html?idxno=17723",
     "https://www.newscj.com/news/articleView.html?idxno=3456594",
-    "https://www.topstarnews.net/news/articleView.html?idxno=16298416"
+    "https://www.topstarnews.net/news/articleView.html?idxno=16298416",
+    "https://www.hankookilbo.com/news/article/A2026121022160000658?did=NA"
    ],
    "seen_titles": [
-    "증권사브랜드빅데이터13.13%감소…미래에셋증권선두유지",
     "美금리인상에도워시발언에낙폭만회…반도체지수3.29%↑[뉴욕증시...",
     "미국증시,금리인상충격딛고낙폭회복…마이크론11%급등",
     "\"넷플릭스본다\"했더니500M·1G추천...SKBAI직접써보니",
@@ -3594,10 +3585,11 @@
     "[마켓뷰]마이크론11%뛰었는데외국인은팔았다…코스피장중'변심'...",
     "AI시대,ESG평가의잣대가바뀐다…글로벌평가기관들AI위험관리본...",
     "[농구]가스공사,DB꺾고3연승·공동3위…라건아25점11리바운드",
-    "미국증시전망,나스닥선물약세…AI데이터센터자금난·CPI변수"
+    "미국증시전망,나스닥선물약세…AI데이터센터자금난·CPI변수",
+    "남자핸드볼SK호크스,H리그서하남시청꺾고개막2연승질주"
    ],
    "initialized": true,
-   "last_run": "2026-12-10T22:30:37.367765+09:00"
+   "last_run": "2026-12-10T22:35:28.366168+09:00"
   }
  },
  "press_names": {
