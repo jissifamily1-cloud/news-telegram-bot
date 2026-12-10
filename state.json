@@ -173,7 +173,6 @@
     ]
    ],
    "seen_urls": [
-    "https://biz.sbs.co.kr/article_hub/20000351858?division=NAVER",
     "https://www.thebigdata.co.kr/view.php?ud=202612100750023569d0a8833aad_23",
     "https://biz.heraldcorp.com/article/10964840",
     "https://www.sedaily.com/article/20124935",
@@ -1672,10 +1671,10 @@
     "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102113",
     "https://www.kyeonggi.com/article/20261210580648",
     "https://www.kfenews.co.kr/news/articleView.html?idxno=669823",
-    "https://www.kfenews.co.kr/news/articleView.html?idxno=669771"
+    "https://www.kfenews.co.kr/news/articleView.html?idxno=669771",
+    "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436570"
    ],
    "seen_titles": [
-    "[비즈나우]美뚫고中막고…메모리호황끝?",
     "미래에셋증권,12월증권사브랜드평판빅데이터1위…한국투자·삼성증...",
     "금리올린연준에출렁인뉴욕증시…반도체株반등에낙폭만회[투자36...",
     "인천전역이6G테스트베드…미래통신거점도약",
@@ -3174,10 +3173,11 @@
     "'아뿔사!'韓국가대표CB에게닥친위기…'개막후7경기연속선발'이...",
     "[사설]반도체호황인데곳간비어가는‘반도체경기도’",
     "[2027재계권력지도]①삼성·SK,수뇌부유임…권한재편",
-    "[기획]반토막난증권주,내년반등의조건"
+    "[기획]반토막난증권주,내년반등의조건",
+    "SK하이닉스,말레이시아에범용메모리후공정거점구축"
    ],
    "initialized": true,
-   "last_run": "2026-12-11T03:45:27.141713+09:00"
+   "last_run": "2026-12-11T03:50:26.611373+09:00"
   }
  },
  "press_names": {
