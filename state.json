@@ -382,13 +382,17 @@
     [
      "2026-12-11T07:35:25.626327+09:00",
      "빠집니 나란히 다우 꿈인가 넘게 뭐지 나스닥"
+    ],
+    [
+     "2026-12-11T07:40:27.333474+09:00",
+     "증시 폭락 반도체주 비상 코스피"
+    ],
+    [
+     "2026-12-11T07:40:27.333474+09:00",
+     "썼다 다시 짜는 IB 김성환 지우는 한투증권"
     ]
    ],
    "seen_urls": [
-    "https://biz.chosun.com/it-science/ict/2026/12/10/LKCMJK257NCGLC5XQBH6HKP73Q/",
-    "https://www.yna.co.kr/view/AKR20261209151300030?input=1195m",
-    "https://www.newspim.com/news/view/20261209001042",
-    "https://www.epnc.co.kr/news/articleView.html?idxno=410992",
     "https://www.econovill.com/news/articleView.html?idxno=760255",
     "https://www.etnews.com/20261210000049",
     "http://www.whitepaper.co.kr/news/articleView.html?idxno=269619",
@@ -1884,13 +1888,13 @@
     "https://biz.sbs.co.kr/article_hub/20000352107?division=NAVER",
     "http://www.popcornnews.net/news/articleView.html?idxno=143703",
     "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721936",
-    "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262205"
+    "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262205",
+    "https://www.m-economynews.com/news/article.html?no=74273",
+    "https://www.munhwa.com/article/11637912",
+    "https://www.the-today.com/news/articleView.html?idxno=94925",
+    "https://dealsite.co.kr/articles/174435"
    ],
    "seen_titles": [
-    "韓상륙메타AI'뮤즈'써보니…KTX좌석찾고도예매는실패",
-    "[속보]코스피3.10%오른5424.35개장",
-    "[알쓸다정]'모두의AI'15일출시,'소버린AI'란무엇인가",
-    "[심양섭의정론직격]코스피폭락과근로자의잃어버린노후",
     "[체험기]美1000만다운로드‘뮤즈’한국상륙…AI비서3종에여행...",
     "주민이만든체험·미식·워케이션…제주마을3곳의'자립실험'",
     "[AI프리뷰]10일KBL한국가스공사-DB전,이주영-이채형연대출신신인...",
@@ -3386,10 +3390,14 @@
     "[마켓프리뷰]국내증시,美금리·증시소화하며상승…외인복귀관건",
     "SK증권\"상속·증여세법개정에지주사주주환원기대…삼성물산·SK최...",
     "세계최초보단'돈되는서비스'가먼저…확바뀐통신업계6G전략",
-    "[넥스트-샷]\"뭐지?꿈인가?\"···다우·나스닥,나란히3%넘게빠집니..."
+    "[넥스트-샷]\"뭐지?꿈인가?\"···다우·나스닥,나란히3%넘게빠집니...",
+    "뉴욕증시,AI자금난·추가금리인상우려에3%대급락",
+    "부자들의후회…“올해주식일찍팔고,집안샀다”",
+    "美증시3%폭락…코스피·반도체주'비상'",
+    "[In&Out]한투증권IB다시짜는김성환…썼다지우는長考"
    ],
    "initialized": true,
-   "last_run": "2026-12-11T07:35:25.626327+09:00"
+   "last_run": "2026-12-11T07:40:27.333474+09:00"
   }
  },
  "press_names": {
