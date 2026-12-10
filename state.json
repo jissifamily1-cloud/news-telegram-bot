@@ -4,26 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-10T06:30:34.951922+09:00",
-     "뉴딜 교육만 있고 없다 세금 투입 채용 4895억 아카데미"
-    ],
-    [
-     "2026-12-10T06:30:34.951922+09:00",
-     "반납한 만에 하루 다가온 5300선 목요일 슈퍼"
-    ],
-    [
-     "2026-12-10T06:35:20.660405+09:00",
-     "뚫는 한파 수주 잭팟 LNG 주택 발전소 9조 건설업계"
-    ],
-    [
-     "2026-12-10T06:35:20.660405+09:00",
-     "ICT업계 특화망 주도권 격돌 국방AX 총동원 양자"
-    ],
-    [
-     "2026-12-10T06:35:20.660405+09:00",
-     "국방수권법안에 겨냥 3법 포함 반도체"
-    ],
-    [
      "2026-12-10T06:45:29.345241+09:00",
      "워시 매파 선언에 KB금융 금리차 한미 볼까 케빈 신한지주 수혜"
     ],
@@ -1034,15 +1014,21 @@
     [
      "2026-12-10T12:30:33.946481+09:00",
      "제주 활성화 간담회 개최 자원순환 폐의류 위한 섬유 FITI"
+    ],
+    [
+     "2026-12-10T12:35:20.814253+09:00",
+     "고려대 1월12 고1 내년 대상 전공체험 13일 강의실"
+    ],
+    [
+     "2026-12-10T12:35:20.814253+09:00",
+     "모델 효율화부터 생태계 상생 확장 총력전 구독까지"
+    ],
+    [
+     "2026-12-10T12:35:20.814253+09:00",
+     "SK시그넷 한국네트웍스 고려아연"
     ]
    ],
    "seen_urls": [
-    "https://dealsite.co.kr/articles/174367",
-    "https://www.hankyung.com/article/2026120984221",
-    "https://www.sentv.co.kr/article/view/sentv202612090243",
-    "https://www.dailysecu.com/news/articleView.html?idxno=210101",
-    "https://news.mtn.co.kr/article/2026120916032779155",
-    "https://www.ajunews.com/view/20261209155354501",
     "https://www.lcnews.co.kr/news/articleView.html?idxno=212829",
     "https://www.asiatoday.co.kr/kn/view.php?key=20261209010003745",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512611",
@@ -2536,15 +2522,15 @@
     "https://www.m-economynews.com/news/article.html?no=74247",
     "https://biz.chosun.com/stock/stock_general/2026/12/10/MIX3FHML6BEW5KZPT4DBKNYNEE/",
     "https://www.wikitree.co.kr/articles/1182066",
-    "https://okfashion.co.kr/detail.php?number=64511&thread=81r46"
+    "https://okfashion.co.kr/detail.php?number=64511&thread=81r46",
+    "https://dealsite.co.kr/articles/174432",
+    "https://www.nbntv.co.kr/news/articleView.html?idxno=4028724",
+    "https://www.industrynews.co.kr/news/articleView.html?idxno=91235",
+    "https://www.veritas-a.com/news/articleView.html?idxno=642128",
+    "https://www.newscj.com/news/articleView.html?idxno=3456303",
+    "http://www.weeklytoday.com/news/articleView.html?idxno=805229"
    ],
    "seen_titles": [
-    "[전자는지금]가온전선,美초대형AI데이터센터에1340억원버스덕트...",
-    "일상에서길어올린가치…거창함대신'쓸모'를담았다",
-    "코스피,반도체약세에1%대하락…5260선마감",
-    "[CISO보안기고]개인정보유출은예고편에불과하다…AI해킹의다음...",
-    "'FOMC경계감'외인팔자…코스피1%대↓[MTN마감시황]",
-    "[마감시황]美FOMC앞두고하락한韓증시...5260피사수로마감",
     "[마감시황]코스피,67.53포인트(-1.27%)내린5260.88마감",
     "인천시,글로벌6G실증거점도약…'AI커넥티비티혁신도시'비전제시",
     "[거래소외국인]SK스퀘어·LSELECTRIC사고SK하이닉스대거팔았다",
@@ -4038,10 +4024,16 @@
     "한은“올해경상수지흑자5천억달러전망...반도체기업이익내수로...",
     "“평소거래량의17배매도쏟아질수도”…주요지수리밸런싱에종목...",
     "관리비확인부터헬스장예약까지…아파트생활이달라진다",
-    "FITI,제주폐의류·섬유자원순환활성화위한간담회개최"
+    "FITI,제주폐의류·섬유자원순환활성화위한간담회개최",
+    "브로드컴AI매출245%급증…삼전·하이닉스볕드나",
+    "라우프,SK텔레콤과독립운동가기억하기캠페인진행…디지털광고대...",
+    "SKT,독자AI모델더가볍고빠르게…노타와추론성능개선",
+    "고려대'2026전공체험강의실'..내년1월12~13일'고1/2대상'",
+    "[통신View]모델효율화부터상생·구독까지'AI생태계확장'총력전",
+    "[산업계동향]고려아연ㆍ한국네트웍스ㆍSK시그넷(12.10)"
    ],
    "initialized": true,
-   "last_run": "2026-12-10T12:30:33.946481+09:00"
+   "last_run": "2026-12-10T12:35:20.814253+09:00"
   }
  },
  "press_names": {
