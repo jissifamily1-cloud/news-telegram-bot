@@ -194,10 +194,13 @@
     [
      "2026-12-11T05:20:26.508725+09:00",
      "ETF 삼성전자 나스닥 SK하이닉스 영향은 TQQQ도 하락에 급락"
+    ],
+    [
+     "2026-12-11T05:30:36.988133+09:00",
+     "코스피 상승 350선 마감 코스닥은 730선"
     ]
    ],
    "seen_urls": [
-    "https://www.wikitree.co.kr/articles/1181923",
     "https://www.vegannews.co.kr/news/article.html?no=419588",
     "https://www.newsquest.co.kr/news/articleView.html?idxno=306824",
     "http://www.opinionnews.co.kr/news/articleView.html?idxno=148140",
@@ -1696,10 +1699,10 @@
     "https://www.seoul.co.kr/news/economy/industry/2026/12/11/20261211029002?wlog_tag3=naver",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513168",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513167",
-    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513169"
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513169",
+    "http://www.yonhapnewstv.co.kr/news/MYH20261211052745Ahs"
    ],
    "seen_titles": [
-    "12월10일신한퀴즈3종정답",
     "12월10일신한쏠퀴즈정답…박성한은구단첫유격수골든글러브",
     "[박정식의국내주식시황]반도체섹터저가매수세재유입으로증시반...",
     "마이크론,자사주매입제한풀리면서주가11%급등",
@@ -3198,10 +3201,11 @@
     "“예약·쇼핑·결제다~해줘”…AI비서발품전쟁승부수",
     "엔비디아4.93%·AMD5.52%급락…국내반도체주도휘청?",
     "미국고용시장버티기에금리인하멀어지나…KB금융·통신주주목",
-    "나스닥ETF3%하락에TQQQ도급락…삼성전자·SK하이닉스영향은?"
+    "나스닥ETF3%하락에TQQQ도급락…삼성전자·SK하이닉스영향은?",
+    "코스피,5,350선상승마감…코스닥은730선"
    ],
    "initialized": true,
-   "last_run": "2026-12-11T05:25:23.441523+09:00"
+   "last_run": "2026-12-11T05:30:36.988133+09:00"
   }
  },
  "press_names": {
