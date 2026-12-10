@@ -1026,11 +1026,13 @@
     [
      "2026-12-10T12:35:20.814253+09:00",
      "SK시그넷 한국네트웍스 고려아연"
+    ],
+    [
+     "2026-12-10T12:40:24.687996+09:00",
+     "현금도 주식리딩 만공스승 종목이다 18강"
     ]
    ],
    "seen_urls": [
-    "https://www.lcnews.co.kr/news/articleView.html?idxno=212829",
-    "https://www.asiatoday.co.kr/kn/view.php?key=20261209010003745",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512611",
     "http://www.ftoday.co.kr/news/articleView.html?idxno=371635",
     "https://www.techm.kr/news/articleView.html?idxno=158199",
@@ -2528,11 +2530,11 @@
     "https://www.industrynews.co.kr/news/articleView.html?idxno=91235",
     "https://www.veritas-a.com/news/articleView.html?idxno=642128",
     "https://www.newscj.com/news/articleView.html?idxno=3456303",
-    "http://www.weeklytoday.com/news/articleView.html?idxno=805229"
+    "http://www.weeklytoday.com/news/articleView.html?idxno=805229",
+    "http://www.kjdaily.com/article.php?aid=1796873602695064276",
+    "http://www.ddanzi.com/901424983"
    ],
    "seen_titles": [
-    "[마감시황]코스피,67.53포인트(-1.27%)내린5260.88마감",
-    "인천시,글로벌6G실증거점도약…'AI커넥티비티혁신도시'비전제시",
     "[거래소외국인]SK스퀘어·LSELECTRIC사고SK하이닉스대거팔았다",
     "SKT,'6G비전페스트2026'참가...피지컬AI·6G핵심기술공개",
     "[6G비전페스트]삼성전자\"6G,AI-RAN필수...韓통신사와기술고도화...",
@@ -4030,10 +4032,12 @@
     "SKT,독자AI모델더가볍고빠르게…노타와추론성능개선",
     "고려대'2026전공체험강의실'..내년1월12~13일'고1/2대상'",
     "[통신View]모델효율화부터상생·구독까지'AI생태계확장'총력전",
-    "[산업계동향]고려아연ㆍ한국네트웍스ㆍSK시그넷(12.10)"
+    "[산업계동향]고려아연ㆍ한국네트웍스ㆍSK시그넷(12.10)",
+    "삼성전자·SK하이닉스합산거래대금48.47%↑",
+    "만공스승주식리딩18강:현금도종목이다"
    ],
    "initialized": true,
-   "last_run": "2026-12-10T12:35:20.814253+09:00"
+   "last_run": "2026-12-10T12:40:24.687996+09:00"
   }
  },
  "press_names": {
