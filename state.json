@@ -4,14 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-11T00:20:30.986995+09:00",
-     "우려 외국인 격차 코스피 이탈 벌어져 인상 금리 한국과"
-    ],
-    [
-     "2026-12-11T00:20:30.986995+09:00",
-     "매드업 손바뀜 활발 에스넷 회전율"
-    ],
-    [
      "2026-12-11T00:25:22.571869+09:00",
      "이상 강세 벤처캐피털 10종목 로봇 급등"
     ],
@@ -242,12 +234,17 @@
     [
      "2026-12-11T06:20:29.421350+09:00",
      "경기 오늘의 11일"
+    ],
+    [
+     "2026-12-11T06:25:20.647004+09:00",
+     "전력 수주 승부수 건설업계 차세대 데이터센터 선점 냉각 기술"
+    ],
+    [
+     "2026-12-11T06:25:20.647004+09:00",
+     "자금난에 급락 반도체지수 데이터센터 투매 재개"
     ]
    ],
    "seen_urls": [
-    "https://www.chosun.com/economy/money/2026/12/10/5NNJX5RESVG7HIXSV2FXPG6B4E/",
-    "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612062238087360107270",
-    "https://www.etoday.co.kr/news/view/2659101",
     "https://www.thefairnews.co.kr/news/articleView.html?idxno=97143",
     "https://kpenews.com/View.aspx?No=4351528",
     "https://www.news1.kr/industry/general-industry/6381744",
@@ -1744,12 +1741,12 @@
     "http://www.4th.kr/news/articleView.html?idxno=2123947",
     "https://n.news.naver.com/mnews/article/077/0007264397",
     "https://www.yna.co.kr/view/AKR20261210193800007?input=1195m",
-    "https://www.yna.co.kr/view/AKR20261210193500007?input=1195m"
+    "https://www.yna.co.kr/view/AKR20261210193500007?input=1195m",
+    "https://www.news2day.co.kr/article/20261210500062",
+    "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612090959126160561",
+    "https://www.news1.kr/world/international-economy/6383332"
    ],
    "seen_titles": [
-    "[오늘증시전망]미국기준금리4.00~4.25%로인상…코스피5,260선,외국...",
-    "SKT,AI모델'A.XK2'몸집줄였다…응답속도17%개선",
-    "SK텔레콤,노타와맞손...독자AI모델'A.XK2'경량화",
     "SK텔레콤AI모델‘A.XK2’경량화버전공개,첫응답17%빨라져",
     "증시의‘버팀목’SK하이닉스자사주매입85%끝나…외국인·개인매도...",
     "[더벨][thebelldesk]부회장이사라진재계",
@@ -3246,10 +3243,13 @@
     "BulgariaEuropaLeagueSoccer",
     "뉴욕증시3%대폭락...AI투자위축·인플레공포",
     "◇내일의경기(12·13일)",
-    "◇오늘의경기(11일)"
+    "◇오늘의경기(11일)",
+    "[N2모닝경제브리핑-12월11일]美증시,고물가·AI투자불안에3대...",
+    "차세대전력ㆍ냉각기술선점…건설업계,AI데이터센터수주승부수",
+    "美반도체지수4.69%급락…AI데이터센터자금난에투매재개"
    ],
    "initialized": true,
-   "last_run": "2026-12-11T06:20:29.421350+09:00"
+   "last_run": "2026-12-11T06:25:20.647004+09:00"
   }
  },
  "press_names": {
