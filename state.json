@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-10T05:55:21.944221+09:00",
-     "삼전닉스 Let Be 물린 It 제발 너도나도"
-    ],
-    [
      "2026-12-10T06:05:31.886703+09:00",
      "100곳에 공공기관 국산 AI반도체 2030년까지 리벨리온 퓨리오사AI"
     ],
@@ -1066,12 +1062,13 @@
     [
      "2026-12-10T11:55:20.379365+09:00",
      "순찰 조선소 기지국으로 공장 용접로봇 삼성전자"
+    ],
+    [
+     "2026-12-10T12:00:46.343799+09:00",
+     "HBM 넘어 확장 SK그룹 인프라로 속도 사업 데이터센터"
     ]
    ],
    "seen_urls": [
-    "https://news.tf.co.kr/read/economy/2398997.htm",
-    "https://www.incheonilbo.com/news/articleView.html?idxno=1338985",
-    "https://www.newspim.com/news/view/20261209000862",
     "https://www.etnews.com/20261209000395",
     "http://www.iminju.net/news/articleView.html?idxno=173833",
     "https://www.sisajournal.com/news/articleView.html?idxno=396870",
@@ -2568,12 +2565,12 @@
     "https://www.businesspost.co.kr/BP?command=article_view&num=454155",
     "https://www.cbci.co.kr/news/articleView.html?idxno=635133",
     "https://www.impacton.net/news/articleView.html?idxno=31057",
-    "http://www.finomy.com/news/articleView.html?idxno=269514"
+    "http://www.finomy.com/news/articleView.html?idxno=269514",
+    "https://www.cbci.co.kr/news/articleView.html?idxno=635107",
+    "https://www.cnbizm.com/news/articleView.html?idxno=324455",
+    "http://www.press9.kr/news/articleView.html?idxno=88096"
    ],
    "seen_titles": [
-    "외국인·기관매도세에코스피1.27%하락…5260선마감",
-    "[현장속의정활동]수원특례시의회,시민안전지킨현장영웅들에감...",
-    "[마감시황]FOMC경계감에외국인1.1조'팔자'…코스피5300선반납",
     "SK이노,세계최대원자재기업비톨과SK인천석유화학공동경영추진",
     "코스피,FOMC경계감에1.27%하락…5260.88마감",
     "[부천24시]부천대장산단내SK이노베이션·SK하이닉스R&D센터건립본...",
@@ -4070,10 +4067,13 @@
     "로이터\"SK이노베이션GS칼텍스경유공급가에프리미엄반영\",물량선...",
     "2차전지전고체관련주혼조세…삼성전기·삼성SDI·한농화성상승커브",
     "12월1주차국내ESG핫클립",
-    "[데일리토픽]삼성전자,AI기지국으로공장순찰·조선소용접로봇실..."
+    "[데일리토픽]삼성전자,AI기지국으로공장순찰·조선소용접로봇실...",
+    "SKT,노타와'A.XK2'경량화…첫응답17.2%빨라졌다",
+    "삼성물산,대광건영과'홈닉'도입업무협약…건설사25곳으로늘어",
+    "SK그룹,HBM넘어AI인프라로…데이터센터사업확장속도"
    ],
    "initialized": true,
-   "last_run": "2026-12-10T11:55:20.379365+09:00"
+   "last_run": "2026-12-10T12:00:46.343799+09:00"
   }
  },
  "press_names": {
