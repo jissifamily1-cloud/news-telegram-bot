@@ -4,22 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-10T07:25:19.554802+09:00",
-     "알아야 경제뉴스 국내외"
-    ],
-    [
-     "2026-12-10T07:25:19.554802+09:00",
-     "하나로 규모 대기업 옳지 자산 최태원 스케일업 류진 정의 않아"
-    ],
-    [
-     "2026-12-10T07:25:19.554802+09:00",
-     "혼조세 연준 인상 국제유가 WTI 뉴욕증시 기준금리"
-    ],
-    [
-     "2026-12-10T07:25:19.554802+09:00",
-     "Day 한준호 논란 뚫어낼까 청문회 거짓말"
-    ],
-    [
      "2026-12-10T07:30:33.683005+09:00",
      "SK이노베이션도 냉각주 국내 모덱서스 삼성전자 인수에 에쓰오일 들썩"
     ],
@@ -966,15 +950,21 @@
     [
      "2026-12-10T13:20:25.988155+09:00",
      "찾는 후임 인선 대한상의 경제단체 최태원 속도 수장"
+    ],
+    [
+     "2026-12-10T13:25:28.281433+09:00",
+     "비용 사용량 직접 전력망 데이터센터 공개하고 연합 회원 부담"
+    ],
+    [
+     "2026-12-10T13:25:28.281433+09:00",
+     "검증 3사는 양자내성암호 국내 NIST 확인"
+    ],
+    [
+     "2026-12-10T13:25:28.281433+09:00",
+     "가격 꺾이면 맥도 메모리값 애플 인하 아이폰 싸질까 가능성은"
     ]
    ],
    "seen_urls": [
-    "http://www.techholic.co.kr/news/articleView.html?idxno=224002",
-    "https://www.hani.co.kr/arti/international/america/1291225.html",
-    "https://www.newsmap.co.kr/news/articleView.html?idxno=6552",
-    "https://www.cstimes.com/news/articleView.html?idxno=731295",
-    "https://biz.chosun.com/stock/stock_general/2026/12/09/HA2JM22T4RFDNLRLT27IHCFDZA/",
-    "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612090151&t=NN",
     "https://www.etoday.co.kr/news/view/2658916",
     "https://www.news1.kr/finance/general-stock/6381427",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512602",
@@ -2468,15 +2458,15 @@
     "https://www.etnews.com/20261210000256",
     "https://www.etoday.co.kr/news/view/2659343",
     "http://www.finomy.com/news/articleView.html?idxno=269518",
-    "https://www.ekn.kr/web/view.php?key=20261210022080935"
+    "https://www.ekn.kr/web/view.php?key=20261210022080935",
+    "https://www.geconomy.co.kr/news/article.html?no=326828",
+    "http://www.inews24.com/view/2035975",
+    "https://www.edaily.co.kr/News/Read?newsId=02958566645677208&mediaCodeNo=257",
+    "https://www.impacton.net/news/articleView.html?idxno=31060",
+    "https://www.fnnews.com/news/202612101314372926",
+    "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721895"
    ],
    "seen_titles": [
-    "삼성전자,SKT·KT와AI네트워크활용산업현장'피지컬AI'실증",
-    "미국방수권법에전작권견제강화·대중반도체3법담겨…삼성·SK중...",
-    "한미글로벌,정기임원인사…이양우·전영운부사장승진",
-    "코스피,미FOMC경계감에하락...5260선마감",
-    "[마켓뷰]FOMC·엔비디아보고서앞둔경계감…코스피1.27%하락마감",
-    "코스피,약세마감...FOMC대기",
     "외인·기관‘팔자’에다시5300선아래로⋯코스피1.3%하락마감",
     "FOMC경계·반도체약세에코스피1.27%↓…거래대금연중최저[시황종합...",
     "코스피,외국인·기관동반매도에1.27%하락...5260대마감",
@@ -3970,10 +3960,16 @@
     "[단독]러시아1위통신사MTS“한국6G·AI방향인상적…삼성·SKT·KT...",
     "코스피,3%급등출발후상승폭축소…외국인매도전환에5370선",
     "[증시in&put]코스피,기관·외국인매수세에5300선후반···반도체주...",
-    "최태원후임찾는대한상의…경제단체수장인선속도"
+    "최태원후임찾는대한상의…경제단체수장인선속도",
+    "알뜰폰업계잇단개인정보유출…열흘새5개사,보안관리도마위",
+    "AI에이전트난립에선긋는'모두의AI'...파트너십으로플랫폼공략",
+    "래미안서출발한삼성물산‘홈닉’…2년만에25개건설사도입",
+    "물사용량공개하고전력망비용직접부담…美데이터센터연합,회원...",
+    "美NIST양자내성암호검증확인,국내3사는?",
+    "메모리값꺾이면아이폰·맥도싸질까…애플가격인하가능성은"
    ],
    "initialized": true,
-   "last_run": "2026-12-10T13:20:25.988155+09:00"
+   "last_run": "2026-12-10T13:25:28.281433+09:00"
   }
  },
  "press_names": {
