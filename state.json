@@ -4,18 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-10T11:45:30.683069+09:00",
-     "인사 운용 빅배스 KB vs 방어 태풍 메리츠증권 과징금"
-    ],
-    [
-     "2026-12-10T11:45:30.683069+09:00",
-     "BRT 대토론 선언이 그리고 한국 2026년 특별기고 촉발한"
-    ],
-    [
-     "2026-12-10T11:45:30.683069+09:00",
-     "질주 허훈 26점 2연승 삼성 꺾고 KCC"
-    ],
-    [
      "2026-12-10T11:55:20.379365+09:00",
      "SK이노베이션 공급가에 프리미엄 반영 물량 경유 로이터 GS칼텍스"
     ],
@@ -1142,13 +1130,17 @@
     [
      "2026-12-10T17:45:29.069063+09:00",
      "모빌리티 어디까지 플랫폼 케이카의 질주 도약"
+    ],
+    [
+     "2026-12-10T17:50:32.979646+09:00",
+     "SK하이닉스가 유리병 독점 국산화 반도체"
+    ],
+    [
+     "2026-12-10T17:50:32.979646+09:00",
+     "사업비 배방지하차도 제동 아산 증가에"
     ]
    ],
    "seen_urls": [
-    "https://basketkorea.com/news/newsview.php?ncode=1065616933466995",
-    "https://www.idaegu.co.kr/news/articleView.html?idxno=567914",
-    "http://coinreaders.com/277393",
-    "https://www.m-economynews.com/news/article.html?no=74210",
     "http://www.the-biz.co.kr/news/articleView.html?idxno=733161",
     "https://www.thedailypost.kr/news/articleView.html?idxno=117789",
     "https://www.edaily.co.kr/News/Read?newsId=04821606645676880&mediaCodeNo=257",
@@ -2644,13 +2636,13 @@
     "https://www.newsq.co.kr/news/articleView.html?idxno=501286",
     "https://ilyo.co.kr/?ac=article_view&entry_id=514016",
     "https://biz.heraldcorp.com/article/10965634",
-    "http://www.srtimes.kr/news/articleView.html?idxno=220003"
+    "http://www.srtimes.kr/news/articleView.html?idxno=220003",
+    "https://www.newscj.com/news/articleView.html?idxno=3456493",
+    "https://www.businesskorea.co.kr/news/articleView.html?idxno=283448",
+    "https://www.sedaily.com/article/20125335",
+    "https://news.skbroadband.com/news/articleView.html?idxno=245705"
    ],
    "seen_titles": [
-    "[D리그]‘공수만능살림꾼’이승우,4쿼터대반격이끌며상무5연승...",
-    "오늘의경기",
-    "[서학개미레이더]나스닥선물1%밀렸다…FOMC앞둔‘운명의밤’",
-    "국가의성장과지방의부담…경기도재정위기로본재정분권의한계",
     "경기도예산42조1946억원인데…도청4분기인건비954억원빠졌다",
     "[TECHBOX]③기술을양산으로잇는금융…SK하이닉스의공급망상생전략",
     "[미리보는이데일리신문]“AI인프라95%내재화”…‘차이나풀스택...",
@@ -4146,10 +4138,14 @@
     "벤투·이정효·김기동,왕좌를둘러싼지략대결[K리그]",
     "자연스러운'체험마케팅'노린다…'렌터카'로반전꾀하는중국전기차",
     "마이크론에무슨일이?…‘171조주주환원’기대에주가11%급등[투자...",
-    "\"종합모빌리티플랫폼도약\"…케이카의질주어디까지"
+    "\"종합모빌리티플랫폼도약\"…케이카의질주어디까지",
+    "삼성물산홈닉,2년새도입건설사25곳으로확대",
+    "[마감시황]코스피,전날대비1.71%오른5,351.09마감…코스닥도733...",
+    "[단독]‘日독점’반도체유리병…SK하이닉스가국산화",
+    "아산배방지하차도사업비증가에'제동'"
    ],
    "initialized": true,
-   "last_run": "2026-12-10T17:45:29.069063+09:00"
+   "last_run": "2026-12-10T17:50:32.979646+09:00"
   }
  },
  "press_names": {
