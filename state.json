@@ -4,18 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-10T21:05:26.936137+09:00",
-     "탄핵안 통과 대법원장 이재명 대통령은 회식하고 사상 시민 청주서"
-    ],
-    [
-     "2026-12-10T21:05:26.936137+09:00",
-     "노타 모델 SKT 응답 독자 대기시간 단축 가볍게"
-    ],
-    [
-     "2026-12-10T21:10:28.698490+09:00",
-     "아침의 비즈니스포스트 주요기사"
-    ],
-    [
      "2026-12-10T21:15:35.114766+09:00",
      "선물 엔비디아 급락 경고에 CPI 대기 나스닥"
     ],
@@ -190,10 +178,13 @@
     [
      "2026-12-11T02:00:47.380746+09:00",
      "국가대표 아뿔사 개막 위기 닥친 선발 연속 CB에게 7경기"
+    ],
+    [
+     "2026-12-11T03:10:29.100653+09:00",
+     "비어가는 곳간 경기도 반도체 호황인데"
     ]
    ],
    "seen_urls": [
-    "https://www.jemin.com/news/articleView.html?idxno=851063",
     "https://www.getnews.co.kr/news/articleView.html?idxno=890185",
     "https://biz.sbs.co.kr/article_hub/20000351859?division=NAVER",
     "https://biz.sbs.co.kr/article_hub/20000351858?division=NAVER",
@@ -1692,10 +1683,10 @@
     "https://www.newsis.com/view/NISX20261210_0003903686",
     "https://www.businesskorea.co.kr/news/articleView.html?idxno=283467",
     "https://www.businesskorea.co.kr/news/articleView.html?idxno=283468",
-    "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102113"
+    "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102113",
+    "https://www.kyeonggi.com/article/20261210580648"
    ],
    "seen_titles": [
-    "마이크론주가11.11%폭등…739.08달러마감,시간외추가상승",
     "'마이크론發신호탄'에반도체주상승..마이크론11%급등",
     "[애프터마켓리뷰]피지컬AI기대감에…모처럼웃은현대차그룹주",
     "[비즈나우]美뚫고中막고…메모리호황끝?",
@@ -3194,10 +3185,11 @@
     "\"반도체이어로봇이증시이끈다\"…전문가가짚은로봇주투자기회",
     "FourYeosuPetrochemicalsAgreetoMergeOperations",
     "SKhynixSeeksMalaysiaSiteforBack-EndPlant",
-    "'아뿔사!'韓국가대표CB에게닥친위기…'개막후7경기연속선발'이..."
+    "'아뿔사!'韓국가대표CB에게닥친위기…'개막후7경기연속선발'이...",
+    "[사설]반도체호황인데곳간비어가는‘반도체경기도’"
    ],
    "initialized": true,
-   "last_run": "2026-12-11T03:05:21.775280+09:00"
+   "last_run": "2026-12-11T03:10:29.100653+09:00"
   }
  },
  "press_names": {
