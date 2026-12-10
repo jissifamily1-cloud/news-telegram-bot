@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-10T12:20:26.612506+09:00",
-     "고점론 엇갈리는 반도체 판가름 전망 내년"
-    ],
-    [
      "2026-12-10T12:25:21.870620+09:00",
      "매체도 삼성전자 미래 회장 촉각 키운다 성장동력 이재용"
     ],
@@ -1174,14 +1170,21 @@
     [
      "2026-12-10T18:15:28.747154+09:00",
      "평택 이천 떠안는다 수원 예산 영향에 세수 용인 지역화폐 반도체"
+    ],
+    [
+     "2026-12-10T18:20:31.930051+09:00",
+     "낮춰 모멘텀ETF 종목 좇는 수익률 집중도 주도주"
+    ],
+    [
+     "2026-12-10T18:20:31.930051+09:00",
+     "Risi KOSPI with KOSDAQ Surges Close to at"
+    ],
+    [
+     "2026-12-10T18:20:31.930051+09:00",
+     "닉스에 한은 내수 363조 쌓였을 파급엔 삼전 시차"
     ]
    ],
    "seen_urls": [
-    "https://www.donga.com/news/Economy/article/all/20261209/135172150/2",
-    "https://www.donga.com/news/Economy/article/all/20261209/135172165/2",
-    "http://www.kjdaily.com/article.php?aid=1796830049695041276",
-    "https://www.chosun.com/economy/tech_it/2026/12/10/S2UIN65WNBG5RLQVH2BJV3UGAY/",
-    "https://www.chosun.com/economy/tech_it/2026/12/10/FWDSHWP455HLNMJ26VX7YOQVGI/",
     "https://www.chosun.com/economy/stock-finance/2026/12/10/IXHW3L5Y4BCXLP25TRHX7TX3SM/",
     "https://www.chosun.com/economy/money/2026/12/10/VHFPCNYPFRDM7IQQYJIBS7AVII/",
     "https://www.chosun.com/economy/tech_it/2026/12/10/7XYPAR2ZJNDS7A6FKPCTLIGLMI/",
@@ -2676,14 +2679,14 @@
     "https://www.newsworks.co.kr/news/articleView.html?idxno=906312",
     "https://www.fnnews.com/news/202612101813476004",
     "https://www.thelec.kr/news/articleView.html?idxno=66666",
-    "https://www.joongboo.com/news/articleView.html?idxno=363745070"
+    "https://www.joongboo.com/news/articleView.html?idxno=363745070",
+    "https://www.edaily.co.kr/News/Read?newsId=04260726645677208&mediaCodeNo=257",
+    "https://www.asiaa.co.kr/news/articleView.html?idxno=275528",
+    "https://www.sedaily.com/article/20125376",
+    "https://www.businesskorea.co.kr/news/articleView.html?idxno=283449",
+    "https://www.newsis.com/view/NISX20261210_0003903762"
    ],
    "seen_titles": [
-    "삼성전자,산업현장피지컬AI서비스실증",
-    "블룸버그“AI수요둔화로메모리‘슈퍼사이클’짧아질수도”",
-    "한국전자인증회전율138%…정보보안주손바뀜활발",
-    "코딩몰라도…챗GPT도움받아,90만원상품100원에결제성공",
-    "대신쇼핑하고예약·결제까지뚝딱…‘AI비서’누가누가잘하나",
     "‘주가누르기방지법’통과…수혜종목은?",
     "수익성회복기대감에반등하는철강주",
     "삼성목표주가차2.6배…냉·온탕메모리전망",
@@ -4178,10 +4181,15 @@
     "코오롱인더,사모펀드에전자재료사업넘겼다…2208억규모",
     "'제2홈플러스사태'우려…석화·건설카드채유동화4조",
     "현대차,전고체배터리핵심장비물갈이…엠플러스가꿰찼다",
-    "반도체세수영향에수원·용인·평택·이천지역화폐예산떠안는다"
+    "반도체세수영향에수원·용인·평택·이천지역화폐예산떠안는다",
+    "SK하이닉스,말레이시아에메모리후공정생산기지구축추진",
+    "삼성물산홈닉,대광건영아파트에도입...적용건설사25곳",
+    "주도주좇는모멘텀ETF,종목집중도낮춰수익률쑥",
+    "[ClosingMarket]KOSPISurges1.71%toCloseat5,351.09withKOSDAQRi",
+    "한은\"삼전·닉스에363조쌓였을것…내수파급엔시차\""
    ],
    "initialized": true,
-   "last_run": "2026-12-10T18:15:28.747154+09:00"
+   "last_run": "2026-12-10T18:20:31.930051+09:00"
   }
  },
  "press_names": {
