@@ -166,10 +166,13 @@
     [
      "2026-12-11T04:35:23.378671+09:00",
      "고용 만드는 100MW가 제조업 데이터센터가 효과 일자리 300명"
+    ],
+    [
+     "2026-12-11T04:55:21.886216+09:00",
+     "급락에 연준 국내 트럼프도 시험대 반도체주 맹비난 뉴욕증시"
     ]
    ],
    "seen_urls": [
-    "https://www.edaily.co.kr/News/Read?newsId=01826966645677208&mediaCodeNo=257",
     "https://www.jnilbo.com/news/articleView.html?idxno=90000091823",
     "https://imnews.imbc.com/replay/2026/nwtoday/article/6872288_37012.html",
     "https://biz.newdaily.co.kr/site/data/html/2026/12/10/2026121050025.html",
@@ -1668,10 +1671,10 @@
     "https://www.vegannews.co.kr/news/article.html?no=419915",
     "https://www.mediapen.com/news/view/1144025",
     "https://www.donga.com/news/Economy/article/all/20261210/135171830/2",
-    "https://www.hankookilbo.com/news/article/A2026121012080004331?did=NA"
+    "https://www.hankookilbo.com/news/article/A2026121012080004331?did=NA",
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513164"
    ],
    "seen_titles": [
-    "뉴욕증시,연준'매파인상'에도낙폭만회…반도체주강세[뉴스새벽배...",
     "AI데이터센터냉각시장급성장…삼성·LG,주도권경쟁본격화",
     "금리인상버틴뉴욕증시‥혼조세마감",
     "[속보]美금리인상에도삼전4%·닉스5.7%급등…마이크론11%급등",
@@ -3170,10 +3173,11 @@
     "SK하이닉스,임원에자사주4693주지급결정",
     "[美증시특징주]반도체,엔스케일데이터센터건설중단쇼크…SK하이닉...",
     "사이드미러속레이저,‘도로안전’그린다",
-    "AI데이터센터가만드는제조업일자리…\"100MW가300명고용효과\""
+    "AI데이터센터가만드는제조업일자리…\"100MW가300명고용효과\"",
+    "트럼프도연준맹비난…뉴욕증시급락에국내AI·반도체주시험대"
    ],
    "initialized": true,
-   "last_run": "2026-12-11T04:50:31.578530+09:00"
+   "last_run": "2026-12-11T04:55:21.886216+09:00"
   }
  },
  "press_names": {
