@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-10T05:45:26.881711+09:00",
-     "석화업계 특별법 지키면 사업재편 특례 산단 마감시한 연내 금융"
-    ],
-    [
      "2026-12-10T05:50:26.705578+09:00",
      "긴축 코스피 하방 미국의 압력 확대 예고 추가"
     ],
@@ -1046,17 +1042,21 @@
     [
      "2026-12-10T11:40:24.673423+09:00",
      "주식 1위 반등해도 5거래일째 순매수 초고수는 사는 지금 고수들 삼전"
+    ],
+    [
+     "2026-12-10T11:45:30.683069+09:00",
+     "인사 운용 빅배스 KB vs 방어 태풍 메리츠증권 과징금"
+    ],
+    [
+     "2026-12-10T11:45:30.683069+09:00",
+     "BRT 대토론 선언이 그리고 한국 2026년 특별기고 촉발한"
+    ],
+    [
+     "2026-12-10T11:45:30.683069+09:00",
+     "질주 허훈 26점 2연승 삼성 꺾고 KCC"
     ]
    ],
    "seen_urls": [
-    "https://en.yna.co.kr/view/AEN20261209008300320?input=2106m",
-    "https://imnews.imbc.com/news/2026/world/article/6872113_36925.html",
-    "http://www.joseilbo.com/news/news_read.php?uid=581432&class=53",
-    "https://www.gukjenews.com/news/articleView.html?idxno=3777027",
-    "https://en.yna.co.kr/view/AEN20261209008000320?input=2106m",
-    "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262017",
-    "https://en.yna.co.kr/view/AEN20261209008100320?input=2106m",
-    "https://www.businesskorea.co.kr/news/articleView.html?idxno=283265",
     "https://view.asiae.co.kr/article/2026120912044260946",
     "https://en.yna.co.kr/view/AEN20261209008200320?input=2106m",
     "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003292877&CMPT_CD=P0010",
@@ -2548,17 +2548,17 @@
     "https://www.mt.co.kr/stock/2026/12/10/2026121011204623714",
     "https://biz.heraldcorp.com/article/10965132",
     "http://www.ferrotimes.com/news/articleView.html?idxno=51993",
-    "https://www.sedaily.com/article/20125102"
+    "https://www.sedaily.com/article/20125102",
+    "https://www.businesspost.co.kr/BP?command=article_view&num=454160",
+    "https://it.chosun.com/news/articleView.html?idxno=3000000003027",
+    "https://www.businesspost.co.kr/BP?command=article_view&num=454143",
+    "https://biz.sbs.co.kr/article_hub/20000351903?division=NAVER",
+    "https://www.todaykorea.co.kr/news/articleView.html?idxno=410001",
+    "https://www.economytalk.kr/news/articleView.html?idxno=425814",
+    "https://www.impacton.net/news/articleView.html?idxno=31059",
+    "https://www.jbnews.com/news/articleView.html?idxno=1518026"
    ],
    "seen_titles": [
-    "KOSPI200ClosingPriceList-5",
-    "美국방수권법에'中반도체수출통제'포함‥삼성·SK중국공장은예...",
-    "코스피1.27%내려5260선마감…코스닥도하락",
-    "코스피1.27%내린5260.88마감…삼성전자·SK하이닉스약세",
-    "KOSPI200ClosingPriceList-2",
-    "LG엔솔'분산해킹'에당했나···전세계공장셧다운에ERP무결성쟁...",
-    "KOSPI200ClosingPriceList-3",
-    "인천시,AI커넥티비티혁신도시비전선언",
     "부천대장산단조성속도낸다…SKR&D센터건축허가",
     "KOSPI200ClosingPriceList-4",
     "\"초광역특구법강행,1·16희망버스로막아낼것\"",
@@ -4050,10 +4050,18 @@
     "매파FOMC에도마이크론11%↑…국내반도체'덩실'",
     "교통망확충추진되는용인처인구…‘용인고림동문디이스트’5억...",
     "페로타임즈손바닥뉴스12월10일(목)",
-    "삼전반등해도사는고수들…5거래일째순매수1위[주식초고수는지금..."
+    "삼전반등해도사는고수들…5거래일째순매수1위[주식초고수는지금...",
+    "SK,글로벌ESG평가기관MSCI에서5년연속최상위등급받아",
+    "'中유입차단'美반도체3법표결임박…삼성·SK현지공장예외",
+    "삼성전자주가장중2%대올라,'마이크론급등·브로드컴호실적'에반...",
+    "[시장따라잡기]장초반반도체·로봇주강세…증시전반온기",
+    "'슈퍼목요일'개막···美반도체훈풍에코스피반등기대",
+    "[주목e-맞수]\"운용방어메리츠증권vs빅배스KB\"…과징금·인사태풍...",
+    "【특별기고】BRT선언이촉발한대토론,그리고2026년한국",
+    "KCC,허훈26점…삼성꺾고2연승질주"
    ],
    "initialized": true,
-   "last_run": "2026-12-10T11:40:24.673423+09:00"
+   "last_run": "2026-12-10T11:45:30.683069+09:00"
   }
  },
  "press_names": {
