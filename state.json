@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-10T18:10:26.594875+09:00",
-     "대법원장 판결 탄핵에 소송 고려아연 수천억 가스공사 지연될까"
-    ],
-    [
      "2026-12-10T18:15:28.747154+09:00",
      "사모펀드에 사업 전자재료 규모 코오롱인더 2208억 넘겼다"
     ],
@@ -294,10 +290,13 @@
     [
      "2026-12-11T00:05:25.563185+09:00",
      "운용 인프라 수요 IT업계 전략 급증 통신 추론 재편"
+    ],
+    [
+     "2026-12-11T00:10:27.591280+09:00",
+     "평균 공매도 657억 비중은 255억 한미반도체 하락 심텍"
     ]
    ],
    "seen_urls": [
-    "https://biz.sbs.co.kr/article_hub/20000351867?division=NAVER",
     "https://www.fntimes.com/html/view.php?ud=202612100706363886141825007d_18",
     "https://www.greened.kr/news/articleView.html?idxno=357002",
     "https://www.public25.com/news/articleView.html?idxno=60021",
@@ -1796,10 +1795,10 @@
     "https://www.joongang.co.kr/article/25486560",
     "https://www.bntnews.co.kr/article/view/bnt202612100306",
     "https://www.cbci.co.kr/news/articleView.html?idxno=635294",
-    "https://www.ziksir.com/news/articleView.html?idxno=156588"
+    "https://www.ziksir.com/news/articleView.html?idxno=156588",
+    "http://www.kjdaily.com/article.php?aid=1796915139695158276"
    ],
    "seen_titles": [
-    "마이크론11%↑…반도체주동반상승",
     "[KFT모닝브리프]2026.12.10—오늘꼭알아야할국내외경제뉴스",
     "최태원\"자산규모하나로대기업정의옳지않아\"…류진\"스케일업지...",
     "뉴욕증시,美연준기준금리0.25%p인상혼조세...국제유가WTI0.34%↓",
@@ -3298,10 +3297,11 @@
     "한국땅밟은뮤즈…AI비서들,취업전쟁시작됐다",
     "안세영배드민턴경기중계일정·시간",
     "[속보]미국증시,11월CPI상승속방향성은…브로드컴·마이크론강세",
-    "[IT직썰]AI추론수요급증…통신·IT업계,인프라운용전략재편"
+    "[IT직썰]AI추론수요급증…통신·IT업계,인프라운용전략재편",
+    "한미반도체공매도657억·심텍255억…평균비중은하락"
    ],
    "initialized": true,
-   "last_run": "2026-12-11T00:05:25.563185+09:00"
+   "last_run": "2026-12-11T00:10:27.591280+09:00"
   }
  },
  "press_names": {
