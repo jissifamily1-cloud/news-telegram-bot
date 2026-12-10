@@ -4,18 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-10T15:20:27.308107+09:00",
-     "HD현대일렉트릭 훈풍 디케이티 ESS까지 커졌다 수주 변압기 이어"
-    ],
-    [
-     "2026-12-10T15:20:27.308107+09:00",
-     "시동 선점 KT 항공망 시장 UAM 후퇴 경쟁사 기술로 키우는"
-    ],
-    [
-     "2026-12-10T15:20:27.308107+09:00",
-     "수강기간 강남인강 연장하면 추가 강남구 22일 가입"
-    ],
-    [
      "2026-12-10T15:25:21.550754+09:00",
      "Korea Muse race up as enters heats agent Meta"
     ],
@@ -862,10 +850,13 @@
     [
      "2026-12-10T21:15:35.114766+09:00",
      "선물 엔비디아 급락 경고에 CPI 대기 나스닥"
+    ],
+    [
+     "2026-12-10T21:20:27.624884+09:00",
+     "지표 ESG 향상 가시적 산단공 지원기업"
     ]
    ],
    "seen_urls": [
-    "https://www.viva100.com/article/20261209500941",
     "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262130",
     "https://www.yna.co.kr/view/AKR20261210017200009?input=1195m",
     "https://www.fnnews.com/news/202612100624357362",
@@ -2364,10 +2355,10 @@
     "https://www.segye.com/newsView/20261210519511?OutUrl=naver",
     "https://www.newsinside.kr/news/articleView.html?idxno=5068560",
     "https://it.chosun.com/news/articleView.html?idxno=3000000003108",
-    "http://coinreaders.com/277743"
+    "http://coinreaders.com/277743",
+    "https://www.todayenergy.kr/news/articleView.html?idxno=306805"
    ],
    "seen_titles": [
-    "“교육만있고채용없다”⋯세금4895억투입‘K-뉴딜아카데미’실...",
     "[이브닝컷]하루만에반납한5300선···다가온'슈퍼목요일'",
     "자사주매입족쇄풀린마이크론11%↑…반도체주동반상승",
     "[뉴욕증시]반도체강세에금리인상악재딛고상승…엔비디아,2.4%↑",
@@ -3866,10 +3857,11 @@
     "돌아온벤투…전북지휘봉잡는다",
     "SK하이닉스,말레이시아에메모리후공정거점구축",
     "SK하이닉스말레이시아에후공정거점구축",
-    "[서학개미레이더]엔비디아경고에나스닥선물1.11%급락…CPI대기"
+    "[서학개미레이더]엔비디아경고에나스닥선물1.11%급락…CPI대기",
+    "산단공,ESG지원기업가시적지표향상"
    ],
    "initialized": true,
-   "last_run": "2026-12-10T21:15:35.114766+09:00"
+   "last_run": "2026-12-10T21:20:27.624884+09:00"
   }
  },
  "press_names": {
