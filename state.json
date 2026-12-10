@@ -4,22 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-10T06:20:27.745631+09:00",
-     "10일 오늘의 경기"
-    ],
-    [
-     "2026-12-10T06:20:27.745631+09:00",
-     "11일 경기 내일의"
-    ],
-    [
-     "2026-12-10T06:25:21.478058+09:00",
-     "올라탄 개방형 경쟁 K반도체 생태계 기회와"
-    ],
-    [
-     "2026-12-10T06:25:21.478058+09:00",
-     "증시 3대 매파 지수 연준 기조에도"
-    ],
-    [
      "2026-12-10T06:30:34.951922+09:00",
      "뉴딜 교육만 있고 없다 세금 투입 채용 4895억 아카데미"
     ],
@@ -1034,11 +1018,13 @@
     [
      "2026-12-10T12:20:26.612506+09:00",
      "고점론 엇갈리는 반도체 판가름 전망 내년"
+    ],
+    [
+     "2026-12-10T12:25:21.870620+09:00",
+     "매체도 삼성전자 미래 회장 촉각 키운다 성장동력 이재용"
     ]
    ],
    "seen_urls": [
-    "https://www.newsis.com/view/NISX20261209_0003902229",
-    "https://www.gokorea.kr/news/articleView.html?idxno=888724",
     "http://www.sisunnews.co.kr/news/articleView.html?idxno=251329",
     "https://www.joongangenews.com/news/articleView.html?idxno=569977",
     "https://www.khan.co.kr/article/202612091554001",
@@ -2536,11 +2522,11 @@
     "https://www.koreatimes.co.kr/path/A2026121012070002479",
     "http://www.newsprime.co.kr/news/article.html?no=758651",
     "http://www.popcornnews.net/news/articleView.html?idxno=143605",
-    "https://www.ytn.co.kr/_ln/0134_202612101213361395"
+    "https://www.ytn.co.kr/_ln/0134_202612101213361395",
+    "http://www.enewstoday.co.kr/news/articleView.html?idxno=2502913",
+    "http://www.choicenews.co.kr/news/articleView.html?idxno=173938"
    ],
    "seen_titles": [
-    "코스피,美FOMC경계감에1%대하락마감…5260선후퇴",
-    "정부,AI데이터센터·반도체규제풀어16.4조원투자앞당긴다",
     "메모리반도체슈퍼사이클조기정점우려…번스타인가격전망하향",
     "삼성전자·LG전자로봇경쟁에계열사도뛴다…피지컬AI부품생태계재...",
     "삼성전자,SKT-KT와피지컬AI실증",
@@ -4038,10 +4024,12 @@
     "SKInc.keepstopMSCIESGratingfor5thstraightyear",
     "삼성물산홈닉,25개건설사확보\"주거플랫폼영토확장\"",
     "삼성물산,'대광로제비앙'에주거앱적용MOU...'홈닉'도입건설사25곳",
-    "엇갈리는반도체전망...반도체고점론,내년초판가름?[자막뉴스]"
+    "엇갈리는반도체전망...반도체고점론,내년초판가름?[자막뉴스]",
+    "SKT·노타,독자AI모델경량화···첫응답시간17.2%단축",
+    "삼성전자이재용회장,미래성장동력키운다...中매체도'촉각'"
    ],
    "initialized": true,
-   "last_run": "2026-12-10T12:20:26.612506+09:00"
+   "last_run": "2026-12-10T12:25:21.870620+09:00"
   }
  },
  "press_names": {
