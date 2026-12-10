@@ -4,18 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-11T00:15:28.983810+09:00",
-     "Operations Agree Merge Four Petrochemicals Yeosu To"
-    ],
-    [
-     "2026-12-11T00:15:28.983810+09:00",
-     "LG전자 경쟁 시장 냉각 주도권 데이터센터 삼성전자"
-    ],
-    [
-     "2026-12-11T00:15:28.983810+09:00",
-     "호남반도체 5만 추산 건설인력 아직도 7만"
-    ],
-    [
      "2026-12-11T00:20:30.986995+09:00",
      "우려 외국인 격차 코스피 이탈 벌어져 인상 금리 한국과"
     ],
@@ -238,14 +226,25 @@
     [
      "2026-12-11T06:15:28.228078+09:00",
      "LG엔솔 마더팩토리 사고 같은 삼성SDI 모델 SK온 파워코도 주목"
+    ],
+    [
+     "2026-12-11T06:20:29.421350+09:00",
+     "인플레 폭락 투자 공포 위축 뉴욕증시"
+    ],
+    [
+     "2026-12-11T06:20:29.421350+09:00",
+     "League Europa Bulgaria Soccer"
+    ],
+    [
+     "2026-12-11T06:20:29.421350+09:00",
+     "13일 내일의 경기"
+    ],
+    [
+     "2026-12-11T06:20:29.421350+09:00",
+     "경기 오늘의 11일"
     ]
    ],
    "seen_urls": [
-    "https://www.globale.co.kr/news/articleView.html?idxno=42157",
-    "https://www.upkoreanews.kr/news/articleView.html?idxno=101641",
-    "http://www.worktoday.co.kr/news/articleView.html?idxno=93539",
-    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512785",
-    "https://platum.kr/archives/300700",
     "https://www.chosun.com/economy/money/2026/12/10/5NNJX5RESVG7HIXSV2FXPG6B4E/",
     "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612062238087360107270",
     "https://www.etoday.co.kr/news/view/2659101",
@@ -1740,13 +1739,14 @@
     "https://www.g-enews.com/view.php?ud=2026121106083714632bd56fbc3c_1",
     "https://www.yna.co.kr/view/AKR20261210196900002?input=1195m",
     "http://www.consumernews.co.kr/news/articleView.html?idxno=770219",
-    "https://www.the-today.com/news/articleView.html?idxno=94919"
+    "https://www.the-today.com/news/articleView.html?idxno=94919",
+    "https://n.news.naver.com/mnews/article/077/0007264384",
+    "http://www.4th.kr/news/articleView.html?idxno=2123947",
+    "https://n.news.naver.com/mnews/article/077/0007264397",
+    "https://www.yna.co.kr/view/AKR20261210193800007?input=1195m",
+    "https://www.yna.co.kr/view/AKR20261210193500007?input=1195m"
    ],
    "seen_titles": [
-    "미국10년물금리4.92%로하락…삼성전자·SK하이닉스에는호재일까",
-    "[기자수첩]인사가조직에남기는것",
-    "SKT,노타와독자AI모델경량화…응답속도17%개선",
-    "뉴욕증시,FOMC매파적점도표소화혼조마감···마이크론11%급등",
     "[오늘증시전망]미국기준금리4.00~4.25%로인상…코스피5,260선,외국...",
     "SKT,AI모델'A.XK2'몸집줄였다…응답속도17%개선",
     "SK텔레콤,노타와맞손...독자AI모델'A.XK2'경량화",
@@ -3242,10 +3242,14 @@
     "LG에너지솔루션복구이후번진보안재점검…오창모공장제어모델시...",
     "[OECD30년]③성장신화넘어다음30년…한국경제대전환과제",
     "[데이터&뉴스]자본반토막난아시아나항공부채비율2427%,한국앤컴퍼...",
-    "LG엔솔사고뒤마더팩토리모델주목…SK온·삼성SDI·파워코도같은구..."
+    "LG엔솔사고뒤마더팩토리모델주목…SK온·삼성SDI·파워코도같은구...",
+    "BulgariaEuropaLeagueSoccer",
+    "뉴욕증시3%대폭락...AI투자위축·인플레공포",
+    "◇내일의경기(12·13일)",
+    "◇오늘의경기(11일)"
    ],
    "initialized": true,
-   "last_run": "2026-12-11T06:15:28.228078+09:00"
+   "last_run": "2026-12-11T06:20:29.421350+09:00"
   }
  },
  "press_names": {
