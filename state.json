@@ -326,11 +326,13 @@
     [
      "2026-12-11T23:15:30.296895+09:00",
      "장투하면 손절 삼전닉스 고민에 얻으 같은 결과 전원주 행복한"
+    ],
+    [
+     "2026-12-11T23:45:27.137846+09:00",
+     "인상 시사 신현송 기준금리 조절 일본 금리 전망 속도 한국 미국"
     ]
    ],
    "seen_urls": [
-    "https://www.tjb.co.kr/news05/bodo/view/id/107142",
-    "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00008&news_seq_no=5235770",
     "https://biz.chosun.com/international/international_general/2026/12/11/WSB77WFPDNELNG76T5KEBHNJNM/",
     "https://imnews.imbc.com/replay/2026/nwtoday/article/6872624_37012.html",
     "https://www.sedaily.com/article/20125462",
@@ -1828,11 +1830,11 @@
     "https://www.topstarnews.net/news/articleView.html?idxno=16299197",
     "https://www.etnews.com/20261211000376",
     "https://www.sedaily.com/article/20125866",
-    "https://www.mdtoday.co.kr/news/articleView.html?idxno=631177"
+    "https://www.mdtoday.co.kr/news/articleView.html?idxno=631177",
+    "https://www.topstarnews.net/news/articleView.html?idxno=16299202",
+    "https://www.topstarnews.net/news/articleView.html?idxno=16299201"
    ],
    "seen_titles": [
-    "뉴욕증시3%안팎급락…AI자금난우려·연준긴축경계",
-    "뉴욕증시급락…추가긴축우려·AI투자불안",
     "뉴욕증시,AI데이터센터자금난에금리인상우려겹쳐3%안팎급락",
     "뉴욕증시,AI불안·긴축우려에일제히급락‥다우3.1%↓",
     "“증시는후순위,‘연준풋’부양없다”는찬물[트럼프스톡커]",
@@ -3330,10 +3332,12 @@
     "삼성전자·SK하이닉스급락에전문가투자조언도엇갈려",
     "전국민AI경진대회,500만참여성과…'AI페스티벌'로대미장식",
     "‘삼전닉스’손절고민에“장투하면전원주씨같은행복한결과얻으...",
-    "삼성,구자욱FA보상선수로좌완박시후지명…보상금10억원"
+    "삼성,구자욱FA보상선수로좌완박시후지명…보상금10억원",
+    "미국증시장초반보합…나스닥소폭상승,엔비디아약세·마이크론강...",
+    "신현송금리인상속도조절시사…한국·미국·일본기준금리전망"
    ],
    "initialized": true,
-   "last_run": "2026-12-11T23:40:31.995790+09:00"
+   "last_run": "2026-12-11T23:45:27.137846+09:00"
   }
  },
  "press_names": {
