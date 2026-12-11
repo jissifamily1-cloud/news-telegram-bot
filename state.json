@@ -214,10 +214,13 @@
     [
      "2026-12-12T01:45:27.930489+09:00",
      "414점 예상 정시 의대 서울대 합격선 하락 10점"
+    ],
+    [
+     "2026-12-12T02:10:26.737708+09:00",
+     "좌완 SSG 보상금은 4억 보상 최대어 구자욱 선수는 FA 박시후"
     ]
    ],
    "seen_urls": [
-    "https://www.hankyung.com/article/2026121133446",
     "https://www.etoday.co.kr/news/view/2659649",
     "http://www.popcornnews.net/news/articleView.html?idxno=143720",
     "https://www.cstimes.com/news/articleView.html?idxno=731489",
@@ -1716,10 +1719,10 @@
     "https://www.donga.com/news/Sports/article/all/20261212/135187311/2",
     "https://www.joongang.co.kr/article/25486905",
     "https://www.donga.com/news/Economy/article/all/20261211/135187452/2",
-    "https://www.donga.com/news/Society/article/all/20261211/135187283/2"
+    "https://www.donga.com/news/Society/article/all/20261211/135187283/2",
+    "https://www.nocutnews.co.kr/news/6620745"
    ],
    "seen_titles": [
-    "\"中메모리증설차질불가피…삼전닉스가격협상력에긍정적\"",
     "[전날애프터마켓]삼전닉스상승폭축소⋯코스닥로봇주강세",
     "SG,김포한강시네폴리스에에코스틸아스콘9만톤공급…80억규모",
     "KT·SKT·LGU+'생활락인'경쟁…로밍부터구독·AI까지확장",
@@ -3218,10 +3221,11 @@
     "주장자청한최정“문학구장마지막시즌,우승으로장식”",
     "코스피오천피턱걸이…미국추가긴축우려에AI자금난공포겹쳐",
     "AI데이터센터자금난우려…코스피5%대하락",
-    "정시합격선5~10점하락예상…“서울대의대413~414점”"
+    "정시합격선5~10점하락예상…“서울대의대413~414점”",
+    "FA최대어구자욱보상선수는SSG좌완박시후,보상금은10.4억원"
    ],
    "initialized": true,
-   "last_run": "2026-12-12T02:05:26.822006+09:00"
+   "last_run": "2026-12-12T02:10:26.737708+09:00"
   }
  },
  "press_names": {
