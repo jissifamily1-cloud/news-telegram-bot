@@ -4,18 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-11T07:45:34.358004+09:00",
-     "스페이스X는 시간외 반등 마이크론 브로드컴 주가 엔비디아 테슬라"
-    ],
-    [
-     "2026-12-11T07:45:34.358004+09:00",
-     "비트코인 4만7000달러 급락 우리기술투자 증시 한화투자증권 미국"
-    ],
-    [
-     "2026-12-11T07:45:34.358004+09:00",
-     "파병 아크부대 자원 중위 이재용 아들 이지호 해군 미국"
-    ],
-    [
      "2026-12-11T07:50:28.923724+09:00",
      "연준 찬물 없다 후순위 부양 증시는"
     ],
@@ -1041,8 +1029,6 @@
     ]
    ],
    "seen_urls": [
-    "https://biz.heraldcorp.com/article/10965672",
-    "https://view.asiae.co.kr/article/2026121014242166932",
     "http://www.joseilbo.com/news/news_read.php?uid=581535&class=17",
     "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612100090&t=NNv",
     "https://www.ibabynews.com/news/articleView.html?idxno=158054",
@@ -2540,11 +2526,11 @@
     "https://vop.co.kr/A00001698008.html",
     "http://www.hansbiz.co.kr/news/articleView.html?idxno=893128",
     "https://www.kyosu.net/news/articleView.html?idxno=213690",
-    "https://biz.sbs.co.kr/article_hub/20000352153?division=NAVER"
+    "https://biz.sbs.co.kr/article_hub/20000352153?division=NAVER",
+    "https://www.edaily.co.kr/News/Read?newsId=02719126645677536&mediaCodeNo=257",
+    "https://www.huffingtonpost.kr/article/262843"
    ],
    "seen_titles": [
-    "[프로농구전망]‘이정현복귀’고양소노,선두안양정관장잡고반...",
-    "[노성열의AI경제]AI해킹시대,디지털신뢰를어떻게지킬까",
     "전남광주시,호남반도체용수시설국비70%이상확보기대",
     "개인정보위,SK쉴더스·스틸리언과긴급기술지원…11일가동",
     "에이직랜드,218억원규모AI반도체개발수주…한달새357억원계약",
@@ -4042,10 +4028,12 @@
     "절대농지풀고기업에토지수용권한까지...초광역특구법에쏟아진우...",
     "칩받기도전에돈부터…뒤바뀐반도체권력",
     "한양대,2027학년도정시박람회현장",
-    "[직설]美11월소비자물가3.7%상승…인플레지속?"
+    "[직설]美11월소비자물가3.7%상승…인플레지속?",
+    "국민500만명AI경진대회참여…내년엔피지컬AI까지확대",
+    "미국수출규제에중국메모리증설제동걸리나:KB증권\"삼성전자SK하..."
    ],
    "initialized": true,
-   "last_run": "2026-12-11T13:45:27.501346+09:00"
+   "last_run": "2026-12-11T13:50:27.045013+09:00"
   }
  },
  "press_names": {
