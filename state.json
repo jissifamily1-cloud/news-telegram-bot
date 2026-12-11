@@ -4,22 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-11T08:10:37.478589+09:00",
-     "SG 에코스틸아스콘 한강시네폴리스에 80억 김포 규모 공급 9만"
-    ],
-    [
-     "2026-12-11T08:10:37.478589+09:00",
-     "락인 경쟁 LGU SKT 로밍부터 AI까지 생활 확장 KT 구독"
-    ],
-    [
-     "2026-12-11T08:10:37.478589+09:00",
-     "삼전 프리마켓서 불안에 닉스"
-    ],
-    [
-     "2026-12-11T08:10:37.478589+09:00",
-     "조달 성장주에 대신 경고 닥친 자금 부각되나 반도체 통신 배당주"
-    ],
-    [
      "2026-12-11T08:15:26.976128+09:00",
      "매도세로 미국 반도체 국내시장 바닥권"
     ],
@@ -970,14 +954,17 @@
     [
      "2026-12-11T14:10:26.412909+09:00",
      "정착 부산 퍼즐 지원 선박 금융 해사법원까지 3중 해양수도"
+    ],
+    [
+     "2026-12-11T14:15:26.461124+09:00",
+     "자사주 완화 금융당국 이후 체결량 SK하이닉스 증가 매입"
+    ],
+    [
+     "2026-12-11T14:15:26.461124+09:00",
+     "차세대 항암바이러스 등록 신라젠 일본 특허 결정"
     ]
    ],
    "seen_urls": [
-    "http://www.biztribune.co.kr/news/articleView.html?idxno=364112",
-    "https://www.newsgn.com/news/articleView.html?idxno=591313",
-    "https://www.arunews.com/news/articleView.html?idxno=70591",
-    "https://www.ezyeconomy.com/news/articleView.html?idxno=242725",
-    "http://www.smedaily.co.kr/news/articleView.html?idxno=367353",
     "http://www.sisacast.kr/news/articleView.html?idxno=103040",
     "https://www.hankookilbo.com/news/article/A2026121009530003006?did=NA",
     "https://www.e-science.co.kr/news/articleView.html?idxno=141979",
@@ -2472,14 +2459,14 @@
     "https://www.socialvalue.kr/news/view/1065589433946144",
     "https://www.ziksir.com/news/articleView.html?idxno=156679",
     "https://www.greened.kr/news/articleView.html?idxno=357211",
-    "https://www.seoulfn.com/news/articleView.html?idxno=645576"
+    "https://www.seoulfn.com/news/articleView.html?idxno=645576",
+    "https://economist.co.kr/article/view/ecn202612110031",
+    "https://www.edaily.co.kr/News/Read?newsId=02810966645677536&mediaCodeNo=257",
+    "https://www.businesspost.co.kr/BP?command=article_view&num=454292",
+    "https://www.widedaily.com/news/articleView.html?idxno=306250",
+    "https://www.topdaily.kr/articles/113438"
    ],
    "seen_titles": [
-    "메타'뮤즈'한국상륙,SKT·KT·카카오'모두의AI'생활서비스연결망...",
-    "사상최대경상흑자주역은‘반도체기업’…“가계아닌기업관점서...",
-    "내년JP모건헬스케어공식무대,K-바이오5개사뜬다",
-    "[핫타임]LG이노텍,반도체·기판株강세에8%대↑",
-    "삼성물산홈닉,협업건설사25곳으로확대…대광건영도도입",
     "남해군서면새마을회,사랑의김장나눔봉사",
     "전농12구역,재개발첫시공자입찰은불발",
     "AI경쟁,이제는'운영비'싸움…SK텔레콤,국산NPU에힘싣는다",
@@ -3974,10 +3961,15 @@
     "삼성자산운용,반도체특별배당에커버드콜ETF분배금17.3%늘어",
     "삼성자산운용,반도체특별배당반영…KODEX커버드콜분배금312원",
     "[CES2027프리뷰]삼성전자·SK하이닉스,차세대AI메모리공개…서버...",
-    "선박·금융·정착'3중지원'에해사법원까지···'해양수도부산'퍼즐..."
+    "선박·금융·정착'3중지원'에해사법원까지···'해양수도부산'퍼즐...",
+    "미래에셋운용,TIGER200커버드콜첫분배금…주당188원",
+    "삼전닉스특별배당담았더니…KODEX커버드콜,월분배율2%로껑충",
+    "SK쉴더스민기식인력효율화로비용절감,EQT투자금회수앞두고수익...",
+    "금융당국'자사주매입완화'이후체결량7.26%증가…SK하이닉스매입...",
+    "[TOP'sPick][제약]신라젠,차세대항암바이러스일본특허등록결정..."
    ],
    "initialized": true,
-   "last_run": "2026-12-11T14:10:26.412909+09:00"
+   "last_run": "2026-12-11T14:15:26.461124+09:00"
   }
  },
  "press_names": {
