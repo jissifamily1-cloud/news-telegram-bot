@@ -1153,14 +1153,6 @@
     ]
    ],
    "seen_urls": [
-    "https://www.edaily.co.kr/News/Read?newsId=02958566645677208&mediaCodeNo=257",
-    "https://www.impacton.net/news/articleView.html?idxno=31060",
-    "https://www.fnnews.com/news/202612101314372926",
-    "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721895",
-    "https://www.ezyeconomy.com/news/articleView.html?idxno=242717",
-    "https://www.pointdaily.co.kr/news/articleView.html?idxno=329501",
-    "https://www.nocutnews.co.kr/news/6619955",
-    "https://www.sisaon.co.kr/news/articleView.html?idxno=206836",
     "https://www.fnnews.com/news/202612100806433372",
     "https://www.yna.co.kr/view/AKR20261210110300073?input=1195m",
     "https://www.mk.co.kr/article/12230900",
@@ -2652,17 +2644,17 @@
     "http://www.enewstoday.co.kr/news/articleView.html?idxno=2503341",
     "https://www.munhwa.com/article/11638022",
     "https://www.ytn.co.kr/_ln/0102_202612111145439934",
-    "https://zdnet.co.kr/view/?no=20261211114510"
+    "https://zdnet.co.kr/view/?no=20261211114510",
+    "https://www.hani.co.kr/arti/sports/basketball/1291579.html",
+    "https://magazine.hankyung.com/money/article/202612114228c",
+    "https://www.ekn.kr/web/view.php?key=20261211029001961",
+    "https://www.newsis.com/view/NISX20261211_0003905162",
+    "https://www.kukinews.com/article/view/kuk202612110078?mtm_campaign=naver",
+    "https://www.sedaily.com/article/20125565",
+    "https://www.job-post.co.kr/news/articleView.html?idxno=244580",
+    "https://www.hidomin.com/news/articleView.html?idxno=733362"
    ],
    "seen_titles": [
-    "[증시in&put]코스피,기관·외국인매수세에5300선후반···반도체주...",
-    "최태원후임찾는대한상의…경제단체수장인선속도",
-    "알뜰폰업계잇단개인정보유출…열흘새5개사,보안관리도마위",
-    "AI에이전트난립에선긋는'모두의AI'...파트너십으로플랫폼공략",
-    "래미안서출발한삼성물산‘홈닉’…2년만에25개건설사도입",
-    "물사용량공개하고전력망비용직접부담…美데이터센터연합,회원...",
-    "美NIST양자내성암호검증확인,국내3사는?",
-    "메모리값꺾이면아이폰·맥도싸질까…애플가격인하가능성은",
     "삼성물산홈닉,출시2년만에25개건설사도입…업계확산",
     "SK(주),MSCIESG평가5년연속최고등급'AAA'",
     "\"이례적경상흑자,가계중심분석벗어나기업반영늘려야\"",
@@ -4154,10 +4146,18 @@
     "'돌봄서비스'AI안부전화,여성·70세이상이적극적응답",
     "AI자금난·고금리폭풍…코스피개장7분만에매도사이드카",
     "코스피4%대급락...5거래일만에또매도사이드카",
-    "[시론]모두의AI가성공해야하는이유"
+    "[시론]모두의AI가성공해야하는이유",
+    "신인이주영,한국가스공사분위기를바꾸다",
+    "미래에셋운용,‘TIGER200커버드콜액티브’첫분배금지급…분배율2%",
+    "‘국산1호반도체천장로봇’기술빼돌려中진출까지노렸다…로펌...",
+    "'자사주매입완화'이후취득량7%증가…SK하닉매입종료후에도약발...",
+    "3900억들인삼성반도체기술유출혐의…로펌전대표구속기소",
+    "상위1%,반도체급락에‘삼전닉스’집중매수[주식초고수는지금]",
+    "강북구,공중케이블정비4년연속최우수…통신사업자유공표창",
+    "美증시급락·AI투자불안에…코스피장중4%대추락,5100선위협"
    ],
    "initialized": true,
-   "last_run": "2026-12-11T11:50:29.760867+09:00"
+   "last_run": "2026-12-11T11:55:20.513886+09:00"
   }
  },
  "press_names": {
