@@ -270,11 +270,17 @@
     [
      "2026-12-12T00:20:34.571736+09:00",
      "버핏과 오랑우탄"
+    ],
+    [
+     "2026-12-12T00:25:22.750686+09:00",
+     "거래 상품 급락장에도 4조 코스피200 감소"
+    ],
+    [
+     "2026-12-12T00:25:22.750686+09:00",
+     "강세 브릴스 급등 로봇 하이젠알앤엠"
     ]
    ],
    "seen_urls": [
-    "https://biz.newdaily.co.kr/site/data/html/2026/12/11/2026121150025.html",
-    "https://biz.sbs.co.kr/article_hub/20000352127?division=NAVER",
     "https://www.news1.kr/local/gwangju-jeonnam/6383118",
     "https://www.edaily.co.kr/News/Read?newsId=01794166645677536&mediaCodeNo=257",
     "https://www.edaily.co.kr/News/Read?newsId=01790886645677536&mediaCodeNo=257",
@@ -1772,11 +1778,11 @@
     "https://www.spotvnews.co.kr/news/articleView.html?idxno=1024855",
     "https://www.newsian.co.kr/news/articleView.html?idxno=103089",
     "http://www.kjdaily.com/article.php?aid=1797002008695185276",
-    "https://www.hankyung.com/article/2026121151861"
+    "https://www.hankyung.com/article/2026121151861",
+    "http://www.kjdaily.com/article.php?aid=1797002492695181276",
+    "http://www.kjdaily.com/article.php?aid=1797002492695184276"
    ],
    "seen_titles": [
-    "[속보]연준추가긴축·AI자금난이중고…뉴욕증시3%대급락,삼전...",
-    "뉴욕증시,추가긴축경계감·AI투자불안에3%대급락",
     "호남반도체하수재이용시설지하화검토…지상엔데이터센터구상",
     "완속충전기설치주춤한사이전기차등록증가…채비,급속충전사업...",
     "\"결코첨단공장못된다\"…삼성·SK中공장,면제받았지만'발목'",
@@ -3274,10 +3280,12 @@
     "'구자욱보상선수'박시후는박진만픽?\"잘쓸수있을듯\"…타자보단...",
     "뉴욕증시,반도체반발매수에상승출발…나스닥0.31%↑",
     "유비벨록스회전율54.2%…한라캐스트32.4%",
-    "[최정봉의호모인베스티쿠스]버핏과오랑우탄"
+    "[최정봉의호모인베스티쿠스]버핏과오랑우탄",
+    "코스피200상품거래4.4조…급락장에도18.38%감소",
+    "브릴스·하이젠알앤엠급등…로봇株강세"
    ],
    "initialized": true,
-   "last_run": "2026-12-12T00:20:34.571736+09:00"
+   "last_run": "2026-12-12T00:25:22.750686+09:00"
   }
  },
  "press_names": {
