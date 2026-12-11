@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-11T14:10:26.412909+09:00",
-     "정착 부산 퍼즐 지원 선박 금융 해사법원까지 3중 해양수도"
-    ],
-    [
      "2026-12-11T14:15:26.461124+09:00",
      "자사주 완화 금융당국 이후 체결량 SK하이닉스 증가 매입"
     ],
@@ -918,11 +914,13 @@
     [
      "2026-12-11T20:05:26.084039+09:00",
      "해동기술상 사장 부품 문혁수 글로벌 기업으로 넘어 솔루션 LG이노텍"
+    ],
+    [
+     "2026-12-11T20:10:27.230134+09:00",
+     "절대 날려본 전문가의 조언 삼전닉스 마라 팔지 3억"
     ]
    ],
    "seen_urls": [
-    "https://www.pharmnews.com/news/articleView.html?idxno=308839",
-    "https://it.chosun.com/news/articleView.html?idxno=3000000003071",
     "https://www.asiatoday.co.kr/kn/view.php?key=20261210010004103",
     "https://www.news1.kr/world/international-economy/6383329",
     "https://www.medipana.com/news/articleView.html?idxno=423435",
@@ -2420,11 +2418,11 @@
     "https://www.starnewskorea.com/sports/2026/12/11/2026121119582954435",
     "https://www.newscj.com/news/articleView.html?idxno=3456854",
     "https://www.energy-news.co.kr/news/articleView.html?idxno=230557",
-    "http://www.inews24.com/view/2036659"
+    "http://www.inews24.com/view/2036659",
+    "https://www.obsnews.co.kr/news/articleView.html?idxno=1546848",
+    "https://www.newsis.com/view/NISX20261211_0003906114"
    ],
    "seen_titles": [
-    "[게임리포트]35분50초25점11리바운드,“역시라건아는아직살아...",
-    "'선투자'에'선검증'더했다...제약바이오신약협업다각화",
     "통신비낮추겠다더니…장기고객할인혜택뒷걸음",
     "삼성물산,30년만에광주行…공사비2조원대",
     "[속보]필라델피아반도체지수4.69%급락…마이크론3.97%↓·SK하닉ADR...",
@@ -3922,10 +3920,12 @@
     "[포토]허웅-허훈'안봐도작전캐치'",
     "두산家5세박상수·박상우,나란히상무승진",
     "주유소기름값30주연속내려…휘발유-1.2원,경유-0.6원↓",
-    "'해동기술상'문혁수LG이노텍사장\"부품넘어글로벌솔루션기업으로..."
+    "'해동기술상'문혁수LG이노텍사장\"부품넘어글로벌솔루션기업으로...",
+    "[비즈투데이]SK하이닉스,말레이시아에후공정거점추진",
+    "\"삼전닉스절대팔지마라\"…3억날려본전문가의조언"
    ],
    "initialized": true,
-   "last_run": "2026-12-11T20:05:26.084039+09:00"
+   "last_run": "2026-12-11T20:10:27.230134+09:00"
   }
  },
  "press_names": {
