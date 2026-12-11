@@ -4,14 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-11T08:45:28.042140+09:00",
-     "어르신에 SK바사 전달 지역 방한용품 취약"
-    ],
-    [
-     "2026-12-11T08:45:28.042140+09:00",
-     "롯데케미칼 에스디바이오 DL 엔켐 한화솔루션"
-    ],
-    [
      "2026-12-11T08:50:35.087531+09:00",
      "삼전닉스 있다 호재도 불안에 중국발 흔들리는"
     ],
@@ -938,13 +930,21 @@
     [
      "2026-12-11T14:45:27.251817+09:00",
      "폭락 사태 번다 두발 뻗고 이것 사야 코스피"
+    ],
+    [
+     "2026-12-11T14:50:25.989911+09:00",
+     "융합 인공지능 인프라 가속 6G 미래 대전환 통신"
+    ],
+    [
+     "2026-12-11T14:50:25.989911+09:00",
+     "씨에스윈드 서비스주 반등 SK오션플랜트 여력 하방 에너지장비 압력"
+    ],
+    [
+     "2026-12-11T14:50:25.989911+09:00",
+     "분산원장 펄스 토큰화 쓴다 증권가 합종연횡 한투증권도 앞두고"
     ]
    ],
    "seen_urls": [
-    "https://www.aitimes.com/news/articleView.html?idxno=218306",
-    "https://www.businessplus.kr/news/articleView.html?idxno=121272",
-    "https://mhnse.com/news/articleView.html?idxno=1732261",
-    "https://www.news1.kr/industry/general-industry/6382601",
     "https://www.koreaherald.com/article/10965731",
     "https://it.chosun.com/news/articleView.html?idxno=3000000003076",
     "https://www.sisajournal-e.com/news/articleView.html?idxno=425700",
@@ -2440,13 +2440,13 @@
     "https://www.topstarnews.net/news/articleView.html?idxno=16298911",
     "https://www.koit.co.kr/news/articleView.html?idxno=210402",
     "https://view.asiae.co.kr/article/2026121108362807579",
-    "https://www.joongang.co.kr/article/25486762"
+    "https://www.joongang.co.kr/article/25486762",
+    "https://www.hidomin.com/news/articleView.html?idxno=733400",
+    "https://www.koit.co.kr/news/articleView.html?idxno=210364",
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513399",
+    "https://news.einfomax.co.kr/news/articleView.html?idxno=4449211"
    ],
    "seen_titles": [
-    "삼성전자·SK하이닉스부터현대차·LG·두산까지…엔비디아,한국산업계...",
-    "[SK석화리밸런싱]①인천석화매각추진…변수는6000억영구채",
-    "다음달부터토스서SBI저축은행·12개증권사자동이체막힌다",
-    "'AI비서'가대신건전화…이용자편의뒤에놓인수신자피해",
     "AI활용과학문제해결겨루는'ASK2027'참가팀모집",
     "[금융권이모저모]미래에셋증권,금융AI국제학술대회논문7편채택外",
     "최정,구자욱308억초대형계약에\"처음엔안믿어…엄청난효과있을...",
@@ -3942,10 +3942,14 @@
     "프로농구오늘(11일)경기일정…SKVSKCC,중계채널→현재순위",
     "전국민500만명AI도전…일상속활용확산",
     "투자전문가채상욱\"삼전닉스,버티면전원주처럼행복한결과\"",
-    "“코스피또폭락사태올것…‘이것’사야두발뻗고7%번다”"
+    "“코스피또폭락사태올것…‘이것’사야두발뻗고7%번다”",
+    "닷츠이어뮤즈·듀엣까지…외산AI에이전트한국상륙러시",
+    "6G·인공지능융합가속…미래통신인프라대전환",
+    "에너지장비·서비스주하방압력…씨에스윈드·SK오션플랜트반등여력...",
+    "한투증권도'펄스'분산원장쓴다…토큰화앞두고증권가합종연횡"
    ],
    "initialized": true,
-   "last_run": "2026-12-11T14:45:27.251817+09:00"
+   "last_run": "2026-12-11T14:50:25.989911+09:00"
   }
  },
  "press_names": {
