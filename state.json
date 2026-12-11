@@ -4,14 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-12T01:45:27.930489+09:00",
-     "자금난 데이터센터 코스피 우려 하락"
-    ],
-    [
-     "2026-12-12T01:45:27.930489+09:00",
-     "414점 예상 정시 의대 서울대 합격선 하락 10점"
-    ],
-    [
      "2026-12-12T02:10:26.737708+09:00",
      "좌완 SSG 보상금은 4억 보상 최대어 구자욱 선수는 FA 박시후"
     ],
@@ -254,10 +246,13 @@
     [
      "2026-12-12T07:40:35.144933+09:00",
      "내려앉히며 KCC 7위로 3위 복귀하니 바로 안영준 톨렌티노"
+    ],
+    [
+     "2026-12-12T07:50:25.749368+09:00",
+     "한국 증시 인도 서버용 갈랐다 공급망이 대만 메모리"
     ]
    ],
    "seen_urls": [
-    "https://www.financialpost.co.kr/news/articleView.html?idxno=306242",
     "https://www.newstopkorea.com/ko-kr/articles/49658",
     "https://economist.co.kr/article/view/ecn202612110001",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513228",
@@ -1756,10 +1751,10 @@
     "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065565102335778",
     "https://www.stnsports.co.kr/news/articleView.html?idxno=326590",
     "https://www.thesportstimes.co.kr/news/articleView.html?idxno=378321",
-    "https://dgmbc.com/NewsArticle/878523"
+    "https://dgmbc.com/NewsArticle/878523",
+    "https://www.g-enews.com/view.php?ud=202612120719243314fbbec65dfb_1"
    ],
    "seen_titles": [
-    "다가오는'피지컬AI'시대…SK하이닉스,'풀라인업메모리'승부수",
     "뉴욕증시,AI자금난·추가긴축우려에약세…3%안팎급락",
     "인핸스,AI에이전트운영체제‘에이전트OSV1’GS인증1등급획득",
     "\"중국발공급과잉걱정덜었다\"...삼전·하이닉스,메모리가격주도권...",
@@ -3258,10 +3253,11 @@
     "뉴욕증시반도체4.24%급반등·유가77달러선추락…국내증시반도체·...",
     "SK,신인고찬유가동점깨고톨렌티노가3점포...KCC에87-81승리",
     "'톨렌티노·안영준복귀하니바로단독3위'SK,KCC7위로내려앉히며...",
-    "구자욱보낸삼성라이온즈의선택,좌완박시후…타자보다투수,젊은..."
+    "구자욱보낸삼성라이온즈의선택,좌완박시후…타자보다투수,젊은...",
+    "AI서버용메모리공급망이갈랐다…대만39%·한국30%뛸때인도증시..."
    ],
    "initialized": true,
-   "last_run": "2026-12-12T07:45:25.939773+09:00"
+   "last_run": "2026-12-12T07:50:25.749368+09:00"
   }
  },
  "press_names": {
