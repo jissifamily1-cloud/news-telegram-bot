@@ -869,10 +869,6 @@
     ]
    ],
    "seen_urls": [
-    "https://www.newsis.com/view/NISX20261210_0003902968",
-    "https://www.mediapen.com/news/view/1144038",
-    "https://www.fnnews.com/news/202612110623104903",
-    "https://biz.newdaily.co.kr/site/data/html/2026/12/11/2026121150005.html",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513171",
     "https://www.news1.kr/world/international-economy/6383338",
     "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065562283310515",
@@ -2368,13 +2364,13 @@
     "https://www.starnewskorea.com/sports/2026/12/11/2026121120232522145",
     "https://www.starnewskorea.com/sports/2026/12/11/2026121120323252021",
     "https://www.starnewskorea.com/sports/2026/12/11/2026121120300336908",
-    "http://www.biztribune.co.kr/news/articleView.html?idxno=364240"
+    "http://www.biztribune.co.kr/news/articleView.html?idxno=364240",
+    "https://www.starnewskorea.com/sports/2026/12/11/2026121120334785711",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889385&plink=ORI&cooper=NAVER",
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513552",
+    "https://imnews.imbc.com/replay/2026/nwdesk/article/6872826_37004.html"
    ],
    "seen_titles": [
-    "\"주식은일찍팔고집은못샀다\"…부자들도놓친자산증식기회",
-    "[美증시]엔스케일충격·금리우려에3대지수급락…반도체·빅테크주...",
-    "반도체다음은로봇주?…전문가가내다본내년투자기회",
-    "'근원CPI+AI자금난'더블악재美증시강타…나스닥3.03%,반도체지...",
     "베라루빈부터달라진다…SK하이닉스·이수페타시스눈여겨보자",
     "[뉴욕마감]AI자금난·추가긴축공포에급락…다우3.13%↓",
     "[메가이슈]나스닥23시간개막첫주성적표…엇갈린서학개미수급과...",
@@ -3870,10 +3866,14 @@
     "[포토]힉스,킹제치고에어덩크슛",
     "[포토]허훈,4쿼터동점3점슛",
     "[포토]허훈,태극의힘으로",
-    "현대해상,한국교통안전공단과자동차보험서비스개발추진맞손"
+    "현대해상,한국교통안전공단과자동차보험서비스개발추진맞손",
+    "[포토]클린샷허훈'또다시동점'",
+    "코스피전업종이하락했다…외국인투매에도로5천피",
+    "삼성자산운용,반도체특별배당반영...커버드콜ETF분배금확대",
+    "또'검은금요일'‥AI센터'돈가뭄'에휘청"
    ],
    "initialized": true,
-   "last_run": "2026-12-11T20:35:31.524419+09:00"
+   "last_run": "2026-12-11T20:40:27.902784+09:00"
   }
  },
  "press_names": {
