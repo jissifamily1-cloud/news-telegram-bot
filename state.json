@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-11T18:20:27.495751+09:00",
-     "11월엔 팔고 외국인 닉스 12월 산다 팔았는데 삼전"
-    ],
-    [
      "2026-12-11T18:25:24.859541+09:00",
      "인생 전한 아들에게 강방천이 다가서라 투자원칙 공포스러울"
     ],
@@ -266,11 +262,17 @@
     [
      "2026-12-12T00:15:29.945556+09:00",
      "나스닥 반도체 매수에 뉴욕증시 출발 반발 상승"
+    ],
+    [
+     "2026-12-12T00:20:34.571736+09:00",
+     "한라캐스트 회전율 유비벨록스"
+    ],
+    [
+     "2026-12-12T00:20:34.571736+09:00",
+     "버핏과 오랑우탄"
     ]
    ],
    "seen_urls": [
-    "https://www.ddaily.co.kr/page/view/2026121018090627902",
-    "https://www.sportsworldi.com/newsView/20261210512136",
     "https://biz.newdaily.co.kr/site/data/html/2026/12/11/2026121150025.html",
     "https://biz.sbs.co.kr/article_hub/20000352127?division=NAVER",
     "https://www.news1.kr/local/gwangju-jeonnam/6383118",
@@ -1768,11 +1770,11 @@
     "https://www.newsverse.kr/news/articleView.html?idxno=12222",
     "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102158",
     "https://www.spotvnews.co.kr/news/articleView.html?idxno=1024855",
-    "https://www.newsian.co.kr/news/articleView.html?idxno=103089"
+    "https://www.newsian.co.kr/news/articleView.html?idxno=103089",
+    "http://www.kjdaily.com/article.php?aid=1797002008695185276",
+    "https://www.hankyung.com/article/2026121151861"
    ],
    "seen_titles": [
-    "경쟁너머핵심공급사로…엘앤에프,하이니켈·LFP투트랙가속",
-    "한끗차이울고웃는혼전…당찬막내들이반갑다[한국스포츠레저공...",
     "[속보]연준추가긴축·AI자금난이중고…뉴욕증시3%대급락,삼전...",
     "뉴욕증시,추가긴축경계감·AI투자불안에3%대급락",
     "호남반도체하수재이용시설지하화검토…지상엔데이터센터구상",
@@ -3270,10 +3272,12 @@
     "[오늘의경제뉴스]AI거품론·증시급락에도'없어서못파는'기판·해...",
     "[k1.told]포옛이어벤투까지품었다...승부수던진전북,성적과흥행...",
     "'구자욱보상선수'박시후는박진만픽?\"잘쓸수있을듯\"…타자보단...",
-    "뉴욕증시,반도체반발매수에상승출발…나스닥0.31%↑"
+    "뉴욕증시,반도체반발매수에상승출발…나스닥0.31%↑",
+    "유비벨록스회전율54.2%…한라캐스트32.4%",
+    "[최정봉의호모인베스티쿠스]버핏과오랑우탄"
    ],
    "initialized": true,
-   "last_run": "2026-12-12T00:15:29.945556+09:00"
+   "last_run": "2026-12-12T00:20:34.571736+09:00"
   }
  },
  "press_names": {
