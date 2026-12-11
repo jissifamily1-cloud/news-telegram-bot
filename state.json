@@ -250,10 +250,13 @@
     [
      "2026-12-12T07:50:25.749368+09:00",
      "한국 증시 인도 서버용 갈랐다 공급망이 대만 메모리"
+    ],
+    [
+     "2026-12-12T08:00:44.291226+09:00",
+     "접었다 1만피 장미빛 7000피도"
     ]
    ],
    "seen_urls": [
-    "https://economist.co.kr/article/view/ecn202612110001",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513228",
     "https://www.hankookilbo.com/news/article/A2026121108140003934?did=NA",
     "https://www.the-today.com/news/articleView.html?idxno=94931",
@@ -1752,10 +1755,10 @@
     "https://www.thesportstimes.co.kr/news/articleView.html?idxno=378321",
     "https://dgmbc.com/NewsArticle/878523",
     "https://www.g-enews.com/view.php?ud=202612120719243314fbbec65dfb_1",
-    "https://www.gukjenews.com/news/articleView.html?idxno=3779906"
+    "https://www.gukjenews.com/news/articleView.html?idxno=3779906",
+    "https://www.dt.co.kr/article/12100220"
    ],
    "seen_titles": [
-    "인핸스,AI에이전트운영체제‘에이전트OSV1’GS인증1등급획득",
     "\"중국발공급과잉걱정덜었다\"...삼전·하이닉스,메모리가격주도권...",
     "이재용장남이지호,UAE아크부대복무자원...내년11월까지통역장교...",
     "수사시한D-19…최태원빠진노태우비자금수사(1부)",
@@ -3254,10 +3257,11 @@
     "'톨렌티노·안영준복귀하니바로단독3위'SK,KCC7위로내려앉히며...",
     "구자욱보낸삼성라이온즈의선택,좌완박시후…타자보다투수,젊은...",
     "AI서버용메모리공급망이갈랐다…대만39%·한국30%뛸때인도증시...",
-    "반도체반등에나스닥1.09%상승,유가6%급락에다우는하락"
+    "반도체반등에나스닥1.09%상승,유가6%급락에다우는하락",
+    "‘1만피’는접었다…7000피도‘장미빛’"
    ],
    "initialized": true,
-   "last_run": "2026-12-12T07:55:21.130276+09:00"
+   "last_run": "2026-12-12T08:00:44.291226+09:00"
   }
  },
  "press_names": {
