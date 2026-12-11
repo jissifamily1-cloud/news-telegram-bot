@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-12T02:10:26.737708+09:00",
-     "좌완 SSG 보상금은 4억 보상 최대어 구자욱 선수는 FA 박시후"
-    ],
-    [
      "2026-12-12T04:05:28.307833+09:00",
      "담고 실적 밸류 로봇 위태 부담 오천피 코스피"
     ],
@@ -298,14 +294,17 @@
     [
      "2026-12-12T08:05:23.007141+09:00",
      "동반 부천FC 진출 성장 K리그1 후원도 첫해에 관중"
+    ],
+    [
+     "2026-12-12T08:10:27.021099+09:00",
+     "노태우 굴렸다면 버핏처럼 300억 워런 비자금"
+    ],
+    [
+     "2026-12-12T08:10:27.021099+09:00",
+     "강해지는 to Welcome My 잠실에서 마지막 HOME"
     ]
    ],
    "seen_urls": [
-    "https://www.cstimes.com/news/articleView.html?idxno=731575",
-    "https://www.thebigdata.co.kr/view.php?ud=2026121014501267470a47484cf8_23",
-    "http://www.newswatch.kr/news/articleView.html?idxno=82313",
-    "https://economist.co.kr/article/view/ecn202612100027",
-    "https://www.newspim.com/news/view/20261210001161",
     "https://edu.donga.com/news/articleView.html?idxno=114369",
     "https://www.newspost.kr/news/articleView.html?idxno=228247",
     "https://www.ajunews.com/view/20261211084753847",
@@ -1800,14 +1799,14 @@
     "http://www.psychiatricnews.net/news/articleView.html?idxno=36853",
     "https://news.bizwatch.co.kr/article/market/2026/12/11/0029",
     "https://view.asiae.co.kr/article/2026121110490323374",
-    "https://www.yna.co.kr/view/AKR20261210162400065?input=1195m"
+    "https://www.yna.co.kr/view/AKR20261210162400065?input=1195m",
+    "https://m.sports.naver.com/basketball/article/065/0000306010",
+    "https://www.jasm.co.kr/news/view/328095/?sc=Naver",
+    "https://www.newdaily.co.kr/site/data/html/2026/12/12/2026121250018.html",
+    "https://www.yna.co.kr/view/AKR20261211125200546?input=1195m",
+    "https://basketkorea.com/news/newsview.php?ncode=1065553720338962"
    ],
    "seen_titles": [
-    "SK하이닉스,말레이시아에범용메모리패키징거점짓는다",
-    "10년만에렌탈업'절대1강'오른코웨이...'매출5조·영업익1조'새...",
-    "[핫이슈]SK텔레콤,연말까지700여명규모희망퇴직완료",
-    "코스닥중소형주침체에공모철회속출…IPO시장급랭",
-    "[AI프리뷰]11일KBL서울SK-부산KCC전,홈승률75%SKvs3연승노리는...",
     "영주'트리븐가흥',중도금전액무이자적용…21일부터정당계약",
     "최태원'AI원팀'보폭맞춘다...SK에코플랜트,반도체·데이터센터승부...",
     "[개장시황]코스피,美증시급락여파에4%대하락…SK하이닉스6%↓",
@@ -3302,10 +3301,15 @@
     "음악치료,노년층수면의질향상에효과입증",
     "[ETF워치]출렁이는증시…파킹형몸집키우고커버드콜줄상장",
     "[칩톡]\"박리다매인줄알았는데\"…삼성·SK가떼어준일감에'귀한몸'...",
-    "부천FC,K리그1진출첫해에관중·후원도동반성장"
+    "부천FC,K리그1진출첫해에관중·후원도동반성장",
+    "‘51.7%’코트위KCC어시스트절반이상책임지는허훈,줄어든날엔...",
+    "마이크론,차량용저전력AI용D램샘플출하…주가6.6%급등",
+    "워니'더블더블'SK,KCC잡고'단독3위'",
+    "[글로컬]'노태우비자금300억'워런버핏처럼굴렸다면",
+    "[코트위힙합]‘WelcometoMyHOME’마지막잠실에서더강해지는SK"
    ],
    "initialized": true,
-   "last_run": "2026-12-12T08:05:23.007141+09:00"
+   "last_run": "2026-12-12T08:10:27.021099+09:00"
   }
  },
  "press_names": {
