@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-12T05:40:58.325559+09:00",
-     "한국 원산 부품 무역대표 자동차까지 정조준"
-    ],
-    [
      "2026-12-12T06:00:43.299880+09:00",
      "매출 낸드 YMTC 점유율은 주춤 물량 공세 HBF 초격차"
     ],
@@ -466,13 +462,17 @@
     [
      "2026-12-12T11:30:33.710511+09:00",
      "삼성 가격 검토설 축소 급락 낸드 증설 SK하이닉스"
+    ],
+    [
+     "2026-12-12T11:45:25.646675+09:00",
+     "데이터센터 삼전닉스에서 폭락장 증시 향한 안랩으로 주간 시선"
+    ],
+    [
+     "2026-12-12T11:45:25.646675+09:00",
+     "이별 마지막 선물 박시후였나 현금 삼성은 구자욱의 대신"
     ]
    ],
    "seen_urls": [
-    "https://www.youthdaily.co.kr/news/article.html?no=231076",
-    "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086481",
-    "https://www.smartbizn.com/news/articleView.html?idxno=162187",
-    "https://www.mt.co.kr/stock/2026/12/11/2026121109253453922",
     "https://dealsite.co.kr/articles/174498",
     "https://www.thepublic.kr/news/articleView.html?idxno=330968",
     "https://www.newsian.co.kr/news/articleView.html?idxno=103039",
@@ -1968,13 +1968,13 @@
     "https://www.mediatoday.co.kr/news/articleView.html?idxno=339038",
     "https://www.jnilbo.com/news/articleView.html?idxno=90000092582",
     "https://www.kpinews.kr/newsView/1065579599826710",
-    "https://www.dailian.co.kr/news/view/1726561/?sc=Naver"
+    "https://www.dailian.co.kr/news/view/1726561/?sc=Naver",
+    "https://www.starnewskorea.com/sports/2026/12/12/2026121209285164857",
+    "https://www.koreareport.co.kr/news/articleView.html?idxno=55854",
+    "https://www.thescoop.co.kr/news/articleView.html?idxno=312630",
+    "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003293712&CMPT_CD=P0010"
    ],
    "seen_titles": [
-    "유가증권시장'매도사이드카'…코스피\"4%대내림세출발\"",
-    "코스피4%급락5120선밀려매도사이드카발동",
-    "뉴욕증시급락충격에코스피'매도사이드카'발동",
-    "AI반도체또'흔들'…전자장비株장초반약세",
     "[제약+]알지노믹스,아론티어와AI리보핵산치료제개발협약外",
     "나라곳간은825조원으로커졌는데,왜경기도살림은더빠듯해졌나",
     "스포츠역사상가장키가큰선수는농구선수아닌'2m45cm'배구선수",
@@ -3470,10 +3470,14 @@
     "구글에서많이쓴검색어'오디세이''홍명보''제미나이'",
     "신가동재개발29일시공사선정…호남첫래미안관심",
     "낸드가격한주새20%급락…삼성·SK하이닉스증설축소검토설",
-    "마이크론,차량용LPDDR6샘플출하…주가6.6%반등"
+    "마이크론,차량용LPDDR6샘플출하…주가6.6%반등",
+    "'현금5억대신ERA6.17좌완'삼성이부진했던박시후택한이유,이승...",
+    "뉴욕증시,반도체주반등에나스닥1.1%상승",
+    "'AI데이터센터'발폭락장…삼전닉스에서안랩으로향한시선[주간증시...",
+    "구자욱의마지막이별선물,삼성은왜현금대신박시후였나"
    ],
    "initialized": true,
-   "last_run": "2026-12-12T11:40:26.421980+09:00"
+   "last_run": "2026-12-12T11:45:25.646675+09:00"
   }
  },
  "press_names": {
