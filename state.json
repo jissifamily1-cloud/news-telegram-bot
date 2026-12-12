@@ -202,12 +202,21 @@
     [
      "2026-12-12T15:05:22.607869+09:00",
      "패션과 안경 동시 출시 만남 삼성 빅테크의"
+    ],
+    [
+     "2026-12-12T15:45:24.990659+09:00",
+     "주가 코스피는 반등 외인 7조에 브로드컴"
+    ],
+    [
+     "2026-12-12T15:45:24.990659+09:00",
+     "연내 피클 네이버 출시 에이전트 뮤즈 버드 맞대결"
+    ],
+    [
+     "2026-12-12T15:45:24.990659+09:00",
+     "갔나 5배 수출 성장의 어디로 과실은"
     ]
    ],
    "seen_urls": [
-    "https://biz.newdaily.co.kr/site/data/html/2026/12/11/2026121150059.html",
-    "https://www.metroseoul.co.kr/article/20261211500042",
-    "https://news.einfomax.co.kr/news/articleView.html?idxno=4449131",
     "https://www.news1.kr/finance/general-stock/6383559",
     "https://www.yna.co.kr/view/AKR20261211046300008?input=1195m",
     "https://www.ppss.kr/news/articleView.html?idxno=326066",
@@ -1704,12 +1713,12 @@
     "https://www.wolyo.co.kr/news/articleView.html?idxno=322043",
     "https://www.hankyung.com/article/2026121148396",
     "https://news.bizwatch.co.kr/article/industry/2026/12/11/0010",
-    "https://www.spotvnews.co.kr/news/articleView.html?idxno=1024937"
+    "https://www.spotvnews.co.kr/news/articleView.html?idxno=1024937",
+    "http://coinreaders.com/278230",
+    "https://www.gokorea.kr/news/articleView.html?idxno=889051",
+    "https://www.seoulfn.com/news/articleView.html?idxno=645575"
    ],
    "seen_titles": [
-    "추가긴축·AI데이터센터중단여파에코스피도5100선급락…삼전닉스...",
-    "코스피개장직후‘매도사이드카’...올해만35번째",
-    "美물가충격에코스피매도사이드카…4%가까이급락(상보)",
     "코스피4%하락,매도사이드카…美긴축·AI투자우려[개장시황]",
     "[특징주]美긴축·AI부채우려에삼전4.9%·닉스6.3%급락출발",
     "코스피4%대급락,매도사이드카발동…美AI자금난·긴축우려에증시...",
@@ -3206,10 +3215,13 @@
     "\"자전거타는펠리컨그려줘\"요청에모티프·KTAI는엉망진창,LG엑사...",
     "110조증발한ETF시장…상장폐지몰린'이상품'[이수의ETF줌인]",
     "패션과빅테크의만남…삼성AI안경한·미동시출시",
-    "\"갑작스럽게작별인사드립니다\"삼성이찍은구자욱보상선수,이렇게..."
+    "\"갑작스럽게작별인사드립니다\"삼성이찍은구자욱보상선수,이렇게...",
+    "[서학개미레이더]브로드컴주가8.7%반등…코스피는외인2.7조에털...",
+    "네이버,AI에이전트'버드'연내출시…'피클·뮤즈'와맞대결",
+    "[OECD가입30년下]수출5.5배···성장의과실은어디로갔나"
    ],
    "initialized": true,
-   "last_run": "2026-12-12T15:40:28.093317+09:00"
+   "last_run": "2026-12-12T15:45:24.990659+09:00"
   }
  },
  "press_names": {
