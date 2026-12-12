@@ -102,11 +102,17 @@
     [
      "2026-12-13T06:15:31.610324+09:00",
      "코스피 반도체 수급 데이터센터 흔든 자금난 향방은"
+    ],
+    [
+     "2026-12-13T06:20:23.226754+09:00",
+     "최근 주춤했지만 최단기간 순매수 100조 14개월간 개인 ETF"
+    ],
+    [
+     "2026-12-13T06:20:23.226754+09:00",
+     "경기 오늘의 13일"
     ]
    ],
    "seen_urls": [
-    "http://www.dailypop.kr/news/articleView.html?idxno=105669",
-    "http://www.4th.kr/news/articleView.html?idxno=2123956",
     "http://www.smedaily.co.kr/news/articleView.html?idxno=367380",
     "http://www.smarttimes.co.kr/news/articleView.html?idxno=51389",
     "https://www.koreareport.co.kr/news/articleView.html?idxno=55813",
@@ -1604,11 +1610,11 @@
     "https://www.yna.co.kr/view/AKR20261211048400003?input=1195m",
     "https://www.yna.co.kr/view/AKR20261212023700008?input=1195m",
     "https://www.kbmaeil.com/article/20261213500012",
-    "https://www.g-enews.com/view.php?ud=202612130542527342fbbec65dfb_1"
+    "https://www.g-enews.com/view.php?ud=202612130542527342fbbec65dfb_1",
+    "https://www.yna.co.kr/view/AKR20261212031200008?input=1195m",
+    "https://www.yna.co.kr/view/AKR20261212019300007?input=1195m"
    ],
    "seen_titles": [
-    "SKT·노타,A.XK2전문가모듈20%줄여…자체평가서첫응답시간17.2...",
-    "AI,공급망관리패러다임바꾼다…기업전체수익성최적화",
     "AI자금난우려에코스피5170대로긴축부담까지…SK하이닉스7%↓",
     "미래에셋운용,'TIGER200커버드콜액티브'첫분배금지급…분배율2%",
     "TIGER200커버드콜액티브,첫분배금188원",
@@ -3106,10 +3112,12 @@
     "삼성갤럭시,대한민국100대브랜드16년연속1위",
     "삼전닉스시총비중,7개월만에최저…반도체회복언제?",
     "5000선턱걸이코스피…美반도체반등에되살아날까",
-    "코스피5.36%흔든AI데이터센터자금난…반도체수급향방은"
+    "코스피5.36%흔든AI데이터센터자금난…반도체수급향방은",
+    "ETF최근주춤했지만…개인,14개월간'최단기간100조'순매수",
+    "◇오늘의경기(13일)"
    ],
    "initialized": true,
-   "last_run": "2026-12-13T06:15:31.610324+09:00"
+   "last_run": "2026-12-13T06:20:23.226754+09:00"
   }
  },
  "press_names": {
