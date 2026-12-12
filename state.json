@@ -250,15 +250,17 @@
     [
      "2026-12-13T08:50:26.314255+09:00",
      "Pacific Straight Second hynix Wins Year for Semiconductor Asia Award"
+    ],
+    [
+     "2026-12-13T08:55:20.941975+09:00",
+     "증시 여의도 신고가 경신 내년 네덜란드서 바라본 아시아 어려워"
+    ],
+    [
+     "2026-12-13T08:55:20.941975+09:00",
+     "수상 어워즈 연속 SK하이닉스 2년 GSA 세계반도체연맹"
     ]
    ],
    "seen_urls": [
-    "https://www.etoday.co.kr/news/view/2659819",
-    "http://www.srtimes.kr/news/articleView.html?idxno=220060",
-    "https://www.ytn.co.kr/_ln/0104_202612111041224929",
-    "https://www.enetnews.co.kr/news/articleView.html?idxno=57375",
-    "http://www.4th.kr/news/articleView.html?idxno=2123965",
-    "https://www.kbsm.net/news/view.php?idx=545558",
     "https://www.pointdaily.co.kr/news/articleView.html?idxno=329657",
     "https://www.viva100.com/article/20261211500062",
     "http://www.segyebiz.com/newsView/20261211506071?OutUrl=naver",
@@ -1752,15 +1754,15 @@
     "http://www.yonhapnewstv.co.kr/news/MYH202612130843127Qz",
     "http://coinreaders.com/278300",
     "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094265",
-    "https://econotimes.com/SK-hynix-Wins-Asia-Pacific-Semiconductor-Award-for-Second-Straight-Year-1786053"
+    "https://econotimes.com/SK-hynix-Wins-Asia-Pacific-Semiconductor-Award-for-Second-Straight-Year-1786053",
+    "https://www.ziksir.com/news/articleView.html?idxno=156760",
+    "https://www.itdaily.kr/news/articleView.html?idxno=243641",
+    "http://www.econonews.co.kr/news/articleView.html?idxno=448573",
+    "https://www.dt.co.kr/article/12100271",
+    "https://www.mk.co.kr/article/12232760",
+    "http://www.popcornnews.net/news/articleView.html?idxno=143871"
    ],
    "seen_titles": [
-    "[특징주]코스피200편입株급락⋯대덕전자·가온전선7~8%↓",
-    "[핸드볼H리그]SK호크스,하남시청29-19꺾고개막2연승",
-    "AI투자불안에반도체고점우려",
-    "'제33기소방간부후보생선발시험원서접수'진행···영어과목,검정...",
-    "건설업계AI혁신…현장전문가가AI개발자로",
-    "국립경국대학교산학협력단,경북안동바이오산업인재양성성과공유...",
     "미래에셋,'TIGER200커버드콜액티브'첫분배금지급",
     "[장중시황]외국인·기관1조5000억원대순매도⋯코스피4%대급락",
     "SK바이오사이언스,직접만든‘방한용품’지역어르신께기부",
@@ -3254,10 +3256,16 @@
     "연말'산타랠리'올까…AI불안·美긴축에안갯속",
     "[서학개미생존공식]오라클부도확률29%…서학개미인버스로갈아탔...",
     "강북구,공중케이블정비4년연속최고등급…우수사업자표창",
-    "SKhynixWinsAsia-PacificSemiconductorAwardforSecondStraightYe"
+    "SKhynixWinsAsia-PacificSemiconductorAwardforSecondStraightYe",
+    "SK하이닉스,GSA'우수아시아태평양반도체기업상'2년연속수상",
+    "SKT,세계적AI학회서잇단연구성과…초개인화추천기술경쟁력입증",
+    "SKT,초개인화AI추천기술논문국제학회잇따라채택",
+    "고점대비반토막난삼전닉스…코스피시총비중45%붕괴",
+    "네덜란드서바라본아시아증시…“내년신고가경신어려워”[여의도...",
+    "SK하이닉스,美세계반도체연맹(GSA)어워즈2년연속수상"
    ],
    "initialized": true,
-   "last_run": "2026-12-13T08:50:26.314255+09:00"
+   "last_run": "2026-12-13T08:55:20.941975+09:00"
   }
  },
  "press_names": {
