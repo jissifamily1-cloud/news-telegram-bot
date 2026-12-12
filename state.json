@@ -386,11 +386,17 @@
     [
      "2026-12-12T09:50:28.134325+09:00",
      "환율 반도체 달러 에서 끌어내리는 페트로 반도"
+    ],
+    [
+     "2026-12-12T09:55:22.319226+09:00",
+     "3위 승리 부산KCC와 끝에 등극 접전 서울SK"
+    ],
+    [
+     "2026-12-12T09:55:22.319226+09:00",
+     "모두의 잇단 출격 비서 상륙"
     ]
    ],
    "seen_urls": [
-    "https://www.mt.co.kr/stock/2026/12/11/2026121109061232683",
-    "https://www.jemin.com/news/articleView.html?idxno=851256",
     "https://www.mt.co.kr/stock/2026/12/11/2026121109125167356",
     "https://www.kfenews.co.kr/news/articleView.html?idxno=669832",
     "http://www.popcornnews.net/news/articleView.html?idxno=143742",
@@ -1888,11 +1894,11 @@
     "https://www.topstarnews.net/news/articleView.html?idxno=16299400",
     "https://www.globale.co.kr/news/articleView.html?idxno=42207",
     "https://www.thepublic.kr/news/articleView.html?idxno=330898",
-    "https://www.thepublic.kr/news/articleView.html?idxno=331153"
+    "https://www.thepublic.kr/news/articleView.html?idxno=331153",
+    "https://www.jbnews.com/news/articleView.html?idxno=1518197",
+    "http://www.yonhapnewstv.co.kr/news/MYH20261212095038v9c"
    ],
    "seen_titles": [
-    "美증시급락에'S7'우수수…17만전자·177만닉스로'뚝'",
-    "코스피4.01%폭락…214포인트추락하며5,200선붕괴",
     "코스피장초반4%대급락하면서매도사이드카",
     "코스피,5130선급락…AI산업불안여파",
     "삼성자산운용,삼성전자·SK하이닉스특별배당더해12월분배금확대",
@@ -3390,10 +3396,12 @@
     "챗GPTGPT-6.3·메타뮤즈…AI가사람대신일하는시대열렸다",
     "뉴욕증시,유가7%대급락·반도체급등에혼조",
     "SK텔레콤,노타와협업해독자AI모델'A.XK2'추론효율고도화",
-    "[집중분석]'페트로달러'에서'반도체달러'로…환율끌어내리는반도..."
+    "[집중분석]'페트로달러'에서'반도체달러'로…환율끌어내리는반도...",
+    "서울SK,부산KCC와접전끝에87-81승리…단독3위등극",
+    "AI비서잇단상륙…'모두의AI'도곧출격"
    ],
    "initialized": true,
-   "last_run": "2026-12-12T09:50:28.134325+09:00"
+   "last_run": "2026-12-12T09:55:22.319226+09:00"
   }
  },
  "press_names": {
