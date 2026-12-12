@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-12T09:50:28.134325+09:00",
-     "환율 반도체 달러 에서 끌어내리는 페트로 반도"
-    ],
-    [
      "2026-12-12T09:55:22.319226+09:00",
      "3위 승리 부산KCC와 끝에 등극 접전 서울SK"
     ],
@@ -218,12 +214,21 @@
     [
      "2026-12-12T15:50:25.695232+09:00",
      "임대 SK하이닉스에 선언 GPU 삼성전자 영향은 미칠 젠슨"
+    ],
+    [
+     "2026-12-12T15:55:20.036100+09:00",
+     "25점 현대모비스 LG 성공 꺾고 굿윈 시즌 연승 폭발"
+    ],
+    [
+     "2026-12-12T15:55:20.036100+09:00",
+     "IB들 7천피 1만피 전망 한다 줄하향 글로벌 는커녕 장담"
+    ],
+    [
+     "2026-12-12T15:55:20.036100+09:00",
+     "수출 대중 책임 현직 상무 반도체 공방 장관 장비"
     ]
    ],
    "seen_urls": [
-    "https://www.ppss.kr/news/articleView.html?idxno=326066",
-    "https://www.itdaily.kr/news/articleView.html?idxno=243611",
-    "https://bizhankook.com/articles/choi-tae-won-roh-so-young-divorce.html",
     "http://www.inews24.com/view/2036348",
     "http://www.newsdream.kr/news/articleView.html?idxno=124182",
     "https://www.ajunews.com/view/20261211091508016",
@@ -1720,12 +1725,12 @@
     "https://www.gokorea.kr/news/articleView.html?idxno=889051",
     "https://www.seoulfn.com/news/articleView.html?idxno=645575",
     "https://www.yna.co.kr/view/AKR20261212037000007?input=1195m",
-    "https://www.topstarnews.net/news/articleView.html?idxno=16299547"
+    "https://www.topstarnews.net/news/articleView.html?idxno=16299547",
+    "http://www.rookie.co.kr/news/articleView.html?idxno=132216",
+    "https://www.kyeonggi.com/article/20261212580099",
+    "https://www.viva100.com/article/20261212500171"
    ],
    "seen_titles": [
-    "코스피4%대급락,매도사이드카발동…美AI자금난·긴축우려에증시...",
-    "네이버페이로스타벅스QR결제…20%할인·포인트적립",
-    "'그룹후계구도에도영향'최태원-노소영이혼소송어떻게되나",
     "코스피'5100선'위태⋯美긴축·AI자금난에4%급락",
     "SK어스온,10년간독거노인돌봄공로보건복지부장관표창수상",
     "환율,美증시급락에1330원대진입…AI자금난·추가긴축우려",
@@ -3222,10 +3227,13 @@
     "네이버,AI에이전트'버드'연내출시…'피클·뮤즈'와맞대결",
     "[OECD가입30년下]수출5.5배···성장의과실은어디로갔나",
     "인천도시공사,핸드볼H리그서충남도청꺾고첫승리",
-    "젠슨황GPU임대선언…삼성전자·SK하이닉스에미칠영향은?"
+    "젠슨황GPU임대선언…삼성전자·SK하이닉스에미칠영향은?",
+    "굿윈25점폭발!LG,현대모비스꺾고시즌첫연승성공",
+    "‘1만피’는커녕‘7천피’도장담못한다?…글로벌IB들전망줄하향",
+    "전·현직미상무장관반도체·장비대중수출책임공방"
    ],
    "initialized": true,
-   "last_run": "2026-12-12T15:50:25.695232+09:00"
+   "last_run": "2026-12-12T15:55:20.036100+09:00"
   }
  },
  "press_names": {
