@@ -130,12 +130,21 @@
     [
      "2026-12-12T21:05:30.463824+09:00",
      "기술에서 미래는 제조 트럼프 시작된다 칩의"
+    ],
+    [
+     "2026-12-12T21:25:20.250248+09:00",
+     "승자일까 에이전트 전쟁 안의 누가"
+    ],
+    [
+     "2026-12-12T21:25:20.250248+09:00",
+     "기각 즉각 국힘 대법원장 충돌 여야 탄핵 놓고"
+    ],
+    [
+     "2026-12-12T21:25:20.250248+09:00",
+     "96경 2년간 최근 젊은 삼성 잃은 좌완 거포 대신 택했다 외야 구자욱"
     ]
    ],
    "seen_urls": [
-    "https://biz.newdaily.co.kr/site/data/html/2026/12/11/2026121150074.html",
-    "https://news.tvchosun.com/site/data/html_dir/2026/12/11/2026121190104.html",
-    "https://www.dailian.co.kr/news/view/1726138/?sc=Naver",
     "https://www.moneystorm.kr/news/articleView.html?idxno=9439",
     "https://www.sentv.co.kr/article/view/sentv202612110050",
     "https://www.dailybrief.co.kr/news/articleView.html?idxno=7565",
@@ -1632,12 +1641,12 @@
     "https://view.asiae.co.kr/article/2026121220434407643",
     "https://www.newspim.com/news/view/20261212000114",
     "https://www.mfgkr.com/news/articleView.html?idxno=28591",
-    "https://www.mfgkr.com/news/articleView.html?idxno=28589"
+    "https://www.mfgkr.com/news/articleView.html?idxno=28589",
+    "https://zdnet.co.kr/view/?no=20261212212202",
+    "https://www.ajunews.com/view/20261212205257992",
+    "http://www.spochoo.com/news/articleView.html?idxno=132933"
    ],
    "seen_titles": [
-    "코스피200·코스닥150정기변경…효성·대덕전자등신규편입주'차익...",
-    "[티조챗]김희영7억목걸이,英다이애나95억드레스…유명인패션이...",
-    "FOMC후폭풍에AI우려까지…매도사이드카코스피,3%대하락세[시황]",
     "SK바이오사이언스,임직원50명'온(溫)기나눔'…지역어르신에방한용...",
     "SK바이오사이언스,인천취약계층어르신에방한용품지원",
     "이재용회장장남,중동아크부대파병자원'눈길'",
@@ -3134,10 +3143,13 @@
     "李대통령\"'모두의AI'는우리모두의아이…함께잘키워가자\"",
     "[H리그]'10시즌왕조'두산리빋딩,하남시청에27-23승",
     "한국진출30주년앞둔트럼프,반도체장비서비스인력늘린다-③",
-    "트럼프\"AI칩의미래는제조기술에서시작된다\"-①"
+    "트럼프\"AI칩의미래는제조기술에서시작된다\"-①",
+    "[안광섭AI진테제]손안의에이전트전쟁,누가승자일까",
+    "[오늘의뉴스종합]대법원장탄핵놓고여야충돌…국힘\"즉각기각\"·...",
+    "구자욱잃은삼성,외야거포대신젊은좌완택했다…'최근2년간96경..."
    ],
    "initialized": true,
-   "last_run": "2026-12-12T21:20:25.303659+09:00"
+   "last_run": "2026-12-12T21:25:20.250248+09:00"
   }
  },
  "press_names": {
