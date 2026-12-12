@@ -406,11 +406,13 @@
     [
      "2026-12-12T12:05:20.331379+09:00",
      "누가 전기 하나 부담해야 비용을 쓰는 AI가"
+    ],
+    [
+     "2026-12-12T12:20:25.783464+09:00",
+     "로봇 네오오토 솔트룩스 강세"
     ]
    ],
    "seen_urls": [
-    "http://www.medical-tribune.co.kr/news/articleView.html?idxno=216296",
-    "https://www.newsworks.co.kr/news/articleView.html?idxno=906350",
     "http://www.newsprime.co.kr/news/article.html?no=758803",
     "https://www.ddaily.co.kr/page/view/2026121109144087117",
     "https://kpenews.com/View.aspx?No=4353512",
@@ -1908,11 +1910,11 @@
     "http://www.newsprime.co.kr/news/article.html?no=758967",
     "https://www.ekn.kr/web/view.php?key=20261212027102127",
     "http://www.4th.kr/news/articleView.html?idxno=2124034",
-    "https://www.newscj.com/news/articleView.html?idxno=3456915"
+    "https://www.newscj.com/news/articleView.html?idxno=3456915",
+    "http://www.kjdaily.com/article.php?aid=1797045400695186276",
+    "http://www.kjdaily.com/article.php?aid=1797045397695187276"
    ],
    "seen_titles": [
-    "SK바사,어르신에방한용품전달",
-    "코스피,美증시급락에5100선후퇴…35번째매도사이드카발동",
     "코스피,美증시급락여파에'5200선붕괴'…매도사이드카발동",
     "SK바이오사이언스,인천지역취약계층어르신에방한용품전달",
     "뉴욕발충격에반도체‘와르르’..코스피3.95%급락출발",
@@ -3410,10 +3412,12 @@
     "[해외시황]뉴욕증시,반도체株반발매수세유입에'혼조'…나스닥1.0...",
     "“산타랠리어렵다”…AI반도체株급등에도불안한이유[머니+]",
     "[4th리포트]AI가쓰는전기…누가비용을부담해야하나",
-    "[농구]SK,KCC87-81잡고단독3위…돌아온톨렌티노·안영준활약"
+    "[농구]SK,KCC87-81잡고단독3위…돌아온톨렌티노·안영준활약",
+    "삼성전자·SK하이닉스주간거래대금33.2조…36%감소",
+    "솔트룩스49.88%·네오오토46.76%↑…AI·로봇株강세"
    ],
    "initialized": true,
-   "last_run": "2026-12-12T12:15:36.113204+09:00"
+   "last_run": "2026-12-12T12:20:25.783464+09:00"
   }
  },
  "press_names": {
