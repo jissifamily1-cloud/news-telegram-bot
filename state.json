@@ -246,12 +246,21 @@
     [
      "2026-12-14T05:05:23.890716+09:00",
      "웃픈 부른 대신 매출 헛일만 늘었다 직장인의 강요가 하루"
+    ],
+    [
+     "2026-12-14T05:10:28.046044+09:00",
+     "에너지 인재 현장형 반도체 키운다 실무교육으로 특성화"
+    ],
+    [
+     "2026-12-14T05:10:28.046044+09:00",
+     "삼성 공조 메드텍 육성 실행 꺼낸 에이전틱 알아서 로봇"
+    ],
+    [
+     "2026-12-14T05:10:28.046044+09:00",
+     "비트코인 공포 3만 추락하나 달러까지 양자 넘는"
     ]
    ],
    "seen_urls": [
-    "https://www.hankookilbo.com/news/article/A2026121111230005790?did=NA",
-    "https://zdnet.co.kr/view/?no=20261210175715",
-    "https://www.nocutnews.co.kr/news/6620667",
     "http://www.newstomato.com/ReadNews.aspx?no=1323882&inflow=N",
     "https://www.hani.co.kr/arti/economy/marketing/1291654.html",
     "https://www.ytn.co.kr/_ln/0103_202612111720114741",
@@ -1748,12 +1757,12 @@
     "https://www.joongang.co.kr/article/25487208",
     "https://www.dt.co.kr/article/12100408",
     "https://www.joongang.co.kr/article/25487195",
-    "https://www.joongang.co.kr/article/25487199"
+    "https://www.joongang.co.kr/article/25487199",
+    "https://www.seoul.co.kr/news/plan/2026/12/14/20261214022002?wlog_tag3=naver",
+    "https://www.seoul.co.kr/news/economy/industry/2026/12/14/20261214031001?wlog_tag3=naver",
+    "https://www.seoul.co.kr/news/economy/finance/2026/12/14/20261214029002?wlog_tag3=naver"
    ],
    "seen_titles": [
-    "두산그룹,신규상무26명선임…박상수·박상우지주부문발령",
-    "美AI투자불안에전업종'휘청'…검은금요일맞은코스피",
-    "\"빅테크버티는데왜세금쓰나\"...'모두의AI'가필요한이유",
     "'가습기살균제'SK케미칼·애경전대표무죄…\"인과관계입증부족\"",
     "AI자금난공포에코스피5%급락",
     "두산총수일가박상수·박상우나란히상무승진…재벌가5세로는처음",
@@ -3250,10 +3259,13 @@
     "[단독]36세AI임원등판…10대그룹7곳,AI못쓰면승진못한다",
     "넷플릭스타고세계로…서울시‘해치’전세계안방간다",
     "면접자도도망친‘여관옥상’회사,이젠삼성전자가찾는다",
-    "매출대신헛일만늘었다…AI강요가부른직장인의‘웃픈’하루"
+    "매출대신헛일만늘었다…AI강요가부른직장인의‘웃픈’하루",
+    "AI·에너지·반도체특성화…실무교육으로‘현장형인재’키운다",
+    "알아서실행‘에이전틱AI’꺼낸삼성…로봇·공조·메드텍육성",
+    "‘양자공포’못넘는비트코인…3만달러까지추락하나"
    ],
    "initialized": true,
-   "last_run": "2026-12-14T05:05:23.890716+09:00"
+   "last_run": "2026-12-14T05:10:28.046044+09:00"
   }
  },
  "press_names": {
