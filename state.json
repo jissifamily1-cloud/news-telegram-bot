@@ -401,8 +401,6 @@
     ]
    ],
    "seen_urls": [
-    "http://www.babytimes.co.kr/news/articleView.html?idxno=74995",
-    "https://www.cbci.co.kr/news/articleView.html?idxno=635450",
     "https://www.e-science.co.kr/news/articleView.html?idxno=142056",
     "https://www.mk.co.kr/article/12231800",
     "https://www.edaily.co.kr/News/Read?newsId=02505926645677536&mediaCodeNo=257",
@@ -1900,11 +1898,11 @@
     "http://www.inews24.com/view/2036747",
     "https://www.it-b.co.kr/news/articleView.html?idxno=91106",
     "https://www.topstarnews.net/news/articleView.html?idxno=16299815",
-    "https://www.globale.co.kr/news/articleView.html?idxno=42221"
+    "https://www.globale.co.kr/news/articleView.html?idxno=42221",
+    "http://www.inews24.com/view/2036751",
+    "https://biz.sbs.co.kr/article_hub/20000352413?division=NAVER"
    ],
    "seen_titles": [
-    "미국증시3%안팎하락에코스피4%이상급락'외국인-기관쌍매도'",
-    "손해보험관련주일제히하락…현대해상·삼성화재코스피약세에촉각",
     "네이버페이,스타벅스QR결제부터SK주유소포인트적립까지",
     "Samsung,SKhynixtoamass$272bninsurplusfunds:BOK",
     "디아이티,SK하이닉스에479억원반도체장비공급…작년매출의44.4%",
@@ -3402,10 +3400,12 @@
     "SK하이닉스,GSA어워즈'우수아태반도체기업상'2년연속수상",
     "SKT,글로벌AI학회서잇따라초개인화AI추천기술논문채택",
     "코스피5000선위기…지수반등해도레버리지ETF손실남는이유",
-    "개인정보유출왜반복되나···데이터집중·AI저비용공격·사후제..."
+    "개인정보유출왜반복되나···데이터집중·AI저비용공격·사후제...",
+    "SK하이닉스HBM점유율44%로하락…삼성전자35%로추격",
+    "삼전닉스시총,코스피절반이하로…7개월만에최저"
    ],
    "initialized": true,
-   "last_run": "2026-12-13T10:25:19.430319+09:00"
+   "last_run": "2026-12-13T10:30:34.513976+09:00"
   }
  },
  "press_names": {
