@@ -546,14 +546,13 @@
     [
      "2026-12-13T16:10:30.862883+09:00",
      "엔비디아 추론 가고 뒤집을 5대장 온다"
+    ],
+    [
+     "2026-12-13T16:15:25.028899+09:00",
+     "추격하는 문유현"
     ]
    ],
    "seen_urls": [
-    "https://en.yna.co.kr/view/AEN20261211006900320?input=2106m",
-    "https://www.newspim.com/news/view/20261211000810",
-    "https://www.seoul.co.kr/news/society/2026/12/11/20261211500188?wlog_tag3=naver",
-    "https://www.insight.co.kr/news/585835",
-    "http://www.newsdream.kr/news/articleView.html?idxno=124262",
     "http://www.iminju.net/news/articleView.html?idxno=174009",
     "https://www.straightnews.co.kr/news/articleView.html?idxno=317540",
     "https://www.news1.kr/photos/8259808",
@@ -2048,14 +2047,14 @@
     "https://www.news1.kr/photos/8261186",
     "https://www.jemin.com/news/articleView.html?idxno=851636",
     "https://www.news1.kr/photos/8261183",
-    "https://www.mk.co.kr/article/12232897"
+    "https://www.mk.co.kr/article/12232897",
+    "https://m.sports.naver.com/basketball/article/065/0000306113",
+    "https://www.dailian.co.kr/news/view/1726738/?sc=Naver",
+    "https://www.kukinews.com/article/view/kuk202612130032?mtm_campaign=naver",
+    "http://www.breaknews.com/1259487",
+    "https://www.news1.kr/photos/8261187"
    ],
    "seen_titles": [
-    "KOSPI200ClosingPriceList-4",
-    "증시호황뒤실적급랭…증권사,내년수익원재구조화정조준",
-    "‘가습기살균제’SK케미칼·애경산업전대표,파기환송심서무죄",
-    "'가습기살균제'SK케미칼·애경전대표들,파기환송심서또무죄",
-    "외인2.4조팔자에코스피'뚝'…5000선후퇴마감",
     "코스피,외국인2조7000억원매도에5%대급락…5000선위협",
     "[속보]'Again'블랙프라이데이...코스피5.36%급락",
     "코스피,5%급락…다시휘청이는국내증시",
@@ -3550,10 +3549,15 @@
     "선두정관정저지한SK나이츠…승리의포호",
     "SK하이닉스2배레버리지ETF의추락…1,300%폭등뒤80%넘게붕괴",
     "승리후기뻐하는SK나이츠",
-    "엔비디아가고…AI판뒤집을추론5대장온다"
+    "엔비디아가고…AI판뒤집을추론5대장온다",
+    "1Q출발강조했던KT,한번더17점차뒤집기는불가능했다",
+    "삼성전자,SK하이닉스턱밑까지추격…HBM점유율격차33%p→9%p",
+    "치열한HBM왕좌쟁탈전…삼성전자,1위SK하이닉스격차1년새33→9%p",
+    "SKT,'AI추천기술'연구성과..클릭률·구매전환율50%↑",
+    "추격하는문유현"
    ],
    "initialized": true,
-   "last_run": "2026-12-13T16:10:30.862883+09:00"
+   "last_run": "2026-12-13T16:15:25.028899+09:00"
   }
  },
  "press_names": {
