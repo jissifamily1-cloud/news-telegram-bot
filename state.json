@@ -474,10 +474,13 @@
     [
      "2026-12-13T15:10:28.211524+09:00",
      "대결 치열한"
+    ],
+    [
+     "2026-12-13T15:20:24.146072+09:00",
+     "오라클 마이크론에 쏠린 코스피 버티기"
     ]
    ],
    "seen_urls": [
-    "https://biz.heraldcorp.com/article/10966464",
     "https://www.etoday.co.kr/news/view/2659897",
     "https://www.wikileaks-kr.org/news/articleView.html?idxno=196171",
     "https://www.chosun.com/economy/tech_it/2026/12/11/LFWAUTRS7NFWPBQFCRJORTNXDE/",
@@ -1976,10 +1979,10 @@
     "http://www.osen.co.kr/article/G1112922818",
     "http://www.osen.co.kr/article/G1112922814",
     "https://news.einfomax.co.kr/news/articleView.html?idxno=4449343",
-    "http://www.hansbiz.co.kr/news/articleView.html?idxno=893423"
+    "http://www.hansbiz.co.kr/news/articleView.html?idxno=893423",
+    "https://www.ebn.co.kr/news/articleView.html?idxno=1734476"
    ],
    "seen_titles": [
-    "‘韓AI상장기업’376곳이나되는데…왜반도체만돈을벌까[머니뭐니...",
     "신현송한은총재-최태원회장,'AI시대지속성장'해법찾는다",
     "[WIKI리얼]8호선도보5분성남금광동첫타자,남한산성역한신더휴...",
     "TSMC잡으려다中에잡힐판…위기의삼성파운드리",
@@ -3478,10 +3481,11 @@
     "[사진]안영준,'막아도소용없어'",
     "[사진]문유현,'이건반칙이야'",
     "삼성전자,HBM점유율35%로상승…SK하이닉스와격차9%p로축소",
-    "HBM주도권경쟁본격화…SK하이닉스·삼성전자격차축소"
+    "HBM주도권경쟁본격화…SK하이닉스·삼성전자격차축소",
+    "[주간증시전망]코스피5000버티기…오라클·마이크론에쏠린눈"
    ],
    "initialized": true,
-   "last_run": "2026-12-13T15:15:33.811621+09:00"
+   "last_run": "2026-12-13T15:20:24.146072+09:00"
   }
  },
  "press_names": {
