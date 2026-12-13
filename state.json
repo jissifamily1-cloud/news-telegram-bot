@@ -194,10 +194,13 @@
     [
      "2026-12-14T02:10:25.425525+09:00",
      "Creative Center for Portfolio Startup Economy Innovation Gangwon"
+    ],
+    [
+     "2026-12-14T02:15:26.749514+09:00",
+     "36GB 이은 HBM4E 메모리 HBM4 2연속 SK하이닉스 12단 GSA도 48GB 차세대"
     ]
    ],
    "seen_urls": [
-    "https://www.techm.kr/news/articleView.html?idxno=158279",
     "https://www.mediawatch.kr/news/article.html?no=262113",
     "http://www.thevaluenews.co.kr/news/view.php?idx=204316",
     "https://www.financialpost.co.kr/news/articleView.html?idxno=306451",
@@ -1696,10 +1699,10 @@
     "https://www.ytn.co.kr/_ln/0104_202612140157322883",
     "https://www.jnilbo.com/news/articleView.html?idxno=90000092902",
     "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8737487",
-    "https://magazine.hankyung.com/job-joy/article/202612147062d"
+    "https://magazine.hankyung.com/job-joy/article/202612147062d",
+    "https://www.jemin.com/news/articleView.html?idxno=851743"
    ],
    "seen_titles": [
-    "[증권투데이]예탁결제원,증권대행홈페이지해킹…주주63명개인정보...",
     "AI에이전트가모델수십번호출...기술기업들\"비용줄이세요\"",
     "[증시인싸잇]코스피5%대폭락...외국인기관투매에‘검은금요일...",
     "[더밸류브리핑]오늘의운용사소식...삼성자산운용·미래에셋자산운용...",
@@ -3198,10 +3201,11 @@
     "트럼프행정부,이번엔\"바이든행정부,한국반도체기업들의중국생...",
     "5%대급락한코스피,이번주반등할까…오라클·마이크론실적이반등...",
     "미국무역대표“바이든정부,중국서한국기업의칩생산확충방치”",
-    "[2026GangwonCenterforCreativeEconomy&InnovationPortfolioStar"
+    "[2026GangwonCenterforCreativeEconomy&InnovationPortfolioStar",
+    "SK하이닉스HBM4E12단48GB…36GBHBM4이은차세대메모리,GSA도2연속..."
    ],
    "initialized": true,
-   "last_run": "2026-12-14T02:10:25.425525+09:00"
+   "last_run": "2026-12-14T02:15:26.749514+09:00"
   }
  },
  "press_names": {
