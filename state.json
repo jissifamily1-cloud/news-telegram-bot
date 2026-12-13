@@ -582,13 +582,17 @@
     [
      "2026-12-14T07:40:26.084961+09:00",
      "삼전 시총 낙폭 반등 축소 SK하닉 일제 상위"
+    ],
+    [
+     "2026-12-14T07:45:26.026812+09:00",
+     "메모리 기대 삼전닉스 토큰 가격 급반등 수요 확대"
+    ],
+    [
+     "2026-12-14T07:45:26.026812+09:00",
+     "가계 본격화 대법원장 G20 헌재 마이애미 개막 탄핵심판"
     ]
    ],
    "seen_urls": [
-    "https://www.ytn.co.kr/_ln/0102_202612111837511658",
-    "https://news.tvchosun.com/site/data/html_dir/2026/12/11/2026121190259.html",
-    "https://www.chosun.com/economy/industry-company/2026/12/11/H2B3C5B7BNE27NHXF43D5J4YX4/",
-    "https://news.einfomax.co.kr/news/articleView.html?idxno=4449256",
     "https://www.jbnews.com/news/articleView.html?idxno=1518179",
     "https://www.sportsseoul.com/news/read/1655998",
     "https://magazine.hankyung.com/money/article/202612115275c",
@@ -2084,13 +2088,13 @@
     "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262265",
     "https://m.sports.naver.com/basketball/article/065/0000306156",
     "https://biz.sbs.co.kr/article_hub/20000352466?division=NAVER",
-    "https://www.etoday.co.kr/news/view/2660240"
+    "https://www.etoday.co.kr/news/view/2660240",
+    "https://www.hankyung.com/article/2026121472086",
+    "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005983201",
+    "https://www.hankyung.com/article/2026121472196",
+    "http://kor.theasian.asia/archives/425532"
    ],
    "seen_titles": [
-    "[프로야구]구자욱떠나보낸삼성,보상선수로좌완박시후지명",
-    "AI자금난·미긴축우려에코스피급락...매도사이드카발동",
-    "신현송한은총재\"집무실에호미갖다놔…선제대응한만큼재량확보...",
-    "최태원“AI시대엔한사람명함10장...9to6도옛말",
     "[외환-마감]롱스탑·네고나오자상승폭축소…1,320원대로복귀",
     "충북청년창업기업인한자리에…새도약다짐",
     "[공식]삼성,구자욱보상선수‘박시후’지명…25세젊은투수→왼손...",
@@ -3586,10 +3590,14 @@
     "[넥스트-샷]\"칩반등,축배들긴이르다\"···나스닥1%반등,이번엔...",
     "“손이5개라면형들모두에게…”단10초뛴막내가수건과물을손에...",
     "AI투자자금조달우려에급락…'산타랠리'멀어지나?[마켓프리뷰]",
-    "[전날애프터마켓]삼전·SK하닉낙폭축소…시총상위일제반등"
+    "[전날애프터마켓]삼전·SK하닉낙폭축소…시총상위일제반등",
+    "\"보안株,AI위협대응지원등에예산투입전망…산업의전환점\"-SK",
+    "세금상담·건강관리도척척…전국민무료비서'모두의AI'15일출시",
+    "\"AI토큰가격급반등…삼전닉스메모리수요확대기대\"",
+    "[오늘의신문]헌재대법원장탄핵심판본격화·마이애미G20개막·가계..."
    ],
    "initialized": true,
-   "last_run": "2026-12-14T07:40:26.084961+09:00"
+   "last_run": "2026-12-14T07:45:26.026812+09:00"
   }
  },
  "press_names": {
