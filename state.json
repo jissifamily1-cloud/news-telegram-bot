@@ -605,7 +605,6 @@
     ]
    ],
    "seen_urls": [
-    "https://www.edaily.co.kr/News/Read?newsId=03460406645677536&mediaCodeNo=257",
     "http://www.newsprime.co.kr/news/article.html?no=758918",
     "https://www.dailian.co.kr/news/view/1726441/?sc=Naver",
     "https://news.dealsitetv.com/articles/179951",
@@ -2104,10 +2103,10 @@
     "http://www.4th.kr/news/articleView.html?idxno=2124067",
     "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261214.22001004155",
     "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0600&key=20261214.22018004257",
-    "https://www.ccdailynews.com/news/articleView.html?idxno=2456171"
+    "https://www.ccdailynews.com/news/articleView.html?idxno=2456171",
+    "https://www.hankyung.com/article/2026121368677"
    ],
    "seen_titles": [
-    "삼성물산,광주신가동재개발연내수주가능…누적14.9조달성‘눈앞...",
     "스콘에이아이,‘컴업2026’에AI동시통역서비스제공…글로벌스타...",
     "SK해운닻내리고K-LNG새출항…2026송년작별의밤",
     "[프로필]박상수㈜두산상무",
@@ -3606,10 +3605,11 @@
     "﻿2030.12.15.모두의AI는?-한국의인공지능은망했다",
     "해수부이전1년…1171명이주로상권웃었다",
     "K리그114개팀‘슈퍼매치’부활…벤투사제대결",
-    "[조원기의재미있는한자풀이]자수성가(自手成家)"
+    "[조원기의재미있는한자풀이]자수성가(自手成家)",
+    "\"HBM=SK하이닉스였는데\"…삼성전자,점유율턱밑추격"
    ],
    "initialized": true,
-   "last_run": "2026-12-13T19:50:25.619427+09:00"
+   "last_run": "2026-12-13T19:55:20.604021+09:00"
   }
  },
  "press_names": {
