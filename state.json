@@ -4,14 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-13T18:10:31.818158+09:00",
-     "행정통합 실질적 경제효과 이어져야 투자 대규모"
-    ],
-    [
-     "2026-12-13T18:15:23.790650+09:00",
-     "가뭄 줄었다 거래도 손바뀜도 관심도 3중 코스피"
-    ],
-    [
      "2026-12-13T18:25:22.301115+09:00",
      "추천 SKT CIKM서 채택 논문 잇따라 초개인화 뉴립스"
     ],
@@ -270,13 +262,17 @@
     [
      "2026-12-14T00:10:26.536398+09:00",
      "친환경에너지터미널 부산항 경제성 의문"
+    ],
+    [
+     "2026-12-14T00:15:35.823457+09:00",
+     "점유율 40년 반도체 한국 1위 메모리 일본처"
+    ],
+    [
+     "2026-12-14T00:15:35.823457+09:00",
+     "실적에 랠리 살릴까 SK하이닉 불씨 뉴욕증시 산타 마이크론 삼성전자"
     ]
    ],
    "seen_urls": [
-    "http://www.segyebiz.com/newsView/20261211512702?OutUrl=naver",
-    "https://www.edaily.co.kr/News/Read?newsId=03660486645677536&mediaCodeNo=257",
-    "https://www.joongangenews.com/news/articleView.html?idxno=570648",
-    "https://dealsite.co.kr/articles/174542",
     "http://www.srtimes.kr/news/articleView.html?idxno=220142",
     "http://www.paxetv.com/news/articleView.html?idxno=289262",
     "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5235891",
@@ -1772,13 +1768,13 @@
     "http://www.kjdaily.com/article.php?aid=1797174353695189276",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513576",
     "https://www.ksilbo.co.kr/news/articleView.html?idxno=1075094",
-    "https://www.ksilbo.co.kr/news/articleView.html?idxno=1075100"
+    "https://www.ksilbo.co.kr/news/articleView.html?idxno=1075100",
+    "http://www.kjdaily.com/article.php?aid=1797174431695215276",
+    "https://byline.network/?p=9004111222631771",
+    "https://www.joongang.co.kr/article/25487173",
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513577"
    ],
    "seen_titles": [
-    "최태원,AI거품론일축…\"메모리수요계속늘것\"",
-    "‘가습기살균제’SK케미칼·애경前대표,파기환송심다시무죄",
-    "최태원SK회장,한국경제35개질문에답하다…'최태원의질문'출간",
-    "두산그룹오너가5세박상수·박상우,나란히상무승진...미래성장사업...",
     "두산5세1994년생동기박상수-박상우,상무승진",
     "두산오너가5세박상수·박상우,㈜두산상무승진…경영보폭확대",
     "두산그룹,상무26명선임…'오너5세'박상수·박상우전략라인합류",
@@ -3274,10 +3270,14 @@
     "한미반도체·NHNKCP등18종목14일공매도금지",
     "달러약세전환에돈몰리는내수·수입주…대한항공·한전실적턴어라...",
     "석유화학공단서유해물질누출하천유입",
-    "'부산항친환경에너지터미널'경제성의문"
+    "'부산항친환경에너지터미널'경제성의문",
+    "삼성전자·SK하이닉스시총비중44%대로추락…7개월만에최저",
+    "NHN클라우드해킹여파확산…페이코·티딜이어기아샵도정보유출",
+    "[부경호의미래를묻다]메모리반도체점유율1위한국…40년전일본처...",
+    "뉴욕증시산타랠리불씨살릴까…마이크론실적에삼성전자·SK하이닉..."
    ],
    "initialized": true,
-   "last_run": "2026-12-14T00:10:26.536398+09:00"
+   "last_run": "2026-12-14T00:15:35.823457+09:00"
   }
  },
  "press_names": {
