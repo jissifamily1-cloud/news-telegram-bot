@@ -4,18 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-13T17:10:26.070405+09:00",
-     "속속 돈으로 예금 삼전 정기예금 주식"
-    ],
-    [
-     "2026-12-13T17:10:26.070405+09:00",
-     "3개월간 UNIST 131억 지역자율 투입 시범사업"
-    ],
-    [
-     "2026-12-13T17:10:26.070405+09:00",
-     "SK하이닉스 아태 기업상 GSA어워즈 반도체"
-    ],
-    [
      "2026-12-13T17:20:26.143247+09:00",
      "국제학회서 적용 잇단 추천 큐어 SK텔레콤 기술 성과 구매"
     ],
@@ -281,13 +269,6 @@
     ]
    ],
    "seen_urls": [
-    "https://www.jasm.co.kr/news/view/328073/?sc=Naver",
-    "https://www.segye.com/newsView/20261211512410?OutUrl=naver",
-    "https://vop.co.kr/A00001698017.html",
-    "https://www.widedaily.com/news/articleView.html?idxno=306277",
-    "https://view.asiae.co.kr/article/2026121115515422938",
-    "https://www.mt.co.kr/industry/2026/12/11/2026121115011973677",
-    "http://www.newsroad.co.kr/news/articleView.html?idxno=69393",
     "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086574",
     "https://www.kukinews.com/article/view/kuk202612110155?mtm_campaign=naver",
     "https://econotimes.com/South-Korea-s-KOSPI-Falls-5-36-as-Asian-Markets-Sell-Off-1785644",
@@ -1780,16 +1761,16 @@
     "http://www.osen.co.kr/article/G1112923086",
     "http://www.osen.co.kr/article/G1112923088",
     "http://www.osen.co.kr/article/G1112923085",
-    "https://magazine.hankyung.com/job-joy/article/202612136986d"
+    "https://magazine.hankyung.com/job-joy/article/202612136986d",
+    "http://www.osen.co.kr/article/G1112923100",
+    "http://www.osen.co.kr/article/G1112923101",
+    "http://www.osen.co.kr/article/G1112923107",
+    "http://www.osen.co.kr/article/G1112923106",
+    "http://www.osen.co.kr/article/G1112923105",
+    "http://www.osen.co.kr/article/G1112923104",
+    "http://www.osen.co.kr/article/G1112923102"
    ],
    "seen_titles": [
-    "‘검은금요일’코스피,외국인2.7조매도폭탄에급락…5100선붕괴",
-    "두산그룹,오너5세박상수·박상우상무승진",
-    "코스피,허리필새없이또‘검은금요일’…외국인2.6조원순매도",
-    "삼성물산주거플랫폼‘홈닉’,도입건설사1년새2배늘어",
-    "'가습기살균제'SK케미칼·애경전대표등파기환송심서무죄선고…...",
-    "광주최대재개발신가동,29일시공사선정…‘래미안’확정되나",
-    "최태원\"AI수요무궁무진,메모리수요견조할수밖에없다\"",
     "배당금만늘리는게아니다…달라지는상장사의배당공식",
     "[SK역할추적]②최윤정그룹R&D지원·황용민AI사업…조동연독자...",
     "두산‘94년생’오너가5세나란히상무승진",
@@ -3282,10 +3263,17 @@
     "[사진]힉스,'높이가다르지?'",
     "[사진]변준형,'뚫는다'",
     "[사진]변준형,'림만바라봐'",
-    "[2026광운대학교산학협력단스타트업CEO]폐섬유를새로운섬유원료..."
+    "[2026광운대학교산학협력단스타트업CEO]폐섬유를새로운섬유원료...",
+    "[사진]치어리더박기량,'기분좋아지는응원'",
+    "[사진]치어리더박기량,'미소가아름다워'",
+    "[사진]치어리더박기량,'반짝반짝눈빛'",
+    "[사진]치어리더박기량,'아름다운미소'",
+    "[사진]치어리더박기량,'빛나는SK여신'",
+    "[사진]치어리더안혜지,'러블리금발'",
+    "[사진]치어리더안혜지,'귀여운미소'"
    ],
    "initialized": true,
-   "last_run": "2026-12-13T23:10:25.496146+09:00"
+   "last_run": "2026-12-13T23:15:27.291085+09:00"
   }
  },
  "press_names": {
