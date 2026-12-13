@@ -258,11 +258,13 @@
     [
      "2026-12-14T05:10:28.046044+09:00",
      "비트코인 공포 3만 추락하나 달러까지 양자 넘는"
+    ],
+    [
+     "2026-12-14T05:15:26.517108+09:00",
+     "지역화 마중물 부산 파격 이전 되길 해운기업 지원"
     ]
    ],
    "seen_urls": [
-    "http://www.newstomato.com/ReadNews.aspx?no=1323882&inflow=N",
-    "https://www.hani.co.kr/arti/economy/marketing/1291654.html",
     "https://www.ytn.co.kr/_ln/0103_202612111720114741",
     "https://www.etoday.co.kr/news/view/2659967",
     "https://www.econovill.com/news/articleView.html?idxno=760566",
@@ -1760,11 +1762,11 @@
     "https://www.joongang.co.kr/article/25487199",
     "https://www.seoul.co.kr/news/plan/2026/12/14/20261214022002?wlog_tag3=naver",
     "https://www.seoul.co.kr/news/economy/industry/2026/12/14/20261214031001?wlog_tag3=naver",
-    "https://www.seoul.co.kr/news/economy/finance/2026/12/14/20261214029002?wlog_tag3=naver"
+    "https://www.seoul.co.kr/news/economy/finance/2026/12/14/20261214029002?wlog_tag3=naver",
+    "https://view.asiae.co.kr/article/2026121405085702472",
+    "https://www.busan.com/view/busan/view.php?code=2026121317460533580"
    ],
    "seen_titles": [
-    "'가습기살균제'SK케미칼·애경전대표무죄…\"인과관계입증부족\"",
-    "AI자금난공포에코스피5%급락",
     "두산총수일가박상수·박상우나란히상무승진…재벌가5세로는처음",
     "'가습기살균제'SK케미칼·애경산업전대표파기환송심무죄",
     "최태원·신현송\"AI발반도체수요우상향지속⋯거버넌스혁신서둘러...",
@@ -3262,10 +3264,12 @@
     "매출대신헛일만늘었다…AI강요가부른직장인의‘웃픈’하루",
     "AI·에너지·반도체특성화…실무교육으로‘현장형인재’키운다",
     "알아서실행‘에이전틱AI’꺼낸삼성…로봇·공조·메드텍육성",
-    "‘양자공포’못넘는비트코인…3만달러까지추락하나"
+    "‘양자공포’못넘는비트코인…3만달러까지추락하나",
+    "USTR대표\"中생산능력확충방치\"…韓자동차이어반도체겨냥",
+    "[사설]부산이전해운기업파격지원,지역화마중물되길"
    ],
    "initialized": true,
-   "last_run": "2026-12-14T05:10:28.046044+09:00"
+   "last_run": "2026-12-14T05:15:26.517108+09:00"
   }
  },
  "press_names": {
