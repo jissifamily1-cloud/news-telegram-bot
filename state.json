@@ -162,10 +162,13 @@
     [
      "2026-12-14T04:10:28.275136+09:00",
      "생산 초래 기업 반도체 통제실패로 무역수장 바이든 확대"
+    ],
+    [
+     "2026-12-14T04:15:28.671864+09:00",
+     "모두의 AI와 과기정통부의 역할"
     ]
    ],
    "seen_urls": [
-    "https://www.busan.com/view/busan/view.php?code=2026121117124862331",
     "https://www.insightkorea.co.kr/news/articleView.html?idxno=261170",
     "https://www.seoulfn.com/news/articleView.html?idxno=645616",
     "https://www.segye.com/newsView/20261211512921?OutUrl=naver",
@@ -1664,10 +1667,10 @@
     "https://www.wolyo.co.kr/news/articleView.html?idxno=322071",
     "https://www.mt.co.kr/stock/2026/12/14/2026121319452223149",
     "https://news.sbs.co.kr/news/endPage.do?news_id=N1008890923&plink=ORI&cooper=NAVER",
-    "https://www.newsis.com/view/NISX20261214_0003907019"
+    "https://www.newsis.com/view/NISX20261214_0003907019",
+    "https://www.mt.co.kr/opinion/2026/12/14/2026121116492174098"
    ],
    "seen_titles": [
-    "최태원\"AI메모리수요앞으로도견조…GDP넘어포괄적성장고민해...",
     "‘가습기살균제’SK케미칼·애경전대표파기환송심무죄…“인과관...",
     "삼성이재용'해외M&A'vsSK최태원'국내증설'…엇갈린반도체투자",
     "네이버,AI에이전트'버드'출격···국내AI비서경쟁가열",
@@ -3166,10 +3169,11 @@
     "[글로벌주간브리핑]AI가빨아들인반도체,이젠자동차가비상",
     "데스틴파워,6m'테스트베드'시선압도…美고객사도반할만하네",
     "미무역대표\"바이든정부,중국서한국기업의칩생산확충방치\"",
-    "美무역수장\"바이든,반도체통제실패로韓기업中생산확대초래\""
+    "美무역수장\"바이든,반도체통제실패로韓기업中생산확대초래\"",
+    "[우보세]모두의AI와과기정통부의역할"
    ],
    "initialized": true,
-   "last_run": "2026-12-14T04:10:28.275136+09:00"
+   "last_run": "2026-12-14T04:15:28.671864+09:00"
   }
  },
  "press_names": {
