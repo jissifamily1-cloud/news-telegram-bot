@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-13T18:50:25.232893+09:00",
-     "로봇 6G 공개 성과 두뇌로 이통3사 핵심기술 통신망이"
-    ],
-    [
      "2026-12-13T19:00:49.148493+09:00",
      "먼저다 무료보다 모두의 신뢰가"
     ],
@@ -262,10 +258,13 @@
     [
      "2026-12-14T00:45:25.363082+09:00",
      "플라즈마 기반 반도"
+    ],
+    [
+     "2026-12-14T00:55:28.087750+09:00",
+     "Private 기반 IPFS"
     ]
    ],
    "seen_urls": [
-    "https://www.donga.com/news/Society/article/all/20261211/135184598/1",
     "https://www.asiaa.co.kr/news/articleView.html?idxno=275516",
     "https://www.spotvnews.co.kr/news/articleView.html?idxno=1024825",
     "http://www.inews24.com/view/2036602",
@@ -1764,10 +1763,10 @@
     "https://www.mydaily.co.kr/page/view/2026121317565616861",
     "https://magazine.hankyung.com/job-joy/article/202612147033d",
     "https://magazine.hankyung.com/job-joy/article/202612147031d",
-    "http://www.kjdaily.com/article.php?aid=1797176595695221276"
+    "http://www.kjdaily.com/article.php?aid=1797176595695221276",
+    "https://magazine.hankyung.com/job-joy/article/202612147037d"
    ],
    "seen_titles": [
-    "\"또다시악재\"…엔스케일공사중단에반도체株급락",
     "서울대의대413점-반도체학과390초반…정시합격선5~10점하락예상",
     "[A주간서머리]경제·산업계\"KB금융,계열사CEO도세대교체...이마트...",
     "[오피셜]수원삼성떠났던변성환감독,1년만에K리그복귀!충남아산...",
@@ -3266,10 +3265,11 @@
     "슈퍼루키'13점'활약은대단한데…감독도난색,3연속슛미스→또하...",
     "[2026강원창조경제혁신센터투자기업스타트업CEO]GPCR등막단백질에...",
     "[2026강원창조경제혁신센터투자기업스타트업CEO]플라즈마기반반도...",
-    "개인ETF14개월간101조원순매수…역대최단기간100조돌파"
+    "개인ETF14개월간101조원순매수…역대최단기간100조돌파",
+    "[2026강원창조경제혁신센터투자기업스타트업CEO]PrivateIPFS기반데..."
    ],
    "initialized": true,
-   "last_run": "2026-12-14T00:50:25.077293+09:00"
+   "last_run": "2026-12-14T00:55:28.087750+09:00"
   }
  },
  "press_names": {
