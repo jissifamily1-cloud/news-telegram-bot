@@ -270,11 +270,17 @@
     [
      "2026-12-14T05:35:29.507067+09:00",
      "앞선 지휘한 정관장 속에 빛난 레벨 패배 에너지 문유현"
+    ],
+    [
+     "2026-12-14T05:40:30.365875+09:00",
+     "한국 자동차에 삼성 기업은 포린트 헝가리 보조금 310억"
+    ],
+    [
+     "2026-12-14T05:40:30.365875+09:00",
+     "연구 결실 32년만에 교육 투자 대학평가"
     ]
    ],
    "seen_urls": [
-    "https://www.sportsseoul.com/news/read/1655984",
-    "http://www.srtimes.kr/news/articleView.html?idxno=220133",
     "https://www.huffingtonpost.kr/article/262868",
     "https://www.hankyung.com/article/2026121149627",
     "https://thetracker.co.kr/View.aspx?No=4354679",
@@ -1772,11 +1778,11 @@
     "https://www.the-today.com/news/articleView.html?idxno=95039",
     "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612140002&t=NN",
     "https://www.dt.co.kr/article/12100400",
-    "https://basketkorea.com/news/newsview.php?ncode=1065558663729371"
+    "https://basketkorea.com/news/newsview.php?ncode=1065558663729371",
+    "https://www.the-today.com/news/articleView.html?idxno=95040",
+    "https://www.joongang.co.kr/article/25487219"
    ],
    "seen_titles": [
-    "대법원장탄핵가결,‘준비만한계엄성명’",
-    "두산그룹오너5세박상수·박상우,나란히㈜두산상무승진…‘5세경...",
     "국내완성차업계,中CATL장착확대…\"가성비넘어실리택했다\"",
     "두산그룹오너5세경영수업본격화:회장박정원장남박상수·부회장...",
     "\"반도체,영업익90%쓸어담았다\"…AI기업'하드웨어쏠림'",
@@ -3274,10 +3280,12 @@
     "[단독]SK온이반차다음환경처분하한75억…공시순매출3881억포린...",
     "1년새격차'33→9%p로…삼성전자'무서운추격'에확줄었다",
     "급락코스피반등모색…SK하닉자사주종료·빅테크실적변수",
-    "정관장앞선지휘한문유현,패배속에빛난‘에너지레벨’"
+    "정관장앞선지휘한문유현,패배속에빛난‘에너지레벨’",
+    "[단독]헝가리보조금310억포린트,자동차에56%…한국기업은삼성하...",
+    "[2026평가우수대학]연구·교육투자결실…32년만에대학평가첫종..."
    ],
    "initialized": true,
-   "last_run": "2026-12-14T05:35:29.507067+09:00"
+   "last_run": "2026-12-14T05:40:30.365875+09:00"
   }
  },
  "press_names": {
