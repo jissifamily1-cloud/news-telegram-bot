@@ -322,11 +322,13 @@
     [
      "2026-12-13T09:10:26.838004+09:00",
      "개미 조정에도 100조원 담는 만에 사들였다 ETF 14개월 증시"
+    ],
+    [
+     "2026-12-13T09:15:25.068835+09:00",
+     "커지나 우려 메모리 피크아웃 급락 현물가 낸드"
     ]
    ],
    "seen_urls": [
-    "https://www.ezyeconomy.com/news/articleView.html?idxno=242765",
-    "https://www.etnews.com/20261211000087",
     "https://www.chosun.com/economy/tech_it/2026/12/11/OYYVALHQKNDCVH5TJE2BGAYABA/",
     "https://biz.heraldcorp.com/article/10966415",
     "https://www.newsis.com/view/NISX20261211_0003904875",
@@ -1824,11 +1826,11 @@
     "https://www.etoday.co.kr/news/view/2660099",
     "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722250",
     "https://www.newsis.com/view/NISX20261213_0003906600",
-    "https://www.edaily.co.kr/News/Read?newsId=01223446645678192&mediaCodeNo=257"
+    "https://www.edaily.co.kr/News/Read?newsId=01223446645678192&mediaCodeNo=257",
+    "https://www.thefairnews.co.kr/news/articleView.html?idxno=97448",
+    "https://news.einfomax.co.kr/news/articleView.html?idxno=4449316"
    ],
    "seen_titles": [
-    "[EZ시선]데스크칼럼_황정일/국내산업'살얼음판'인데…수출1조달러...",
-    "씽크풀,주식투자AI챗봇'AIPBPro'출시…투자자질질문에차트·표...",
     "젠슨황‘바람’이불러온AI반도체변화의바람...엔비디아,AI칩판...",
     "‘전국민AI페스티벌’개최…국민500만명,AI상상력뽐냈다",
     "정지선·말왕도AI와대결…AI경진대회에500만명몰렸다",
@@ -3326,10 +3328,12 @@
     "이용이력적어도맞춤추천…SKT,국제AI학회서기술력인정",
     "[증시전망]다시위태로운5000선...美빅테크실적발표주목",
     "이용이력없어도맞춤추천…SKT,국제AI학회논문발표",
-    "증시조정에도ETF담는개미…14개월만에100조원사들였다"
+    "증시조정에도ETF담는개미…14개월만에100조원사들였다",
+    "SK텔레콤,세계3대AI학회'NeurIPS'·'CIKM'잇단입성…초개인화추천...",
+    "낸드현물가한주새20%급락…메모리피크아웃우려커지나"
    ],
    "initialized": true,
-   "last_run": "2026-12-13T09:10:26.838004+09:00"
+   "last_run": "2026-12-13T09:15:25.068835+09:00"
   }
  },
  "press_names": {
