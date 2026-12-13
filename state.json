@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-13T17:30:41.427501+09:00",
-     "실트론 영토 두산 확장 소재 반도체 이어 유리기판 이번엔"
-    ],
-    [
      "2026-12-13T17:35:23.382461+09:00",
      "질주 선두 두산 무패"
     ],
@@ -262,11 +258,13 @@
     [
      "2026-12-13T23:30:35.608438+09:00",
      "AIDC 정보 뚫리자 700만 연쇄 해킹 진원지 유출"
+    ],
+    [
+     "2026-12-13T23:35:20.192393+09:00",
+     "GSA 기업상 2년 SK하이닉스 반도체 어워즈 태평양 연속 아시아 우수"
     ]
    ],
    "seen_urls": [
-    "http://www.finomy.com/news/articleView.html?idxno=269736",
-    "https://www.donga.com/news/Economy/article/all/20261211/135185093/1",
     "https://www.etoday.co.kr/news/view/2659974",
     "http://www.iminju.net/news/articleView.html?idxno=174021",
     "https://www.businesskorea.co.kr/news/articleView.html?idxno=283552",
@@ -1764,11 +1762,11 @@
     "http://www.osen.co.kr/article/G1112923109",
     "http://www.osen.co.kr/article/G1112923112",
     "https://magazine.hankyung.com/job-joy/article/202612137000d",
-    "https://www.donga.com/news/Opinion/article/all/20261213/135192685/2"
+    "https://www.donga.com/news/Opinion/article/all/20261213/135192685/2",
+    "https://www.apnews.kr/news/articleView.html?idxno=3054133",
+    "https://www.lcnews.co.kr/news/articleView.html?idxno=212995"
    ],
    "seen_titles": [
-    "두산그룹오너5세경영수업본격화…박상수·박상우,나란히상무승...",
-    "[증시in&put]코스피,AI투자우려에5%대하락···5100선하회",
     "두산오너가5세박상수·박상우,동시임원승진…나란히상무",
     "네이버,AI에이전트‘버드’연내출시추진",
     "두산그룹,오너가5세박상수·박상우나란히상무승진",
@@ -3266,10 +3264,12 @@
     "[사진]치어리더박기량,'인형미모'",
     "치어리더박기량,’기분좋아지는혜성응원’[O!SPORTS숏폼]",
     "[2026광운대학교산학협력단스타트업CEO]디자인과마케팅을바탕으...",
-    "[사설]한곳뚫리자700만명정보유출…연쇄해킹진원지된AIDC"
+    "[사설]한곳뚫리자700만명정보유출…연쇄해킹진원지된AIDC",
+    "SKT,세계최고권위학회서'초개인화AI'추천기술력잇단인정",
+    "SK하이닉스,'GSA어워즈'우수아시아태평양반도체기업상…2년연속"
    ],
    "initialized": true,
-   "last_run": "2026-12-13T23:30:35.608438+09:00"
+   "last_run": "2026-12-13T23:35:20.192393+09:00"
   }
  },
  "press_names": {
