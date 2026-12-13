@@ -574,12 +574,17 @@
     [
      "2026-12-14T07:35:22.901285+09:00",
      "축배 나스닥 반등 이번엔 이르다 들긴"
+    ],
+    [
+     "2026-12-14T07:40:26.084961+09:00",
+     "랠리 우려에 멀어지나 급락 AI투자 산타 자금조달"
+    ],
+    [
+     "2026-12-14T07:40:26.084961+09:00",
+     "삼전 시총 낙폭 반등 축소 SK하닉 일제 상위"
     ]
    ],
    "seen_urls": [
-    "https://www.sentv.co.kr/article/view/sentv202612110091",
-    "https://biz.heraldcorp.com/article/10966989",
-    "https://www.newspim.com/news/view/20261211001057",
     "https://www.ytn.co.kr/_ln/0102_202612111837511658",
     "https://news.tvchosun.com/site/data/html_dir/2026/12/11/2026121190259.html",
     "https://www.chosun.com/economy/industry-company/2026/12/11/H2B3C5B7BNE27NHXF43D5J4YX4/",
@@ -2076,12 +2081,12 @@
     "https://www.public25.com/news/articleView.html?idxno=60180",
     "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722284",
     "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722187",
-    "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262265"
+    "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262265",
+    "https://m.sports.naver.com/basketball/article/065/0000306156",
+    "https://biz.sbs.co.kr/article_hub/20000352466?division=NAVER",
+    "https://www.etoday.co.kr/news/view/2660240"
    ],
    "seen_titles": [
-    "SM그룹우오현의M&A본능…회생기업을성장의엔진으로",
-    "웨이퍼쏟아진다…SK하이닉스,후공정병목선제차단",
-    "‘주가누르기방지법,여기에투자해야!’더오를종목이있다…어디...",
     "[프로야구]구자욱떠나보낸삼성,보상선수로좌완박시후지명",
     "AI자금난·미긴축우려에코스피급락...매도사이드카발동",
     "신현송한은총재\"집무실에호미갖다놔…선제대응한만큼재량확보...",
@@ -3578,10 +3583,13 @@
     "[코스피·코스닥,대우건설S-Oil한화솔루션조원태태광산업계룡건설...",
     "[AI핫이슈]AI에이전트,차세대테크생태계로...합종연횡후끈",
     "빨라지는반도체팹발주시계...클린룸지나'서브팹'임박",
-    "[넥스트-샷]\"칩반등,축배들긴이르다\"···나스닥1%반등,이번엔..."
+    "[넥스트-샷]\"칩반등,축배들긴이르다\"···나스닥1%반등,이번엔...",
+    "“손이5개라면형들모두에게…”단10초뛴막내가수건과물을손에...",
+    "AI투자자금조달우려에급락…'산타랠리'멀어지나?[마켓프리뷰]",
+    "[전날애프터마켓]삼전·SK하닉낙폭축소…시총상위일제반등"
    ],
    "initialized": true,
-   "last_run": "2026-12-14T07:35:22.901285+09:00"
+   "last_run": "2026-12-14T07:40:26.084961+09:00"
   }
  },
  "press_names": {
