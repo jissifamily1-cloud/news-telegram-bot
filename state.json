@@ -581,9 +581,6 @@
     ]
    ],
    "seen_urls": [
-    "https://www.seoul.co.kr/news/economy/securities/2026/12/11/20261211500209?wlog_tag3=naver",
-    "https://www.daejonilbo.com/news/articleView.html?idxno=2320111",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889071&plink=ORI&cooper=NAVER",
     "https://www.getnews.co.kr/news/articleView.html?idxno=890435",
     "http://www.inews24.com/view/2036556",
     "https://www.livesnews.com/news/article.html?no=66969",
@@ -2080,12 +2077,12 @@
     "https://www.newspim.com/news/view/20261213000136",
     "https://www.knnews.co.kr/news/articleView.php?idxno=1557340",
     "https://www.mk.co.kr/article/12233042",
-    "https://www.mk.co.kr/article/12233048"
+    "https://www.mk.co.kr/article/12233048",
+    "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5236126",
+    "https://www.smartbizn.com/news/articleView.html?idxno=162308",
+    "https://www.hani.co.kr/arti/economy/marketing/1291787.html"
    ],
    "seen_titles": [
-    "[마감시황]코스피5,064.32마감…외국인·기관동반매도에5.36%급락",
-    "'검은금요일'코스피5.36%급락해5100선'붕괴'…코스닥도3%대↓",
-    "한국·일본·타이완동반급락…아시아증시'검은금요일'",
     "'AI비서'춘추전국시대…빅테크·네이버·카카오'총출동'",
     "신한금융,벤처직접투자70%AI집중⋯진옥동\"AX생존과제\"",
     "메인테크플랜트,인천·서산·송파취약계층에1,700만원규모연말나...",
@@ -3582,10 +3579,13 @@
     "전남광주,반도체·데이터센터·냉각장비집적…'AI산업'도약",
     "두산,무패선두질주",
     "中企\"우린발행꿈도못꿔\"…올해회사채조달고작2건뿐",
-    "\"내가놓친복지있어?\"…질문만하면지원금신청뚝딱"
+    "\"내가놓친복지있어?\"…질문만하면지원금신청뚝딱",
+    "삼성전자,HBM시장점유율급상승…SK하이닉스맹추격",
+    "'잠실원희'워니,김선형넘어SK팀통산최다득점신기록…\"외국선수...",
+    "삼성,하이닉스와HBM점유율격차1년만에한자릿수로"
    ],
    "initialized": true,
-   "last_run": "2026-12-13T17:35:23.382461+09:00"
+   "last_run": "2026-12-13T17:40:28.541591+09:00"
   }
  },
  "press_names": {
