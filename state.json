@@ -397,9 +397,6 @@
     ]
    ],
    "seen_urls": [
-    "https://biz.heraldcorp.com/article/10966660",
-    "https://news.tf.co.kr/read/economy/2399956.htm",
-    "https://dealsite.co.kr/articles/174506",
     "https://biz.heraldcorp.com/article/10966648",
     "https://m.sports.naver.com/basketball/article/065/0000305978",
     "https://www.newstnt.com/news/articleView.html?idxno=733630",
@@ -1896,12 +1893,12 @@
     "http://www.smedaily.co.kr/news/articleView.html?idxno=367451",
     "https://zdnet.co.kr/view/?no=20261210115007",
     "https://www.newsian.co.kr/news/articleView.html?idxno=103114",
-    "http://www.worktoday.co.kr/news/articleView.html?idxno=93687"
+    "http://www.worktoday.co.kr/news/articleView.html?idxno=93687",
+    "https://www.jeonmae.co.kr/news/articleView.html?idxno=1321691",
+    "https://www.etnews.com/20261213000039",
+    "https://www.fnnews.com/news/202612131001232321"
    ],
    "seen_titles": [
-    "AI비서‘춘추전국시대’…무한경쟁돌입",
-    "AI가만든음식은어떨까…과기정통부'전국민AI페스티벌'개막",
-    "엔비디아,GPU판매에서임대로…네이버·SKT촉각",
     "SK하닉,CXL칩으로메모리구축비용절감",
     "[JB프리뷰]‘2R6승2패’상승세탄KCC,부상병동SK상대로3연승도...",
     "동국대지원받은와이온랩,서울지역창업기업만남의장서중기부장관...",
@@ -3398,10 +3395,13 @@
     "'반도체의힘'달러강세에도원화강세",
     "5000만국민이키운다…'모두의AI'성공방정식",
     "[Biz포커스]SK하이닉스,GSA아시아·태평양우수반도체기업상2년연...",
-    "SK텔레콤,글로벌AI학회서추천기술잇단성과…초개인화서비스경..."
+    "SK텔레콤,글로벌AI학회서추천기술잇단성과…초개인화서비스경...",
+    "[오늘의일정]12월13일일요일스포츠경기",
+    "SK하이닉스,'GSA어워즈'아시아태평양부문2년연속수상",
+    "'AI메모리선도'SK하이닉스,'GSA어워즈'2년연속수상"
    ],
    "initialized": true,
-   "last_run": "2026-12-13T10:15:25.237718+09:00"
+   "last_run": "2026-12-13T10:20:26.894588+09:00"
   }
  },
  "press_names": {
