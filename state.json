@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-14T00:25:20.665391+09:00",
-     "대상 한국의경영대상 SK텔레콤 청년 LG유플러스 부문 고객경험"
-    ],
-    [
      "2026-12-14T00:35:26.521315+09:00",
      "찾는다 물색 투자처 CES 3년만에 먹거리 최재원"
     ],
@@ -374,11 +370,17 @@
     [
      "2026-12-14T06:20:27.988106+09:00",
      "15일 내일의 경기"
+    ],
+    [
+     "2026-12-14T06:25:22.292827+09:00",
+     "어디 있나 3주째 증안펀드 준비 재경부는"
+    ],
+    [
+     "2026-12-14T06:25:22.292827+09:00",
+     "휴대폰 먹통 사무실서 불량에 품질 통신"
     ]
    ],
    "seen_urls": [
-    "https://www.mt.co.kr/industry/2026/12/11/2026121117270828822",
-    "https://www.hankyung.com/article/2026121150731",
     "https://www.mk.co.kr/article/12232247",
     "http://www.inews24.com/view/2036638",
     "http://www.weeklytoday.com/news/articleView.html?idxno=805322",
@@ -1876,11 +1878,11 @@
     "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612140004&t=NN",
     "https://www.mk.co.kr/article/12233236",
     "https://www.thesportstimes.co.kr/news/articleView.html?idxno=378362",
-    "https://www.yna.co.kr/view/AKR20261213020500007?input=1195m"
+    "https://www.yna.co.kr/view/AKR20261213020500007?input=1195m",
+    "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612121554452390023",
+    "http://www.consumernews.co.kr/news/articleView.html?idxno=770335"
    ],
    "seen_titles": [
-    "3조넘게던진외국인…5천피또위태",
-    "기아샵고객90만명개인정보유출…차대·차량번호까지털렸다",
     "'가성비칩'에사활건빅테크…\"자체칩출하85%급증\"",
     "AI위기에짓눌린K반도체株…외국인5주만에순매도최대",
     "[프로필]박상우두산상무",
@@ -3378,10 +3380,12 @@
     "고점대비반토막삼전닉스…비명터진개미들에날아든뜻밖의전망",
     "“내가놓친복지있어?”질문하니지원금신청…모두의AI출시임박",
     "'자밀워니,김선형제치고구단통산최다득점자로올라서'SK,선두정...",
-    "◇내일의경기(15일)"
+    "◇내일의경기(15일)",
+    "증안펀드'준비중'3주째…재경부는어디있나",
+    "[소비자분쟁The50㊻]집·사무실서먹통된휴대폰…통신품질불량에..."
    ],
    "initialized": true,
-   "last_run": "2026-12-14T06:20:27.988106+09:00"
+   "last_run": "2026-12-14T06:25:22.292827+09:00"
   }
  },
  "press_names": {
