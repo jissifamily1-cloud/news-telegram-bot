@@ -450,13 +450,17 @@
     [
      "2026-12-13T11:10:32.735994+09:00",
      "선두 H리그 꺾고 하남시청 두산 도약"
+    ],
+    [
+     "2026-12-13T11:15:27.595966+09:00",
+     "일상 편리한 조금 모두의 홍보 정부 나서"
+    ],
+    [
+     "2026-12-13T11:15:27.595966+09:00",
+     "대한민국 AI산업 AI데이터센터 제조 반도체 첨단냉각장비 전남광주시"
     ]
    ],
    "seen_urls": [
-    "https://www.sedaily.com/article/20125565",
-    "https://www.job-post.co.kr/news/articleView.html?idxno=244580",
-    "https://www.hidomin.com/news/articleView.html?idxno=733362",
-    "https://www.medipana.com/news/articleView.html?idxno=423925",
     "http://www.the-biz.co.kr/news/articleView.html?idxno=733273",
     "https://zdnet.co.kr/view/?no=20261211114038",
     "https://www.topstarnews.net/news/articleView.html?idxno=16298814",
@@ -1952,13 +1956,13 @@
     "https://www.khan.co.kr/article/202612131104001",
     "http://www.yonhapnewstv.co.kr/news/MYH20261213110805Ntv",
     "https://www.news1.kr/local/gwangju-jeonnam/6384990",
-    "https://www.newscj.com/news/articleView.html?idxno=3457043"
+    "https://www.newscj.com/news/articleView.html?idxno=3457043",
+    "https://www.news1.kr/it-science/general-science/6384998",
+    "https://www.news1.kr/industry/general-industry/6385000",
+    "https://www.news1.kr/it-science/internet-platform/6385002",
+    "https://news.tf.co.kr/read/national/2400358.htm"
    ],
    "seen_titles": [
-    "상위1%,반도체급락에‘삼전닉스’집중매수[주식초고수는지금]",
-    "강북구,공중케이블정비4년연속최우수…통신사업자유공표창",
-    "美증시급락·AI투자불안에…코스피장중4%대추락,5100선위협",
-    "바이오약국제공동심사구체화…국내사해외허가영향주목",
     "[Biz&Law]SK넥실리스,유럽동박특허소송2라운드…항소3건병합",
     "배경훈부총리\"국민모두가AI활용해야진정한AI강국\"",
     "삼성전자이재용장남파병자원…최태원딸아덴만복무재조명",
@@ -3454,10 +3458,14 @@
     "SK하이닉스,우수아태반도체기업상‘GSA어워즈’2년연속수상",
     "[이시각헤드라인]12월13일일요와이드(11시)",
     "생산·활용·냉각기술한곳에…전남광주시,AI풀패키지생태계구축",
-    "[핸드볼]두산,하남시청꺾고H리그선두도약"
+    "[핸드볼]두산,하남시청꺾고H리그선두도약",
+    "李대통령응원당부한'모두의AI'…전국민무료AI에이전트나온다",
+    "SK하이닉스HBM점유율44%…삼성전자35%로추격가속",
+    "\"조금더편리한일상\"…정부,'모두의AI'홍보나서",
+    "전남광주시반도체·AI데이터센터·첨단냉각장비제조…'대한민국AI산업..."
    ],
    "initialized": true,
-   "last_run": "2026-12-13T11:10:32.735994+09:00"
+   "last_run": "2026-12-13T11:15:27.595966+09:00"
   }
  },
  "press_names": {
