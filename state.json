@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-13T09:40:25.491639+09:00",
-     "매입 소각 배경은 자사주 역대 상장사"
-    ],
-    [
      "2026-12-13T09:50:26.871742+09:00",
      "DL 가속페달 손잡았다 롯데 한화 석화 구조조정"
     ],
@@ -494,14 +490,21 @@
     [
      "2026-12-13T15:40:23.763067+09:00",
      "나이츠 정관장 안양 치열한 경기"
+    ],
+    [
+     "2026-12-13T15:45:24.748759+09:00",
+     "비결은 돌파한 제치고 탈환한 기아 왕좌 1위 브랜드평판지수 이곳"
+    ],
+    [
+     "2026-12-13T15:45:24.748759+09:00",
+     "스타링크 저궤도 아마존 한국 공세에 위협 위성통신"
+    ],
+    [
+     "2026-12-13T15:45:24.748759+09:00",
+     "권력형 보완해야 범죄 재산에 대응 은닉"
     ]
    ],
    "seen_urls": [
-    "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612091446539160107781",
-    "https://www.sisajournal-e.com/news/articleView.html?idxno=425729",
-    "http://www.the-biz.co.kr/news/articleView.html?idxno=733310",
-    "http://www.inews24.com/view/2036295",
-    "http://www.ikpnews.net/news/articleView.html?idxno=72247",
     "https://www.news1.kr/economy/trend/6383868",
     "https://zdnet.co.kr/view/?no=20261211145916",
     "http://www.seouleconews.com/news/articleView.html?idxno=95613",
@@ -1996,14 +1999,14 @@
     "https://www.news1.kr/photos/8261156",
     "https://www.news1.kr/photos/8261155",
     "https://www.news1.kr/photos/8261154",
-    "https://www.news1.kr/photos/8261153"
+    "https://www.news1.kr/photos/8261153",
+    "https://www.kado.net/news/articleView.html?idxno=2090961",
+    "https://www.dt.co.kr/article/12100354",
+    "https://www.wikitree.co.kr/articles/1182838",
+    "https://www.metroseoul.co.kr/article/20261213500550",
+    "https://www.kbsm.net/news/view.php?idx=545741"
    ],
    "seen_titles": [
-    "[더벨][자본시장대전환시동]자문단합류한캐피탈그룹,SK하이닉스지...",
-    "AI발암호취약점경고에주목받는'보안株'···옥석가리기도필수",
-    "미래에셋證ELS2주연속'발행취소'…고수익내걸어도코스피200연계...",
-    "이종민에이직랜드대표\"내년매출50%성장목표\"…SSD칩양산승부...",
-    "\"반도체오폐수,단한방울도흘려보낼수없어\"",
     "한국AI수출98%반도체등하드웨어쏠림…영업이익91%집중",
     "[현장]국산AI키우는국민…'모두의AI'첫걸음",
     "AI에이전트,일상서비스접점확보'3각구도'…美메타도국내시장가세",
@@ -3498,10 +3501,15 @@
     "슛올리는표승빈",
     "슛날리는표승빈",
     "치열한볼쟁탈전",
-    "SK나이츠·안양정관장,치열한경기"
+    "SK나이츠·안양정관장,치열한경기",
+    "'반도체투톱'삼전·닉스,코스피시총비중44.6%로뚝",
+    "美,수입배터리·ESS고율관세만지작…중국공급망정조준",
+    "기아제치고왕좌탈환한'이곳'…브랜드평판지수1위돌파한비결은?",
+    "스타링크·아마존공세에한국저궤도위성통신위협",
+    "[시론]권력형범죄은닉재산에대한대응보완해야"
    ],
    "initialized": true,
-   "last_run": "2026-12-13T15:40:23.763067+09:00"
+   "last_run": "2026-12-13T15:45:24.748759+09:00"
   }
  },
  "press_names": {
