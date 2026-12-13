@@ -286,11 +286,17 @@
     [
      "2026-12-14T05:45:28.370832+09:00",
      "SK이노 줄이고 몸집 전력으로 ESS 바꾼다 체질"
+    ],
+    [
+     "2026-12-14T05:50:28.593745+09:00",
+     "매수세에 혼조 기술주 증시 저가"
+    ],
+    [
+     "2026-12-14T05:50:28.593745+09:00",
+     "절반 떠올라 빅10 기술통 교체 건설사 젊어지고 CEO"
     ]
    ],
    "seen_urls": [
-    "https://thetracker.co.kr/View.aspx?No=4354679",
-    "https://www.businesskorea.co.kr/news/articleView.html?idxno=283553",
     "https://www.dailian.co.kr/news/view/1726469/?sc=Naver",
     "http://www.opinionnews.co.kr/news/articleView.html?idxno=148245",
     "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5235898",
@@ -1788,11 +1794,11 @@
     "https://www.the-today.com/news/articleView.html?idxno=95040",
     "https://www.joongang.co.kr/article/25487219",
     "https://www.mhns.co.kr/news/articleView.html?idxno=772553",
-    "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612111640167990989"
+    "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612111640167990989",
+    "https://www.news2day.co.kr/article/20261211500297",
+    "https://www.sedaily.com/article/20126156"
    ],
    "seen_titles": [
-    "\"반도체,영업익90%쓸어담았다\"…AI기업'하드웨어쏠림'",
-    "두산오너5세나란히임원등극…박상수·박상우미래사업전면에",
     "[ClosingMarket]KOSPIPlungesto5,000LevelonAIDebt,FedFears",
     "SK바사,어르신에게직접만든'플리스조끼'전해",
     "올해외국인증권투자자금234조원순유출…국내증시도급락",
@@ -3290,10 +3296,12 @@
     "[단독]헝가리보조금310억포린트,자동차에56%…한국기업은삼성하...",
     "[2026평가우수대학]연구·교육투자결실…32년만에대학평가첫종...",
     "[박근종칼럼]국민소득4.5만달러의착시,'서비스업빗장'풀고경제...",
-    "SK이노,몸집줄이고ESS·AI전력으로체질바꾼다"
+    "SK이노,몸집줄이고ESS·AI전력으로체질바꾼다",
+    "[N2모닝경제브리핑-12월14일]美증시,기술주저가매수세에혼조…...",
+    "‘빅10’건설사절반CEO교체...젊어지고기술통떠올라"
    ],
    "initialized": true,
-   "last_run": "2026-12-14T05:45:28.370832+09:00"
+   "last_run": "2026-12-14T05:50:28.593745+09:00"
   }
  },
  "press_names": {
