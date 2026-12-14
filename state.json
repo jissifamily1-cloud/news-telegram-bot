@@ -170,10 +170,13 @@
     [
      "2026-12-15T03:05:22.977460+09:00",
      "맹추격 노린다 HBM 삼성 왕좌"
+    ],
+    [
+     "2026-12-15T03:45:30.536084+09:00",
+     "무료 모두의 공개 강화 국민 연계 공공서비스"
     ]
    ],
    "seen_urls": [
-    "https://www.press9.kr/news/articleView.html?idxno=90009",
     "https://www.cnbizm.com/news/articleView.html?idxno=324746",
     "https://www.mt.co.kr/living/2026/12/14/2026121410114755574",
     "https://www.sedaily.com/article/20126277",
@@ -1672,10 +1675,10 @@
     "https://www.greened.kr/news/articleView.html?idxno=357452",
     "https://www.g-enews.com/view.php?ud=2026121420535017529a1f309431_1",
     "https://www.mt.co.kr/industry/2026/12/15/2026121419224531418",
-    "https://www.mt.co.kr/industry/2026/12/15/2026121419224242804"
+    "https://www.mt.co.kr/industry/2026/12/15/2026121419224242804",
+    "https://www.ytn.co.kr/_ln/0105_202612150337460975"
    ],
    "seen_titles": [
-    "AI해킹5개월새100배폭증해킹도구아르텍스한국서버344대공격...",
     "[위클리오늘]SK텔레콤소식(12.14)",
     "중소기업해킹막는중소보안업체",
     "[위클리오늘]산업일반소식_SK이노베이션E&S,LS(12.14)",
@@ -3174,10 +3177,11 @@
     "美반도체주다시반등…외국인,삼성전자팔고SK하이닉스담았다",
     "美IPO시장앤스로픽·스페이스X·SK하이닉스가주도",
     "낸드플래시큰손교체…스마트폰·PC식고'AI서버'활활",
-    "'HBM왕좌'노린다…삼성,SK맹추격"
+    "'HBM왕좌'노린다…삼성,SK맹추격",
+    "전국민무료'모두의AI'공개...\"공공서비스연계강화\""
    ],
    "initialized": true,
-   "last_run": "2026-12-15T03:40:31.187156+09:00"
+   "last_run": "2026-12-15T03:45:30.536084+09:00"
   }
  },
  "press_names": {
