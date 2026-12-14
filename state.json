@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-14T05:35:29.507067+09:00",
-     "앞선 지휘한 정관장 속에 빛난 레벨 패배 에너지 문유현"
-    ],
-    [
      "2026-12-14T05:40:30.365875+09:00",
      "한국 자동차에 삼성 기업은 포린트 헝가리 보조금 310억"
     ],
@@ -1182,17 +1178,21 @@
     [
      "2026-12-14T11:35:20.408824+09:00",
      "주문하면 5만원 할인 연말 SKT와 10만원"
+    ],
+    [
+     "2026-12-14T11:40:26.226779+09:00",
+     ""
+    ],
+    [
+     "2026-12-14T11:40:26.226779+09:00",
+     "거래 코인 폭발 폭주 선물 거래소 NVDA MU 주식 마이크론 엔비디아"
+    ],
+    [
+     "2026-12-14T11:40:26.226779+09:00",
+     "헤럴 구글 자체 급증 판도 엔비디아에 아마존 쏠린 HBM 바뀐다"
     ]
    ],
    "seen_urls": [
-    "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094265",
-    "https://econotimes.com/SK-hynix-Wins-Asia-Pacific-Semiconductor-Award-for-Second-Straight-Year-1786053",
-    "https://www.ziksir.com/news/articleView.html?idxno=156760",
-    "https://www.itdaily.kr/news/articleView.html?idxno=243641",
-    "http://www.econonews.co.kr/news/articleView.html?idxno=448573",
-    "https://www.dt.co.kr/article/12100271",
-    "https://www.mk.co.kr/article/12232760",
-    "http://www.popcornnews.net/news/articleView.html?idxno=143871",
     "https://www.yna.co.kr/view/AKR20261213011400003?input=1195m",
     "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612130008&t=NN",
     "https://www.edaily.co.kr/News/Read?newsId=01184086645678192&mediaCodeNo=257",
@@ -2684,17 +2684,17 @@
     "https://www.news1.kr/local/sejong-chungbuk/6385837",
     "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003294047&CMPT_CD=P0010",
     "https://economist.co.kr/article/view/ecn202612090007",
-    "https://www.newsworker.co.kr/news/articleView.html?idxno=519452"
+    "https://www.newsworker.co.kr/news/articleView.html?idxno=519452",
+    "http://www.smedaily.co.kr/news/articleView.html?idxno=367467",
+    "https://biz.sbs.co.kr/article_hub/20000352556?division=NAVER",
+    "https://www.newsworks.co.kr/news/articleView.html?idxno=906578",
+    "https://www.cbci.co.kr/news/articleView.html?idxno=635973",
+    "https://econotimes.com/Samsung-HBM-Share-Rises-in-Q3-as-SK-Hynix-Lead-Narrows-to-Nine-Points-1786212",
+    "https://biz.sbs.co.kr/article_hub/20000352555?division=NAVER",
+    "http://coinreaders.com/278464",
+    "https://biz.heraldcorp.com/article/10968695"
    ],
    "seen_titles": [
-    "[온체인주식선물]SK하이닉스,정규장종가보다3.88%웃돈",
-    "SKT,AI맞춤추천기술로구매전환율50%↑",
-    "연말'산타랠리'올까…AI불안·美긴축에안갯속",
-    "[서학개미생존공식]오라클부도확률29%…서학개미인버스로갈아탔...",
-    "강북구,공중케이블정비4년연속최고등급…우수사업자표창",
-    "SKhynixWinsAsia-PacificSemiconductorAwardforSecondStraightYe",
-    "SK하이닉스,GSA'우수아시아태평양반도체기업상'2년연속수상",
-    "SKT,세계적AI학회서잇단연구성과…초개인화추천기술경쟁력입증",
     "SKT,초개인화AI추천기술논문국제학회잇따라채택",
     "고점대비반토막난삼전닉스…코스피시총비중45%붕괴",
     "네덜란드서바라본아시아증시…“내년신고가경신어려워”[여의도...",
@@ -4186,10 +4186,18 @@
     "'부가가치↑-고용↓'거꾸로충북반도체산업…종사자745명감소",
     "\"3대메가프로젝트내용살펴봤는데너무심각했다\"",
     "수주잔고1.2조원쌓은한양이엔지…반도체훈풍에실적도레벨업",
-    "[뉴스워커_매드포갈릭]10만원주문하면최대5만원할인…SKT와연말외..."
+    "[뉴스워커_매드포갈릭]10만원주문하면최대5만원할인…SKT와연말외...",
+    "삼성·하이닉스간HBM격차축소…이면엔'HBM4세대교체'있었다",
+    "美기술주반등코스피5100회복…반도체·2차전지주상승주도",
+    "[전남광주소식]강진군'반반강진'특별이벤트·곡성군'햇빛소득마을...",
+    "[기업家]삼성전자㉖ㅣ리벨리온지분투자검토…HBM점유율추격·전...",
+    "SamsungHBMShareRisesinQ3asSKHynixLeadNarrowstoNinePoints",
+    "[이시각주요뉴스]",
+    "코인거래소,주식선물폭발...엔비디아(NVDA)·마이크론(MU)거래폭주",
+    "구글·아마존‘자체칩’급증…엔비디아에쏠린HBM판도바뀐다[헤럴..."
    ],
    "initialized": true,
-   "last_run": "2026-12-14T11:35:20.408824+09:00"
+   "last_run": "2026-12-14T11:40:26.226779+09:00"
   }
  },
  "press_names": {
