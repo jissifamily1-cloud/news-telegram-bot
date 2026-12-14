@@ -4,26 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-14T15:20:25.239185+09:00",
-     "방한철 뿌린 거두는 김해광"
-    ],
-    [
-     "2026-12-14T15:20:25.239185+09:00",
-     "up chief on Korean heat over chipmakers trade turns China US"
-    ],
-    [
-     "2026-12-14T15:20:25.239185+09:00",
-     "사태 보안 총력 재발 화이트해커 인재 LG엔솔 영입 막자 재계"
-    ],
-    [
-     "2026-12-14T15:20:25.239185+09:00",
-     "SI 투자 변화한 13년 인천석화 핵심은"
-    ],
-    [
-     "2026-12-14T15:20:25.239185+09:00",
-     "곳간 지방세 핵심사업 청주시 지역 채워 1조4000억원 SK하이닉스"
-    ],
-    [
      "2026-12-14T15:25:20.460467+09:00",
      "떠났다 매도 6조원 SK하이닉스 쏟아진 개미마저"
     ],
@@ -1038,11 +1018,13 @@
     [
      "2026-12-14T21:15:31.306921+09:00",
      "7조 받아주나 회사채 누가 큰손 SK하이닉스 떠나면 2년간"
+    ],
+    [
+     "2026-12-14T21:20:30.920397+09:00",
+     "메디컬 대학병원 이상 의대 캠퍼스 경북도청 신도시에 모은 500병상"
     ]
    ],
    "seen_urls": [
-    "https://www.newsis.com/view/NISX20261214_0003907297",
-    "https://www.koreareport.co.kr/news/articleView.html?idxno=55880",
     "https://www.catchnews.kr/news/articleView.html?idxno=131634",
     "http://www.enewstoday.co.kr/news/articleView.html?idxno=2503856",
     "https://www.businesspost.co.kr/BP?command=article_view&num=454378",
@@ -2540,11 +2522,11 @@
     "https://www.wikitree.co.kr/articles/1183186",
     "http://coinreaders.com/278579",
     "https://www.polinews.co.kr/news/articleView.html?idxno=750708",
-    "https://www.edaily.co.kr/News/Read?newsId=04103286645678520&mediaCodeNo=257"
+    "https://www.edaily.co.kr/News/Read?newsId=04103286645678520&mediaCodeNo=257",
+    "https://www.khan.co.kr/article/202612142116005",
+    "http://www.breaknews.com/1259942"
    ],
    "seen_titles": [
-    "포켓몬캐릭터에자녀안심기능더했다…SKT,'파이리에디션'출시",
-    "코스피,美기술주반등에2%대상승출발…5100선회복",
     "코스피,美반도체주반등에장초반2%대상승…5100선회복",
     "코스피,장초반2%올라'5100선'회복⋯반도체株강세",
     "[마켓펄스]국제유가급락에코스피1%대상승출발",
@@ -4042,10 +4024,12 @@
     "모두의AI15일무료시작…KTX예매는SKT·카카오,KT는조회만가능",
     "[서학개미레이더]오라클주가최대3%반등…실적에‘15%출렁’반영",
     "[마감시황]코스피,급락하루만에1.32%반등…외국인7거래일연속순...",
-    "'큰손'SK하이닉스떠나면..2년간8.7조회사채누가받아주나"
+    "'큰손'SK하이닉스떠나면..2년간8.7조회사채누가받아주나",
+    "전국민모두무료…15일부터‘모두의AI’시대",
+    "경북도청신도시에의대·500병상이상대학병원모은메디컬캠퍼스추..."
    ],
    "initialized": true,
-   "last_run": "2026-12-14T21:15:31.306921+09:00"
+   "last_run": "2026-12-14T21:20:30.920397+09:00"
   }
  },
  "press_names": {
