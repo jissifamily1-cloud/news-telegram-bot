@@ -1270,12 +1270,13 @@
     [
      "2026-12-14T20:05:21.728350+09:00",
      "외치는 바닥 내년 상승을 월가가 이유 지금이"
+    ],
+    [
+     "2026-12-14T20:15:33.311509+09:00",
+     "정부표 무료 내일부터 비서 출시 국민"
     ]
    ],
    "seen_urls": [
-    "https://biz.newdaily.co.kr/site/data/html/2026/12/14/2026121450057.html",
-    "https://www.segye.com/newsView/20261214503682?OutUrl=naver",
-    "https://www.delighti.co.kr/news/articleView.html?idxno=126701",
     "https://www.ddaily.co.kr/page/view/2026121409352894824",
     "https://www.newsian.co.kr/news/articleView.html?idxno=103154",
     "https://www.energy-news.co.kr/news/articleView.html?idxno=230566",
@@ -2772,12 +2773,12 @@
     "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612140164&t=NN",
     "https://www.obsnews.co.kr/news/articleView.html?idxno=1547071",
     "https://news.jtbc.co.kr/article/NB12332953?influxDiv=NAVER",
-    "https://www.khan.co.kr/article/202612142007025"
+    "https://www.khan.co.kr/article/202612142007025",
+    "https://www.businesskorea.co.kr/news/articleView.html?idxno=283703",
+    "https://www.ajunews.com/view/20261214153443394",
+    "https://www.obsnews.co.kr/news/articleView.html?idxno=1547081"
    ],
    "seen_titles": [
-    "[개장]코스피,1%상승…美반도체강세·중동불안완화영향",
-    "국내증시반등세…코스피5100·코스닥720선회복",
-    "코스피,장초반2%오른5100...전쟁리스크완화로투심개선",
     "삼성전자·SK하이닉스,장초반동반강세…美반도체주반등",
     "USTRRaisesConcernsOverKoreanAutoandChipSupplyChains",
     "[증시흐름]외국인,삼성전자·SK하이닉스4조3천억원순매도…美반도...",
@@ -4274,10 +4275,13 @@
     "\"지금이바닥\"…월가가내년20%상승을외치는이유[주식R]",
     "[비즈투데이]SK하이닉스,GSA어워즈2년연속수상성과",
     "\"전국민무료\"일상속쉽게…'모두의AI'최초공개",
-    "[기자칼럼]바뀐건‘이사회’이름뿐?"
+    "[기자칼럼]바뀐건‘이사회’이름뿐?",
+    "AIDataCentersHeadtoSeaasPowerSupplyBecomesKeyBattlegroundfor",
+    "AI에힘싣고수익성챙기고…삼성·SK·LG내년경영전략은",
+    "정부표AI비서출시…내일부터전국민'무료'"
    ],
    "initialized": true,
-   "last_run": "2026-12-14T20:10:28.054066+09:00"
+   "last_run": "2026-12-14T20:15:33.311509+09:00"
   }
  },
  "press_names": {
