@@ -290,10 +290,13 @@
     [
      "2026-12-15T01:05:23.648234+09:00",
      "2027년 일정 투어 Tennis Europe 주니어"
+    ],
+    [
+     "2026-12-15T01:30:37.902390+09:00",
+     "달아오르는 대전 예매 기차표 AI비서 식당 예약까지"
     ]
    ],
    "seen_urls": [
-    "https://www.ajunews.com/view/20261214101845653",
     "https://www.delighti.co.kr/news/articleView.html?idxno=126714",
     "http://www.smedaily.co.kr/news/articleView.html?idxno=367466",
     "https://biz.sbs.co.kr/article_hub/20000352484?division=NAVER",
@@ -1792,10 +1795,10 @@
     "https://www.chosun.com/economy/industry-company/2026/12/15/OXPAVQDJEFBGXFLA4QUERK2HHY/",
     "http://www.tennispeople.kr/news/articleView.html?idxno=19992",
     "https://www.vegannews.co.kr/news/article.html?no=422388",
-    "https://www.voakorea.com/a/8234810.html"
+    "https://www.voakorea.com/a/8234810.html",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008892759&plink=ORI&cooper=NAVER"
    ],
    "seen_titles": [
-    "전남광주,반도체·AI컴퓨팅·냉각장비‘산업집적’추진",
     "국제유가급락·美기술주반등에코스피5160선회복…코스닥은3%대...",
     "리벨리온·퓨리오사AI·딥엑스,한국형AI반도체세계시장공략가속",
     "‘모두의AI’출시눈앞…과기정통부,30일까지국민체험단운영",
@@ -3294,10 +3297,11 @@
     "구조조정복병된정년연장,50대명퇴금9억까지치솟아",
     "2027년TennisEurope주니어투어일정",
     "SK하이닉스2.23%상승…외국인1036억원순매수",
-    "[한국은지금][한국은지금]한국언론들,G20서한미정상회담개최여..."
+    "[한국은지금][한국은지금]한국언론들,G20서한미정상회담개최여...",
+    "기차표예매·식당예약까지…달아오르는AI비서대전"
    ],
    "initialized": true,
-   "last_run": "2026-12-15T01:25:25.075594+09:00"
+   "last_run": "2026-12-15T01:30:37.902390+09:00"
   }
  },
  "press_names": {
