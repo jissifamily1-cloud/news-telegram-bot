@@ -4,14 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-14T13:50:24.259908+09:00",
-     "급락 코스피 회복 5100선 지난주 반등"
-    ],
-    [
-     "2026-12-14T13:50:24.259908+09:00",
-     "도약 중심지 마련 기반 청주 이장섭 시장 교통"
-    ],
-    [
      "2026-12-14T13:55:19.253906+09:00",
      "SK스퀘어 9조원 69만4 000원 3분기 오후 주가는 영업익"
     ],
@@ -1346,11 +1338,13 @@
     [
      "2026-12-14T19:45:28.804012+09:00",
      "부각에 엔키화이트햇 보안 급등 휴네시 위협 보안주"
+    ],
+    [
+     "2026-12-14T19:50:38.304896+09:00",
+     "부위원장 현장 부울경 지역 방문 이번엔 하정우 AX"
     ]
    ],
    "seen_urls": [
-    "https://www.hankyung.com/article/2026121476186",
-    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513723",
     "https://www.ddaily.co.kr/page/view/2026121409351086127",
     "https://news.dealsitetv.com/articles/179993",
     "https://news.tf.co.kr/read/economy/2400512.htm",
@@ -2848,11 +2842,11 @@
     "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8738257",
     "https://www.sentv.co.kr/article/view/sentv202612140124",
     "https://www.kfenews.co.kr/news/articleView.html?idxno=669943",
-    "https://www.ggilbo.com/news/articleView.html?idxno=1199431"
+    "https://www.ggilbo.com/news/articleView.html?idxno=1199431",
+    "https://www.sentv.co.kr/article/view/sentv202612140171",
+    "https://www.etnews.com/20261214000516"
    ],
    "seen_titles": [
-    "코스피5,163선회복…삼성전자·SK하이닉스강세에반도체주반격",
-    "코스피·코스닥동반반등…반도체·로봇주'들썩'",
     "코스피,美반도체주훈풍에2%대상승출발···5100선회복",
     "[개장시황]유가급락·반도체저가매수에숨돌린코스피",
     "SKT,포켓몬'파이리'키즈폰출시…출고가45만1000원",
@@ -4350,10 +4344,12 @@
     "중형조선사매각‘장기화’…불확실성커지나",
     "삼성전자,리벨리온에3000억베팅…AI칩‘턴키동맹’띄운다",
     "SK이노베이션E&S,해상풍력금융협약",
-    "[주식마감]AI보안위협부각에'보안주'급등...엔키화이트햇,휴네시..."
+    "[주식마감]AI보안위협부각에'보안주'급등...엔키화이트햇,휴네시...",
+    "SKT·KT·카카오,‘모두의AI’첫선…15일정식출시",
+    "하정우부위원장,지역AX현장또방문…이번엔부울경"
    ],
    "initialized": true,
-   "last_run": "2026-12-14T19:45:28.804012+09:00"
+   "last_run": "2026-12-14T19:50:38.304896+09:00"
   }
  },
  "press_names": {
