@@ -4,18 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-14T14:10:26.485840+09:00",
-     "박지원 상무 장남 두산 임원 박정원 10명"
-    ],
-    [
-     "2026-12-14T14:10:26.485840+09:00",
-     "생활밀착형 에이닷올 SK텔레콤 출시 전화부터 공공서비스까지"
-    ],
-    [
-     "2026-12-14T14:10:26.485840+09:00",
-     "기록 삼성전자 3분기 격차 점유율 글로벌 SK하이닉스와 HBM"
-    ],
-    [
      "2026-12-14T14:15:34.713386+09:00",
      "월가 산타랠리 반등의 퍼즐은 멀어지는 마지막"
     ],
@@ -1285,9 +1273,6 @@
     ]
    ],
    "seen_urls": [
-    "https://www.insight.co.kr/news/585989",
-    "https://www.ezyeconomy.com/news/articleView.html?idxno=242797",
-    "https://www.jibs.co.kr/news/articles/articlesDetail/68616?feed=na",
     "https://biz.newdaily.co.kr/site/data/html/2026/12/14/2026121450057.html",
     "https://www.segye.com/newsView/20261214503682?OutUrl=naver",
     "https://www.delighti.co.kr/news/articleView.html?idxno=126701",
@@ -2784,12 +2769,12 @@
     "http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5236329",
     "https://www.segye.com/newsView/20261214515077?OutUrl=naver",
     "https://www.edaily.co.kr/News/Read?newsId=03978646645678520&mediaCodeNo=257",
-    "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612140164&t=NN"
+    "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612140164&t=NN",
+    "https://www.obsnews.co.kr/news/articleView.html?idxno=1547071",
+    "https://news.jtbc.co.kr/article/NB12332953?influxDiv=NAVER",
+    "https://www.khan.co.kr/article/202612142007025"
    ],
    "seen_titles": [
-    "<빅터뉴스주가예측>코스피시가총액상위15선_12월7일_오차율",
-    "'튀르키예강호'차파크,PBA7차투어우승…4년5개월만에첫정상",
-    "<빅터뉴스주가예측>코스피시가총액상위15선_12월14일",
     "[개장]코스피,1%상승…美반도체강세·중동불안완화영향",
     "국내증시반등세…코스피5100·코스닥720선회복",
     "코스피,장초반2%오른5100...전쟁리스크완화로투심개선",
@@ -4286,10 +4271,13 @@
     "한국판AI비서'모두의AI'공개…AI에이전트서비스각축전본격화",
     "코스피연말수급‘불안’에산타랠리도‘가물’",
     "반도체머니로버틴단기채시장...'차환대란'먹구름",
-    "\"지금이바닥\"…월가가내년20%상승을외치는이유[주식R]"
+    "\"지금이바닥\"…월가가내년20%상승을외치는이유[주식R]",
+    "[비즈투데이]SK하이닉스,GSA어워즈2년연속수상성과",
+    "\"전국민무료\"일상속쉽게…'모두의AI'최초공개",
+    "[기자칼럼]바뀐건‘이사회’이름뿐?"
    ],
    "initialized": true,
-   "last_run": "2026-12-14T20:05:21.728350+09:00"
+   "last_run": "2026-12-14T20:10:28.054066+09:00"
   }
  },
  "press_names": {
