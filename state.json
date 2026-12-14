@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-14T12:30:38.140783+09:00",
-     "하반기 프로젝트 입찰서 지각 입찰 해상풍력 이탈 CIP 판도 4GW 대거"
-    ],
-    [
      "2026-12-14T12:35:29.489819+09:00",
      "대구 4연승 이주영 펄펄 날았다 한국가스공사 새내기 프로농구"
     ],
@@ -1350,17 +1346,21 @@
     [
      "2026-12-14T18:25:27.293765+09:00",
      "금융조달 전남해상풍력 SK이노 나선다"
+    ],
+    [
+     "2026-12-14T18:30:41.202906+09:00",
+     "한시적 안경에 삼성 제한 반도체부문 반입 뚫릴라"
+    ],
+    [
+     "2026-12-14T18:30:41.202906+09:00",
+     "상승인가 해킹 급등한 반짝 보안주 먹거리 공포에 인가"
+    ],
+    [
+     "2026-12-14T18:30:41.202906+09:00",
+     "공시 미흡 확대에도 견제 기업지배구조 장치 경영진"
     ]
    ],
    "seen_urls": [
-    "https://www.etoday.co.kr/news/view/2660333",
-    "https://www.ilovepc.co.kr/news/articleView.html?idxno=61669",
-    "https://www.g-enews.com/view.php?ud=202612140913292155923c501012_1",
-    "https://news.mtn.co.kr/article/2026121409222618843",
-    "https://www.ziksir.com/news/articleView.html?idxno=156813",
-    "https://www.cstimes.com/news/articleView.html?idxno=731767",
-    "http://www.the-biz.co.kr/news/articleView.html?idxno=733371",
-    "https://www.etoday.co.kr/news/view/2660352",
     "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086753",
     "https://www.dt.co.kr/article/12100425",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513706",
@@ -2852,17 +2852,17 @@
     "https://www.joongang.co.kr/article/25487422",
     "https://www.hankyung.com/article/2026121492461",
     "https://www.seoul.co.kr/news/international/2026/12/14/20261214500278?wlog_tag3=naver",
-    "https://www.fnnews.com/news/202612141821346986"
+    "https://www.fnnews.com/news/202612141821346986",
+    "https://www.thedailypost.kr/news/articleView.html?idxno=117937",
+    "http://www.queen.co.kr/news/articleView.html?idxno=467941",
+    "https://www.aitimes.com/news/articleView.html?idxno=218437",
+    "https://www.goodnews1.com/news/articleView.html?idxno=467442",
+    "https://www.financialpost.co.kr/news/articleView.html?idxno=306768",
+    "https://www.fnnews.com/news/202612141828088034",
+    "https://www.hankyung.com/article/2026121492431",
+    "http://www.hansbiz.co.kr/news/articleView.html?idxno=893935"
    ],
    "seen_titles": [
-    "李대통령,美CNBC인터뷰서“지금이한국주식가장싸게살때”",
-    "SKT,5번째포켓몬키즈폰'파이리'출시…학용품패키지까지증정",
-    "美반도체주반등에장초반삼전2%↑닉스3%↑[핫스탁]",
-    "[개장시황]코스피,개인매수세에5150선으로상승…코스닥도1.98%↑",
-    "10대건설사청약경쟁률9.27대1…비1군의3배",
-    "[정책브리핑]신규LNG열병합발전소1.3GW입찰…내년1월공고",
-    "[리스트]연기금쇼핑리스트15선",
-    "[통신픽]SKT,다섯번째키즈폰'ZEM폰포켓몬파이리'출시",
     "코스피,1.95%오른5163.16개장…코스닥도상승",
     "하나증권\"미국반도체주반등에투심회복기대,관련주삼성전자SK하...",
     "코스피,반등출발해5100선회복…장초반2%대‘쑥’",
@@ -4354,10 +4354,18 @@
     "전화·TV·카톡으로쓰는‘모두의AI’출시…에이전트전쟁본격화[팩...",
     "메모리주주가상승열쇠된'주주환원'",
     "“한국자동차들,중국산부품세탁…美에피해”표적관세꺼낸상황",
-    "SK이노E&S,전남해상풍력금융조달나선다"
+    "SK이노E&S,전남해상풍력금융조달나선다",
+    "IPO추진피지티\"세계최초LiPF6연속공정으로탈중국공급망선점\"",
+    "지배구조개선외치던MBK,정작자체내부통제는구멍…계열사직원정...",
+    "모두의AIQ&A,무료기간·공공API개방·사고시책임은",
+    "코스피,급락딛고1.3%반등…5,130선회복",
+    "[모두의AI]배경훈부총리\"홍익인간정신첫걸음…국산AI본격세계화...",
+    "AI안경에뚫릴라…삼성반도체부문\"한시적반입제한\"",
+    "AI해킹공포에급등한보안주…반짝상승인가,새먹거리인가",
+    "기업지배구조공시확대에도경영진견제장치미흡"
    ],
    "initialized": true,
-   "last_run": "2026-12-14T18:25:27.293765+09:00"
+   "last_run": "2026-12-14T18:30:41.202906+09:00"
   }
  },
  "press_names": {
