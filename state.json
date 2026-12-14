@@ -618,16 +618,21 @@
     [
      "2026-12-15T08:20:27.230566+09:00",
      "투자전 수천억엔 생산기지 일본에 SK하이닉스 반도체"
+    ],
+    [
+     "2026-12-15T08:25:21.578024+09:00",
+     "자금 우려 주요 조달 기업 인공지능"
+    ],
+    [
+     "2026-12-15T08:25:21.578024+09:00",
+     "전망 반도체 이차전지 고르기 바이오 순환매"
+    ],
+    [
+     "2026-12-15T08:25:21.578024+09:00",
+     "연계 채용 SK행복나눔재단 장애인 청년 기업 모집"
     ]
    ],
    "seen_urls": [
-    "https://www.ajunews.com/view/20261214132715838",
-    "https://www.thepowernews.co.kr/view.php?ud=202612141325193589de3f0aa1be_7",
-    "https://www.jemin.com/news/articleView.html?idxno=851824",
-    "https://www.techm.kr/news/articleView.html?idxno=158316",
-    "https://www.g-enews.com/view.php?ud=202612141302549412923c501012_1",
-    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513822",
-    "https://www.newstree.kr/article/view/ntr202612140013",
     "http://www.newstomato.com/ReadNews.aspx?no=1324048&inflow=N",
     "http://www.kwangju.co.kr/article.php?aid=1797222600806283407",
     "https://biz.sbs.co.kr/article_hub/20000352506?division=NAVER",
@@ -2120,16 +2125,16 @@
     "https://news.tf.co.kr/read/national/2401018.htm",
     "http://www.newsprime.co.kr/news/article.html?no=759185",
     "https://www.ajunews.com/view/20261215081446721",
-    "http://www.hansbiz.co.kr/news/articleView.html?idxno=894011"
+    "http://www.hansbiz.co.kr/news/articleView.html?idxno=894011",
+    "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086943",
+    "https://www.fnnews.com/news/202612150753593782",
+    "https://www.dt.co.kr/article/12100634",
+    "https://news.tvchosun.com/site/data/html_dir/2026/12/15/2026121590033.html",
+    "https://www.newsquest.co.kr/news/articleView.html?idxno=307086",
+    "https://www.newspim.com/news/view/20261215000051",
+    "http://www.issuenbiz.com/news/articleView.html?idxno=82635"
    ],
    "seen_titles": [
-    "신세계몰,'2026뷰티어워즈'공개…인기브랜드·대표상품선정",
-    "[문화트렌드]서울역사박물관,건축·조선유물활용문화상품3종출시...",
-    "[오피셜]'12억계약'가을야구원하는키움,깜짝결단내렸다!한국시...",
-    "코스피2%대상승…코스닥4%급등에730선돌파",
-    "SK이노베이션E&S전남해상풍력2·3단지조성속도낸다:국내금융기...",
-    "최창원의장과SK내부거래…SK디앤디에쏠렸던일감,SK가스는1조원돌...",
-    "신약문열리자조기진단·뇌투과기술뜬다…치매관련주옥석가리기",
     "[패트롤]목포시-곡성군-신안군",
     "이상식의원,경강선연장대안으로'JTX·신분당선'제시",
     "하나증권,기업대항'2026라이벌스컵'예선개최...11월'테니스'관심...",
@@ -3622,10 +3627,17 @@
     "안동시,의대품고바이오의료산업판키운다…'경북바이오거점'도약...",
     "아우토크립트,피지컬AI보안'핵심기업'…\"화이트해킹·양자내성암호...",
     "[마켓프리뷰]오라클호실적에도반도체주약세…SK하이닉스수급공백...",
-    "[속보]SK하이닉스,일본에첫반도체생산기지추진…수천억엔투자전..."
+    "[속보]SK하이닉스,일본에첫반도체생산기지추진…수천억엔투자전...",
+    "AI에이전트총정리피클·뮤즈·닷츠·클로드듀엣부터모두의AI까지...",
+    "구글도韓'AI비서'시장참전…일상업무대신하는에이전트출시[글로...",
+    "프리마켓삼전·SK하닉1%약세…오라클AI투자부담여파",
+    "李,투자위험경고없이\"한국주식,제일싸다\"…외국인은외면",
+    "[굿모닝!글로벌뉴욕증시]인공지능(AI)자금조달우려및주요기업...",
+    "[모닝리포트]\"반도체숨고르기…바이오·이차전지순환매전망\"",
+    "SK행복나눔재단,청년장애인채용연계기업모집"
    ],
    "initialized": true,
-   "last_run": "2026-12-15T08:20:27.230566+09:00"
+   "last_run": "2026-12-15T08:25:21.578024+09:00"
   }
  },
  "press_names": {
