@@ -4,18 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-14T21:00:47.489424+09:00",
-     "챗봇 직접 예매 예약은 편리하지만 목록서 KTX OO행 열차"
-    ],
-    [
-     "2026-12-14T21:00:47.489424+09:00",
-     "들의 빅테크 토종 글로벌 비서 플랫폼 격돌 천하쟁패"
-    ],
-    [
-     "2026-12-14T21:00:47.489424+09:00",
-     "다를까 업무 대행 SKT KT 3사 카카오 복지 안내 모두의 뭐가"
-    ],
-    [
      "2026-12-14T21:05:24.155923+09:00",
      "15일 자사주 매수 51개 코스피 종목 12월 상장사 신청"
     ],
@@ -226,11 +214,17 @@
     [
      "2026-12-15T02:00:55.751209+09:00",
      "앤스로픽 IPO 스페이스X 주도 시장 SK하이닉스가"
+    ],
+    [
+     "2026-12-15T03:05:22.977460+09:00",
+     "PC 서버 식고 교체 낸드플래시 활활 스마트폰 큰손"
+    ],
+    [
+     "2026-12-15T03:05:22.977460+09:00",
+     "맹추격 노린다 HBM 삼성 왕좌"
     ]
    ],
    "seen_urls": [
-    "https://www.news1.kr/world/international-economy/6385607",
-    "http://www.newsdream.kr/news/articleView.html?idxno=124300",
     "https://www.press9.kr/news/articleView.html?idxno=90009",
     "https://www.cnbizm.com/news/articleView.html?idxno=324746",
     "https://www.mt.co.kr/living/2026/12/14/2026121410114755574",
@@ -1728,11 +1722,11 @@
     "https://econotimes.com/Broadcom-Micron-Stand-Out-in-GF-Securities-Cautious-2027-AI-Hardware-View-1786396",
     "https://www.hankyung.com/article/2026121493171",
     "https://www.greened.kr/news/articleView.html?idxno=357452",
-    "https://www.g-enews.com/view.php?ud=2026121420535017529a1f309431_1"
+    "https://www.g-enews.com/view.php?ud=2026121420535017529a1f309431_1",
+    "https://www.mt.co.kr/industry/2026/12/15/2026121419224531418",
+    "https://www.mt.co.kr/industry/2026/12/15/2026121419224242804"
    ],
    "seen_titles": [
-    "“반등해도추격매수자제”…신영증권,코스피4400~4900선분할매수제...",
-    "하나증권,기업대항테니스대회'라이벌스컵'예선개최",
     "AI해킹5개월새100배폭증해킹도구아르텍스한국서버344대공격...",
     "[위클리오늘]SK텔레콤소식(12.14)",
     "중소기업해킹막는중소보안업체",
@@ -3230,10 +3224,12 @@
     "Broadcom,MicronStandOutinGFSecurities'Cautious2027AIHardware",
     "[시론]에이전트시대승자의조건",
     "美반도체주다시반등…외국인,삼성전자팔고SK하이닉스담았다",
-    "美IPO시장앤스로픽·스페이스X·SK하이닉스가주도"
+    "美IPO시장앤스로픽·스페이스X·SK하이닉스가주도",
+    "낸드플래시큰손교체…스마트폰·PC식고'AI서버'활활",
+    "'HBM왕좌'노린다…삼성,SK맹추격"
    ],
    "initialized": true,
-   "last_run": "2026-12-15T03:00:44.042906+09:00"
+   "last_run": "2026-12-15T03:05:22.977460+09:00"
   }
  },
  "press_names": {
