@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-15T01:05:23.648234+09:00",
-     "2027년 일정 투어 Tennis Europe 주니어"
-    ],
-    [
      "2026-12-15T01:30:37.902390+09:00",
      "달아오르는 대전 예매 기차표 AI비서 식당 예약까지"
     ],
@@ -410,14 +406,21 @@
     [
      "2026-12-15T07:05:22.981774+09:00",
      "삼성물산 선두 40억 보니 10대 해외수주 건설사 성적표 달러"
+    ],
+    [
+     "2026-12-15T07:10:30.319261+09:00",
+     "오라클 엔비디아 우려에 자금난 시간외 반등 하락 미국증시"
+    ],
+    [
+     "2026-12-15T07:10:30.319261+09:00",
+     "초광역특구 검토해야 노동특례 다시 원점에서 한다"
+    ],
+    [
+     "2026-12-15T07:10:30.319261+09:00",
+     "평가 CEO 최고점 30대 최다 출신 HD현대"
     ]
    ],
    "seen_urls": [
-    "https://m.sports.naver.com/basketball/article/065/0000306171",
-    "https://www.hidomin.com/news/articleView.html?idxno=733660",
-    "https://biz.heraldcorp.com/article/10968599",
-    "https://www.ziksir.com/news/articleView.html?idxno=156848",
-    "https://www.redian.org/news/articleView.html?idxno=257826",
     "https://www.socialvalue.kr/news/view/1065579070817959",
     "https://www.moneystorm.kr/news/articleView.html?idxno=9543",
     "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308345",
@@ -1912,14 +1915,14 @@
     "https://www.fetv.co.kr/news/articleView.html?idxno=315332",
     "https://www.newsworks.co.kr/news/articleView.html?idxno=906680",
     "https://www.newspim.com/news/view/20261209000318",
-    "https://www.ceoscoredaily.com/page/view/2026121416434190573"
+    "https://www.ceoscoredaily.com/page/view/2026121416434190573",
+    "https://www.econovill.com/news/articleView.html?idxno=760805",
+    "https://www.yna.co.kr/view/AKR20261215011151072?input=1195m",
+    "https://www.topstarnews.net/news/articleView.html?idxno=16300962",
+    "https://vop.co.kr/A00001698062.html",
+    "https://www.slist.kr/news/articleView.html?idxno=789764"
    ],
    "seen_titles": [
-    "산업부\"석유최고가격인하분,주유소에빨리반영해야\"",
-    "SamsungGalaxytopsKorea’sbrandrankingsfor16thstraightyear",
-    "연4조5,000억원보조금,수익과자금의흐름",
-    "[IT는지금]카카오,구글'인텔리전트아이웨어'에카카오톡탑재外",
-    "근로자방어권vs기업신속조사…‘변호사동석권’쟁점부상",
     "한양대,2027학년도정시1467명선발…첨단학과모집확대",
     "[더벨][현장스토리]티엘비\"전공정병목완화,베트남신공장내년3분...",
     "美훈풍...한국증시&반도체·바이오주'장중활짝'",
@@ -3414,10 +3417,15 @@
     "삼성전자·SK하이닉스,해킹위협속갈린보안인력…'외주확대vs동...",
     "[2026결산-증권]9000피의환희,반토막의공포…롤러코스터증시",
     "[기고]AI시대학교는무엇을해야하는가",
-    "10대건설사해외수주성적표보니…삼성물산,40억달러‘선두’"
+    "10대건설사해외수주성적표보니…삼성물산,40억달러‘선두’",
+    "SKAX,앤트로픽클로드공식리셀러로기업AI전환판키운다",
+    "뉴욕증시,AI투자·고금리우려지속…3대지수1%대하락(종합)",
+    "미국증시,AI자금난우려에하락…엔비디아3%↓·오라클시간외반등",
+    "[사설]초광역특구노동특례,원점에서다시검토해야한다",
+    "30대그룹CEO평가…R&D출신최다→HD현대최고점"
    ],
    "initialized": true,
-   "last_run": "2026-12-15T07:05:22.981774+09:00"
+   "last_run": "2026-12-15T07:10:30.319261+09:00"
   }
  },
  "press_names": {
