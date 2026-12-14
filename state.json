@@ -4,14 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-14T23:30:40.441606+09:00",
-     "10년간 지원 돌봄 SK어스온 2만7300여명 SK이노베이션 독거노인"
-    ],
-    [
-     "2026-12-14T23:30:40.441606+09:00",
-     "리츠 감독 황희 강화해야 관리 증가 4배 10년 자산"
-    ],
-    [
      "2026-12-14T23:35:30.084694+09:00",
      "MBK 준법경영 판결 사건심의위 대법 앞둔 홈플러스 도마"
     ],
@@ -238,10 +230,13 @@
     [
      "2026-12-15T05:25:20.920924+09:00",
      "확보도 제약사 임직원 주식보상 재원 본격화 별도 속도"
+    ],
+    [
+     "2026-12-15T05:30:45.318159+09:00",
+     "직장 재계 오너가의 수업 달라졌다 경영"
     ]
    ],
    "seen_urls": [
-    "https://www.ekn.kr/web/view.php?key=20261214021202714",
     "https://www.seoul.co.kr/news/economy/securities/2026/12/14/20261214500051?wlog_tag3=naver",
     "https://www.hankyung.com/article/2026121479317",
     "https://www.viva100.com/article/20261214500414",
@@ -1740,10 +1735,10 @@
     "https://www.jasm.co.kr/news/view/328230/?sc=Naver",
     "https://www.seoul.co.kr/news/editOpinion/weft-column/2026/12/15/20261215027005?wlog_tag3=naver",
     "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612131119188270046",
-    "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172540"
+    "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172540",
+    "https://www.newsinside.kr/news/articleView.html?idxno=5071589"
    ],
    "seen_titles": [
-    "두산그룹,오너가5세경영전면에…박상수·박상우상무승진",
     "SK텔레콤,'ZEM폰포켓몬파이리에디션'15일출시…출고가45만1000원",
     "AI투자수익성우려에흔들리는아시아증시…한국·대만시장안정화...",
     "SK이노베이션E&S,798MW전남해상풍력2·3단지조성위해국내금융권...",
@@ -3242,10 +3237,11 @@
     "온국민비서'모두의AI'가온다…SKT·KT·카카오'3색대결'",
     "[씨줄날줄]‘모두의AI’",
     "통신3사,9월말단말재고1년새최대2.6배증가",
-    "제약사임직원주식보상본격화…별도재원확보도속도"
+    "제약사임직원주식보상본격화…별도재원확보도속도",
+    "[정해균의Zoom-人]'첫직장'이달라졌다…재계오너가의경영수업"
    ],
    "initialized": true,
-   "last_run": "2026-12-15T05:25:20.920924+09:00"
+   "last_run": "2026-12-15T05:30:45.318159+09:00"
   }
  },
  "press_names": {
