@@ -4,14 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-14T22:45:27.791400+09:00",
-     "시리즈B 아크로멧 대한항공 200억원 연구소기업 유치 투자"
-    ],
-    [
-     "2026-12-14T22:45:27.791400+09:00",
-     "HBM 에이전틱 내년 반격도 승부수는 삼성전자"
-    ],
-    [
      "2026-12-14T23:20:27.242760+09:00",
      "포켓몬 어린이용 스마트폰 출시 콘셉트"
     ],
@@ -198,10 +190,13 @@
     [
      "2026-12-15T04:35:24.478773+09:00",
      "안보주권까지 경제 NDAA 고리로 강해지는 동맹국 안보우산"
+    ],
+    [
+     "2026-12-15T04:45:31.260001+09:00",
+     "조정 마이크론은 반도체 엔비디아 약세에 실적기대"
     ]
    ],
    "seen_urls": [
-    "https://www.yna.co.kr/view/AKR20261214057300053?input=1195m",
     "https://www.newscj.com/news/articleView.html?idxno=3457219",
     "https://www.dailian.co.kr/news/view/1726902/?sc=Naver",
     "https://magazine.hankyung.com/business/article/202612147930b",
@@ -1700,10 +1695,10 @@
     "https://biz.sbs.co.kr/article_hub/20000352733?division=NAVER",
     "https://www.donga.com/news/Society/article/all/20261214/135199093/2",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514048",
-    "https://www.hankookilbo.com/news/article/A2026121414080003238?did=NA"
+    "https://www.hankookilbo.com/news/article/A2026121414080003238?did=NA",
+    "https://www.mediapen.com/news/view/1144718"
    ],
    "seen_titles": [
-    "해상풍력건설비조달,'장기전력계약'확보가관건",
     "김영신기정원장,반도체공정용특수배관제조기업'비케이엠'방문",
     "하나증권,기업대항테니스대회'2026라이벌스컵'예선개최",
     "삼성전자,토종AI반도체리벨리온에3000억투자추진",
@@ -3202,10 +3197,11 @@
     "[글로벌비즈브리핑]모건스탠리\"절호의매수기회\"外",
     "경북도청신도시,바이오의료거점된다",
     "한국을첫출시국에넣은구글…국내AI·반도체주기회열리나",
-    "더강해지는美NDAA…‘안보우산’고리로동맹국경제·안보주권까지..."
+    "더강해지는美NDAA…‘안보우산’고리로동맹국경제·안보주권까지...",
+    "[美증시특징주]엔비디아약세에반도체조정…실적기대마이크론은상..."
    ],
    "initialized": true,
-   "last_run": "2026-12-15T04:40:28.409614+09:00"
+   "last_run": "2026-12-15T04:45:31.260001+09:00"
   }
  },
  "press_names": {
