@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-14T12:55:21.035738+09:00",
-     "AI는 2030년 모두의"
-    ],
-    [
      "2026-12-14T13:00:50.202086+09:00",
      "오너가 배치 세대교체 차세대 경영인 전진 재계"
     ],
@@ -1394,14 +1390,21 @@
     [
      "2026-12-14T18:50:32.431566+09:00",
      "삼성SDI에 EU 재편 기회 LG엔솔 찾아온 본격화 공급망"
+    ],
+    [
+     "2026-12-14T18:55:30.355011+09:00",
+     "삼전닉스 젠슨황 공개저격 USTR 유탄 공장 중국 대표"
+    ],
+    [
+     "2026-12-14T18:55:30.355011+09:00",
+     "개인 7조 받은 기타법인 외국인 아닌 팔아치웠는데"
+    ],
+    [
+     "2026-12-14T18:55:30.355011+09:00",
+     "시험대 민관 모두의 15일 출시 합작 대중화"
     ]
    ],
    "seen_urls": [
-    "https://www.lcnews.co.kr/news/articleView.html?idxno=213007",
-    "https://www.inthenews.co.kr/news/article.html?no=95862",
-    "https://theviewers.co.kr/View.aspx?No=4356482",
-    "https://www.smarttoday.co.kr/ko-kr/articles/114562",
-    "https://www.news1.kr/finance/market-exr/6385509",
     "https://www.fnnews.com/news/202612140845086916",
     "https://econotimes.com/Data-Center-Capital-Spending-May-Support-Samsung-Electronics-and-SK-Hynix-Despite-AI-Capex-Worries-1786197",
     "https://www.mediapen.com/news/view/1144481",
@@ -2896,14 +2899,14 @@
     "http://www.hansbiz.co.kr/news/articleView.html?idxno=893909",
     "https://daily.hankooki.com/news/articleView.html?idxno=1435358",
     "https://www.bloter.net/news/articleView.html?idxno=681283",
-    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514035"
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514035",
+    "https://www.etnews.com/20261214000493",
+    "http://www.hellodd.com/news/articleView.html?idxno=114233",
+    "https://www.dt.co.kr/article/12100600",
+    "https://www.womentimes.co.kr/news/articleView.html?idxno=108806",
+    "https://www.techm.kr/news/articleView.html?idxno=158344"
    ],
    "seen_titles": [
-    "코스피,장초반2%대상승세…5100선회복",
-    "유가급락에美AI반도체반등…코스피2%상승,5100선회복[개장시황]",
-    "코스피,美반도체주강세에2%대상승…5100선회복",
-    "SK이노베이션E&S,산업은행등금융기관과'전남해상풍력2·3단지금융...",
-    "정부,반도체클러스터지정계획공고…지자체유치경쟁본격화",
     "[개장시황]코스피,美반도체주강세에5100선회복",
     "(LEAD)SeoulstocksopenhigheronWallStreetgains,fallingoilprice",
     "박정원두산그룹회장,위기극복하고AI·원전·반도체기업으로도약...",
@@ -4398,10 +4401,15 @@
     "[마감]실적은적자인데…삼성전자'리벨리온투자'에관련주급등",
     "삼성전자,SK하이닉스HBM시장점유율맹추격",
     "[모두의AI]무료서비스에뛰어든통신3사…노리는사업적포석은",
-    "EU공급망재편본격화…LG엔솔·삼성SDI에찾아온기회"
+    "EU공급망재편본격화…LG엔솔·삼성SDI에찾아온기회",
+    "홈플러스·롯데카드이어미공개정보유출…MBK준법경영도마위",
+    "전화·카톡만으로기차표예매·증명서발급'척척'···'모두의AI'15일...",
+    "‘삼전닉스’중국공장,젠슨황유탄…美USTR대표공개저격",
+    "외국인7.7조팔아치웠는데...받은건개인아닌'기타법인'",
+    "'모두의AI'15일출시...민관합작AI대중화시험대(종합)"
    ],
    "initialized": true,
-   "last_run": "2026-12-14T18:50:32.431566+09:00"
+   "last_run": "2026-12-14T18:55:30.355011+09:00"
   }
  },
  "press_names": {
