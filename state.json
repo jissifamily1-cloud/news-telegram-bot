@@ -526,12 +526,17 @@
     [
      "2026-12-16T07:20:26.956689+09:00",
      "삼성물산 1위 건설회사 현대건설 12월 뒤이 롯데건설"
+    ],
+    [
+     "2026-12-16T07:25:20.198947+09:00",
+     "제고 9조 자사주 기업가치 보상 임직원 포함 일괄소각"
+    ],
+    [
+     "2026-12-16T07:25:20.198947+09:00",
+     "근원 2배 하락 예상치 생산자물가 2027년 금리와 국내 뉴욕증시 동반"
     ]
    ],
    "seen_urls": [
-    "https://www.pennmike.com/news/articleView.html?idxno=134425",
-    "https://www.jemin.com/news/articleView.html?idxno=852020",
-    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514346",
     "http://www.osen.co.kr/article/G1112923627",
     "https://sports.khan.co.kr/article/202612151520003?pt=nv",
     "https://www.sisajournal.com/news/articleView.html?idxno=397606",
@@ -2028,12 +2033,12 @@
     "https://news.mtn.co.kr/article/2026121607142256442",
     "https://www.econovill.com/news/articleView.html?idxno=760983",
     "https://www.newdaily.co.kr/site/data/html/2026/12/16/2026121650033.html",
-    "https://www.enetnews.co.kr/news/articleView.html?idxno=57490"
+    "https://www.enetnews.co.kr/news/articleView.html?idxno=57490",
+    "https://www.gokorea.kr/news/articleView.html?idxno=889381",
+    "https://www.financialpost.co.kr/news/articleView.html?idxno=307026",
+    "https://www.cbci.co.kr/news/articleView.html?idxno=636567"
    ],
    "seen_titles": [
-    "막오른'모두의AI'…통신3사과제는",
-    "신현송“높은물가,취약계층에더피해”…‘내년에도긴축’재확인",
-    "오라클호실적도안통하네…대신證이꼽은연말반등조건",
     "내정보다가진'모두의AI'믿어도될까…사업자보안'시험대'",
     "[재계핫이슈]대통령,이재용최태원'직거래'에경제4단체'무용지물'",
     "AI반도체가금융담보로…2027년GPU기반채권시장확대가능성",
@@ -3530,10 +3535,13 @@
     "다우·나스닥올해상승분반납…긴축ㆍAI투자우려[뉴욕마감]",
     "모두의AI첫날\"기차표는끊고말귀는놓쳤다\"",
     "소노,EASL'4연승'질주…PO진출조기확정",
-    "[브랜드평판]현대건설,건설회사12월1위...롯데건설,삼성물산뒤이..."
+    "[브랜드평판]현대건설,건설회사12월1위...롯데건설,삼성물산뒤이...",
+    "500대기업올해3분기까지법인세71조…삼성·SK하이닉스가41조",
+    "[분석]SK㈜,8.9조자사주일괄소각…임직원보상포함'기업가치제고...",
+    "뉴욕증시동반하락,근원생산자물가예상치2배…2027년금리와국내..."
    ],
    "initialized": true,
-   "last_run": "2026-12-16T07:20:26.956689+09:00"
+   "last_run": "2026-12-16T07:25:20.198947+09:00"
   }
  },
  "press_names": {
