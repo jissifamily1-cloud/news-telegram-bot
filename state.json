@@ -4,18 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-15T07:10:30.319261+09:00",
-     "오라클 엔비디아 우려에 자금난 시간외 반등 하락 미국증시"
-    ],
-    [
-     "2026-12-15T07:10:30.319261+09:00",
-     "초광역특구 검토해야 노동특례 다시 원점에서 한다"
-    ],
-    [
-     "2026-12-15T07:10:30.319261+09:00",
-     "평가 CEO 최고점 30대 최다 출신 HD현대"
-    ],
-    [
      "2026-12-15T07:15:28.409862+09:00",
      "이재용 정의선 병역 4대 최태원 구광모 계보 3세와"
     ],
@@ -1270,15 +1258,21 @@
     [
      "2026-12-15T13:10:28.587808+09:00",
      "쓰는 인공지능 생겼다 누구나 국민 비서"
+    ],
+    [
+     "2026-12-15T13:15:26.883533+09:00",
+     "임상 수주 항체 고르기 아리바이오랩 백신 진척이 변수"
+    ],
+    [
+     "2026-12-15T13:15:26.883533+09:00",
+     "물어봤다 오답 팩트체크를 모두의 모두 주간경향"
+    ],
+    [
+     "2026-12-15T13:15:26.883533+09:00",
+     "물어보는 에이닷은 인젝션에 프롬프트 재벌 회장 이혼부터 탈옥"
     ]
    ],
    "seen_urls": [
-    "https://www.ddaily.co.kr/page/view/2026121416543963858",
-    "https://www.fntoday.co.kr/news/articleView.html?idxno=406901",
-    "https://www.businesspost.co.kr/BP?command=article_view&num=454452",
-    "https://news.mtn.co.kr/article/2026121416143373444",
-    "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8738108",
-    "https://www.newsworks.co.kr/news/articleView.html?idxno=906682",
     "https://www.newsis.com/view/NISX20261214_0003908430",
     "https://www.dailybrief.co.kr/news/articleView.html?idxno=7588",
     "https://www.mt.co.kr/tech/2026/12/14/2026121416550618523",
@@ -2772,15 +2766,15 @@
     "https://www.naeil.com/news/read/612396",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514253",
     "https://dealsite.co.kr/articles/174640",
-    "https://www.naeil.com/news/read/612423"
+    "https://www.naeil.com/news/read/612423",
+    "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612150098&t=NN",
+    "https://www.cstimes.com/news/articleView.html?idxno=732022",
+    "https://biz.sbs.co.kr/article_hub/20000352860?division=NAVER",
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514257",
+    "https://weekly.khan.co.kr/article/202612151311001",
+    "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262366"
    ],
    "seen_titles": [
-    "['모두의AI'에서내일과내일을찾다]전세계가주목하는거대한실험...",
-    "입점방해의혹에‘갈아타영’까지…무신사·올리브영,경쟁과불공정...",
-    "검은금요일'충격딛고코스피5,130선회복…코스닥3.71%급등",
-    "[현장]워킹맘부터노년층까지소외되지않는'모두의AI'온다,SKT·카카...",
-    "메모리넘어AI데이터센터로…삼성,밸류체인선점승부수",
-    "코스피,1.3%반등5,100선회복…코스닥은3.7%올라",
     "정부'모두의AI',내년2500억원투입…성과따라지원금차등",
     "정부,'모두의AI'내년에1700억차등배분…이용자선택못받으면GPU...",
     "'미공개정보전달'부인해온MBK계열사직원,대법원유죄확정",
@@ -4274,10 +4268,16 @@
     "대기업과창업기업,협업에서성장기회찾는다",
     "지수조정뒤비반도체순환\"...자동차·로봇·조선이노리는틈새는?",
     "[모두의AI출격]전화로AI시장넓히려는SKT…정작경쟁사협력필요...",
-    "국민누구나쓰는인공지능비서생겼다"
+    "국민누구나쓰는인공지능비서생겼다",
+    "기대속출발한'모두의AI'…첫날부터과부하에몸살",
+    "대국민서비스'모두의AI'출시첫날부터진통…KT·카카오·SKT3사서비...",
+    "삼성전자장중2%대로낙폭확대…12거래일만시총1천조하회",
+    "\"임상·수주진척이변수...백신·항체숨고르기속아리바이오랩·앱...",
+    "‘모두의AI’에주간경향팩트체크를물어봤다…세곳모두오답",
+    "재벌회장이혼부터물어보는프롬프트인젝션에SK에이닷은'탈옥거..."
    ],
    "initialized": true,
-   "last_run": "2026-12-15T13:10:28.587808+09:00"
+   "last_run": "2026-12-15T13:15:26.883533+09:00"
   }
  },
  "press_names": {
