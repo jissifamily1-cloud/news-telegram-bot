@@ -4,14 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-15T08:45:27.488642+09:00",
-     "자격 확보 삼성SDS 클로드 리셀러"
-    ],
-    [
-     "2026-12-15T08:45:27.488642+09:00",
-     "해커 테트리스에 덜미 잡힌"
-    ],
-    [
      "2026-12-15T08:50:28.467351+09:00",
      "파이낸스 아부다비 확대 글로벌 디지털자산 협력 위크서 한화투자증권"
     ],
@@ -1290,17 +1282,21 @@
     [
      "2026-12-15T14:40:32.975171+09:00",
      "돌파 사업 주민동의율 오창 탄력 청주 4산단"
+    ],
+    [
+     "2026-12-15T14:45:28.257170+09:00",
+     "반도체 금융시장에 투자 급증 위험 한국 미국 부채"
+    ],
+    [
+     "2026-12-15T14:45:28.257170+09:00",
+     "전면 신사업 젊은 오너가 나선다 배치 중후장대"
+    ],
+    [
+     "2026-12-15T14:45:28.257170+09:00",
+     "7만1600원으로 주가 키즈폰 SK텔레콤 출시일 하락"
     ]
    ],
    "seen_urls": [
-    "https://www.ikbc.co.kr/article/view/kbc202612140075",
-    "https://www.lcnews.co.kr/news/articleView.html?idxno=213074",
-    "https://www.ksmnews.co.kr/news/view.php?idx=633374",
-    "http://www.newsprime.co.kr/news/article.html?no=759172",
-    "https://www.idaegu.co.kr/news/articleView.html?idxno=568382",
-    "https://www.idaegu.co.kr/news/articleView.html?idxno=568389",
-    "https://www.edaily.co.kr/News/Read?newsId=04139366645678520&mediaCodeNo=257",
-    "http://www.econonews.co.kr/news/articleView.html?idxno=448631",
     "https://www.womentimes.co.kr/news/articleView.html?idxno=108815",
     "https://www.wikitree.co.kr/articles/1183189",
     "https://news.tvchosun.com/site/data/html_dir/2026/12/14/2026121490277.html",
@@ -2792,17 +2788,17 @@
     "https://www.kbsm.net/news/view.php?idx=546086",
     "https://www.seoul.co.kr/news/economy/securities/2026/12/15/20261215500110?wlog_tag3=naver",
     "https://kpenews.com/View.aspx?No=4359370",
-    "http://www.inews24.com/view/2037543"
+    "http://www.inews24.com/view/2037543",
+    "https://www.news1.kr/sports/baseball/6387505",
+    "https://mhnse.com/news/articleView.html?idxno=1737372",
+    "https://www.thepublic.kr/news/articleView.html?idxno=331593",
+    "https://www.newsmap.co.kr/news/articleView.html?idxno=6868",
+    "https://www.m-i.kr/news/articleView.html?idxno=2031304",
+    "https://www.businesskorea.co.kr/news/articleView.html?idxno=283777",
+    "https://it.chosun.com/news/articleView.html?idxno=3000000003398",
+    "https://www.job-post.co.kr/news/articleView.html?idxno=245412"
    ],
    "seen_titles": [
-    "반도체클러스터잰걸음...군공항이전엇박자우려",
-    "AI에이전트시대,100만명홀린'피클'에이어'모두의AI'출격...명암...",
-    "경북도,국립의대중심바이오의료산업생태계구축…미래성장동력확...",
-    "정부'모두의AI'챗봇·공공무료유지",
-    "오늘의경기",
-    "\"국립경국대의대중심바이오의료생태계구축\"",
-    "[미리보는이데일리신문]M&A대전환,'경영권웃돈'개미도받는다",
-    "코스피,1%대상승에5100선회복...삼성바이오로직스,LG에너지솔루션...",
     "하나증권,기업대항테니스'라이벌스컵'예선...24팀중4팀결선행",
     "에레디아,타격왕·수비상4년연속안고SSG와작별…“마음속에간직...",
     "전화·카톡으로예약부터결제까지…전국민무료AI비서첫선",
@@ -4294,10 +4290,18 @@
     "울진현종산풍력발전소,매화면취약계층위해라면80박스기탁",
     "“진짜끝난거야?”SK하이닉스-6%‘와르르’…삼전‘시총1000조’도...",
     "SK하이닉스손윤익부사장\"고객시스템가치가출발점\"..국제전자소자...",
-    "청주오창4산단주민동의율45%돌파…사업추진탄력"
+    "청주오창4산단주민동의율45%돌파…사업추진탄력",
+    "프로야구NC,이재준신임대표이사선임…\"안정적인구단운영\"",
+    "NC다이노스새수장에‘AI전문가’이재준부사장…4년넘게구단이...",
+    "SKAX,앤트로픽공식리셀러참여로기업용생성형AI시장공략",
+    "SK증권,제33회기업혁신대상산업통상부장관상수상",
+    "'모두의AI'3종공식출시…접속폭주로일시오류",
+    "[시장분석]미국AI투자부채급증…한국반도체및금융시장에위험...",
+    "중후장대'젊은오너가'전면배치…AI신사업전면나선다",
+    "SK텔레콤키즈폰출시일,주가7만1600원으로1.65%하락"
    ],
    "initialized": true,
-   "last_run": "2026-12-15T14:40:32.975171+09:00"
+   "last_run": "2026-12-15T14:45:28.257170+09:00"
   }
  },
  "press_names": {
