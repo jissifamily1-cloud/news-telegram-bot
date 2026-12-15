@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-15T06:50:27.564072+09:00",
-     "가격 인도 2027년 상승 출하 추가 쏠림에 메모리 스마트폰"
-    ],
-    [
      "2026-12-15T07:00:47.582726+09:00",
      "낙관론 앤트로픽 해제 락업 앞두고 월가 확산"
     ],
@@ -1286,12 +1282,13 @@
     [
      "2026-12-15T12:45:29.211260+09:00",
      "하루 코스피 수급 8000억 없는 시험 버팀목 하이닉스 사라진다 장세"
+    ],
+    [
+     "2026-12-15T12:50:29.487165+09:00",
+     "웹케시 강세 인텔리빅스도 매드업 급등 쿠콘"
     ]
    ],
    "seen_urls": [
-    "https://www.businessplus.kr/news/articleView.html?idxno=121452",
-    "http://www.enewstoday.co.kr/news/articleView.html?idxno=2504137",
-    "https://www.mk.co.kr/article/12233866",
     "https://www.mk.co.kr/article/12233853",
     "https://www.ddaily.co.kr/page/view/2026121417204021848",
     "https://zdnet.co.kr/view/?no=20261214172158",
@@ -2788,12 +2785,12 @@
     "https://www.financialpost.co.kr/news/articleView.html?idxno=306885",
     "http://www.kwangju.co.kr/article.php?aid=1797305820806346004",
     "https://www.thebigdata.co.kr/view.php?ud=202612142212498123d0a8833aad_23",
-    "https://news.tf.co.kr/read/economy/2401211.htm"
+    "https://news.tf.co.kr/read/economy/2401211.htm",
+    "https://dailymedi.com/news/news_view.php?wr_id=943697",
+    "http://news.ebs.co.kr/ebsnews/allView/60800652/N",
+    "http://www.kjdaily.com/article.php?aid=1797306431695464276"
    ],
    "seen_titles": [
-    "국가AI전략위,울산산업AX현장점검…극한환경피지컬AI실증논의",
-    "[영상]SKT·KT·카카오무료AI'모두의AI'15일출시",
-    "코스피,외인매도뚫고반등···5130선회복",
     "\"韓반도체中생산바이든이방치\"",
     "'차량용D램'갑자기치고나간美마이크론",
     "“모두의AI3사,이용률경쟁본격화…CUA는위험부담↑안전이우선”...",
@@ -4290,10 +4287,13 @@
     "[모두의AI]닻올린'모두아이',일상안착시험대…남은숙제는",
     "[속보]호남권반도체국가산단438만평확정…예타면제추진",
     "[BDNMZ지수]르엘,하이엔드아파트중11월'MZ지수'1위...'임장후호평...",
-    "하루8000억'수급버팀목'사라진다…코스피,하이닉스없는장세시험..."
+    "하루8000억'수급버팀목'사라진다…코스피,하이닉스없는장세시험...",
+    "'모두의AI'프로젝트실시…루닛·굿닥참여",
+    "'모두의AI'오늘출시…전화·카톡으로누구나무료이용",
+    "웹케시26.73%·쿠콘22.06%급등…매드업·인텔리빅스도강세"
    ],
    "initialized": true,
-   "last_run": "2026-12-15T12:45:29.211260+09:00"
+   "last_run": "2026-12-15T12:50:29.487165+09:00"
   }
  },
  "press_names": {
