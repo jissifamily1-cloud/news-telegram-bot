@@ -1365,13 +1365,6 @@
     ]
    ],
    "seen_urls": [
-    "https://www.edaily.co.kr/News/Read?newsId=03424326645678520&mediaCodeNo=257",
-    "https://view.asiae.co.kr/article/2026121417005654840",
-    "https://www.dt.co.kr/article/12100554",
-    "http://www.newsfc.co.kr/news/articleView.html?idxno=83172",
-    "https://www.newscj.com/news/articleView.html?idxno=3457402",
-    "https://www.seoulfn.com/news/articleView.html?idxno=645749",
-    "http://www.yonhapnewstv.co.kr/news/MYH20261214165937zAq",
     "https://www.meconomynews.com/news/articleView.html?idxno=204875",
     "https://www.joongangenews.com/news/articleView.html?idxno=570928",
     "https://www.topstarnews.net/news/articleView.html?idxno=16300608",
@@ -2864,16 +2857,16 @@
     "https://www.mt.co.kr/industry/2026/12/15/2026121510424991494",
     "https://www.hankyung.com/article/202612150768i",
     "https://www.goodkyung.com/news/articleView.html?idxno=294484",
-    "https://www.dailian.co.kr/news/view/1727422/?sc=Naver"
+    "https://www.dailian.co.kr/news/view/1727422/?sc=Naver",
+    "https://www.sportsseoul.com/news/read/1656635",
+    "https://news.bizwatch.co.kr/article/industry/2026/12/15/0010",
+    "https://www.cbci.co.kr/news/articleView.html?idxno=636345",
+    "http://www.hansbiz.co.kr/news/articleView.html?idxno=894208",
+    "https://www.edaily.co.kr/News/Read?newsId=02853606645678848&mediaCodeNo=257",
+    "https://www.businesskorea.co.kr/news/articleView.html?idxno=283761",
+    "https://biz.sbs.co.kr/article_hub/20000352847?division=NAVER"
    ],
    "seen_titles": [
-    "코스피,위험자산선호회복·기관매수세에1.32%반등···5130선마감",
-    "국민선택에정부지원금달렸다…'모두의AI'경쟁유도",
-    "[포토]모두의AI출시행사부스투어",
-    "SKT,포켓몬테마어린이전용폰출시",
-    "모두의AI,15일서비스개시…\"전국민넘어세계인쓰는플랫폼으로\"",
-    "코스피,외국인매도세에강보합마감…환율,달러매도에하락세",
-    "美AIDC투자축소'움직임'···삼성전자·SK하이닉스,하락사이클'경...",
     "코스피,지난주급락딛고반등…5,100선마감",
     "전국민에이전트시대,'모두의AI'첫선...국산AI에이전트안착할까",
     "SKT,모두의AI'에이닷올'15일출시…전화대행부터KTX예매까지",
@@ -4366,10 +4359,17 @@
     "695조'반도체'매출절반휩쓴'메모리'..삼전닉스존재감더커졌다",
     "'15%관세'흔들고'中공장허가'임박···김정관\"美오해풀고기류...",
     "[토큰증권시대②]증권가,'자체·공유·공동망'3色인프라로시장선...",
-    "글로벌퍼스트펭귄?…차별·활용성숙제남긴‘모두의AI’"
+    "글로벌퍼스트펭귄?…차별·활용성숙제남긴‘모두의AI’",
+    "‘3회연속1등실종’이번엔2등도없다고?농구토토승5패42회차,1등...",
+    "SK하이닉스,日투자밑그림나왔나…\"미야기현에후공정\"",
+    "코스피5000선붕괴…외국인1조원대매도,'모두의AI'첫날엇갈린풍...",
+    "엘리스그룹,박정국CTO클라우드산업발전유공부총리표창",
+    "SK인천석유화학공장서위험감지하면로봇출동…인텔리빅스·SKT실증...",
+    "[개장시황]외국인매도폭탄에코스피5,000선붕괴…'삼전닉스'동반...",
+    "외국인1조5000억원'팔자'…코스피,장중4947선까지하락"
    ],
    "initialized": true,
-   "last_run": "2026-12-15T11:45:29.769217+09:00"
+   "last_run": "2026-12-15T11:50:27.697699+09:00"
   }
  },
  "press_names": {
