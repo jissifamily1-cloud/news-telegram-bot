@@ -374,16 +374,29 @@
     [
      "2026-12-16T06:40:31.734775+09:00",
      "최저 엔비디아 19개월 반도체지수 하락 만에 필라델피아"
+    ],
+    [
+     "2026-12-16T06:45:28.877716+09:00",
+     "학습 데이터 오류 보상은 피해 5년 최장 모두의"
+    ],
+    [
+     "2026-12-16T06:45:28.877716+09:00",
+     "원유 수요 공급 중국 롯데케미칼 반전할까 둔화에 과잉까지 대한유화"
+    ],
+    [
+     "2026-12-16T06:45:28.877716+09:00",
+     "증시 방어 연이틀 5000선 코스피 급락 위태"
+    ],
+    [
+     "2026-12-16T06:45:28.877716+09:00",
+     "AI주 실적 확인된 엔비디아는 수주 올해 최저권 급등"
+    ],
+    [
+     "2026-12-16T06:45:28.877716+09:00",
+     "기술 앞당기나 중국의 사태의 아이러니 자립 젠슨"
     ]
    ],
    "seen_urls": [
-    "http://www.joseilbo.com/news/news_read.php?uid=581864&class=32",
-    "https://www.kado.net/news/articleView.html?idxno=2091536",
-    "https://www.news1.kr/industry/general-industry/6387500",
-    "http://www.kdfnews.com/news/articleView.html?idxno=192281",
-    "https://www.slist.kr/news/articleView.html?idxno=789981",
-    "https://www.hitnews.co.kr/news/articleView.html?idxno=81704",
-    "http://www.worktoday.co.kr/news/articleView.html?idxno=93835",
     "http://www.joseilbo.com/news/news_read.php?uid=581862&class=17",
     "https://www.ekn.kr/web/view.php?key=20261215025333293",
     "https://www.news1.kr/industry/general-industry/6387160",
@@ -1876,16 +1889,16 @@
     "https://www.fnnews.com/news/202612160555493890",
     "https://www.moneystorm.kr/news/articleView.html?idxno=9627",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514538",
-    "https://www.news1.kr/world/international-economy/6388124"
+    "https://www.news1.kr/world/international-economy/6388124",
+    "https://www.mydaily.co.kr/page/view/2026121523554139294",
+    "https://www.cbci.co.kr/news/articleView.html?idxno=636559",
+    "https://www.kbmaeil.com/article/20261216500030",
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514540",
+    "https://www.ebn.co.kr/news/articleView.html?idxno=1734615",
+    "https://www.yna.co.kr/view/AKR20261216013200009?input=1195m",
+    "https://www.sisain.co.kr/news/articleView.html?idxno=58930"
    ],
    "seen_titles": [
-    "정부'모두의AI'서비스개시,국산AI경쟁력높일'데이터배당'은아...",
-    "SK하이닉스,AI메모리개발패러다임전환…고객맞춤형플랫폼구축나...",
-    "전화·문자로일상맡긴다더니…'모두의AI'초기오류속출",
-    "[서학개미레이더]코스피4%급락,5,000선붕괴…외국인2조던졌다",
-    "[속보]최태원·노소영'재산분할'재상고심오는24일선고",
-    "최태원·노소영'9440억원재산분할'재상고심24일선고",
-    "\"셀은공통,회로는맞춤\"…SK하닉,통합AI메모리플랫폼구축",
     "삼성전자,캐치입사선호도조사첫1위…AI성장기대도선두",
     "최태원·노소영재산분할재상고심24일선고…파기환송5개월만",
     "다산제약,연속흐름화학연구성과로학술대회최우수상",
@@ -3378,10 +3391,17 @@
     "1만피꿈꾸던개미들어쩌나…내년코스피4000선전망까지",
     "[뉴욕증시마감시황]'엔비디아반토막'쇼크에다우·나스닥올해상승...",
     "뉴욕증시엔비디아마저연중최저가…AI투자냉각에한미반도체·대덕...",
-    "필라델피아반도체지수0.52%하락…엔비디아19개월만에최저"
+    "필라델피아반도체지수0.52%하락…엔비디아19개월만에최저",
+    "배스46점+이동근활약우연아니다,김선형이래서특급가드다\"너무...",
+    "[속보]급락이후시간외거래희비…엔비디아·오라클하락,마이크론·테...",
+    "‘모두의AI’학습데이터최장5년…오류피해보상은?",
+    "중국원유수요둔화에공급과잉까지…롯데케미칼·대한유화반전할까",
+    "美증시연이틀급락…코스피5000선방어위태",
+    "실적·수주확인된AI주급등…엔비디아는올해최저권",
+    "젠슨황사태의아이러니,중국의기술자립앞당기나"
    ],
    "initialized": true,
-   "last_run": "2026-12-16T06:40:31.734775+09:00"
+   "last_run": "2026-12-16T06:45:28.877716+09:00"
   }
  },
  "press_names": {
