@@ -1286,11 +1286,17 @@
     [
      "2026-12-15T12:50:29.487165+09:00",
      "웹케시 강세 인텔리빅스도 매드업 급등 쿠콘"
+    ],
+    [
+     "2026-12-15T12:55:22.867118+09:00",
+     "빨간불 고작 휴비스 현금은 180억 유동성 2천억인 단기차입금"
+    ],
+    [
+     "2026-12-15T12:55:22.867118+09:00",
+     "JP모건의 전력기기주 약점은 매수기회 유럽 한국 경고 에너지"
     ]
    ],
    "seen_urls": [
-    "https://www.mk.co.kr/article/12233853",
-    "https://www.ddaily.co.kr/page/view/2026121417204021848",
     "https://zdnet.co.kr/view/?no=20261214172158",
     "http://www.newsprime.co.kr/news/article.html?no=759161",
     "https://news.mtn.co.kr/article/2026121416054541482",
@@ -2788,11 +2794,11 @@
     "https://news.tf.co.kr/read/economy/2401211.htm",
     "https://dailymedi.com/news/news_view.php?wr_id=943697",
     "http://news.ebs.co.kr/ebsnews/allView/60800652/N",
-    "http://www.kjdaily.com/article.php?aid=1797306431695464276"
+    "http://www.kjdaily.com/article.php?aid=1797306431695464276",
+    "http://www.nongaek.com/news/articleView.html?idxno=97867",
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514250"
    ],
    "seen_titles": [
-    "\"韓반도체中생산바이든이방치\"",
-    "'차량용D램'갑자기치고나간美마이크론",
     "“모두의AI3사,이용률경쟁본격화…CUA는위험부담↑안전이우선”...",
     "정부\"모두의AI,챗봇·공공서비스유료화없다\"",
     "[카드]SK이노E&S,전남해상풍력사업확대기반마련",
@@ -4290,10 +4296,12 @@
     "하루8000억'수급버팀목'사라진다…코스피,하이닉스없는장세시험...",
     "'모두의AI'프로젝트실시…루닛·굿닥참여",
     "'모두의AI'오늘출시…전화·카톡으로누구나무료이용",
-    "웹케시26.73%·쿠콘22.06%급등…매드업·인텔리빅스도강세"
+    "웹케시26.73%·쿠콘22.06%급등…매드업·인텔리빅스도강세",
+    "휴비스,유동성'빨간불'…단기차입금2천억인데현금은고작180억",
+    "JP모건의경고\"유럽최대약점은에너지\"…한국전력기기주매수기회..."
    ],
    "initialized": true,
-   "last_run": "2026-12-15T12:50:29.487165+09:00"
+   "last_run": "2026-12-15T12:55:22.867118+09:00"
   }
  },
  "press_names": {
