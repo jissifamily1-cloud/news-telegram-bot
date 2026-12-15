@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-16T02:10:30.375396+09:00",
-     "1542만5076주 3월 2027년 예정일 소각 자사주 31일"
-    ],
-    [
      "2026-12-16T02:25:21.539235+09:00",
      "연속 4거래일 마감 1만2870원 상승 인텔리빅스"
     ],
@@ -678,14 +674,13 @@
     [
      "2026-12-16T08:10:28.523811+09:00",
      "우려에 SK하이닉스 프리마켓서 삼성전자 수익성"
+    ],
+    [
+     "2026-12-16T08:15:26.470062+09:00",
+     "공장을 못하는 짓지 나라"
     ]
    ],
    "seen_urls": [
-    "https://www.wikitree.co.kr/articles/1183474",
-    "https://www.businesskorea.co.kr/news/articleView.html?idxno=283792",
-    "https://www.koreaherald.com/article/10970207",
-    "http://www.inews24.com/view/2037625",
-    "https://monthly.chosun.com/news/articleView.html?idxno=72278",
     "https://www.cstimes.com/news/articleView.html?idxno=732043",
     "http://www.joseilbo.com/news/news_read.php?uid=581870&class=53",
     "https://www.hidomin.com/news/articleView.html?idxno=733948",
@@ -2180,14 +2175,14 @@
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514572",
     "https://www.yna.co.kr/view/AKR20261216024600008?input=1195m",
     "https://www.betanews.net/article/view/beta202612150083",
-    "https://www.newsis.com/view/NISX20261216_0003910615"
+    "https://www.newsis.com/view/NISX20261216_0003910615",
+    "https://www.mydaily.co.kr/page/view/2026121519061876963",
+    "https://www.gukjenews.com/news/articleView.html?idxno=3783322",
+    "https://www.thebigdata.co.kr/view.php?ud=202612160758361274d0a8833aad_23",
+    "https://www.newspim.com/news/view/20261216000086",
+    "https://www.asiatoday.co.kr/kn/view.php?key=20261215010005991"
    ],
    "seen_titles": [
-    "SK하이닉스,통합AI메모리플랫폼청사진제시...\"메모리성능이AI성...",
-    "[속보]‘저가매수’에코스피간신히5000선…SK하이닉스-3%",
-    "[속보]삼성전자2.17%,SK하이닉스3.02%하락마감",
-    "인텔코리아\"내년국내AI생태계협력확대노력\"",
-    "코스피5010.04마감…반도체대형주약세에하락",
     "[Insights]U.S.AIDebtSurges,ThreateningSouthKoreaSemiconducto",
     "Samsungrestrictssmartglassesatchipfacilitiesdaysafterlaunchi",
     "충북기업경영성과,SK하이닉스빼도‘괜찮네’",
@@ -3682,10 +3677,15 @@
     "지주사저평가공식깨진다…SK스퀘어·삼성물산,주가리레이팅지속될...",
     "[마켓뷰]긴축우려·AI투자경계감지속…'5천피'지켜낼까",
     "삼성SDS·LGCNS가클로드판다…앤트로픽,한·일리셀러프로그램첫선",
-    "美AI수익성우려에프리마켓서삼성전자1%↓·SK하이닉스2%↓"
+    "美AI수익성우려에프리마켓서삼성전자1%↓·SK하이닉스2%↓",
+    "'와'26년역사마무리된다,인천레전드들의'특별한'이별방법...최...",
+    "미국PPI쇼크·AI투자불안에삼성전자·SK하이닉스프리마켓동반하...",
+    "힐스테이트,12월아파트브랜드평판빅데이터1위…롯데캐슬2위·래미...",
+    "[AIMY증시전망]코스피,美긴축우려에하락출발전망",
+    "[여의로]공장을짓지못하는나라"
    ],
    "initialized": true,
-   "last_run": "2026-12-16T08:10:28.523811+09:00"
+   "last_run": "2026-12-16T08:15:26.470062+09:00"
   }
  },
  "press_names": {
