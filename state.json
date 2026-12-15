@@ -558,13 +558,17 @@
     [
      "2026-12-16T00:10:28.333299+09:00",
      "코스피 사수 매입도 끝나 자사주 20조 위태위태"
+    ],
+    [
+     "2026-12-16T00:15:31.076776+09:00",
+     "말아야 반도체 방심 마지막까지 경쟁 클러스터"
+    ],
+    [
+     "2026-12-16T00:15:31.076776+09:00",
+     "신저가 AI칩 출하 중단 여파는 52주 중국 주가 엔비디아"
     ]
    ],
    "seen_urls": [
-    "https://news.tvchosun.com/site/data/html_dir/2026/12/15/2026121590142.html",
-    "https://www.mk.co.kr/article/12234607",
-    "https://www.knnews.co.kr/news/articleView.php?idxno=1557555",
-    "https://www.job-post.co.kr/news/articleView.html?idxno=245375",
     "http://www.issuenbiz.com/news/articleView.html?idxno=82669",
     "https://www.hankyung.com/article/202612151032g",
     "https://www.mediawatch.kr/news/article.html?no=262136",
@@ -2060,13 +2064,13 @@
     "https://www.newsis.com/view/NISX20261215_0003909697",
     "https://www.newsis.com/view/NISX20261215_0003909940",
     "https://www.jnilbo.com/news/articleView.html?idxno=90000093393",
-    "https://www.joongang.co.kr/article/25487854"
+    "https://www.joongang.co.kr/article/25487854",
+    "http://www.stoo.com/article.php?aid=110388844514",
+    "http://www.kjdaily.com/article.php?aid=1797347464695459276",
+    "http://www.kwangju.co.kr/article.php?aid=1797347400806360074",
+    "https://www.topstarnews.net/news/articleView.html?idxno=16301693"
    ],
    "seen_titles": [
-    "원화결제·맞춤구축지원..삼성SDS·LGCNS,앤트로픽리셀러선정",
-    "삼성장녀구글행·SK차녀창업…대기업3·4세'경영수업공식'이바...",
-    "SK증권,사업·조직혁신성과인정…기업혁신대상장관상수상",
-    "\"충북반도체클러스터조속지정하라\"도의회건의문채택",
     "李\"지금제일싸다\"했는데…삼성전자,장중시총1000兆붕괴",
     "“선수단+프런트각자전문성충분히발휘할수있도록!”…이재준부사...",
     "NC다이노스,이재준신임대표이사선임",
@@ -3562,10 +3566,14 @@
     "힘빠진연말'산타랠리'…\"지금은매수쪼개고현금지킬때\"",
     "\"손해인데판다\"…삼전·하이닉스던지는외인,연말까지이어지나",
     "반도체공장4기2만3000명…석·박사급연구인력확보관건",
-    "20조자사주매입도끝나…코스피5000사수위태위태"
+    "20조자사주매입도끝나…코스피5000사수위태위태",
+    "46점몰아치며승리견인한KT배스\"농구IQ높은김선형과호흡잘맞...",
+    "SK하이닉스,일본반도체후공정공장신설검토",
+    "반도체클러스터경쟁,마지막까지방심말아야",
+    "엔비디아주가52주신저가…중국AI칩출하중단여파는?"
    ],
    "initialized": true,
-   "last_run": "2026-12-16T00:10:28.333299+09:00"
+   "last_run": "2026-12-16T00:15:31.076776+09:00"
   }
  },
  "press_names": {
