@@ -214,11 +214,13 @@
     [
      "2026-12-16T04:05:22.269886+09:00",
      "결국 엔비디아 경고 100달러 추천 추락 철회 투자 배런스"
+    ],
+    [
+     "2026-12-16T04:15:29.482444+09:00",
+     "환율 확신 때까지 물가안정 떨어져도 유가 한은 대응 고삐"
     ]
    ],
    "seen_urls": [
-    "https://www.newspim.com/news/view/20261215000820",
-    "https://www.seoul.co.kr/news/economy/securities/2026/12/15/20261215500104?wlog_tag3=naver",
     "https://www.newsis.com/view/NISX20261215_0003909762",
     "https://www.seoul.co.kr/news/economy/securities/2026/12/15/20261215500102?wlog_tag3=naver",
     "https://www.mk.co.kr/article/12234617",
@@ -1716,11 +1718,11 @@
     "https://sateconomy.co.kr/news/view/1065620895607162",
     "https://www.newstnt.com/news/articleView.html?idxno=734296",
     "https://www.mt.co.kr/industry/2026/12/16/2026121519472165001",
-    "https://www.jemin.com/news/articleView.html?idxno=852163"
+    "https://www.jemin.com/news/articleView.html?idxno=852163",
+    "https://biz.sbs.co.kr/article_hub/20000352993?division=NAVER",
+    "https://www.mt.co.kr/economy/2026/12/16/2026121519390765547"
    ],
    "seen_titles": [
-    "EU,中에빗장걸고韓에문여나…車·배터리기회",
-    "반도체·로봇·냉각…삼성·SK·LG,AI투자전선넓힌다",
     "SK하이닉스\"메모리성능이곧AI성능\"…AI메모리혁신선언",
     "모두의AI,출시첫날접속몰려…외산모델공세도강화돼",
     "안동시,국립경국대의대연계바이오의료육성방안모색",
@@ -3218,10 +3220,12 @@
     "SK하이닉스,맞춤형AI메모리개발…데이터전송속도최대15%향상",
     "하정애충북도의원,전력이곧산업경쟁력·에너지정책이곧경제정책...",
     "AI거품론보란듯세계반도체3Q매출695조원...삼전닉스존재감'우...",
-    "엔비디아,100달러추락경고…배런스,결국투자추천철회"
+    "엔비디아,100달러추락경고…배런스,결국투자추천철회",
+    "SK하이닉스반도체클러스터건설현장서정전…11시간만에복구",
+    "한은,유가·환율떨어져도'물가안정'고삐…\"확신들때까지대응\""
    ],
    "initialized": true,
-   "last_run": "2026-12-16T04:10:30.217447+09:00"
+   "last_run": "2026-12-16T04:15:29.482444+09:00"
   }
  },
  "press_names": {
