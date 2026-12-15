@@ -534,10 +534,13 @@
     [
      "2026-12-16T00:35:35.307484+09:00",
      "조달액 역대 IPO 주도 앤트로픽 SK하이닉스 스페이스X"
+    ],
+    [
+     "2026-12-16T00:45:28.901752+09:00",
+     "코스피 맥쿼리증권 내년 SK하이닉스 삼성전자 주목"
     ]
    ],
    "seen_urls": [
-    "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612150088&t=NNv",
     "https://www.edaily.co.kr/News/Read?newsId=03312806645678848&mediaCodeNo=257",
     "https://isplus.com/article/view/isp202612150092",
     "https://www.koreaherald.com/article/10970081",
@@ -2036,10 +2039,10 @@
     "http://www.kjdaily.com/article.php?aid=1797348448695488276",
     "https://www.donga.com/news/Economy/article/all/20261215/135206538/2",
     "https://www.donga.com/news/Economy/article/all/20261215/135206548/2",
-    "http://www.kjdaily.com/article.php?aid=1797348507695460276"
+    "http://www.kjdaily.com/article.php?aid=1797348507695460276",
+    "http://www.kjdaily.com/article.php?aid=1797349217695494276"
    ],
    "seen_titles": [
-    "NC다이노스,5년만에대표이사교체…'모기업기술부문총괄'이재준...",
     "SK하이닉스,소자부터시스템까지…차세대AI메모리전략공개",
     "[위클리오늘]SK하이닉스,IEDM2026기조연설···\"메모리성능이곧A...",
     "[주간오너家빅데이터]12월둘째주관심도1위이재용...조원태·정기...",
@@ -3538,10 +3541,11 @@
     "TIGER·KODEX미국S&P500거래65%급증",
     "AI반도체기업리벨리온,공공부문공략첫행사",
     "2조8200억팔아치운외국인,코스피장중4900무너져",
-    "美IPO조달액역대최대…SK하이닉스·앤트로픽·스페이스X주도"
+    "美IPO조달액역대최대…SK하이닉스·앤트로픽·스페이스X주도",
+    "맥쿼리증권“내년코스피5,000~10,000”…삼성전자·SK하이닉스주목"
    ],
    "initialized": true,
-   "last_run": "2026-12-16T00:40:28.457825+09:00"
+   "last_run": "2026-12-16T00:45:28.901752+09:00"
   }
  },
  "press_names": {
