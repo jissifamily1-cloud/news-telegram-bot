@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-16T01:10:27.814080+09:00",
-     "매수 순매도 외국인 8504억원 1위 하루 전엔 SK하이닉스"
-    ],
-    [
      "2026-12-16T01:15:29.415285+09:00",
      "키워보자 우리 모두아이 키우듯 대통령 사랑하며 아이"
     ],
@@ -510,17 +506,21 @@
     [
      "2026-12-16T07:10:25.408363+09:00",
      "돌아온 기다림 끝에 김선 해뜰날 플래시"
+    ],
+    [
+     "2026-12-16T07:15:28.798145+09:00",
+     "래미안 아이파크 브랜드평판 힐스테이트 급등 추격"
+    ],
+    [
+     "2026-12-16T07:15:28.798145+09:00",
+     "네이버는 G마켓은 손잡고 차단 쿠팡 에이전트 커머스"
+    ],
+    [
+     "2026-12-16T07:15:28.798145+09:00",
+     "국민AI vs정신아 이음큐브 에이닷올 톡톡박사 승부 정재헌 vs박윤영"
     ]
    ],
    "seen_urls": [
-    "http://www.breaknews.com/1260280",
-    "https://www.mt.co.kr/thebio/2026/12/15/2026121513502778610",
-    "https://www.mediapen.com/news/view/1144853",
-    "https://biz.newdaily.co.kr/site/data/html/2026/12/15/2026121550269.html",
-    "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/15/2026121580111.html",
-    "https://www.polinews.co.kr/news/articleView.html?idxno=750745",
-    "https://www.dailybrief.co.kr/news/articleView.html?idxno=7600",
-    "https://www.newsis.com/view/NISX20261215_0003909833",
     "http://www.srtimes.kr/news/articleView.html?idxno=220409",
     "https://www.sisajournal.com/news/articleView.html?idxno=397596",
     "https://www.topdaily.kr/articles/113478",
@@ -2012,17 +2012,17 @@
     "https://www.bloter.net/news/articleView.html?idxno=681449",
     "https://en.yna.co.kr/view/AEN20261216001300315?input=2106m",
     "https://www.yna.co.kr/view/AKR20261215157200546?input=1195m",
-    "https://basketkorea.com/news/newsview.php?ncode=1065546119456501"
+    "https://basketkorea.com/news/newsview.php?ncode=1065546119456501",
+    "https://www.xportsnews.com/article/2229348",
+    "https://it.chosun.com/news/articleView.html?idxno=3000000003454",
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514554",
+    "https://www.hankyung.com/article/2026121623946",
+    "https://www.viva100.com/article/20261216500043",
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514555",
+    "https://view.asiae.co.kr/article/2026121515084023055",
+    "https://www.shinailbo.co.kr/news/articleView.html?idxno=5095544"
    ],
    "seen_titles": [
-    "SK하이닉스\"AI메모리경쟁,용량·가격에서플랫폼·솔루션으로\"",
-    "전해액특허세계2위韓…소재기업은생존위기",
-    "앤트로픽,국내4개사와손잡고'클로드'판매망확대…리셀러프로그램...",
-    "호남반도체산단438만평확정…1.7배넓혀소부장품는다(종합)",
-    "신현영민주당대변인,AI민생·국회법·탄핵에대한입장밝혀",
-    "AI·공급망재편·빅파마혁신경쟁…K바이오,JP모건서기회노린다",
-    "AI가점령한제약바이오무대…K-바이오5개사,차별화전략공개",
-    "SK하이닉스\"메모리성능이곧AI성능\"…차세대AI메모리플랫폼공...",
     "‘6G비전페스트2026’폐막…정부6G연구개발성과첫공개",
     "SK하이닉스,이온주입장비국산화추진···기술자립·공급망과제병...",
     "SKT'에이닷올'과KT'이음큐브'에최태원-이재용회장비교해보니",
@@ -3514,10 +3514,18 @@
     "SK㈜,실트론측정손실4740억…매각대금은에코플랜트로",
     "TopheadlinesinmajorS.Koreannewspapers",
     "[글로컬]심부름한AI가실수한다면누구책임?",
-    "[코트위힙합]‘해뜰날’긴기다림끝에돌아온‘플래시썬’김선..."
+    "[코트위힙합]‘해뜰날’긴기다림끝에돌아온‘플래시썬’김선...",
+    "주예지치어리더'툭하면부러질듯한각선미'[엑's숏폼]",
+    "마이크론실적발표앞두고월가눈높이하향…메모리고점론고개",
+    "현대건설,12월건설사브랜드평판1위…롯데건설·삼성물산추격",
+    "다우지수,올해상승분다내놨다…엔비디아연중최저[뉴욕증시브리...",
+    "삼성전자•SK하이닉스,법인세41조⋯500대기업납부액2.3배급증",
+    "아이파크브랜드평판95.77%급등…힐스테이트·래미안추격",
+    "[Why&Next]G마켓은손잡고,쿠팡·네이버는'차단'…AI에이전트커머스...",
+    "정재헌'에이닷올'vs박윤영'이음큐브'vs정신아'톡톡박사'…국민AI승부"
    ],
    "initialized": true,
-   "last_run": "2026-12-16T07:10:25.408363+09:00"
+   "last_run": "2026-12-16T07:15:28.798145+09:00"
   }
  },
  "press_names": {
