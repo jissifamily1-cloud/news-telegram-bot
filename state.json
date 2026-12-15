@@ -218,12 +218,21 @@
     [
      "2026-12-16T04:45:34.438847+09:00",
      "훈풍에 오라클 SK하이닉스만 반도체주 소외 강세"
+    ],
+    [
+     "2026-12-16T04:50:29.448700+09:00",
+     "샌디스크 엔비디아 마이크론 엇갈린 울고 무슨 웃고 반도체주 AMD"
+    ],
+    [
+     "2026-12-16T04:50:29.448700+09:00",
+     "412억원 이틀간 이어져 SK스퀘어 순매수 외국인"
+    ],
+    [
+     "2026-12-16T04:50:29.448700+09:00",
+     "엔비디아 아마존에 줬다 외상 파격조건 이유는"
     ]
    ],
    "seen_urls": [
-    "http://www.finomy.com/news/articleView.html?idxno=270012",
-    "https://www.news1.kr/industry/general-industry/6387443",
-    "https://www.newsis.com/view/NISX20261215_0003909755",
     "https://www.smartbizn.com/news/articleView.html?idxno=162531",
     "https://www.ekn.kr/web/view.php?key=20261215022013472",
     "http://www.econonews.co.kr/news/articleView.html?idxno=448684",
@@ -1720,12 +1729,12 @@
     "https://biz.sbs.co.kr/article_hub/20000353004?division=NAVER",
     "https://www.donga.com/news/Economy/article/all/20261216/135207424/2",
     "https://www.news2day.co.kr/article/20261215500013",
-    "https://www.mediapen.com/news/view/1144974"
+    "https://www.mediapen.com/news/view/1144974",
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514529",
+    "https://www.vegannews.co.kr/news/article.html?no=423138",
+    "https://biz.sbs.co.kr/article_hub/20000353008?division=NAVER"
    ],
    "seen_titles": [
-    "카톡·전화로KTX예매에연말정산까지",
-    "변압기·전력망증설호재뒤차익물량출회…LSELECTRIC·효성중공업...",
-    "삼성전기,임직원격려금300%지급배경은?",
     "\"얼마나작게만드냐는끝났다\"SK하이닉스,IEDM2026서던진'통합AI메...",
     "SKAX,앤트로픽'클로드'국내공급···제조업AX시장공략",
     "SK하이닉스,협력사인재육성…인턴수료자76.5%정규직전환",
@@ -3222,10 +3231,13 @@
     "내년이정점?...D램2028년하락전환전망",
     "‘모두의AI’전화-톡으로손쉽게등본발급…식당예약은‘진땀’",
     "[2027증시앵글⑱]신중호LS증권센터장\"코스피4,500~6,500…내년보다...",
-    "[美증시특징주]오라클훈풍에반도체주강세…SK하이닉스만소외"
+    "[美증시특징주]오라클훈풍에반도체주강세…SK하이닉스만소외",
+    "마이크론·AMD웃고엔비디아·샌디스크울고…엇갈린반도체주무슨이...",
+    "SK스퀘어외국인순매수이어져…이틀간412억원",
+    "[글로벌비즈브리핑]엔비디아,아마존에외상줬다...파격조건이유는..."
    ],
    "initialized": true,
-   "last_run": "2026-12-16T04:45:34.438847+09:00"
+   "last_run": "2026-12-16T04:50:29.448700+09:00"
   }
  },
  "press_names": {
