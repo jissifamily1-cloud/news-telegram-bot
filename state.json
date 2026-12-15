@@ -4,14 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-15T23:20:36.872941+09:00",
-     "확장 확정 반도체 국가산단 호남권 계획보다 438만평 당초 대폭"
-    ],
-    [
-     "2026-12-15T23:20:36.872941+09:00",
-     "대상 시장 산단 호남 반도체 포함 부지확장 환영 민형배 예타면제"
-    ],
-    [
      "2026-12-15T23:35:25.121442+09:00",
      "제조업 전망 12월 주요 3주"
     ],
@@ -282,11 +274,17 @@
     [
      "2026-12-16T05:20:36.504732+09:00",
      "반도체 흔들리자 관련주 금으로 몰렸다 눈여 증시 항공 글로벌"
+    ],
+    [
+     "2026-12-16T05:25:21.421362+09:00",
+     "업무까지 대화창에서 AI에이전트 통합 챗GPT 기능"
+    ],
+    [
+     "2026-12-16T05:25:21.421362+09:00",
+     "1만 올해 맥쿼리가 210조 하닉 삼전 코스피 시나리 주주환원만"
     ]
    ],
    "seen_urls": [
-    "https://www.sedaily.com/article/20126884",
-    "https://www.yna.co.kr/view/AKR20261215121900007?input=1195m",
     "https://it.chosun.com/news/articleView.html?idxno=3000000003359",
     "https://www.etoday.co.kr/news/view/2661122",
     "http://www.opinionnews.co.kr/news/articleView.html?idxno=148369",
@@ -1784,11 +1782,11 @@
     "https://www.seoul.co.kr/news/economy/IT/2026/12/16/20261216031006?wlog_tag3=naver",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514534",
     "https://www.edaily.co.kr/News/Read?newsId=01210326645679176&mediaCodeNo=257",
-    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514536"
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514536",
+    "https://www.edaily.co.kr/News/Read?newsId=01226726645679176&mediaCodeNo=257",
+    "https://www.fnnews.com/news/202612152015186973"
    ],
    "seen_titles": [
-    "\"내년코스피5000~10000예상…저평가매력에주목\"[오늘의보고서]",
-    "'모두의AI'3종서비스출시…일처리실력은제각각",
     "코스피4%대하락…장중4900선하회",
     "맥쿼리,내년저점'5천피'전망…\"매력적진입시점\"",
     "답변지연·오류에정보통제논란도…‘모두의AI’첫날",
@@ -3286,10 +3284,12 @@
     "검색막히고답변엔시간걸리고…‘모두의AI’불안한출발",
     "AI데이터센터전력난에발전업체몸값상승…HD현대일렉트릭·효성중공...",
     "KTX예매부터집값검색까지…격전지뛰어든'모두의AI'",
-    "글로벌증시흔들리자금으로돈몰렸다…항공·반도체·금관련주눈여..."
+    "글로벌증시흔들리자금으로돈몰렸다…항공·반도체·금관련주눈여...",
+    "챗GPT,대화창에서업무까지…AI에이전트기능통합",
+    "\"삼전·하닉올해주주환원만210조\"…맥쿼리가본'코스피1만'시나리..."
    ],
    "initialized": true,
-   "last_run": "2026-12-16T05:20:36.504732+09:00"
+   "last_run": "2026-12-16T05:25:21.421362+09:00"
   }
  },
  "press_names": {
