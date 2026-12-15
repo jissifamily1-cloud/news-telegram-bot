@@ -4,18 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-16T00:10:28.333299+09:00",
-     "코스피 사수 매입도 끝나 자사주 20조 위태위태"
-    ],
-    [
-     "2026-12-16T00:15:31.076776+09:00",
-     "말아야 반도체 방심 마지막까지 경쟁 클러스터"
-    ],
-    [
-     "2026-12-16T00:15:31.076776+09:00",
-     "신저가 AI칩 출하 중단 여파는 52주 중국 주가 엔비디아"
-    ],
-    [
      "2026-12-16T00:20:29.819528+09:00",
      "강세 우주항공 조선 ETF 상승 RISE 에너지화학 AI플랫폼"
     ],
@@ -350,12 +338,17 @@
     [
      "2026-12-16T06:10:26.494645+09:00",
      "개정 소송 상법 재계 지배구조 상속 격변"
+    ],
+    [
+     "2026-12-16T06:15:35.752885+09:00",
+     "인정 개선 받아 SK증권 ESG 장관상 사업구조 기업혁신대상"
+    ],
+    [
+     "2026-12-16T06:15:35.752885+09:00",
+     "오너 SK실 승진 임원 5세 박상수 박상우"
     ]
    ],
    "seen_urls": [
-    "https://www.yna.co.kr/view/AKR20261215127900004?input=1195m",
-    "https://www.ezyeconomy.com/news/articleView.html?idxno=242886",
-    "https://www.newsis.com/view/NISX20261215_0003909740",
     "https://www.joongangenews.com/news/articleView.html?idxno=571213",
     "https://biz.chosun.com/topics/topics_social/2026/12/15/3QCO2F26VVE6ZPBKEAUL4OII6M/",
     "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172559",
@@ -1852,12 +1845,12 @@
     "https://www.newsis.com/view/NISX20261215_0003910101",
     "https://www.financialpost.co.kr/news/articleView.html?idxno=306998",
     "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612151126139190336",
-    "https://it.chosun.com/news/articleView.html?idxno=3000000003257"
+    "https://it.chosun.com/news/articleView.html?idxno=3000000003257",
+    "https://www.seoul.co.kr/news/economy/securities/2026/12/16/20261216500012?wlog_tag3=naver",
+    "http://www.bizwnews.com/news/articleView.html?idxno=155323",
+    "https://www.consumernews.co.kr/news/articleView.html?idxno=770509"
    ],
    "seen_titles": [
-    "마이크론실적에드러날메모리공급난…삼성전자·SK하이닉스,낙관론...",
-    "‘최태원이혼’입력하니“언급하지않도록학습됐다”…SKT‘모두의...",
-    "NC,이재준신임대표이사선임",
     "한화운용,PLUS200커버드콜액티브52원분배…6개월비과세",
     "[2보]최태원·노소영재산분할재상고심24일선고…파기환송5개월만",
     "SK하이닉스,메모리개발패러다임전환…고객맞춤형AI플랫폼제시",
@@ -3354,10 +3347,13 @@
     "\"세차장50m?걸어가세요\"…상식시험못넘은모두의AI",
     "[2026건설·부동산10대뉴스]주택시장양극화속건설사활로모색",
     "‘모두의AI’,성능격차와4년뒤자립은‘숙제’",
-    "[아듀2026]상속·소송·상법개정…재계지배구조격변"
+    "[아듀2026]상속·소송·상법개정…재계지배구조격변",
+    "[서울데이터랩]미증시일제히하락마감…다우1.62%급락·S＆P5001.30%...",
+    "SK증권,기업혁신대상장관상받아…사업구조·ESG개선인정",
+    "[2026두산그룹10대뉴스]박상수·박상우오너5세첫임원승진…SK실..."
    ],
    "initialized": true,
-   "last_run": "2026-12-16T06:10:26.494645+09:00"
+   "last_run": "2026-12-16T06:15:35.752885+09:00"
   }
  },
  "press_names": {
