@@ -4,14 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-15T23:15:29.806218+09:00",
-     "순매도세에 코스피 하락마감 외인"
-    ],
-    [
-     "2026-12-15T23:15:29.806218+09:00",
-     "제미나이 4개국 구글 일도 처리 맡긴 에이전트 무료 대화하다 한국"
-    ],
-    [
      "2026-12-15T23:20:36.872941+09:00",
      "확장 확정 반도체 국가산단 호남권 계획보다 438만평 당초 대폭"
     ],
@@ -278,10 +270,13 @@
     [
      "2026-12-16T05:10:37.655322+09:00",
      "시간 출발 불안한 모두의 답변엔 검색 막히고 걸리고"
+    ],
+    [
+     "2026-12-16T05:15:35.140243+09:00",
+     "몸값 데이터센터 HD현대일렉트릭 발전업체 효성중공 전력난에 상승"
     ]
    ],
    "seen_urls": [
-    "https://www.m-i.kr/news/articleView.html?idxno=2031250",
     "http://www.ftoday.co.kr/news/articleView.html?idxno=372088",
     "https://biz.sbs.co.kr/article_hub/20000352890?division=NAVER",
     "https://www.sedaily.com/article/20126884",
@@ -1780,10 +1775,10 @@
     "https://www.thescoop.co.kr/news/articleView.html?idxno=312666",
     "https://www.seoul.co.kr/news/economy/industry/2026/12/16/20261216030001?wlog_tag3=naver",
     "https://www.segye.com/newsView/20261215510967?OutUrl=naver",
-    "https://www.seoul.co.kr/news/economy/IT/2026/12/16/20261216031006?wlog_tag3=naver"
+    "https://www.seoul.co.kr/news/economy/IT/2026/12/16/20261216031006?wlog_tag3=naver",
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514534"
    ],
    "seen_titles": [
-    "“메모리가AI성능좌우”⋯SK하이닉스,‘통합AI메모리플랫폼’비...",
     "[나이스뷰]'모두의AI'출시…무료제미나이·챗GPT와다른점은?",
     "SK증권,데이터기반경영혁신인정…기업혁신대상수상",
     "\"내년코스피5000~10000예상…저평가매력에주목\"[오늘의보고서]",
@@ -3282,10 +3277,11 @@
     "수능수학22점에도…이대통령,\"잘키운모두아이열끌로드안부럽다\"",
     "삼성·LG·SK등‘클로드’국내판매",
     "“또뵙겠습니다~”밝기만한올리브영,정작구직자들은‘글쎄…’",
-    "검색막히고답변엔시간걸리고…‘모두의AI’불안한출발"
+    "검색막히고답변엔시간걸리고…‘모두의AI’불안한출발",
+    "AI데이터센터전력난에발전업체몸값상승…HD현대일렉트릭·효성중공..."
    ],
    "initialized": true,
-   "last_run": "2026-12-16T05:10:37.655322+09:00"
+   "last_run": "2026-12-16T05:15:35.140243+09:00"
   }
  },
  "press_names": {
