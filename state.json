@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-16T05:55:21.715102+09:00",
-     "원정 패리스 시즌 46점 폭발 대승 거두며 배스 SK에 최다 kt"
-    ],
-    [
      "2026-12-16T06:00:42.356730+09:00",
      "디데이 인선 포스코 연임 주목 여부 회장 장인화 차기"
     ],
@@ -1358,15 +1354,21 @@
     [
      "2026-12-16T11:55:20.715433+09:00",
      "대표이사에 안정성에 운영 이재준 다이노스 무게 부사장 NC 선임"
+    ],
+    [
+     "2026-12-16T12:00:39.931530+09:00",
+     "on KOSPI Sinks Inflation Shock Below"
+    ],
+    [
+     "2026-12-16T12:00:39.931530+09:00",
+     "유럽 전기차 한국산 2년 3개 핵심 부품 유럽의회"
+    ],
+    [
+     "2026-12-16T12:00:39.931530+09:00",
+     "소비자 약국 동화약품 개발조직도 체질 넘어 일상으로"
     ]
    ],
    "seen_urls": [
-    "https://www.newscj.com/news/articleView.html?idxno=3457780",
-    "http://www.bizwnews.com/news/articleView.html?idxno=155351",
-    "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612150133&t=NNv",
-    "https://www.news1.kr/local/gyeonggi/6387933",
-    "https://m.sports.naver.com/basketball/article/065/0000306229",
-    "https://www.joongangenews.com/news/articleView.html?idxno=571345",
     "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612150171&t=NN",
     "https://www.sedaily.com/article/20127070",
     "http://www.jndn.com/article.php?aid=1797324545445015107",
@@ -2860,15 +2862,15 @@
     "https://biz.sbs.co.kr/article_hub/20000353128?division=NAVER",
     "https://www.cbci.co.kr/news/articleView.html?idxno=636667",
     "https://www.sisajournal.com/news/articleView.html?idxno=397696",
-    "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436775"
+    "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436775",
+    "https://www.aitimes.com/news/articleView.html?idxno=218501",
+    "https://www.intn.co.kr/news/articleView.html?idxno=3001017",
+    "https://basketkorea.com/news/newsview.php?ncode=1065614474549414",
+    "https://www.businesskorea.co.kr/news/articleView.html?idxno=283890",
+    "https://www.the-today.com/news/articleView.html?idxno=95213",
+    "https://www.medipana.com/news/articleView.html?idxno=424200"
    ],
    "seen_titles": [
-    "K바이오‘원팀’…삼성바이오·셀트리온,스타트업과맞손",
-    "[단독]보조금에도로·용수까지…SK'TSMC급혜택'받을까",
-    "12월15일오늘의뉴스저녁브리핑-코스피급락에서엔비디아중국AI...",
-    "최태원SK그룹회장,모두가말릴때하이닉스인수…\"회사아닌미래를...",
-    "[IT칼럼]K반도체의위기,호황에안주할때가아니다",
-    "\"800조원반도체메가프로젝트,전남광주의미래지도를바꾼다\"…특별...",
     "앤트로픽3억주매도제한해제...월가,잇단매수의견",
     "SK하이닉스반도체클러스터공사현장정전…근로자8명구조",
     "[웜업터뷰]“나에겐개막전이었는데…”김선형이돌아본복귀전그리...",
@@ -4362,10 +4364,16 @@
     "AI안경에놀란정부…보안점검에긴급추가",
     "코스피장중4,862.12까지밀렸다반등…4,978선회복",
     "단일종목레버리지ETF거래급감…'최소20주'규제유보가닥",
-    "NC다이노스,새대표이사에이재준부사장선임…운영안정성에무게"
+    "NC다이노스,새대표이사에이재준부사장선임…운영안정성에무게",
+    "네이버,AI에이전트'버드'출시...생태계앞세워에이전트대전참전",
+    "3분기까지500대기업법인세71조원…반도체특수에127%급증",
+    "[BK프리뷰]열세였던KCC?우위였던정관장?",
+    "[OpeningMarket]KOSPISinksBelow4,900onU.S.InflationShock",
+    "[핫이슈]유럽전기차셀57%가한국산…유럽의회\"2년뒤핵심부품3개...",
+    "동화약품,약국넘어소비자일상으로…개발조직도체질전환"
    ],
    "initialized": true,
-   "last_run": "2026-12-16T11:55:20.715433+09:00"
+   "last_run": "2026-12-16T12:00:39.931530+09:00"
   }
  },
  "press_names": {
