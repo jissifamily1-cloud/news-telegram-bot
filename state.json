@@ -1306,18 +1306,25 @@
     [
      "2026-12-16T11:35:30.852774+09:00",
      "쿠팡 친환경 넘어 물류 재활용 에너지화까지 폐기물 속도"
+    ],
+    [
+     "2026-12-16T11:40:24.520894+09:00",
+     "유출 각국 기술 반도체 압박에 지어달라 진퇴양난"
+    ],
+    [
+     "2026-12-16T11:40:24.520894+09:00",
+     ""
+    ],
+    [
+     "2026-12-16T11:40:24.520894+09:00",
+     "상경 투쟁 5조 사업 나선 해상풍력 영광군수 몽니에 군민들 표류"
+    ],
+    [
+     "2026-12-16T11:40:24.520894+09:00",
+     "경쟁 상용화 들어온 피지컬 본격 안으로"
     ]
    ],
    "seen_urls": [
-    "https://news.mtn.co.kr/article/2026121516094989741",
-    "https://news.mtn.co.kr/article/2026121515454050917",
-    "https://www.techm.kr/news/articleView.html?idxno=158383",
-    "http://www.footballist.co.kr/news/articleView.html?idxno=217980",
-    "https://news.mtn.co.kr/article/2026121516173137734",
-    "https://www.laborplus.co.kr/news/articleView.html?idxno=42019",
-    "https://www.wolyo.co.kr/news/articleView.html?idxno=322185",
-    "http://www.dailypop.kr/news/articleView.html?idxno=105801",
-    "https://www.smarttoday.co.kr/ko-kr/articles/114644",
     "https://www.joongangenews.com/news/articleView.html?idxno=571344",
     "https://www.mk.co.kr/article/12234917",
     "https://www.nocutnews.co.kr/news/6622284",
@@ -2808,18 +2815,18 @@
     "https://en.yna.co.kr/view/AEN20261216005300320?input=2106m",
     "https://www.newscj.com/news/articleView.html?idxno=3457977",
     "https://www.bloter.net/news/articleView.html?idxno=681460",
-    "https://biz.newdaily.co.kr/site/data/html/2026/12/16/2026121650170.html"
+    "https://biz.newdaily.co.kr/site/data/html/2026/12/16/2026121650170.html",
+    "https://www.straightnews.co.kr/news/articleView.html?idxno=317840",
+    "https://www.sidae.com/article/2026121514583668975",
+    "https://biz.sbs.co.kr/article_hub/20000353119?division=NAVER",
+    "https://www.fnnews.com/news/202612161129136328",
+    "https://www.mk.co.kr/article/12235464",
+    "https://www.industrynews.co.kr/news/articleView.html?idxno=91582",
+    "https://biz.sbs.co.kr/article_hub/20000353118?division=NAVER",
+    "https://www.sedaily.com/article/20127325",
+    "http://www.4th.kr/news/articleView.html?idxno=2124281"
    ],
    "seen_titles": [
-    "[천지일보사설]국민AI비서시대,편리함만큼책임도명확해야",
-    "‘모두의AI’출범,서비스안전·신뢰초점…“보안최우선”강조",
-    "맥쿼리\"내년코스피1만…삼전44만원·닉스360만원\"",
-    "하정애충북도의원“기업유치위해전력부터확보하자”",
-    "SK하이닉스\"일본후공정공장건설,확정된바없어\"",
-    "코스피5000선턱걸이…외인2.8조순매도",
-    "[카드뉴스]SKT·KT·카카오...국민의일상으로들어온'모두의AI'가그...",
-    "'10회째맞은'제주SK배유소년축구대회…제주만의'풀뿌리축구축제...",
-    "전국민무료AI시대개막…전화·문자·TV로AI쓴다",
     "[곽상신의통계로읽는노동]상장사10년,더벌고덜뽑고,비정규직으...",
     "美,자동차이어배터리도무역장벽…K배터리현지투자의맹점",
     "美배터리관세검토…K배터리소재공급망이변수",
@@ -4310,10 +4317,19 @@
     "SKGroupchairmanpublishesbookreflectingontenureasbusinesslobb",
     "최태원,대한상의6년활동책으로…\"반도체넘어새성장모델찾아야...",
     "[SK팜테코RCPS]FI교체힘들어…KYPE와'합의풋'무게",
-    "쿠팡,친환경물류전환속도…폐기물재활용넘어에너지화까지"
+    "쿠팡,친환경물류전환속도…폐기물재활용넘어에너지화까지",
+    "네이버,정부향해칼갈았나…독자AI에이전트'버드'로맞대응",
+    "삼성·SKHBM격차한자릿수로…승부처는기술·양산력",
+    "코스피4900선하락…불안·우려지속에뉴욕증시이틀째약세",
+    "'모두의AI'첫날부터오류…배경훈\"불편죄송,성능높일것\"",
+    "건설사안전관리‘미흡’비중절반이하로…호반산업시공사유일최...",
+    "\"반도체팹지어달라\"각국압박에진퇴양난'K-반도체'…기술유출방...",
+    "[이시각주요뉴스]",
+    "영광군수몽니에5조해상풍력사업표류…상경투쟁나선군민들",
+    "집안으로들어온피지컬AI…상용화경쟁본격"
    ],
    "initialized": true,
-   "last_run": "2026-12-16T11:35:30.852774+09:00"
+   "last_run": "2026-12-16T11:40:24.520894+09:00"
   }
  },
  "press_names": {
