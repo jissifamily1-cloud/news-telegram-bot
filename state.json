@@ -218,12 +218,17 @@
     [
      "2026-12-17T05:15:25.956775+09:00",
      "던진 움직일까 세레브라스 급등이 신호 이오테크닉스 매수 한미반도체"
+    ],
+    [
+     "2026-12-17T05:20:27.835217+09:00",
+     "거대한 삼성전자 SK하이닉스에 불까 반도체 몰렸다 뭉칫돈 훈풍"
+    ],
+    [
+     "2026-12-17T05:20:27.835217+09:00",
+     "모두의 접속 논란까지 장애에 쌓아야 신뢰부터 편향"
     ]
    ],
    "seen_urls": [
-    "https://it.chosun.com/news/articleView.html?idxno=3000000003468",
-    "https://www.newsway.co.kr/news/view?ud=2026121608590622286",
-    "https://www.businesskorea.co.kr/news/articleView.html?idxno=283838",
     "https://www.newsis.com/view/NISX20261216_0003910787",
     "https://www.seoul.co.kr/news/economy/securities/2026/12/16/20261216500030?wlog_tag3=naver",
     "https://www.seoul.co.kr/news/economy/securities/2026/12/16/20261216500033?wlog_tag3=naver",
@@ -1720,12 +1725,12 @@
     "https://www.seoul.co.kr/news/economy/2026/12/17/20261217031012?wlog_tag3=naver",
     "https://www.yna.co.kr/view/AKR20261217006500091?input=1195m",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514983",
-    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514982"
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514982",
+    "https://www.jemin.com/news/articleView.html?idxno=852420",
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514984",
+    "https://www.seoul.co.kr/news/editOpinion/editorial/2026/12/17/20261217027006?wlog_tag3=naver"
    ],
    "seen_titles": [
-    "최태원·노소영재산분할,24일대법원서최종결론",
-    "네이버,AI에이전트'버드'출시…자체생태계앞세워시장공략",
-    "현대건설힐스테이트,12월아파트브랜드평판1위수성",
     "美AI수익성우려에장초반삼전2%↓·닉스3%↓[핫스탁]",
     "[속보]코스피또5000깨졌다…하이닉스-4%,4800대출발",
     "[서울데이터랩]개장직후인기검색종목20選",
@@ -3222,10 +3227,13 @@
     "평균영업이익률29%라는데…상장기업절반3%도안된다",
     "애플,마이크론과11.5조원美반도체동맹…5G모뎀메모리공급",
     "ASML부터후공정까지일제히상승…AI반도체투자다시불붙나",
-    "세레브라스급등이던진신호…한미반도체·이오테크닉스매수움직일까"
+    "세레브라스급등이던진신호…한미반도체·이오테크닉스매수움직일까",
+    "마이크론,내년HBM가격2배인상전망…AI메모리시장판도주목",
+    "AI반도체거대한뭉칫돈몰렸다…삼성전자·SK하이닉스에훈풍불까",
+    "[사설]접속장애에편향논란까지,‘모두의AI’신뢰부터쌓아야"
    ],
    "initialized": true,
-   "last_run": "2026-12-17T05:15:25.956775+09:00"
+   "last_run": "2026-12-17T05:20:27.835217+09:00"
   }
  },
  "press_names": {
