@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-16T19:45:30.675832+09:00",
-     "상한 감독형 EU 자율주행 퓨런티어 승인안 가결 테슬라"
-    ],
-    [
      "2026-12-16T20:05:32.056734+09:00",
      "코스피 장중 이탈 5040으로 5천선 반등"
     ],
@@ -206,10 +202,13 @@
     [
      "2026-12-17T01:05:28.148874+09:00",
      "수익률 선두권 시작되면 경쟁 증시 상반기 내년 다시 1월"
+    ],
+    [
+     "2026-12-17T01:50:35.929848+09:00",
+     "마이크론 공급 10억 달러 85억 메모리 애플 공장 추가 계약"
     ]
    ],
    "seen_urls": [
-    "https://www.cstimes.com/news/articleView.html?idxno=732131",
     "https://www.straightnews.co.kr/news/articleView.html?idxno=317814",
     "https://www.businesskorea.co.kr/news/articleView.html?idxno=283834",
     "https://www.bloter.net/news/articleView.html?idxno=681486",
@@ -1708,10 +1707,10 @@
     "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612160097&t=NN",
     "https://www.newsis.com/view/NISX20261216_0003910897",
     "https://www.kmib.co.kr/article/20261216502248",
-    "https://www.vegannews.co.kr/news/article.html?no=423746"
+    "https://www.vegannews.co.kr/news/article.html?no=423746",
+    "https://www.thefairnews.co.kr/news/articleView.html?idxno=97902"
    ],
    "seen_titles": [
-    "용인SK하이닉스클러스터공사장11시간정전…인명피해없어",
     "코스피,외국인매도지속부담",
     "행복얼라이언스-비타민엔젤스,아동영양불균형해소맞손",
     "[디깅노트]SKT·KT·카카오'모두의AI',모두가알아야쓴다",
@@ -3210,10 +3209,11 @@
     "고점서'반토막'삼전17만원대인데…\"지금이기회\"라는고수의조언",
     "\"1월수익률경쟁시작되면韓증시다시선두권갈것\"…내년상반기...",
     "최태원“5년내성장동력못만들면60년신화사라져”",
-    "외국인·기관매도1위SK하이닉스,이틀간1조5507억원"
+    "외국인·기관매도1위SK하이닉스,이틀간1조5507억원",
+    "마이크론·애플,85억달러메모리공급계약…美공장10억달러추가..."
    ],
    "initialized": true,
-   "last_run": "2026-12-17T01:45:28.302516+09:00"
+   "last_run": "2026-12-17T01:50:35.929848+09:00"
   }
  },
  "press_names": {
