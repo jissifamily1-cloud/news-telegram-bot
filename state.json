@@ -4,14 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-16T23:45:29.837445+09:00",
-     "상승 마이크론 나스닥 미국증시 반등에 반도체주 엔비디아"
-    ],
-    [
-     "2026-12-16T23:45:29.837445+09:00",
-     "버드 완성된 핵심은 네이버 대진표 에이전트시장 참전으로"
-    ],
-    [
      "2026-12-16T23:50:38.250695+09:00",
      "엔지니어 횡액 8년 반간첩법 위반에"
     ],
@@ -234,10 +226,13 @@
     [
      "2026-12-17T05:45:27.719945+09:00",
      "companies plans volatility delays banker says Barclays listing"
+    ],
+    [
+     "2026-12-17T05:50:34.545678+09:00",
+     "애플 촉각 반도체 5조원 SK하닉도 동맹 마이크론과 삼전"
     ]
    ],
    "seen_urls": [
-    "https://www.newspim.com/news/view/20261215000579",
     "https://m.sports.naver.com/basketball/article/065/0000306300",
     "https://www.mk.co.kr/article/12235304",
     "https://www.ebn.co.kr/news/articleView.html?idxno=1734621",
@@ -1736,10 +1731,10 @@
     "https://www.newsis.com/view/NISX20261216_0003912149",
     "https://www.news2day.co.kr/article/20261216500385",
     "https://www.fnnews.com/news/202612162010557105",
-    "https://econotimes.com/Barclays-banker-says-volatility-delays-companies-listing-plans-1787445"
+    "https://econotimes.com/Barclays-banker-says-volatility-delays-companies-listing-plans-1787445",
+    "https://biz.heraldcorp.com/article/10971984"
    ],
    "seen_titles": [
-    "美는장비,中은특허…삼성·SK하이닉스낸드에미중규제협공",
     "\"힘들어하는것같길래…\"'16년차'김선형이'1-2년차'이동근과강성욱...",
     "코스피,2%대하락출발해4800대로밀려…코스닥도1%대하락",
     "코스피,美증시약세에2%대급락…5000선붕괴",
@@ -3238,10 +3233,11 @@
     "내년에도주택시장위축…건설사새먹거리는데이터센터",
     "외국인8거래일간10조순매도…코스피떠받칠매수주체는",
     "\"복수는이렇게하는것\"찬사쏟아진노소영'1조3800억'기부글진짜...",
-    "Barclaysbankersaysvolatilitydelayscompanies'listingplans"
+    "Barclaysbankersaysvolatilitydelayscompanies'listingplans",
+    "애플,마이크론과11.5조원美반도체동맹…삼전·SK하닉도촉각"
    ],
    "initialized": true,
-   "last_run": "2026-12-17T05:45:27.719945+09:00"
+   "last_run": "2026-12-17T05:50:34.545678+09:00"
   }
  },
  "press_names": {
