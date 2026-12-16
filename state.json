@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-16T20:50:28.648895+09:00",
-     "기술주 속락 증시 홍콩 약세에 H주 마감"
-    ],
-    [
      "2026-12-16T21:00:50.550713+09:00",
      "최고 시상 영예는 서울관광대상 서울시 서울신라호텔"
     ],
@@ -185,8 +181,6 @@
     ]
    ],
    "seen_urls": [
-    "https://www.businesskorea.co.kr/news/articleView.html?idxno=283834",
-    "https://www.bloter.net/news/articleView.html?idxno=681486",
     "http://www.newsprime.co.kr/news/article.html?no=759400",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514622",
     "https://www.impacton.net/news/articleView.html?idxno=31139",
@@ -1684,11 +1678,11 @@
     "https://www.kmib.co.kr/article/20261216502248",
     "https://www.vegannews.co.kr/news/article.html?no=423746",
     "https://www.thefairnews.co.kr/news/articleView.html?idxno=97902",
-    "https://news.skbroadband.com/news/articleView.html?idxno=246191"
+    "https://news.skbroadband.com/news/articleView.html?idxno=246191",
+    "https://www.vegannews.co.kr/news/article.html?no=423774",
+    "https://www.econovill.com/news/articleView.html?idxno=761172"
    ],
    "seen_titles": [
-    "행복얼라이언스-비타민엔젤스,아동영양불균형해소맞손",
-    "[디깅노트]SKT·KT·카카오'모두의AI',모두가알아야쓴다",
     "SK스퀘어,하이닉스배당확대수혜…내년대규모주주환원기대",
     "iM증권\"긴축종료가관건\"…삼성전자·인터넷·바이오주노려볼까",
     "【데일리ESG정책브리핑】2040년녹색산업매출GDP대비15%목표·EU산...",
@@ -3186,10 +3180,12 @@
     "최태원“5년내성장동력못만들면60년신화사라져”",
     "외국인·기관매도1위SK하이닉스,이틀간1조5507억원",
     "마이크론·애플,85억달러메모리공급계약…美공장10억달러추가...",
-    "'갈곳잃은요트들…남천마리나몸살'"
+    "'갈곳잃은요트들…남천마리나몸살'",
+    "16일SK스퀘어수급엇갈려…기관501억원매수·외국인175억원매도",
+    "ERPICKS주요경제일정:2026년12월17일(목)~12월23일(수)"
    ],
    "initialized": true,
-   "last_run": "2026-12-17T02:45:28.317458+09:00"
+   "last_run": "2026-12-17T02:50:29.788656+09:00"
   }
  },
  "press_names": {
