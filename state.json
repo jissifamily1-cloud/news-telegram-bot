@@ -4,14 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-16T07:25:20.198947+09:00",
-     "제고 9조 자사주 기업가치 보상 임직원 포함 일괄소각"
-    ],
-    [
-     "2026-12-16T07:25:20.198947+09:00",
-     "근원 2배 하락 예상치 생산자물가 2027년 금리와 국내 뉴욕증시 동반"
-    ],
-    [
      "2026-12-16T07:30:43.646485+09:00",
      ""
     ],
@@ -1158,11 +1150,13 @@
     [
      "2026-12-16T13:20:27.033921+09:00",
      "초광역특구법안 지역발전인가 5건 특혜인가 참여연대 정조 대기업"
+    ],
+    [
+     "2026-12-16T13:25:20.561612+09:00",
+     "후공정 확대 SFA반도체 HBM 급등 수요 기대감에"
     ]
    ],
    "seen_urls": [
-    "https://www.mk.co.kr/article/12234975",
-    "https://biz.heraldcorp.com/article/10969691",
     "http://www.newsdream.kr/news/articleView.html?idxno=124470",
     "https://weekly.hankooki.com/news/articleView.html?idxno=7199020",
     "http://www.osen.co.kr/article/G1112923692",
@@ -2660,11 +2654,11 @@
     "https://www.etoday.co.kr/news/view/2661628",
     "http://www.the-biz.co.kr/news/articleView.html?idxno=733553",
     "http://www.inews24.com/view/2038009",
-    "https://www.ngonews.kr/news/articleView.html?idxno=246192"
+    "https://www.ngonews.kr/news/articleView.html?idxno=246192",
+    "https://www.widedaily.com/news/articleView.html?idxno=306499",
+    "https://www.widedaily.com/news/articleView.html?idxno=306498"
    ],
    "seen_titles": [
-    "코스피2.36%내린5,010마감…장막판반등으로5,000선사수",
-    "한해결실나눈韓AI·SW업계…새해화두는'수출'",
     "전화로KTX예매안되고,숙소예약도‘먹통’…‘모두의AI’첫날...",
     "SK㈜,4200억규모자사주‘추가소각’결정",
     "호남반도체산단438만평으로확대…정부,예타면제추진",
@@ -4162,10 +4156,12 @@
     "코스피,기관매수세에상승전환…5050선회복",
     "SK최태원의경고\"반도체의존너무커져,5년남았다\"",
     "[단독]정부주도'모두의AI'통했다⋯첫날합산DAU100만돌파",
-    "참여연대\"지역발전인가,대기업특혜인가\"…초광역특구법안5건'정조..."
+    "참여연대\"지역발전인가,대기업특혜인가\"…초광역특구법안5건'정조...",
+    "[특징주]동원파츠,반도체대형주반등속소부장강세에17%대급등",
+    "[특징주]SFA반도체,AI·HBM후공정수요확대기대감에19%대급등"
    ],
    "initialized": true,
-   "last_run": "2026-12-16T13:20:27.033921+09:00"
+   "last_run": "2026-12-16T13:25:20.561612+09:00"
   }
  },
  "press_names": {
