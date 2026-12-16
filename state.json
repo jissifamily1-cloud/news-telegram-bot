@@ -582,12 +582,17 @@
     [
      "2026-12-17T08:13:53.150547+09:00",
      "한화솔루션 1위 상장기업 태양광에너지 12월"
+    ],
+    [
+     "2026-12-17T08:15:27.678858+09:00",
+     "공개 절반이상 전세계 맞춤형 반도체매출 메모리가 전략 SK하닉"
+    ],
+    [
+     "2026-12-17T08:15:27.678858+09:00",
+     "자산 4배 기업 부족에 Apps 자금조달 5년 Vertical"
     ]
    ],
    "seen_urls": [
-    "http://www.ttlnews.com/news/articleView.html?idxno=3172820",
-    "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065574161329409",
-    "https://www.ytn.co.kr/_ln/0102_202612161011152346",
     "http://www.joseilbo.com/news/news_read.php?uid=581924&class=53",
     "https://sports.khan.co.kr/article/202612161017003?pt=nv",
     "https://www.sedaily.com/article/20127280",
@@ -2084,12 +2089,12 @@
     "https://dealsite.co.kr/articles/174688",
     "http://www.popcornnews.net/news/articleView.html?idxno=144453",
     "https://www.edaily.co.kr/News/Read?newsId=01794166645679504&mediaCodeNo=257",
-    "https://www.enetnews.co.kr/news/articleView.html?idxno=57547"
+    "https://www.enetnews.co.kr/news/articleView.html?idxno=57547",
+    "https://www.newspim.com/news/view/20261217000060",
+    "https://news.mtn.co.kr/article/2026121708130645858",
+    "https://www.financialpost.co.kr/news/articleView.html?idxno=307277"
    ],
    "seen_titles": [
-    "다중AI에이전트협업구현…SK인텔릭스웰니스로봇'나무엑스'상용...",
-    "[리뷰]'챗GPT'등해외AI아성도전장…KT'이음큐브'직접써보니",
-    "기대했던'국민AI',첫날부터'오류·검열'논란[앵커리포트]",
     "외국인보다무서운'매수실종'…韓증시반등발목잡는세가지",
     "김선형에서시작해서배스로끝난다···KT의반등이무서운이유",
     "외인8거래일새10.5조매도폭탄…코스피‘수급공백’비명",
@@ -3586,10 +3591,13 @@
     "[2027운용전략][신한자산운용]\"이제부턴AI검증의시기…확인된숫자...",
     "NH투자증권\"SK,자사주21.3%소각예정…주주환원강화기대\"",
     "\"외인9일째'팔자'…美반도체주안정확인해야\"",
-    "[이넷뉴스브랜드평판]한화솔루션,태양광에너지상장기업12월1위......"
+    "[이넷뉴스브랜드평판]한화솔루션,태양광에너지상장기업12월1위......",
+    "[모닝리포트]\"네이버'버드'출격…쇼핑·예약·지도앞세워글로벌A...",
+    "SK하닉'맞춤형'전략공개..메모리가전세계반도체매출'절반이상'[여...",
+    "[분석]5년새4배뛴AIApps기업…자산부족에VerticalAI자금조달..."
    ],
    "initialized": true,
-   "last_run": "2026-12-17T08:13:53.150547+09:00"
+   "last_run": "2026-12-17T08:15:27.678858+09:00"
   }
  },
  "press_names": {
