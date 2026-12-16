@@ -1249,11 +1249,6 @@
     ]
    ],
    "seen_urls": [
-    "https://www.ngonews.kr/news/articleView.html?idxno=246138",
-    "https://www.sentv.co.kr/article/view/sentv202612150252",
-    "https://www.jemin.com/news/articleView.html?idxno=852076",
-    "https://www.news1.kr/it-science/internet-platform/6387906",
-    "https://www.etoday.co.kr/news/view/2661296",
     "https://www.etnews.com/20261215000442",
     "https://www.youngnong.co.kr/news/articleView.html?idxno=72732",
     "https://www.fnnews.com/news/202612151815461435",
@@ -2748,14 +2743,14 @@
     "https://www.businesskorea.co.kr/news/articleView.html?idxno=283900",
     "http://www.newstomato.com/ReadNews.aspx?no=1324359&inflow=N",
     "https://www.namdonews.com/news/articleView.html?idxno=932476",
-    "https://www.tokenpost.kr/news/blockchain/456178"
+    "https://www.tokenpost.kr/news/blockchain/456178",
+    "https://www.thepublic.kr/news/articleView.html?idxno=331773",
+    "https://www.newsfreezone.co.kr/news/articleView.html?idxno=724739",
+    "https://www.imaeil.com/page/view/2026121611411336183",
+    "https://www.newsis.com/view/NISX20261216_0003911230",
+    "https://www.topstarnews.net/news/articleView.html?idxno=16302141"
    ],
    "seen_titles": [
-    "톡톡박사,생활속AI통로확대…웹으로도이용가능",
-    "허동원경남도의원\"경영권은팔수있어도,고성과의약속은팔수없...",
-    "[전태훤칼럼]집값잡는사이먼저무너진것들",
-    "이용자몰리자접속오류·답변지연…‘국민AI비서’갈길멀었다[뉴...",
-    "SK하이닉스,글로벌무대에서주변회로·설계방법론AI메모리혁신전...",
     "SK㈜,자사주4231억원어치추가소각…올해총8.9조규모",
     "앤트로픽,삼성SDS·LGCNS·SKAX·메가존과손잡고한국AI시장확대",
     "전화·KTX예매는척척,검색·답변은삐걱…'모두의AI'첫날(종합)",
@@ -4250,10 +4245,15 @@
     "ForeignSellingStreakSendsKOSPIBelow4,900asETFPayoutAddsPress",
     "500대기업법인세71조…삼성·SK하이닉스가58%부담",
     "[특징주]동원파츠,반도체주반등타고14.88%올라…3분기누적영업익...",
-    "[로빈후드온체인]마이크론토큰이11만달러어치새로발행돼...메리디..."
+    "[로빈후드온체인]마이크론토큰이11만달러어치새로발행돼...메리디...",
+    "SK인텔릭스'나무엑스','대한민국AI·SW기업경쟁력대상'최우수상",
+    "잘나가서더조급한SK하이닉스···'턴키역전'노리는삼성전자",
+    "李대통령\"바보라흉보면진짜바보된다\"…국산AI성능논란에등판",
+    "일신건영,'이천대흥2지구'사전등록고객에시스템에어컨제공",
+    "SFA반도체주가17%급등…기관315만주순매수이후외국인가세"
    ],
    "initialized": true,
-   "last_run": "2026-12-16T12:50:34.811668+09:00"
+   "last_run": "2026-12-16T12:55:27.125605+09:00"
   }
  },
  "press_names": {
