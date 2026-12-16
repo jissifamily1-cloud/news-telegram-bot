@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-16T22:05:23.672728+09:00",
-     "빼면 제조업 역대 3분기 삼전닉스 영업이익률"
-    ],
-    [
      "2026-12-16T22:10:28.614354+09:00",
      "SK하이닉스 예측하는 주가 중학생이 AI로 있다고"
     ],
@@ -158,11 +154,13 @@
     [
      "2026-12-17T04:00:41.404354+09:00",
      "알루코 헝가리 443억원으로 정정 공급계약 SK온"
+    ],
+    [
+     "2026-12-17T04:05:24.741440+09:00",
+     "학벌 스펙보다 시대 중요한 인재는 모셔가는 기업이"
     ]
    ],
    "seen_urls": [
-    "https://www.impacton.net/news/articleView.html?idxno=31139",
-    "https://dealsite.co.kr/articles/174652",
     "https://www.catholictimes.org/article/20261214500144",
     "https://www.thebigdata.co.kr/view.php?ud=20261215162027773bbceadc3c9_23",
     "https://www.rcast.co.kr/news/articleView.html?idxno=32338",
@@ -1660,11 +1658,11 @@
     "https://www.vegannews.co.kr/news/article.html?no=423774",
     "https://www.econovill.com/news/articleView.html?idxno=761172",
     "https://www.mt.co.kr/industry/2026/12/17/2026121619453754098",
-    "https://www.vegannews.co.kr/news/article.html?no=423804"
+    "https://www.vegannews.co.kr/news/article.html?no=423804",
+    "https://www.mt.co.kr/industry/2026/12/17/2026121619563848487",
+    "https://www.newsis.com/view/NISX20261216_0003911100"
    ],
    "seen_titles": [
-    "【데일리ESG정책브리핑】2040년녹색산업매출GDP대비15%목표·EU산...",
-    "[모덱서스M&A]삼성의반도체빅딜…텐스토렌트·엘리얀·아비세나주목",
     "“반도체산업에농민생존권희생돼선안돼”",
     "[기업인사이드]9월누적대기업10개사유형자산취득액102.8조...삼성전...",
     "'시스템에어컨무상'내건'이천대흥2지구도시개발사업'…사전관심...",
@@ -3162,10 +3160,12 @@
     "16일SK스퀘어수급엇갈려…기관501억원매수·외국인175억원매도",
     "ERPICKS주요경제일정:2026년12월17일(목)~12월23일(수)",
     "SSD까지'귀한몸'…장밋빛삼전닉스",
-    "알루코,SK온헝가리공급계약443억원으로정정"
+    "알루코,SK온헝가리공급계약443억원으로정정",
+    "최태원\"대한민국경제남은시간5년…'제조AX'가생존열쇠\"",
+    "\"학벌·스펙보다중요한것\"…AI시대기업이모셔가는인재는?"
    ],
    "initialized": true,
-   "last_run": "2026-12-17T04:00:41.404354+09:00"
+   "last_run": "2026-12-17T04:05:24.741440+09:00"
   }
  },
  "press_names": {
