@@ -222,10 +222,13 @@
     [
      "2026-12-17T05:35:30.299484+09:00",
      "내년에도 데이터센터 위축 먹거리는 주택시장 건설사"
+    ],
+    [
+     "2026-12-17T05:40:32.849070+09:00",
+     "10조 8거래일간 매수 외국인 순매도 떠받칠 코스피 주체는"
     ]
    ],
    "seen_urls": [
-    "https://www.ekn.kr/web/view.php?key=20261216029383918",
     "https://news.jtbc.co.kr/article/NB12333185?influxDiv=NAVER",
     "http://www.yonhapnewstv.co.kr/news/MYH20261216091040skV",
     "https://www.newspim.com/news/view/20261215000579",
@@ -1724,10 +1727,10 @@
     "https://www.seoul.co.kr/news/editOpinion/editorial/2026/12/17/20261217027006?wlog_tag3=naver",
     "https://www.the-today.com/news/articleView.html?idxno=95248",
     "https://www.edaily.co.kr/News/Read?newsId=01223446645679504&mediaCodeNo=257",
-    "https://www.newsis.com/view/NISX20261216_0003912149"
+    "https://www.newsis.com/view/NISX20261216_0003912149",
+    "https://www.news2day.co.kr/article/20261216500385"
    ],
    "seen_titles": [
-    "[특징주]엔비디아52주신저가…삼성전자·SK하이닉스도약세",
     "등본도나대신떼준다…'모두의AI'사용해보니",
     "[속보]코스피,2.53%내린4,883.31개장",
     "美는장비,中은특허…삼성·SK하이닉스낸드에미중규제협공",
@@ -3226,10 +3229,11 @@
     "[사설]접속장애에편향논란까지,‘모두의AI’신뢰부터쌓아야",
     "[단독]SK배터리코마롬,환경과징금1억포린트…정부청,매출2633억...",
     "한은통한외화자금거래늘었다…첫8000억달러돌파",
-    "내년에도주택시장위축…건설사새먹거리는데이터센터"
+    "내년에도주택시장위축…건설사새먹거리는데이터센터",
+    "외국인8거래일간10조순매도…코스피떠받칠매수주체는"
    ],
    "initialized": true,
-   "last_run": "2026-12-17T05:35:30.299484+09:00"
+   "last_run": "2026-12-17T05:40:32.849070+09:00"
   }
  },
  "press_names": {
