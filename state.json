@@ -4,18 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-16T13:20:27.033921+09:00",
-     "모두의 100만 통했다 정부 첫날 합산 DAU 주도 돌파"
-    ],
-    [
-     "2026-12-16T13:20:27.033921+09:00",
-     "초광역특구법안 지역발전인가 5건 특혜인가 참여연대 정조 대기업"
-    ],
-    [
-     "2026-12-16T13:25:20.561612+09:00",
-     "후공정 확대 SFA반도체 HBM 급등 수요 기대감에"
-    ],
-    [
      "2026-12-16T13:30:38.244150+09:00",
      "정보량 1위 관심도 노태문 19조 A에 삼성전자 사장"
     ],
@@ -1370,12 +1358,17 @@
     [
      "2026-12-16T19:20:26.361609+09:00",
      "D램 현물값 둔화는 중심은 업황 두고 하락 시장 7주 연속 서버"
+    ],
+    [
+     "2026-12-16T19:25:21.965260+09:00",
+     "통계 착시 다시 근원물가 2027년 미국 둔화 유안타증권 올랐는데"
+    ],
+    [
+     "2026-12-16T19:25:21.965260+09:00",
+     "장학금 제복공무원 순직 공상 경찰관 동국제강그룹 자녀에 1억원"
     ]
    ],
    "seen_urls": [
-    "http://www.yonhapnewstv.co.kr/news/AKR20261216080054Fvw",
-    "https://www.nocutnews.co.kr/news/6622380",
-    "http://www.joseilbo.com/news/news_read.php?uid=581902&class=75",
     "http://www.ftoday.co.kr/news/articleView.html?idxno=372146",
     "https://www.seoultimes.news/news/article.html?no=2000102891",
     "https://www.press9.kr/news/articleView.html?idxno=90164",
@@ -2872,12 +2865,12 @@
     "https://www.nocutnews.co.kr/news/6623043",
     "https://www.dt.co.kr/article/12101057",
     "https://www.businesskorea.co.kr/news/articleView.html?idxno=283937",
-    "https://biz.newdaily.co.kr/site/data/html/2026/12/16/2026121650371.html"
+    "https://biz.newdaily.co.kr/site/data/html/2026/12/16/2026121650371.html",
+    "https://www.livebiz.today/news/articleView.html?idxno=207720",
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514962",
+    "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094629"
    ],
    "seen_titles": [
-    "반도체호황에법인세도'껑충'…삼성·SK하이닉스가절반↑",
-    "배경훈\"국산에이전틱AI,늦지않아…세계최초정부·기업합작\"[한판...",
-    "주가누르기방지법,'소액주주'도웃을수있을까[칼럼]",
     "코스피배당락91%쥔삼성전자…분리과세땐주당6270원",
     "[비즈인사이트]<3>건설사현금·재고자산희비…롯데건설현금2배,대...",
     "[김창원의필드]'초연결'의역설…LG엔솔셧다운이던진경고",
@@ -4374,10 +4367,13 @@
     "임영웅콘서트영화,우리집TV로보려면?[노컷트롯]",
     "[기획]반도체그늘…부실징후기업17년래최다",
     "[ClosingMarket]KOSPIDefends5,000AsSemiconductorsReboundAmidW",
-    "D램현물값7주연속하락…\"시장중심은AI서버,업황둔화는두고..."
+    "D램현물값7주연속하락…\"시장중심은AI서버,업황둔화는두고...",
+    "방미통위,SK브로드밴드'데이터와방송사업'법인분할조건부승인",
+    "미국근원물가다시올랐는데…유안타증권\"통계착시,2027년둔화\"",
+    "동국제강그룹,순직·공상경찰관자녀에장학금1억원…제복공무원예..."
    ],
    "initialized": true,
-   "last_run": "2026-12-16T19:20:26.361609+09:00"
+   "last_run": "2026-12-16T19:25:21.965260+09:00"
   }
  },
  "press_names": {
