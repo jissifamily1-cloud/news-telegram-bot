@@ -654,10 +654,13 @@
     [
      "2026-12-16T22:30:38.424462+09:00",
      "구금된 8년형 기술 3년 제보했다 유출 반도체 한국인 징역 만에"
+    ],
+    [
+     "2026-12-16T22:45:28.189098+09:00",
+     "없었다던 직원 확정에 계열사 유죄 미공개정보 내부통제 MBK 유출"
     ]
    ],
    "seen_urls": [
-    "https://www.financialpost.co.kr/news/articleView.html?idxno=307044",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514605",
     "http://www.newsprime.co.kr/news/article.html?no=759394",
     "https://www.press9.kr/news/articleView.html?idxno=90229",
@@ -2156,10 +2159,10 @@
     "https://www.newsis.com/view/NISX20261216_0003911819",
     "https://www.kyeonggi.com/article/20261216580675",
     "https://www.ppss.kr/news/articleView.html?idxno=326997",
-    "https://www.news1.kr/world/northeast-asia/6389476"
+    "https://www.news1.kr/world/northeast-asia/6389476",
+    "https://www.ppss.kr/news/articleView.html?idxno=326999"
    ],
    "seen_titles": [
-    "호남반도체국가산단438만평으로확대…정부,예타면제추진",
     "\"엔비디아지금이바닥vs더빠진다\"…월가엇갈린시선에SK하이닉스...",
     "[해외시황]뉴욕증시,물가압박·추가긴축우려에'하락'…나스닥0.8...",
     "SK이터닉스,장기전력공급계약기반수익성개선기대-삼성證",
@@ -3658,10 +3661,11 @@
     "피클·모두의AI로'에이전틱AI시대'성큼…韓반도체에도영향미치나",
     "최태원“반도체의존너무커…해법못찾으면60년성장신화사라질...",
     "코스피,4800대추락딛고5000선탈환…삼성전자·SK하이닉스반등견인",
-    "'반도체기술유출'제보했다中에구금된한국인,3년만에징역8년형"
+    "'반도체기술유출'제보했다中에구금된한국인,3년만에징역8년형",
+    "미공개정보유출없었다던MBK…계열사전직원유죄확정에내부통제..."
    ],
    "initialized": true,
-   "last_run": "2026-12-16T22:40:30.210160+09:00"
+   "last_run": "2026-12-16T22:45:28.189098+09:00"
   }
  },
  "press_names": {
