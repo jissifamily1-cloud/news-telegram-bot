@@ -433,9 +433,6 @@
     ]
    ],
    "seen_urls": [
-    "https://www.dailian.co.kr/news/view/1727877/?sc=Naver",
-    "https://www.m-i.kr/news/articleView.html?idxno=2031626",
-    "https://www.imaeil.com/page/view/2026121609525183002",
     "https://www.cstimes.com/news/articleView.html?idxno=732154",
     "https://www.smartbizn.com/news/articleView.html?idxno=162595",
     "https://www.joongangenews.com/news/articleView.html?idxno=571426",
@@ -1932,12 +1929,12 @@
     "https://www.wikitree.co.kr/articles/1183917",
     "https://www.financialpost.co.kr/news/articleView.html?idxno=307272",
     "https://www.g-enews.com/view.php?ud=202612170714462173e250e8e188_1",
-    "https://www.metroseoul.co.kr/article/20261216500751"
+    "https://www.metroseoul.co.kr/article/20261216500751",
+    "https://www.ziksir.com/news/articleView.html?idxno=157301",
+    "https://www.getnews.co.kr/news/articleView.html?idxno=891010",
+    "https://www.koreareport.co.kr/news/articleView.html?idxno=56072"
    ],
    "seen_titles": [
-    "코스피5000선회복할까…美금리인상우려에‘덜덜’[시황]",
-    "SK인텔릭스,AI에이전트협업기술주목…시스템SW부문최우수상",
-    "[속보]간신히지켜낸'5000피',하루만에또붕괴…코스피4800대로추...",
     "코스피,외인·기관매도에하락...5000선하회",
     "美긴축·AI수익성우려에코스피4870선급락출발",
     "[개장시황]4885.21로출발한코스피…외국인9거래일연속팔자",
@@ -3434,10 +3431,13 @@
     "정부지원'모두의AI'에정치적질문던졌더니…이런답변내놨다",
     "[밤사이세계는]\"삼성투자로미국반도체공급망강화새패러다임\"外",
     "마이크론PER4.5배·SK하이닉스3.4배…저평가주장에매수적기론부상",
-    "하이닉스44%빠지자2배ETF는-83%…개미올해ETF성적표"
+    "하이닉스44%빠지자2배ETF는-83%…개미올해ETF성적표",
+    "[산업직썰]\"美텍사스에130조더붓는다\"···삼성전자,TSMC독주정...",
+    "뉴욕증시,AI반도체주등기술주반등에상승마감…나스닥1.5%↑",
+    "마이크론-애플계약에반도체주날아뉴욕증시상승"
    ],
    "initialized": true,
-   "last_run": "2026-12-17T07:25:35.038857+09:00"
+   "last_run": "2026-12-17T07:30:44.340250+09:00"
   }
  },
  "press_names": {
