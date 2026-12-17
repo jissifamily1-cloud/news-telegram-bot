@@ -1010,18 +1010,13 @@
     [
      "2026-12-17T10:15:30.898212+09:00",
      "키운다며 가혹행위 육상자위대원 정신력 사망"
+    ],
+    [
+     "2026-12-17T10:20:26.598734+09:00",
+     "건설현장 공공 올랐지만 서울시 미흡 매우 안전점수 LH"
     ]
    ],
    "seen_urls": [
-    "https://www.etoday.co.kr/news/view/2661628",
-    "http://www.the-biz.co.kr/news/articleView.html?idxno=733553",
-    "http://www.inews24.com/view/2038009",
-    "https://www.ngonews.kr/news/articleView.html?idxno=246192",
-    "https://www.widedaily.com/news/articleView.html?idxno=306499",
-    "https://www.widedaily.com/news/articleView.html?idxno=306498",
-    "https://www.newsworks.co.kr/news/articleView.html?idxno=906943",
-    "https://www.segye.com/newsView/20261216510477?OutUrl=naver",
-    "http://www.babytimes.co.kr/news/articleView.html?idxno=75059",
     "https://www.job-post.co.kr/news/articleView.html?idxno=245579",
     "https://www.news1.kr/finance/market-exr/6388777",
     "https://www.thebigdata.co.kr/view.php?ud=202612161058078466d0a8833aad_23",
@@ -2512,18 +2507,18 @@
     "https://dealsite.co.kr/articles/174846",
     "http://www.newskr.kr/news/articleView.html?idxno=108956",
     "https://www.economytalk.kr/news/articleView.html?idxno=425952",
-    "https://www.pointe.co.kr/news/articleView.html?idxno=89436"
+    "https://www.pointe.co.kr/news/articleView.html?idxno=89436",
+    "http://www.hansbiz.co.kr/news/articleView.html?idxno=895320",
+    "https://www.widedaily.com/news/articleView.html?idxno=306560",
+    "http://www.sisacast.kr/news/articleView.html?idxno=103291",
+    "https://www.widedaily.com/news/articleView.html?idxno=306559",
+    "https://www.newsian.co.kr/news/articleView.html?idxno=103393",
+    "https://www.cbci.co.kr/news/articleView.html?idxno=637025",
+    "https://www.fnnews.com/news/202612171003055388",
+    "https://www.tokenpost.kr/news/blockchain/456845",
+    "https://www.kukinews.com/article/view/kuk202612170043?mtm_campaign=naver"
    ],
    "seen_titles": [
-    "코스피,기관매수세에상승전환…5050선회복",
-    "SK최태원의경고\"반도체의존너무커져,5년남았다\"",
-    "[단독]정부주도'모두의AI'통했다⋯첫날합산DAU100만돌파",
-    "참여연대\"지역발전인가,대기업특혜인가\"…초광역특구법안5건'정조...",
-    "[특징주]동원파츠,반도체대형주반등속소부장강세에17%대급등",
-    "[특징주]SFA반도체,AI·HBM후공정수요확대기대감에19%대급등",
-    "3분기기업영업이익률18.2%…삼성전자·SK하이닉스빼면'뚝'",
-    "‘굴뚝자료’40%중복입력…사업장대기정보,2030년한곳으로",
-    "코스피,기타법인매수에힘입어외국인매도세에도'상승탄력'",
     "SK인텔릭스,대한민국AI·SW기업경쟁력대상최우수상…나무엑스기술...",
     "'삼전닉스'저가매수세에코스피반등,5000선회복[장중시황]",
     "[주간CEO풍향계]관심도1위노태문삼성전자사장...19조M&A에정보량...",
@@ -4014,10 +4009,19 @@
     "[IT는지금]KT스튜디오지니,구글과AI콘텐츠제작협력外",
     "외부업체뚫리자고객사도줄줄이…금융·공공·교육등전산업서정보...",
     "청년취업자49개월째감소…\"정부·여당반도체돈잔치판\"",
-    "[오늘일본은]\"정신력키운다며가혹행위\"…日육상자위대원사망,전..."
+    "[오늘일본은]\"정신력키운다며가혹행위\"…日육상자위대원사망,전...",
+    "[개장]코스피,미중반도체협력기대에1%대상승…5100선회복",
+    "[특징주]엑시콘,반도체테마매수세유입에후속상승지속...메모리...",
+    "SK인텔릭스,'나무엑스'외출중에도집안실시간모니터링…자율주행...",
+    "[특징주]오픈엣지테크놀로지,美반도체급등속CXL관련주강세에11...",
+    "코스피,반도체주강세에5100선회복…외국인은2025억매도",
+    "HBM관련주32곳상승…트럼프·시진핑반도체협력논의,미국발훈풍...",
+    "美반도체훈풍에코스피5100선회복…삼전2%·하이닉스4%↑[fn오전시...",
+    "앤트로픽상장전무기한선물,첫거래직전시초가와0.2%차이",
+    "공공건설현장안전점수올랐지만…LH·서울시‘매우미흡’"
    ],
    "initialized": true,
-   "last_run": "2026-12-17T10:15:30.898212+09:00"
+   "last_run": "2026-12-17T10:20:26.598734+09:00"
   }
  },
  "press_names": {
