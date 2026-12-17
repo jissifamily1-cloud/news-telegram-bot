@@ -4,18 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-17T13:45:28.703264+09:00",
-     "관전 에이전트를 6대 피지컬로 포인트 핵심 CES 넘어"
-    ],
-    [
-     "2026-12-17T13:45:28.703264+09:00",
-     "상대 인터뷰 꿈은 1승 박종훈 SSG"
-    ],
-    [
-     "2026-12-17T13:45:28.703264+09:00",
-     "거래대금 6958억원 상장주에 엔키화이트햇 8만원 신규"
-    ],
-    [
      "2026-12-17T13:50:26.595328+09:00",
      "현대글로비스의 탈탄소 진격 육지까지 바다부터"
     ],
@@ -1266,13 +1254,21 @@
     [
      "2026-12-17T19:45:26.768077+09:00",
      "자화전자 기대 로봇 상한가 광학부품 성장 사업 대호특"
+    ],
+    [
+     "2026-12-17T19:50:25.958418+09:00",
+     "반토막 내도 같은 이익 지주사 실적 회계기준 온다 쇼크 변경"
+    ],
+    [
+     "2026-12-17T19:50:25.958418+09:00",
+     "지역에 AIDC 8조원 생산유발효과 연간"
+    ],
+    [
+     "2026-12-17T19:50:25.958418+09:00",
+     "위기 반도체협회 기술 소부장 자립 수출통제"
     ]
    ],
    "seen_urls": [
-    "https://www.etnews.com/20261217000015",
-    "https://biz.heraldcorp.com/article/10972033",
-    "https://biz.sbs.co.kr/article_hub/20000353327?division=NAVER",
-    "https://www.gukjenews.com/news/articleView.html?idxno=3784579",
     "https://www.mediapen.com/news/view/1145287",
     "https://www.autodaily.co.kr/news/articleView.html?idxno=603088",
     "https://news.einfomax.co.kr/news/articleView.html?idxno=4449985",
@@ -2768,13 +2764,13 @@
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515457",
     "https://www.kyeongin.com/article/1777019",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515458",
-    "https://www.ggilbo.com/news/articleView.html?idxno=1200316"
+    "https://www.ggilbo.com/news/articleView.html?idxno=1200316",
+    "https://www.kyeongin.com/article/1777024",
+    "https://www.edaily.co.kr/News/Read?newsId=04503446645679504&mediaCodeNo=257",
+    "https://zdnet.co.kr/view/?no=20261217194518",
+    "http://www.inews24.com/view/2038786"
    ],
    "seen_titles": [
-    "마이크론PER4.5배·SK하이닉스3.4배…저평가주장에매수적기론부상",
-    "하이닉스44%빠지자2배ETF는-83%…개미올해ETF성적표",
-    "[산업직썰]\"美텍사스에130조더붓는다\"···삼성전자,TSMC독주정...",
-    "뉴욕증시,AI반도체주등기술주반등에상승마감…나스닥1.5%↑",
     "마이크론-애플계약에반도체주날아뉴욕증시상승",
     "애플,마이크론에11.5조원투입…美메모리공급망구축",
     "美증시,반도체훈풍에일제히반등…마이크론7.87%·SK하이닉스ADR9...",
@@ -4270,10 +4266,14 @@
     "주가누르기방지법통과후폭풍…지주사주가다시뛴다",
     "‘완결된생태계’반도체최적지경기도",
     "메모리피크아웃우려걷혔다…삼성전자·하이닉스다시뛴이유보니",
-    "[주식마감]'로봇·광학부품사업성장기대'자화전자상한가…대호특..."
+    "[주식마감]'로봇·광학부품사업성장기대'자화전자상한가…대호특...",
+    "[춘추칼럼]냉정과열정사이…코스피9000이남긴교훈",
+    "같은실적내도이익반토막…지주사회계기준변경쇼크온다",
+    "AIDC생산유발효과87%가지역에...연간6.8조원",
+    "반도체협회\"美는수출통제,中은기술자립…韓소부장위기\"[현장]"
    ],
    "initialized": true,
-   "last_run": "2026-12-17T19:45:26.768077+09:00"
+   "last_run": "2026-12-17T19:50:25.958418+09:00"
   }
  },
  "press_names": {
