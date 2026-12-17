@@ -614,15 +614,21 @@
     [
      "2026-12-18T08:15:25.331610+09:00",
      "19일 201조원 삼성 출범 미래대응기금 한미정상회담"
+    ],
+    [
+     "2026-12-18T08:20:32.871622+09:00",
+     "시험대 21조 삼전 오른 내추럴 헤지 외환손실"
+    ],
+    [
+     "2026-12-18T08:20:32.871622+09:00",
+     "삼전 급락 프리마켓서 금요일 SK하닉 징크스 깰까"
+    ],
+    [
+     "2026-12-18T08:20:32.871622+09:00",
+     "이하 이익률 절반은 평균 상장 제조기업"
     ]
    ],
    "seen_urls": [
-    "https://www.segye.com/newsView/20261217505568?OutUrl=naver",
-    "https://www.m-i.kr/news/articleView.html?idxno=2032141",
-    "http://www.popcornnews.net/news/articleView.html?idxno=144504",
-    "https://www.tokenpost.kr/news/blockchain/456843",
-    "https://www.cnbnews.com/news/articleView.html?idxno=1028743",
-    "http://www.ferrotimes.com/news/articleView.html?idxno=52138",
     "https://www.mt.co.kr/future/2026/12/17/2026121709441470726",
     "https://dealsite.co.kr/articles/174846",
     "http://www.newskr.kr/news/articleView.html?idxno=108956",
@@ -2116,15 +2122,15 @@
     "https://www.ziksir.com/news/articleView.html?idxno=157480",
     "https://www.yna.co.kr/view/AKR20261218025100008?input=1195m",
     "https://www.sejungilbo.com/news/articleView.html?idxno=61633",
-    "http://kor.theasian.asia/archives/426148"
+    "http://kor.theasian.asia/archives/426148",
+    "https://www.yna.co.kr/view/AKR20261218027300008?input=1195m",
+    "https://www.newdaily.co.kr/site/data/html/2026/12/18/2026121850026.html",
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515521",
+    "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612141859581120103123",
+    "https://www.newsis.com/view/NISX20261218_0003914260",
+    "https://www.datasom.co.kr/news/articleView.html?idxno=211332"
    ],
    "seen_titles": [
-    "SK인텔릭스,나무엑스활용영역넓힌다…맞춤형건강관리강화",
-    "삼전닉스·개인정보유출·호르무즈...'올해의소통키워드'톱10",
-    "한국투자증권,ELW236종목신규상장…지수형76종목·종목형160종목",
-    "코스피美반도체훈풍에3%급등출발…5100선회복",
-    "석유공사,베트남15-1해상광구원유발견…광권연장후첫탐사성과",
-    "美반도체주급등에코스피2%상승...외국인은10거래일연속‘팔자’",
     "한국투자증권,ELW236종목신규상장…코스피200·삼성전자포함",
     "삼성전자·SK하이닉스등담았다…한국투자증권,ELW236종목상장",
     "전통자산무기한선물거래액,11월1조1000억달러",
@@ -3618,10 +3624,16 @@
     "엔비디아급등에반도체투심회복…삼성전자·SK하이닉스프리마켓서...",
     "[마켓뷰]美AI주급등…'이틀연속상승'코스피,반등세이어가나",
     "코스피자사주매입102조·소각94조…주주환원대폭확대",
-    "[오늘의신문]한미정상회담19일·201조원미래대응기금출범·삼성미..."
+    "[오늘의신문]한미정상회담19일·201조원미래대응기금출범·삼성미...",
+    "IBK증권\"SK텔레콤4분기적자전환전망…희망퇴직비용탓\"",
+    "마이크론매출366%폭증…내년HBM물량사실상완판",
+    "원화강세에외국인돌아올까…반도체·항공주희비갈린다",
+    "[더벨][재무전략분석]시험대오른내추럴헤지…삼전·SK외환손실21조",
+    "'금요일급락징크스'깰까…삼전·SK하닉,프리마켓서1%대↑",
+    "상장제조기업평균이익률36.8%···절반은2.6%이하"
    ],
    "initialized": true,
-   "last_run": "2026-12-18T08:15:25.331610+09:00"
+   "last_run": "2026-12-18T08:20:32.871622+09:00"
   }
  },
  "press_names": {
