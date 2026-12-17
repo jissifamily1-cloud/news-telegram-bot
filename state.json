@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-17T23:50:31.653706+09:00",
-     "Gains at Leads Nvidia Nasdaq Open as the Higher Stocks"
-    ],
-    [
      "2026-12-18T00:00:45.722058+09:00",
      "메모리 서비스별 SK하이닉스 설계 플랫폼 공개"
     ],
@@ -314,10 +310,13 @@
     [
      "2026-12-18T05:45:39.565224+09:00",
      "모두의AI 연내 경쟁 3사 확보하라 정부지원금 놓고 500만씩"
+    ],
+    [
+     "2026-12-18T05:55:24.780175+09:00",
+     "압박에 역습 제조시설까지 관세 반도체 패권의"
     ]
    ],
    "seen_urls": [
-    "https://www.news2day.co.kr/article/20261217500029",
     "https://www.businesspost.co.kr/BP?command=article_view&num=454669",
     "https://news.tf.co.kr/read/economy/2401989.htm",
     "https://www.ddaily.co.kr/page/view/2026121616110564600",
@@ -1816,10 +1815,10 @@
     "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172611",
     "https://www.the-today.com/news/articleView.html?idxno=95321",
     "https://www.sedaily.com/article/20128197",
-    "https://www.news1.kr/it-science/cc-newmedia/6390434"
+    "https://www.news1.kr/it-science/cc-newmedia/6390434",
+    "http://www.4th.kr/news/articleView.html?idxno=2124444"
    ],
    "seen_titles": [
-    "[특징주]삼성전자·SK하이닉스동반강세…美반도체주급등영향",
     "코스피,3%오른5192.30에개장…코스닥1%대상승",
     "SK쉴더스\"AI시대기본보안관리중요\"…5대보안인사이트발표",
     "정부,국산양자컴제조에990억…배경훈\"내년산업화원년\"",
@@ -3318,10 +3317,11 @@
     "새해첫무대K제약·바이오…JP모건서기술수출정조준",
     "[후속]SK온\"코마롬배출초과유감\"…10월30일설비재가동",
     "싸우다정든애플·마이크론…K메모리엔경고등[글로벌모닝브리핑]",
-    "연내500만씩확보하라…'모두의AI'3사,정부지원금놓고경쟁"
+    "연내500만씩확보하라…'모두의AI'3사,정부지원금놓고경쟁",
+    "관세압박에제조시설까지…美반도체패권의역습"
    ],
    "initialized": true,
-   "last_run": "2026-12-18T05:50:31.448162+09:00"
+   "last_run": "2026-12-18T05:55:24.780175+09:00"
   }
  },
  "press_names": {
