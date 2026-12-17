@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-17T05:50:34.545678+09:00",
-     "애플 촉각 반도체 5조원 SK하닉도 동맹 마이크론과 삼전"
-    ],
-    [
      "2026-12-17T06:00:55.020773+09:00",
      "버드 그려봤더니 챗GPT급이네 네이버 자전거 타는 펠리컨"
     ],
@@ -1174,14 +1170,21 @@
     [
      "2026-12-17T11:50:24.563067+09:00",
      "전망 순매도 나온 있다 9일째 외국인 이유"
+    ],
+    [
+     "2026-12-17T11:55:26.457898+09:00",
+     "모두의 어디까지 대화 활용되나"
+    ],
+    [
+     "2026-12-17T11:55:26.457898+09:00",
+     "경쟁 건전 휴대폰 이용자 회의 유통환경개선협의체 방미통위"
+    ],
+    [
+     "2026-12-17T11:55:26.457898+09:00",
+     "경쟁 양자컴퓨터 민간 국가대표 2029년 참여할 나온다 공모"
     ]
    ],
    "seen_urls": [
-    "https://www.businessplus.kr/news/articleView.html?idxno=121564",
-    "http://www.babytimes.co.kr/news/articleView.html?idxno=75068",
-    "https://www.vegannews.co.kr/news/article.html?no=423427",
-    "https://view.asiae.co.kr/article/2026121614471591246",
-    "https://www.etnews.com/20261216000323",
     "https://www.inthenews.co.kr/news/article.html?no=96003",
     "http://www.newsdream.kr/news/articleView.html?idxno=124560",
     "https://www.straightnews.co.kr/news/articleView.html?idxno=317861",
@@ -2676,14 +2679,14 @@
     "https://www.job-post.co.kr/news/articleView.html?idxno=245911",
     "https://www.ekn.kr/web/view.php?key=20261217023064622",
     "https://www.news1.kr/local/gyeonggi/6390093",
-    "https://www.hankyung.com/article/2026121755926"
+    "https://www.hankyung.com/article/2026121755926",
+    "https://biz.chosun.com/it-science/ict/2026/12/17/J2NHNLPSEVFBVFAAWJBKSWH7FM/",
+    "https://www.ytn.co.kr/_ln/0102_202612171147393621",
+    "https://www.womennews.co.kr/news/articleView.html?idxno=285807",
+    "https://www.etnews.com/20261217000253",
+    "https://www.hankookilbo.com/news/article/A2026121710520005330?did=NA"
    ],
    "seen_titles": [
-    "미래에셋자산운용,내년투자전략제시…AI성장주·커버드콜병행",
-    "정부,보안특화AI모델개발중\"AI공격은AI로막아야\"",
-    "“별표뒤어디까지뜰까?”영문코바늘반복기호읽기",
-    "미래에셋운용,2027투자전략세미나…\"성장·인컴에투자\"",
-    "통신3사,CTO전면교체하며'AI사업화'에올인",
     "“성장과인컴에투자”…미래에셋자산운용,2027투자전략세미나개최",
     "미래에셋자산운용,'2027투자전략세미나'개최…성장·인컴전략제시",
     "3분기기업영업이익률18.2%'역대최고'",
@@ -4178,10 +4181,15 @@
     "한국투자증권,ELW신규상장…투자선택지확대",
     "ADT캡스경호팀,범죄피해자보호부터수능특별호송까지‘안전나눔...",
     "철도망확충부터용인FC흥행까지…용인시'올해의뉴스'뽑는다",
-    "외국인9일째순매도…\"더팔수있다\"전망나온이유[분석+]"
+    "외국인9일째순매도…\"더팔수있다\"전망나온이유[분석+]",
+    "SK쉴더스“올해주요침해사고,‘공급망해킹’가장많아”",
+    "뉴욕3대증시반등힘입어코스피상승출발",
+    "‘모두의AI’,내대화어디까지활용되나",
+    "방미통위'유통환경개선협의체'첫회의…휴대폰건전경쟁·이용자보...",
+    "'국가대표양자컴퓨터'2029년나온다...경쟁참여할민간팀공모"
    ],
    "initialized": true,
-   "last_run": "2026-12-17T11:50:24.563067+09:00"
+   "last_run": "2026-12-17T11:55:26.457898+09:00"
   }
  },
  "press_names": {
