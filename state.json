@@ -513,10 +513,6 @@
     ]
    ],
    "seen_urls": [
-    "https://it.chosun.com/news/articleView.html?idxno=3000000003596",
-    "https://biz.sbs.co.kr/article_hub/20000353343?division=NAVER",
-    "https://biz.newdaily.co.kr/site/data/html/2026/12/17/2026121750061.html",
-    "https://news.einfomax.co.kr/news/articleView.html?idxno=4450052",
     "https://biz.newdaily.co.kr/site/data/html/2026/12/17/2026121750067.html",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515093",
     "https://www.news1.kr/finance/general-stock/6389645",
@@ -2012,13 +2008,13 @@
     "https://view.asiae.co.kr/article/2026121807190930787",
     "https://www.etoday.co.kr/news/view/2662137",
     "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723614",
-    "https://www.yna.co.kr/view/AKR20261217143800003?input=1195m"
+    "https://www.yna.co.kr/view/AKR20261217143800003?input=1195m",
+    "https://biz.heraldcorp.com/article/10973407",
+    "http://www.popcornnews.net/news/articleView.html?idxno=144633",
+    "https://biz.sbs.co.kr/article_hub/20000353597?division=NAVER",
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515500"
    ],
    "seen_titles": [
-    "외국인,이틀간'삼전닉스'2.5조팔고반도체ETF담았다...달라진매매...",
-    "한국투자증권,지수형76종등ELW236종목신규상장",
-    "SG,현대모비스에아스콘1470t공급",
-    "메리츠證\"코스피급락은글로벌반도체주재평가여파\"",
     "'모두의AI'공개사흘째SKT·KT·카카오'약세흐름'[핫종목]",
     "[개장]코스피,美기술주훈풍에5100선회복…삼전닉스반등",
     "미국발AI훈풍에코스피반등…반도체·AI관련주강세[이시각시황]",
@@ -3514,10 +3510,14 @@
     "삼성전자·SK·현대차재무임원들,글로벌회계기준수장과마주앉았...",
     "한경협,IASB위원장과주요그룹CFO회동…회계기준개선논의",
     "[시큐리티핫이슈]AI해킹확산속유니콘보안스타트업몰려온다",
-    "경제인협회,국제회계기준위원장초청주요그룹CFO간담회"
+    "경제인협회,국제회계기준위원장초청주요그룹CFO간담회",
+    "엔비디아11%대폭등에뉴욕증시이틀째랠리…나스닥4.14%↑[투자360]",
+    "KB증권\"2028년메모리공급과잉우려시기상조…삼성전자·SK하이닉스...",
+    "美반도체훈풍에기관매수세까지…코스피5100선회복[마켓프리뷰]",
+    "GPU한개빌려줄때마다수익배분…엔비디아의새승부수"
    ],
    "initialized": true,
-   "last_run": "2026-12-18T07:35:28.517371+09:00"
+   "last_run": "2026-12-18T07:40:48.819314+09:00"
   }
  },
  "press_names": {
