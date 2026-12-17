@@ -398,11 +398,17 @@
     [
      "2026-12-18T00:10:40.434939+09:00",
      "반도체 23호선 확충 국지도 국가계획 교통망 용인특례시 반영"
+    ],
+    [
+     "2026-12-18T00:15:27.810626+09:00",
+     "개발자용 대중용 낭비 자원 말고 챗봇에 플랫폼"
+    ],
+    [
+     "2026-12-18T00:15:27.810626+09:00",
+     "외국인 귀환 6개월 뺐다 거의 연말 뺐으면 기대 연초"
     ]
    ],
    "seen_urls": [
-    "https://www.newspim.com/news/view/20261217000092",
-    "https://www.chosun.com/economy/money/2026/12/17/TWX742QATZCE7LWMOPXHJNRBWI/",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515044",
     "https://www.newsian.co.kr/news/articleView.html?idxno=103378",
     "https://www.yna.co.kr/view/AKR20261217029200008?input=1195m",
@@ -1900,11 +1906,11 @@
     "http://www.kjdaily.com/article.php?aid=1797519931695801276",
     "http://www.kjdaily.com/article.php?aid=1797519916695798276",
     "https://www.kwnews.co.kr/article/20261217500596",
-    "http://www.newstown.co.kr/news/articleView.html?idxno=726072"
+    "http://www.newstown.co.kr/news/articleView.html?idxno=726072",
+    "https://www.joongang.co.kr/article/25488664",
+    "https://www.newsis.com/view/NISX20261217_0003913252"
    ],
    "seen_titles": [
-    "[핫스톡]美반도체주급등에삼성전자4%·SK하이닉스6%↑",
-    "[김대호-진단]애플-마이크론...반도체메모리동맹",
     "\"SK,주주환원확대기대…현금흐름도강화될것\"-NH",
     "SK,자사주소각확대·현금흐름개선에주주환원강화기대-NH證",
     "삼성전자,SK하이닉스HBM턱밑추격…HBM4E주도권경쟁본격화",
@@ -3402,10 +3408,12 @@
     "삼기·E8상한가…반도체·정보보안주강세",
     "LG엔솔공매도비중31.82%…유일로보틱스42.68%",
     "원주한라대학생들,디지털교육봉사장학금어르신복지위해기부",
-    "용인특례시,국지도57·82·23호선국가계획반영…반도체교통망확충"
+    "용인특례시,국지도57·82·23호선국가계획반영…반도체교통망확충",
+    "[박유성의이코노믹스]대중용챗봇에자원낭비말고개발자용플랫폼...",
+    "\"6개월뺐으면거의다뺐다…연말·연초외국인귀환기대\""
    ],
    "initialized": true,
-   "last_run": "2026-12-18T00:10:40.434939+09:00"
+   "last_run": "2026-12-18T00:15:27.810626+09:00"
   }
  },
  "press_names": {
