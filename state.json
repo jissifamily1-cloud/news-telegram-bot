@@ -4,18 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-17T18:45:29.683295+09:00",
-     "충청권 보여준 불황에도 성과 기업들 빛난 저력"
-    ],
-    [
-     "2026-12-17T18:45:29.683295+09:00",
-     "미장 믿을 유명한 코스피 내년 글로벌 IB들 보수적 결국 전망"
-    ],
-    [
-     "2026-12-17T18:45:29.683295+09:00",
-     "시진핑이 반도체 해빙기류 트럼프 몰고온"
-    ],
-    [
      "2026-12-17T18:49:47.232499+09:00",
      "홍대 명동 2028년 외래객 서울 전역으로 넘어"
     ],
@@ -374,12 +362,17 @@
     [
      "2026-12-18T00:40:48.430617+09:00",
      "나스닥 AI주 뉴욕증시 엔비디아 급등 랠리에"
+    ],
+    [
+     "2026-12-18T00:45:37.326400+09:00",
+     "삼성 움켜쥔다 업은 이어 생산까지 투자 TSMC 설계"
+    ],
+    [
+     "2026-12-18T00:45:37.326400+09:00",
+     "코스피200 인버스 거래대금 급감 ETF 주요"
     ]
    ],
    "seen_urls": [
-    "https://www.dailian.co.kr/news/view/1728366/?sc=Naver",
-    "https://www.bigtanews.co.kr/article/view/big202612170005",
-    "https://www.g-enews.com/view.php?ud=2026121708331578580c8c1c064d_1",
     "https://biz.sbs.co.kr/article_hub/20000353341?division=NAVER",
     "https://gamefocus.co.kr/detail.php?number=181363",
     "https://www.edaily.co.kr/News/Read?newsId=01905686645679504&mediaCodeNo=257",
@@ -1876,12 +1869,12 @@
     "https://www.donga.com/news/Economy/article/all/20261217/135221463/2",
     "https://www.donga.com/news/Economy/article/all/20261217/135221477/2",
     "https://www.chosun.com/economy/money/2026/12/18/6HB4TWNE6ZCOPOGWDF3IRXUL6I/",
-    "https://www.newsian.co.kr/news/articleView.html?idxno=103444"
+    "https://www.newsian.co.kr/news/articleView.html?idxno=103444",
+    "https://www.jemin.com/news/articleView.html?idxno=852619",
+    "https://www.chosun.com/economy/tech_it/2026/12/18/SS7W5UPQPZAITGRRACCAJISWUA/",
+    "http://www.kjdaily.com/article.php?aid=1797521951695803276"
    ],
    "seen_titles": [
-    "미국판AI권리장전등장…삼성SDS·LGCNS주목받는이유는?",
-    "[마켓프리뷰]美반도체랠리재점화…코스피상승동력이어질까",
-    "SG,반도체이어자동차물류시설까지…에코스틸아스콘공급확대",
     "뉴욕증시,반도체주급등에일제히반등…나스닥1.48%↑",
     "SK온헝가리배터리공장오염물질기준치초과배출로가동일시중단,...",
     "SK인텔릭스,웰니스로봇'나무엑스'자율주행·AI건강상담고도화",
@@ -3378,10 +3371,13 @@
     "SK이노,인천석화지분50%넘겨9185억투자유치,비톨과공동경영",
     "반도체훈풍타고코스피5150선탈환",
     "개미는오락가락,외국인은매도세…연말증시‘수급공백’우려",
-    "뉴욕증시,AI주랠리에나스닥2.92%↑…엔비디아8%급등"
+    "뉴욕증시,AI주랠리에나스닥2.92%↑…엔비디아8%급등",
+    "마이크론,실적발표앞두고AI메모리성장주목…HBM수익성이핵심",
+    "삼성·TSMC투자업은美,AI칩설계이어생산까지움켜쥔다",
+    "코스피200주요ETF거래대금28.60%↓…인버스급감"
    ],
    "initialized": true,
-   "last_run": "2026-12-18T00:40:48.430617+09:00"
+   "last_run": "2026-12-18T00:45:37.326400+09:00"
   }
  },
  "press_names": {
