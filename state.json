@@ -422,11 +422,13 @@
     [
      "2026-12-17T23:40:33.821188+09:00",
      "털린 게임사 몰라라 보상은 이용자 해킹당한"
+    ],
+    [
+     "2026-12-17T23:45:28.807934+09:00",
+     "공장 인수 LCD 전력반도체 생산라인 확보전 증설"
     ]
    ],
    "seen_urls": [
-    "https://www.sedaily.com/article/20127693",
-    "https://www.newsquest.co.kr/news/articleView.html?idxno=307271",
     "https://www.ziksir.com/news/articleView.html?idxno=157303",
     "https://www.newspim.com/news/view/20261217000076",
     "https://www.jasm.co.kr/news/view/328451/?sc=Naver",
@@ -1924,11 +1926,11 @@
     "https://www.newscj.com/news/articleView.html?idxno=3458562",
     "https://www.edaily.co.kr/News/Read?newsId=04933126645679504&mediaCodeNo=257",
     "https://www.topstarnews.net/news/articleView.html?idxno=16303499",
-    "http://www.newskr.kr/news/articleView.html?idxno=109005"
+    "http://www.newskr.kr/news/articleView.html?idxno=109005",
+    "https://www.jemin.com/news/articleView.html?idxno=852618",
+    "https://www.s-journal.co.kr/news/articleView.html?idxno=46498"
    ],
    "seen_titles": [
-    "[이넷뉴스브랜드평판]한화솔루션,태양광에너지상장기업12월1위......",
-    "[모닝리포트]\"네이버'버드'출격…쇼핑·예약·지도앞세워글로벌A...",
     "SK하닉'맞춤형'전략공개..메모리가전세계반도체매출'절반이상'[여...",
     "[분석]5년새4배뛴AIApps기업…자산부족에VerticalAI자금조달...",
     "서학개미리턴효과미미…연말종료RIA,내년'환율트롤'되나",
@@ -3426,10 +3428,12 @@
     "백업은했는데복구는?…정기점검하는기업31%뿐",
     "'메모리풍향계'마이크론실적발표…'고점론'불식할까",
     "미국증시장초반나스닥2%급등…엔비디아7%상승,AI반도체주주도",
-    "해킹당한게임사,털린이용자…보상은나몰라라"
+    "해킹당한게임사,털린이용자…보상은나몰라라",
+    "마이크론,250억달러투자승부수…미국HBM생산거점구축한다",
+    "日은LCD공장인수,韓은생산라인증설…AI전력반도체확보전"
    ],
    "initialized": true,
-   "last_run": "2026-12-17T23:40:33.821188+09:00"
+   "last_run": "2026-12-17T23:45:28.807934+09:00"
   }
  },
  "press_names": {
