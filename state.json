@@ -1017,16 +1017,6 @@
     ]
    ],
    "seen_urls": [
-    "https://www.job-post.co.kr/news/articleView.html?idxno=245579",
-    "https://www.news1.kr/finance/market-exr/6388777",
-    "https://www.thebigdata.co.kr/view.php?ud=202612161058078466d0a8833aad_23",
-    "https://www.news1.kr/it-science/internet-platform/6388739",
-    "https://www.edaily.co.kr/News/Read?newsId=03220966645679176&mediaCodeNo=257",
-    "https://www.kado.net/news/articleView.html?idxno=2091824",
-    "https://www.globalepic.co.kr/view.php?ud=2026121613251677417cc35ccc5c_29",
-    "https://news.einfomax.co.kr/news/articleView.html?idxno=4449897",
-    "https://www.mk.co.kr/article/12235498",
-    "https://www.g-enews.com/view.php?ud=202612161320439623923c501012_1",
     "https://www.widedaily.com/news/articleView.html?idxno=306504",
     "https://www.fnnews.com/news/202612161333377816",
     "https://www.mt.co.kr/stock/2026/12/16/2026121613282167107",
@@ -2516,19 +2506,19 @@
     "https://www.cbci.co.kr/news/articleView.html?idxno=637025",
     "https://www.fnnews.com/news/202612171003055388",
     "https://www.tokenpost.kr/news/blockchain/456845",
-    "https://www.kukinews.com/article/view/kuk202612170043?mtm_campaign=naver"
+    "https://www.kukinews.com/article/view/kuk202612170043?mtm_campaign=naver",
+    "https://www.edaily.co.kr/News/Read?newsId=02423926645679504&mediaCodeNo=257",
+    "https://www.ddaily.co.kr/page/view/2026121709251040882",
+    "http://www.choicenews.co.kr/news/articleView.html?idxno=174107",
+    "http://www.yonhapnewstv.co.kr/news/MYH20261217102025jC3",
+    "http://www.nongaek.com/news/articleView.html?idxno=97903",
+    "https://www.hanyangeconomy.com/news/articleView.html?idxno=80239",
+    "http://www.hansbiz.co.kr/news/articleView.html?idxno=895294",
+    "https://www.widedaily.com/news/articleView.html?idxno=306561",
+    "https://www.joongangenews.com/news/articleView.html?idxno=571694",
+    "https://www.newsis.com/view/NISX20261217_0003912750"
    ],
    "seen_titles": [
-    "SK인텔릭스,대한민국AI·SW기업경쟁력대상최우수상…나무엑스기술...",
-    "'삼전닉스'저가매수세에코스피반등,5000선회복[장중시황]",
-    "[주간CEO풍향계]관심도1위노태문삼성전자사장...19조M&A에정보량...",
-    "'모두의AI'깔았는데다른앱?…\"검색어반영시간걸려\"",
-    "최태원\"韓반도체의존도너무커…5년내새성장동력찾아야\"",
-    "코스피,반도체매수세전환에반등5000선회복…코스닥은하락",
-    "신한자산운용,‘SOL마이크론커버드콜채권혼합’첫월배당70원지급",
-    "코스피,상승전환에5천선회복…SK하이닉스2%대상승",
-    "“반도체만믿고가도될까”…증권가가추천하는내년투자포트폴리오...",
-    "코스피,낙폭되돌리고강보합세…5000선서등락",
     "[특징주]한양디지텍,반도체대형주반등속소부장강세에14%대급등",
     "AI·반도체체험부터창업체험까지…미래인재키우는진로교육한자리...",
     "美금리인상우려에하락했던코스피,'상승반전'…5000회복",
@@ -4018,10 +4008,20 @@
     "HBM관련주32곳상승…트럼프·시진핑반도체협력논의,미국발훈풍...",
     "美반도체훈풍에코스피5100선회복…삼전2%·하이닉스4%↑[fn오전시...",
     "앤트로픽상장전무기한선물,첫거래직전시초가와0.2%차이",
-    "공공건설현장안전점수올랐지만…LH·서울시‘매우미흡’"
+    "공공건설현장안전점수올랐지만…LH·서울시‘매우미흡’",
+    "석유공사,베트남15-1광구서원유발견…광권연장후첫탐사성과",
+    "“애플·마이크론85억달러계약에반도체들썩”…코스피1.8%상승,510...",
+    "美반도체훈풍속...코스피·코스닥&반도체·보안주'장중활짝'",
+    "미국발반도체주훈풍…코스피5,100선재탈환",
+    "삼성·SK·LG·한화등재벌그룹정기주총4월에도열수있도록해야",
+    "[뉴욕증시]美반도체주강세에3대지수상승마감…필리6%↑",
+    "[단독]반도체키운다던정부…특허분쟁지원금3년새35%줄었다",
+    "[특징주]프로텍,반도체장비테마매수세유입에급등...후공정패키지...",
+    "한국투자증권,코스피200·삼성전자등ELW236종목상장",
+    "독자AI이어'K-양자컴퓨터'도도전…\"무늬만국산안된다\"(종합)"
    ],
    "initialized": true,
-   "last_run": "2026-12-17T10:20:26.598734+09:00"
+   "last_run": "2026-12-17T10:25:28.492733+09:00"
   }
  },
  "press_names": {
