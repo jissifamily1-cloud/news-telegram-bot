@@ -889,9 +889,6 @@
     ]
    ],
    "seen_urls": [
-    "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612170746170260684",
-    "http://www.hansbiz.co.kr/news/articleView.html?idxno=895177",
-    "https://www.ilyosisa.co.kr/news/article.html?no=259640",
     "https://www.smartbizn.com/news/articleView.html?idxno=162674",
     "https://www.seoultimes.news/news/article.html?no=2000103416",
     "https://www.seoultimes.news/news/article.html?no=2000102892",
@@ -2388,12 +2385,12 @@
     "http://www.econonews.co.kr/news/articleView.html?idxno=448828",
     "http://coinreaders.com/279492",
     "http://coinreaders.com/279493",
-    "https://zdnet.co.kr/view/?no=20261217213508"
+    "https://zdnet.co.kr/view/?no=20261217213508",
+    "https://www.m-i.kr/news/articleView.html?idxno=2032593",
+    "https://www.m-i.kr/news/articleView.html?idxno=2032592",
+    "https://www.newsis.com/view/NISX20261217_0003914065"
    ],
    "seen_titles": [
-    "하나證\"네이버목표가하향…버드트래픽이주가가를것\"",
-    "ADT캡스,경호전문성살린사회공헌차별화…범죄피해자·안전취약계...",
-    "하나증권\"네이버,AI에이전트버드출시…목표가는하향\"",
     "[속보]美반도체·AI주폭등…삼전프리장동적VI,하닉5%대급등",
     "하나증권\"네이버,AI에이전트'버드'에주가반등달렸다\"…목표가↓",
     "애플,마이크론과85억달러‘미국산메모리’동맹…삼성·SK견제구",
@@ -3890,10 +3887,13 @@
     "코스피,2%대상승에5100선회복...SK하이닉스,삼성생명등상승",
     "[서학개미레이더]미국채10년물4.90%압박에도비트코인3.9%급반등",
     "[서학개미생존공식]마이크론주가3.6%↑…BOE·ECB·러트닉겹친밤",
-    "한국피지컬AI협회\"모두의AI출시환영\""
+    "한국피지컬AI협회\"모두의AI출시환영\"",
+    "SK하이닉스,20조원규모2차자사주매입완료…추가매입주목",
+    "방미통위,휴대전화유통환경개선협의체출범…이통3사·삼성·애플참여",
+    "[올댓차이나]홍콩증시,中경기선행불안에사흘째하락마감…H주0...."
    ],
    "initialized": true,
-   "last_run": "2026-12-17T21:40:29.114708+09:00"
+   "last_run": "2026-12-17T21:45:27.294839+09:00"
   }
  },
  "press_names": {
