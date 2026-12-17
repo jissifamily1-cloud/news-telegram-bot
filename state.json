@@ -4,22 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-17T06:00:55.020773+09:00",
-     "버드 그려봤더니 챗GPT급이네 네이버 자전거 타는 펠리컨"
-    ],
-    [
-     "2026-12-17T06:00:55.020773+09:00",
-     "파고든 우려 커지는 기술 엔비디아 통신망 종속"
-    ],
-    [
-     "2026-12-17T06:00:55.020773+09:00",
-     "구축 본격화 기준 AIDC 정립할 물리보안"
-    ],
-    [
-     "2026-12-17T06:00:55.020773+09:00",
-     "상륙 안방극장 달라진 치열 한국 넷플릭스 10년"
-    ],
-    [
      "2026-12-17T06:05:22.308071+09:00",
      "출격 개인 버드 잡아라 모두의 초기 이용자 불붙은 비서"
     ],
@@ -1186,17 +1170,33 @@
     [
      "2026-12-17T12:00:42.287355+09:00",
      "효과 1GW에 남는데 AIDC 용수 지역에 35조 운영 전자파"
+    ],
+    [
+     "2026-12-17T12:05:21.865142+09:00",
+     "금리결정 트레이드 캐리 살아나나 일본은행 공포"
+    ],
+    [
+     "2026-12-17T12:05:21.865142+09:00",
+     "버리도 상승베팅 탄력 비관론자 받나 반도체주 연말연시"
+    ],
+    [
+     "2026-12-17T12:05:21.865142+09:00",
+     "주목 2027년 인컴 투자전략 성장주 제시 미래에셋자산운용 자산에"
+    ],
+    [
+     "2026-12-17T12:05:21.865142+09:00",
+     "칩플레이션 역설 삼킨 호황 HBM이 웨이퍼"
+    ],
+    [
+     "2026-12-17T12:05:21.865142+09:00",
+     "개선 유통 나선다 휴대전화 단말기 방미통위 시장"
+    ],
+    [
+     "2026-12-17T12:05:21.865142+09:00",
+     "건설 공정위 담합 사라진 이냐 경쟁 재건축 수주 수주전 선별"
     ]
    ],
    "seen_urls": [
-    "https://www.widedaily.com/news/articleView.html?idxno=306519",
-    "https://www.newsmap.co.kr/news/articleView.html?idxno=6942",
-    "https://www.jasm.co.kr/news/view/328396/?sc=Naver",
-    "https://www.widedaily.com/news/articleView.html?idxno=306518",
-    "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723041",
-    "https://www.ekn.kr/web/view.php?key=20261216026234128",
-    "https://www.ebn.co.kr/news/articleView.html?idxno=1734655",
-    "http://www.inews24.com/view/2038078",
     "https://www.mk.co.kr/article/12235588",
     "https://www.ddaily.co.kr/page/view/2026121614543164934",
     "https://www.jbnews.com/news/articleView.html?idxno=1518459",
@@ -2688,17 +2688,17 @@
     "https://www.mdtoday.co.kr/news/articleView.html?idxno=632265",
     "https://www.sedaily.com/article/20127882",
     "https://www.munhwa.com/article/11639411",
-    "https://www.dailian.co.kr/news/view/1728560/?sc=Naver"
+    "https://www.dailian.co.kr/news/view/1728560/?sc=Naver",
+    "https://www.munhwa.com/article/11639448",
+    "https://www.press9.kr/news/articleView.html?idxno=90360",
+    "https://www.mediapen.com/news/view/1145435",
+    "https://www.munhwa.com/article/11639449",
+    "https://www.koreaittimes.com/news/articleView.html?idxno=160259",
+    "https://www.financialpost.co.kr/news/articleView.html?idxno=307372",
+    "https://www.itdaily.kr/news/articleView.html?idxno=243752",
+    "https://www.lawtv.kr/news/articleView.html?idxno=61748"
    ],
    "seen_titles": [
-    "이천대흥2지구도시개발사업,사전관심고객등록후계약시시스템에...",
-    "'AI성장주·커버드콜인컴의조화'…미래에셋자산운용,2027년증시해법...",
-    "배경훈\"모두의AI에피클연동검토…보안특화AI모델개발\"",
-    "배경훈부총리,'모두의AI'출시첫날접속장애공식사과…\"안정성보...",
-    "삼성전자·SK하이닉스는\"D램부족\"이라는데…시장조사업체,2028년가격...",
-    "빅테크에네이버까지참전…‘모두의AI’경쟁력시험대",
-    "'모두의AI'이음큐브로3D·소리도만든다",
-    "셀렉트스타,과기정통부장관상⋯AI에이전트신뢰성평가기술인정",
     "“상품대신지능을수출하는국가로”…최태원의35가지미래제언",
     "배경훈부총리‘모두의AI’첫날장애사과…“피클과서비스연동도...",
     "반도체호황에대기업법인세급증…SK하이닉스1위",
@@ -4190,10 +4190,18 @@
     "국내주요대기업3분기누적법인세71조원돌파",
     "하이닉스순매도1위…‘상위1%’는삼전·두산담았다[주식초고수는...",
     "‘AI에이전트’야심차게내놨지만…네이버·카카오주가5%대‘폭삭...",
-    "[현장]\"AIDC1GW에35조,운영효과87%지역에남는데\"…'전자파·용수..."
+    "[현장]\"AIDC1GW에35조,운영효과87%지역에남는데\"…'전자파·용수...",
+    "국산양자컴퓨터2029년까지완제품만든다",
+    "메모리반도체매출1조달러시대…삼성·SK,AI호황의중심",
+    "일본은행금리결정D-1…'엔캐리트레이드'공포살아나나",
+    "‘AI비관론자’버리도상승베팅…반도체주,연말연시탄력받나",
+    "미래에셋자산운용,2027년투자전략제시…AI성장주·인컴자산에주목",
+    "HBM이삼킨웨이퍼…AI호황뒤'칩플레이션'역설",
+    "방미통위,휴대전화단말기유통시장개선나선다",
+    "경쟁사라진재건축수주전,'선별수주'냐'담합'이냐...공정위,건설..."
    ],
    "initialized": true,
-   "last_run": "2026-12-17T12:00:42.287355+09:00"
+   "last_run": "2026-12-17T12:05:21.865142+09:00"
   }
  },
  "press_names": {
