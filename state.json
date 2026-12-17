@@ -645,7 +645,6 @@
     ]
    ],
    "seen_urls": [
-    "https://www.etoday.co.kr/news/view/2661952",
     "https://www.news1.kr/finance/market-exr/6389562",
     "https://dealsite.co.kr/articles/174688",
     "http://www.popcornnews.net/news/articleView.html?idxno=144453",
@@ -2144,10 +2143,10 @@
     "https://www.thefairnews.co.kr/news/articleView.html?idxno=98053",
     "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612170197&t=NN",
     "https://www.mk.co.kr/article/12237217",
-    "http://www.biztribune.co.kr/news/articleView.html?idxno=364645"
+    "http://www.biztribune.co.kr/news/articleView.html?idxno=364645",
+    "https://www.dailyt.co.kr/article/view/dlt202612170013"
    ],
    "seen_titles": [
-    "美반도체주급등에프리마켓삼전3%↑SK하닉5%↑",
     "SG,현대모비스아산물류센터에에코스탈아스콘공급",
     "외신이본모두의AI\"문턱은낮췄지만성능은숙제\"",
     "SK하이닉스자사주매입종료변수…미국발반도체훈풍이수급공백메...",
@@ -3646,10 +3645,11 @@
     "마이크론,매출356%폭증전망…메모리슈퍼사이클시험대",
     "반도체주다시들썩…'메모리풍향계'실적에시선집중",
     "“오늘코스피왜오른거예요?”…열흘째던진외국인도이긴호재",
-    "SK이노베이션,글로벌에너지큰손비톨과맞손…정유사업경쟁력강화"
+    "SK이노베이션,글로벌에너지큰손비톨과맞손…정유사업경쟁력강화",
+    "애플,미국산메모리구매에85억달러규모약정…마이크론과협력확..."
    ],
    "initialized": true,
-   "last_run": "2026-12-17T22:40:36.914735+09:00"
+   "last_run": "2026-12-17T22:45:32.403537+09:00"
   }
  },
  "press_names": {
