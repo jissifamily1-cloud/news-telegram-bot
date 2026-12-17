@@ -4,18 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-18T00:55:21.334426+09:00",
-     "신용등급은 영업이익 지주사 토막 무사할까 나도"
-    ],
-    [
-     "2026-12-18T00:55:21.334426+09:00",
-     "ETF 원유 ETN도 레버리지 급등 반도체"
-    ],
-    [
-     "2026-12-18T00:55:21.334426+09:00",
-     "창신 거부 제재 베선트 딥시크 그리어에 화살 러트닉 무역팀이"
-    ],
-    [
      "2026-12-18T01:15:27.271522+09:00",
      "확보 우선돼야 모두의 시작부터 혼선 경쟁력 신뢰"
     ],
@@ -358,15 +346,17 @@
     [
      "2026-12-18T06:50:32.959957+09:00",
      "떠나고 지쳤다 버팀목 사라진 코스피 증시 개인도 외국인"
+    ],
+    [
+     "2026-12-18T06:55:42.047975+09:00",
+     "뉴욕증시 코스피 급등 반도체주 기대 회복 5200선"
+    ],
+    [
+     "2026-12-18T06:55:42.047975+09:00",
+     "글로벌 급등 굿모닝 청문회 이슈 엔비디아는 출석 상무 의회"
     ]
    ],
    "seen_urls": [
-    "https://www.mk.co.kr/article/12236429",
-    "https://www.seoul.co.kr/news/economy/securities/2026/12/17/20261217500041?wlog_tag3=naver",
-    "https://www.segye.com/newsView/20261217504227?OutUrl=naver",
-    "https://www.ekn.kr/web/view.php?key=20261217023084498",
-    "https://www.news1.kr/photos/8267777",
-    "https://www.g-enews.com/view.php?ud=202612170917514821923c501012_1",
     "https://www.yna.co.kr/view/AKR20261217037751008?input=1195m",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515073",
     "https://www.ntoday.co.kr/news/articleView.html?idxno=131740",
@@ -1860,15 +1850,15 @@
     "https://www.news1.kr/world/international-economy/6390961",
     "https://www.news2day.co.kr/article/20261218500007",
     "https://www.sedaily.com/article/20128236",
-    "https://www.news1.kr/finance/general-stock/6390861"
+    "https://www.news1.kr/finance/general-stock/6390861",
+    "https://www.topstarnews.net/news/articleView.html?idxno=16303548",
+    "https://www.topstarnews.net/news/articleView.html?idxno=16303544",
+    "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612180007&t=NN",
+    "https://www.seoulfn.com/news/articleView.html?idxno=646158",
+    "https://www.the-today.com/news/articleView.html?idxno=95325",
+    "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612180005&t=NN"
    ],
    "seen_titles": [
-    "[속보]코스피,3.03%오른5,192.30개장",
-    "한화에어로\"스페이스X키운건NASA…정부가고객돼줘야\"",
-    "‘5연패탈출’현대모비스,DB상대로시즌첫연승도전",
-    "[특징주]코미코주가7%대↑...삼성전자·SK하이닉스동반상승",
-    "뉴욕발반도체훈풍에코스피3%대급등출발…‘삼전닉스’동반강세",
-    "코스피,2~3%대상승출발해5100선재탈환…코스닥도1%대올라",
     "[서울데이터랩]코스피,개장초1.84%상승한5132.43…반도체강세에반...",
     "삼성전자외국인지분율6년래최저…\"반도체‘팔자’행렬안끝났다...",
     "美반도체주일제히급등…코스피·코스닥동반상승출발[개장시황]",
@@ -3362,10 +3352,16 @@
     "[뉴욕마감]나스닥4%급등…AI반도체주도산타랠리기대감",
     "[N2모닝경제브리핑-12월18일]美증시,반도체주급등에일제히'껑...",
     "마이크론,안방에첫HBM공장세운다...뉴욕서웨이퍼부터패키징까지...",
-    "외국인떠나고개인도지쳤다…증시버팀목사라진코스피"
+    "외국인떠나고개인도지쳤다…증시버팀목사라진코스피",
+    "한국증시전망,마이크론호실적에도시간외하락…삼성전자·SK하이닉...",
+    "미국증시나스닥4.14%급등…엔비디아규제우려완화,AI주반등",
+    "젠슨황감싼러트닉…되살아난AI투심,시총하루만에3000억달러'쑥'",
+    "[뉴욕증시]AI반도체주급등에이틀째랠리,나스닥4%↑···마이크론...",
+    "뉴욕증시AI반도체주급등…코스피5200선회복기대",
+    "美상무,의회청문회출석...엔비디아는12%급등-[굿모닝글로벌이슈..."
    ],
    "initialized": true,
-   "last_run": "2026-12-18T06:50:32.959957+09:00"
+   "last_run": "2026-12-18T06:55:42.047975+09:00"
   }
  },
  "press_names": {
