@@ -610,13 +610,13 @@
     [
      "2026-12-18T08:10:27.031579+09:00",
      "Max WiDER 막바지 ISC 구축 메모리 연구개발센터"
+    ],
+    [
+     "2026-12-18T08:15:25.331610+09:00",
+     "19일 201조원 삼성 출범 미래대응기금 한미정상회담"
     ]
    ],
    "seen_urls": [
-    "https://www.slist.kr/news/articleView.html?idxno=790515",
-    "https://www.pennmike.com/news/articleView.html?idxno=134603",
-    "https://www.sentv.co.kr/article/view/sentv202612170065",
-    "https://www.etnews.com/20261217000129",
     "https://www.segye.com/newsView/20261217505568?OutUrl=naver",
     "https://www.m-i.kr/news/articleView.html?idxno=2032141",
     "http://www.popcornnews.net/news/articleView.html?idxno=144504",
@@ -2112,13 +2112,13 @@
     "https://www.mk.co.kr/article/12237426",
     "https://biz.newdaily.co.kr/site/data/html/2026/12/18/2026121850024.html",
     "https://www.etoday.co.kr/news/view/2662482",
-    "https://www.newspim.com/news/view/20261218000090"
+    "https://www.newspim.com/news/view/20261218000090",
+    "https://www.ziksir.com/news/articleView.html?idxno=157480",
+    "https://www.yna.co.kr/view/AKR20261218025100008?input=1195m",
+    "https://www.sejungilbo.com/news/articleView.html?idxno=61633",
+    "http://kor.theasian.asia/archives/426148"
    ],
    "seen_titles": [
-    "키움증권USA,나스닥서'KICKETF'상장기념클로징벨",
-    "'에이닷올'출시첫날34만명썼다…전날대비2.4배",
-    "GTX·플랫폼시티·반도체클러스터…'입주후가더기대되는'용인새...",
-    "올해해킹사고최대원인은'공급망침해'...외부업체뚫리자피해도...",
     "SK인텔릭스,나무엑스활용영역넓힌다…맞춤형건강관리강화",
     "삼전닉스·개인정보유출·호르무즈...'올해의소통키워드'톱10",
     "한국투자증권,ELW236종목신규상장…지수형76종목·종목형160종목",
@@ -3614,10 +3614,14 @@
     "‘급등’엔비디아,MS제치고시총3위탈환…러트닉안도감,뭐라했길...",
     "[속보]삼전닉스,프리마켓동반1%대상승…美반도체지수8%급등효...",
     "IBK투자證\"SK텔레콤,희망퇴직비용털고내년큰폭이익개선\"",
-    "[ANDA포커스]ISC,美연구개발센터구축막바지…'WiDER-Max·AI메모리..."
+    "[ANDA포커스]ISC,美연구개발센터구축막바지…'WiDER-Max·AI메모리...",
+    "엔비디아급등에반도체투심회복…삼성전자·SK하이닉스프리마켓서...",
+    "[마켓뷰]美AI주급등…'이틀연속상승'코스피,반등세이어가나",
+    "코스피자사주매입102조·소각94조…주주환원대폭확대",
+    "[오늘의신문]한미정상회담19일·201조원미래대응기금출범·삼성미..."
    ],
    "initialized": true,
-   "last_run": "2026-12-18T08:10:27.031579+09:00"
+   "last_run": "2026-12-18T08:15:25.331610+09:00"
   }
  },
  "press_names": {
