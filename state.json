@@ -478,14 +478,17 @@
     [
      "2026-12-18T07:15:30.145021+09:00",
      "교체 수장 합병 신설과 3사 행보 법인 엇갈린 유료방송"
+    ],
+    [
+     "2026-12-18T07:20:25.515409+09:00",
+     "안랩 동반 삼성전기 상승 반도체 LG 강세"
+    ],
+    [
+     "2026-12-18T07:20:25.515409+09:00",
+     "의혹 한국 밀반입 기업 엔비디아 중국 경유 국내 연루됐나"
     ]
    ],
    "seen_urls": [
-    "https://www.asiaa.co.kr/news/articleView.html?idxno=276465",
-    "https://www.newsis.com/view/NISX20261217_0003912669",
-    "https://www.ekn.kr/web/view.php?key=20261217024284481",
-    "https://www.seoultimes.news/news/article.html?no=2000103632",
-    "https://www.kado.net/news/articleView.html?idxno=2092103",
     "https://www.cstimes.com/news/articleView.html?idxno=732315",
     "https://www.ytn.co.kr/_ln/0102_202612170939251152",
     "https://view.asiae.co.kr/article/2026121709335360814",
@@ -1980,14 +1983,14 @@
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515494",
     "https://www.slist.kr/news/articleView.html?idxno=790691",
     "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065563720485688",
-    "https://www.newsway.co.kr/news/view?ud=2026121716035868402"
+    "https://www.newsway.co.kr/news/view?ud=2026121716035868402",
+    "http://www.inews24.com/view/2038815",
+    "https://imnews.imbc.com/replay/2026/nwtoday/article/10001482_37012.html",
+    "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8742230",
+    "https://www.etoday.co.kr/news/view/2662459",
+    "https://www.topstarnews.net/news/articleView.html?idxno=16303570"
    ],
    "seen_titles": [
-    "EU,韓자동차부품마저유럽산서제외추진…車부품업계'빨간불'",
-    "美AI훈풍반도체주'랠리'⋯코스피장초반1%상승'5120선'",
-    "SK인텔릭스,웰니스로봇'나무엑스'자율주행·AI기능고도화",
-    "코스피3%대급등출발…삼전·하이닉스장초반5%대강세",
-    "위탁업체해킹이고객사까지번진다…SK쉴더스,공급망침해경고",
     "SK인텔릭스,웰니스로봇'나무엑스'업데이트...자율주행·PHR연동적용",
     "다시힘받는삼전·닉스…코스피1%대상승에5100선회복",
     "‘호남속도전’외치면서‘반도체탈피·한일연대’꺼낸최태원…‘...",
@@ -3482,10 +3485,15 @@
     "빅테크가직접전력확보나섰다…SK이터닉스·두산에너빌리티탄력받...",
     "구직자·직장인선정'올해의리더'이재용...2위SK최태원",
     "뉴욕증시,AI·반도체강세에이틀째급반등…나스닥4.14%·필라델피아...",
-    "법인신설과합병,수장교체…유료방송3사엇갈린행보"
+    "법인신설과합병,수장교체…유료방송3사엇갈린행보",
+    "마이크론,뉴욕에美첫HBM패키징공장짓는다…33조원투입",
+    "'반도체랠리'뉴욕증시급등‥마이크론실적'최대'",
+    "AI투자심리재점화?…반도체주힘입어뉴욕증시이틀째급등",
+    "[증시키워드]반도체강세속안랩'上'…LG·삼성전기동반상승",
+    "엔비디아AI칩중국밀반입,한국경유의혹…국내기업연루됐나"
    ],
    "initialized": true,
-   "last_run": "2026-12-18T07:15:30.145021+09:00"
+   "last_run": "2026-12-18T07:20:25.515409+09:00"
   }
  },
  "press_names": {
