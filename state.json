@@ -98,10 +98,13 @@
     [
      "2026-12-19T06:10:33.598127+09:00",
      "버핏 실체 일침으로 항공사 거품 벌었겠나"
+    ],
+    [
+     "2026-12-19T06:20:32.115660+09:00",
+     "경기 오늘의 19일"
     ]
    ],
    "seen_urls": [
-    "https://www.businesspost.co.kr/BP?command=article_view&num=454792",
     "https://dealsite.co.kr/articles/174924",
     "https://www.sentv.co.kr/article/view/sentv202612180024",
     "http://www.choicenews.co.kr/news/articleView.html?idxno=174137",
@@ -1600,10 +1603,10 @@
     "https://biz.sbs.co.kr/article_hub/20000353735?division=NAVER",
     "https://it.chosun.com/news/articleView.html?idxno=3000000003628",
     "https://www.joongang.co.kr/article/25489007",
-    "https://www.mk.co.kr/article/12238221"
+    "https://www.mk.co.kr/article/12238221",
+    "https://www.yna.co.kr/view/AKR20261217073751007?input=1195m"
    ],
    "seen_titles": [
-    "SK증권\"잠들지않는AI가메모리수요바꾼다…비중확대적기\"",
     "[뉴욕마켓워치]반도체가되살린산타랠리기대…주식↑채권·달러↓",
     "[데스크칼럼]똑똑한AI에서쓸모있는AI로...대한민국의반격",
     "[개장전주요공시]SK이노베이션·롯데칠성음료·HD현대마린솔루션·N...",
@@ -3102,10 +3105,11 @@
     "\"모두의AI,써보셨나요?\"…SKT·카카오·KT내폰'원픽'은?",
     "4대그룹총수빠지는CES…국내외CEO누가뛰나",
     "“항공사,왜돈못벌었겠나”버핏일침으로본‘AI거품’실체",
-    "삼전60만원vs23만원·하닉380만원vs105만원…극과극목표주가,왜..."
+    "삼전60만원vs23만원·하닉380만원vs105만원…극과극목표주가,왜...",
+    "◇오늘의경기(19일)"
    ],
    "initialized": true,
-   "last_run": "2026-12-19T06:15:49.428417+09:00"
+   "last_run": "2026-12-19T06:20:32.115660+09:00"
   }
  },
  "press_names": {
