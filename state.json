@@ -4,22 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-18T17:10:32.930403+09:00",
-     "반도체 상생 활용해 광역정부 최대한 권한 이익 추미애 와도"
-    ],
-    [
-     "2026-12-18T17:10:32.930403+09:00",
-     "접속 활성이용자는 모두의AI 203만명 실제 하루"
-    ],
-    [
-     "2026-12-18T17:10:32.930403+09:00",
-     "걱정 마세요 영향은 상생협력 정부 안성시와 환경 SK하이닉스"
-    ],
-    [
-     "2026-12-18T17:10:32.930403+09:00",
-     "필에너지 티더블유 핵심장비 vs 삼성SDI 단독공장"
-    ],
-    [
      "2026-12-18T17:15:35.710750+09:00",
      "NPU 리벨리온 전성비 추론 무대 진입 상용 입증으로 경쟁"
     ],
@@ -302,12 +286,17 @@
     [
      "2026-12-18T23:10:30.411946+09:00",
      "삼전닉스 있다 주인공은 따로 반등장 다음 급락장에 반토막"
+    ],
+    [
+     "2026-12-18T23:15:32.582568+09:00",
+     "근로자 SK그룹 퇴근길 중대재해 계열 사망 SK시그넷서"
+    ],
+    [
+     "2026-12-18T23:15:32.582568+09:00",
+     "연계 전량 물류 인수 FSK 지분 확대"
     ]
    ],
    "seen_urls": [
-    "http://www.newsprime.co.kr/news/article.html?no=759751",
-    "https://www.financialpost.co.kr/news/articleView.html?idxno=307537",
-    "https://www.segye.com/newsView/20261218502723?OutUrl=naver",
     "https://www.chosun.com/economy/tech_it/2026/12/18/I5XIUSIQBZH4HPO4QIXNEMYPOE/",
     "https://www.press9.kr/news/articleView.html?idxno=90437",
     "https://www.edaily.co.kr/News/Read?newsId=02004086645679832&mediaCodeNo=257",
@@ -1804,12 +1793,12 @@
     "https://www.cbci.co.kr/news/articleView.html?idxno=637627",
     "http://www.hansbiz.co.kr/news/articleView.html?idxno=896211",
     "https://www.m-i.kr/news/articleView.html?idxno=2033095",
-    "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612180163&t=NN"
+    "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612180163&t=NN",
+    "https://www.newsworker.co.kr/news/articleView.html?idxno=520650",
+    "https://www.ppss.kr/news/articleView.html?idxno=327529",
+    "https://www.newsworker.co.kr/news/articleView.html?idxno=520648"
    ],
    "seen_titles": [
-    "[증시전망대]美AI랠리에코스피5,100선회복…\"상승출발하되탄력은...",
-    "이재용삼성전자회장,구직자·직장인이꼽은올해의리더1위",
-    "삼성·SK하이닉스메모리호황언제까지?D램현물가격줄줄이하락",
     "번호대입에서계정위조·인증우회까지…달라진금융권해킹수법",
     "마이크론,매출4배넘게뛰었다…\"메모리부족2028년까지\"",
     "[오늘증시]美기술주급등…마이크론변수",
@@ -3306,10 +3295,13 @@
     "삼성전자·SK하이닉스주춤,두산에너빌리티4.92%,현대모비스6.41%상...",
     "[마감]비만치료제기술이전기대감에…제약·바이오주'들썩'",
     "SK렌터카,제주렌터카2900대에'세스코인증마크'부착한다",
-    "급락장에'반토막'난삼전닉스…다음'반등장'주인공은따로있다?"
+    "급락장에'반토막'난삼전닉스…다음'반등장'주인공은따로있다?",
+    "[뉴스워커_SK]김장김치2만4920포기전달계획…복지기관·취약계층대...",
+    "SK그룹계열SK시그넷서중대재해…퇴근길근로자사망",
+    "[뉴스워커_SK네트웍스]FSKL&S지분전량인수추진…AI연계물류확대"
    ],
    "initialized": true,
-   "last_run": "2026-12-18T23:10:30.411946+09:00"
+   "last_run": "2026-12-18T23:15:32.582568+09:00"
   }
  },
  "press_names": {
