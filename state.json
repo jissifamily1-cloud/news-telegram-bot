@@ -214,10 +214,13 @@
     [
      "2026-12-19T07:40:53.008560+09:00",
      "LG KT 주중 승리 흐름을 이어가라 챙긴"
+    ],
+    [
+     "2026-12-19T07:45:42.781848+09:00",
+     "중반 생산 내년 공장 완공 그룹14 배터리 상업 초읽기 소재 돌입"
     ]
    ],
    "seen_urls": [
-    "https://www.pointe.co.kr/news/articleView.html?idxno=89509",
     "https://www.energydaily.co.kr/news/articleView.html?idxno=206311",
     "https://www.theguru.co.kr/news/article.html?no=111250",
     "https://www.news1.kr/local/gwangju-jeonnam/6391133",
@@ -1716,10 +1719,10 @@
     "https://view.asiae.co.kr/article/2026121815562952045",
     "https://www.ytn.co.kr/_ln/0101_202612190718396246",
     "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261219.99099006330",
-    "https://basketkorea.com/news/newsview.php?ncode=1065566279818597"
+    "https://basketkorea.com/news/newsview.php?ncode=1065566279818597",
+    "https://www.theguru.co.kr/news/article.html?no=111279"
    ],
    "seen_titles": [
-    "SK이노,배터리투자후유증..1.7조이익낸인천석화절반매각",
     "[개장시황]코스피,하락출발…코스닥은상승",
     "[단독]미국의메모리반격…한국반도체패권시험대에",
     "코스피,약보합출발…5145.57개장",
@@ -3218,10 +3221,11 @@
     "지금이증시바닥이라면…어떤주식을사야할까[주末머니]",
     "'트럼프사저'마러라고서한미정상회담...핵심의제는?[한미정상회담...",
     "부산주유소휘발유평균가ℓ당1818.9원…전주보다16.9원↓",
-    "[BK프리뷰]주중승리챙긴KT-LG,승리흐름을이어가라"
+    "[BK프리뷰]주중승리챙긴KT-LG,승리흐름을이어가라",
+    "그룹14,美배터리소재공장완공초읽기…내년중반상업생산돌입"
    ],
    "initialized": true,
-   "last_run": "2026-12-19T07:40:53.008560+09:00"
+   "last_run": "2026-12-19T07:45:42.781848+09:00"
   }
  },
  "press_names": {
