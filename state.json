@@ -186,10 +186,13 @@
     [
      "2026-12-19T00:05:28.111993+09:00",
      "지탱 반도체 코스피 하단 2027년 매입이 자사주 상반기"
+    ],
+    [
+     "2026-12-19T00:20:34.072206+09:00",
+     "완료 자사주 SK하이닉스 20조원 매입"
     ]
    ],
    "seen_urls": [
-    "http://www.newsroad.co.kr/news/articleView.html?idxno=69785",
     "https://www.tokenpost.kr/news/insights/457200",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515533",
     "https://www.gametoc.co.kr/news/articleView.html?idxno=114138",
@@ -1688,10 +1691,10 @@
     "https://www.thefairnews.co.kr/news/articleView.html?idxno=98160",
     "https://www.edaily.co.kr/News/Read?newsId=01088966645680160&mediaCodeNo=257",
     "https://www.thefairnews.co.kr/news/articleView.html?idxno=98174",
-    "https://www.thefairnews.co.kr/news/articleView.html?idxno=98156"
+    "https://www.thefairnews.co.kr/news/articleView.html?idxno=98156",
+    "http://www.kjdaily.com/article.php?aid=1797606984695809276"
    ],
    "seen_titles": [
-    "美AI주급등에도삼전닉스프리마켓서1%상승…마이크론7%급락",
     "개인주주1,442만명시대…기업‘주주환원’확대",
     "SK이노,비톨과인천석화공동경영나선다···지분50%SPA체결",
     "KB증권,“2028년반도체공급과잉우려는시기상조”",
@@ -3190,10 +3193,11 @@
     "[더페어돋보기]외국인이탈누적·개인실탄소진…2027년코스피반등...",
     "토허제6개월더…전세대신서울내집마련,10억이면될까",
     "마이크론CEO\"2028년까지공급부족\"…옴디아는공급과잉전망",
-    "[심층분석]2027년코스피,반도체자사주매입이하단지탱…상반기변..."
+    "[심층분석]2027년코스피,반도체자사주매입이하단지탱…상반기변...",
+    "SK하이닉스,20조원자사주매입완료"
    ],
    "initialized": true,
-   "last_run": "2026-12-19T00:15:37.336084+09:00"
+   "last_run": "2026-12-19T00:20:34.072206+09:00"
   }
  },
  "press_names": {
