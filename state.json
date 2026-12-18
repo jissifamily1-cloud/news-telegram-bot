@@ -4,18 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-18T14:00:49.970519+09:00",
-     "기반 과기정통부 NC 현장 연결 첫해 다졌다 에이전틱"
-    ],
-    [
-     "2026-12-18T14:00:49.970519+09:00",
-     "probe Korean to Washington shift companies may compel import battery"
-    ],
-    [
-     "2026-12-18T14:00:49.970519+09:00",
-     "참여사 티타늄 구글 보안 발표 9곳 앞선 최상위 앤트로픽 오픈AI"
-    ],
-    [
      "2026-12-18T14:05:46.479243+09:00",
      "업무도 인증도 스마트폰으로 보안"
     ],
@@ -817,8 +805,6 @@
     ]
    ],
    "seen_urls": [
-    "https://www.ajunews.com/view/20261218075629847",
-    "https://www.etoday.co.kr/news/view/2662476",
     "https://www.newsquest.co.kr/news/articleView.html?idxno=307377",
     "https://www.newsquest.co.kr/news/articleView.html?idxno=307375",
     "https://www.ajunews.com/view/20261218075532846",
@@ -2316,11 +2302,11 @@
     "https://www.businesskorea.co.kr/news/articleView.html?idxno=284183",
     "http://www.enewstoday.co.kr/news/articleView.html?idxno=2506296",
     "https://byline.network/?p=9004111222632634",
-    "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8742890"
+    "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8742890",
+    "http://www.breaknews.com/1261797",
+    "https://news.einfomax.co.kr/news/articleView.html?idxno=4450385"
    ],
    "seen_titles": [
-    "외국인주식팔고국채샀다…코스피반등열쇠는자금귀환",
-    "내년반도체수출7천억달러시대…AI·선박·바이오두자릿수'질주'",
     "마이크론'어닝서프라이즈'…월가는'고점경계'[비즈나우]",
     "안랩,보안수요확대기대에급등[애프터마켓리뷰]",
     "AI반도체주급등에뉴욕증시이틀째랠리",
@@ -3818,10 +3804,12 @@
     "[WeeklyITReport]삼성·TSMC2나노패권전쟁,격전지는텍사스",
     "음성군,상우산단'충북반도체클러스터'지정공동건의",
     "‘모두의AI’출시사흘간하루평균203만명접속…실제질문이용자...",
-    "충북반도체클러스터지정공동대응협약"
+    "충북반도체클러스터지정공동대응협약",
+    "충북대학부생팀,외부데이터융합으로정상...빅콘테스트AI·데이터...",
+    "모두의AI,평균이용자203만명·앱다운로드120만건"
    ],
    "initialized": true,
-   "last_run": "2026-12-18T20:00:49.513223+09:00"
+   "last_run": "2026-12-18T20:05:26.187634+09:00"
   }
  },
  "press_names": {
