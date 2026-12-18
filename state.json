@@ -4,14 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-18T12:55:25.395833+09:00",
-     "롯데건설 GS건설 SK에코플랜트"
-    ],
-    [
-     "2026-12-18T12:55:25.395833+09:00",
-     "코스피 11거래일째 팔자 탈출하나 검은 금요일 만에 외국인은 3주"
-    ],
-    [
      "2026-12-18T13:05:28.582404+09:00",
      "넘어 재계 핏줄 입증할까 승계 빨라진 실력 혈연"
     ],
@@ -882,14 +874,13 @@
     [
      "2026-12-18T18:50:32.492794+09:00",
      "불황 자율 교수 기업에 호황에 반도체 김대종 가려진"
+    ],
+    [
+     "2026-12-18T18:55:26.101379+09:00",
+     "HBM 만들수록 D램 증설에도 귀해지는 계속 삼성 SK하이닉스 공급난"
     ]
    ],
    "seen_urls": [
-    "https://www.etoday.co.kr/news/view/2662465",
-    "https://biz.heraldcorp.com/article/10973389",
-    "http://www.joseilbo.com/news/news_read.php?uid=582106&class=1",
-    "https://www.financialpost.co.kr/news/articleView.html?idxno=307530",
-    "https://www.dailian.co.kr/news/view/1728691/?sc=Naver",
     "https://www.news1.kr/industry/general-industry/6390585",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515499",
     "https://view.asiae.co.kr/article/2026121807190930787",
@@ -2384,14 +2375,14 @@
     "http://www.yonhapnewstv.co.kr/news/MYH20261218184602R0D",
     "http://www.yonhapnewstv.co.kr/news/MYH20261218184537Yz6",
     "https://www.kyeonggi.com/article/20261218580282",
-    "http://www.newslock.co.kr/news/articleView.html?idxno=142856"
+    "http://www.newslock.co.kr/news/articleView.html?idxno=142856",
+    "https://www.cbci.co.kr/news/articleView.html?idxno=637543",
+    "https://www.kyeongin.com/article/1777088",
+    "https://www.gokorea.kr/news/articleView.html?idxno=889804",
+    "https://www.jasm.co.kr/news/view/328651/?sc=Naver",
+    "https://www.ajunews.com/view/20261218145804119"
    ],
    "seen_titles": [
-    "AI데이터센터가전력싹쓸이…미국민자발전주몸값치솟나",
-    "美마이크론,매출366%폭증…삼성전자·SK하이닉스내년실적청신호",
-    "엔비디아12%급등,시총3조3천억달러…美상무청문회가불붙인'기술...",
-    "용인특례시“국지도57과82호선개량·신설·확장,제6차국도·국지도...",
-    "[오늘의이슈]반도체지수8.6%급등…일본은행오늘금리결정",
     "엔비디아중국수출풀리나,다시불붙은반도체랠리:슬로우레터12...",
     "\"美청문회안도감\"…엔비디아12%급등해시총3위탈환",
     "마이크론역대급실적에도5%급락…삼성전자·SK하이닉스는괜찮을까?",
@@ -3886,10 +3877,15 @@
     "미반도체훈풍에도차가운코스피…0.06%하락",
     "공소청,'가습기살균제'SK케미칼·애경산업전대표무죄에재상고",
     "‘직장인들의최애’이재용…올해도마음훔쳤다,52%의선택",
-    "[뉴스락&피플]반도체호황에가려진불황...김대종교수\"기업에자율..."
+    "[뉴스락&피플]반도체호황에가려진불황...김대종교수\"기업에자율...",
+    "SK네트웍스,FSKL&S지분100%1,280억원에인수…AI물류사업확대",
+    "SK하이닉스,용인반도체클러스터방류수안성고삼저수지우회하기로...",
+    "가습기살균제SK케미칼·애경전대표무죄…공소청,재상고",
+    "배경훈\"'모두의AI'여러나라가주목…중동·중앙亞수출모색\"",
+    "HBM만들수록귀해지는D램…삼성·SK하이닉스증설에도공급난계속"
    ],
    "initialized": true,
-   "last_run": "2026-12-18T18:50:32.492794+09:00"
+   "last_run": "2026-12-18T18:55:26.101379+09:00"
   }
  },
  "press_names": {
