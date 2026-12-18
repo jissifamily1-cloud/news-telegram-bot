@@ -4,18 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-18T17:45:43.184989+09:00",
-     "특수에 분기 영업이익률 마이크론"
-    ],
-    [
-     "2026-12-18T17:45:43.184989+09:00",
-     "의대 신설에 과제는 탄력 백신산업도"
-    ],
-    [
-     "2026-12-18T17:45:43.184989+09:00",
-     "공급계약 음극재 포스코퓨처엠 체결 4200억원"
-    ],
-    [
      "2026-12-18T17:50:19.450489+09:00",
      "비핵심 집중 투자에 계열사 속도 정리 SK스퀘어 반도체"
     ],
@@ -226,10 +214,13 @@
     [
      "2026-12-18T23:15:32.582568+09:00",
      "연계 전량 물류 인수 FSK 지분 확대"
+    ],
+    [
+     "2026-12-18T23:45:55.664259+09:00",
+     "미국증시 나스닥 장초반 혼조 다우 하락 상승"
     ]
    ],
    "seen_urls": [
-    "https://www.press9.kr/news/articleView.html?idxno=90437",
     "https://www.edaily.co.kr/News/Read?newsId=02004086645679832&mediaCodeNo=257",
     "https://www.news1.kr/finance/market-exr/6391019",
     "https://www.geconomy.co.kr/news/article.html?no=327052",
@@ -1728,10 +1719,10 @@
     "https://www.newsworker.co.kr/news/articleView.html?idxno=520650",
     "https://www.ppss.kr/news/articleView.html?idxno=327529",
     "https://www.newsworker.co.kr/news/articleView.html?idxno=520648",
-    "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003295650&CMPT_CD=P0010"
+    "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003295650&CMPT_CD=P0010",
+    "https://www.topstarnews.net/news/articleView.html?idxno=16304370"
    ],
    "seen_titles": [
-    "마이크론,매출4배넘게뛰었다…\"메모리부족2028년까지\"",
     "[오늘증시]美기술주급등…마이크론변수",
     "[정해균의Zoom-人]연구실에서CEO로…재계'제2의곽노정'을찾다",
     "'토종AI에이전트'페르소나340억수혈…상장절차돌입",
@@ -3230,10 +3221,11 @@
     "[뉴스워커_SK]김장김치2만4920포기전달계획…복지기관·취약계층대...",
     "SK그룹계열SK시그넷서중대재해…퇴근길근로자사망",
     "[뉴스워커_SK네트웍스]FSKL&S지분전량인수추진…AI연계물류확대",
-    "\"반도체도깨끗한물도중요\"…추미애,방류수갈등해법찾았다"
+    "\"반도체도깨끗한물도중요\"…추미애,방류수갈등해법찾았다",
+    "미국증시장초반혼조…다우0.25%상승·나스닥0.05%하락"
    ],
    "initialized": true,
-   "last_run": "2026-12-18T23:40:39.838076+09:00"
+   "last_run": "2026-12-18T23:45:55.664259+09:00"
   }
  },
  "press_names": {
