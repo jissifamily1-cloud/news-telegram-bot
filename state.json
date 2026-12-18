@@ -4,38 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-18T07:10:48.344143+09:00",
-     "Dec Korea Herald EDITORIAL from on"
-    ],
-    [
-     "2026-12-18T07:10:48.344143+09:00",
-     "찔끔 개미 물린 반도체마저 믿었던 전망 반등 어쩌나"
-    ],
-    [
-     "2026-12-18T07:10:48.344143+09:00",
-     "변화 시장 재생에너지 한화솔루션 씨에스윈드 미국 눈길 판도"
-    ],
-    [
-     "2026-12-18T07:10:48.344143+09:00",
-     "세수유발 1GW 건설에 5조 생산유발 효과 36조 AIDC"
-    ],
-    [
-     "2026-12-18T07:15:30.145021+09:00",
-     "전력 탄력 두산에너빌리티 확보 빅테크가 나섰다 직접 SK이터닉스"
-    ],
-    [
-     "2026-12-18T07:15:30.145021+09:00",
-     "선정 최태원 이재용 구직자 리더 직장인 2위 올해의"
-    ],
-    [
-     "2026-12-18T07:15:30.145021+09:00",
-     "반도체 이틀째 필라델피아 급반등 뉴욕증시 나스닥 강세에"
-    ],
-    [
-     "2026-12-18T07:15:30.145021+09:00",
-     "교체 수장 합병 신설과 3사 행보 법인 엇갈린 유료방송"
-    ],
-    [
      "2026-12-18T07:20:25.515409+09:00",
      "안랩 동반 삼성전기 상승 반도체 LG 강세"
     ],
@@ -1010,12 +978,13 @@
     [
      "2026-12-18T13:10:31.258310+09:00",
      "따로 있다 최적 SK하이닉스 AI마다 메모리가"
+    ],
+    [
+     "2026-12-18T13:15:52.336589+09:00",
+     "예고 시대 서버용 시장 선점 저전력 DDR6 삼성전자 2030년 메모리"
     ]
    ],
    "seen_urls": [
-    "https://www.startuptoday.co.kr/news/articleView.html?idxno=822304",
-    "https://news.dealsitetv.com/articles/180194",
-    "https://www.g-enews.com/view.php?ud=202612171540009743153ddfb15a_1",
     "https://www.greened.kr/news/articleView.html?idxno=357721",
     "https://www.econovill.com/news/articleView.html?idxno=761134",
     "https://www.gukjenews.com/news/articleView.html?idxno=3785299",
@@ -2512,12 +2481,12 @@
     "https://www.newsis.com/view/NISI20261218_0021573069",
     "https://www.newsworks.co.kr/news/articleView.html?idxno=907286",
     "https://news.einfomax.co.kr/news/articleView.html?idxno=4450334",
-    "https://www.naeil.com/news/read/612907"
+    "https://www.naeil.com/news/read/612907",
+    "https://www.businesskorea.co.kr/news/articleView.html?idxno=284148",
+    "https://www.financialpost.co.kr/news/articleView.html?idxno=307621",
+    "https://www.jemin.com/news/articleView.html?idxno=852822"
    ],
    "seen_titles": [
-    "두산SK실트론인수에자회사지분걸고1조차입,담보부담안고출발...",
-    "\"미국견제에무너진일본반도체산업…한국도예외아냐\"",
-    "코스피,2.3%오른5150선마감…기관매수세가상승견인",
     "코스피,美반도체훈풍에상승…5150선마감",
     "SK하닉,AI서비스맞춤형HBM설계‘STCO’플랫폼공개",
     "소각하던폐현수막,재활용원료로…서귀포시1.3톤첫도외반출",
@@ -4014,10 +3983,13 @@
     "기획처-SK하이닉스,탄소제거산업육성을위한MOU체결",
     "[전남광주소식]코스피주주환원확대·전진숙-양부남의원'국정감사...",
     "美금리약세에外人매도세까지…국고3년4.9bp↑",
-    "SK하이닉스“AI마다최적메모리가따로있다”"
+    "SK하이닉스“AI마다최적메모리가따로있다”",
+    "중국빅테크,삼성·SK메모리계약물량축소요구",
+    "[상생경영]차선용SK하이닉스사장\"탄소제거산업육성…생태계조성...",
+    "삼성전자,2030년DDR6시대예고…AI서버용저전력메모리시장선점..."
    ],
    "initialized": true,
-   "last_run": "2026-12-18T13:10:31.258310+09:00"
+   "last_run": "2026-12-18T13:15:52.336589+09:00"
   }
  },
  "press_names": {
