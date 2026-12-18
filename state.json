@@ -4,18 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-18T18:00:47.217619+09:00",
-     "서울보다 소비 2배 훈풍 뛰어 반도체벨트"
-    ],
-    [
-     "2026-12-18T18:00:47.217619+09:00",
-     "이용자 있을까 모두의 첫발 붙잡을"
-    ],
-    [
-     "2026-12-18T18:00:47.217619+09:00",
-     "경영까지 게임 결제 원스토어 유통 힘준다 맡은 장현국"
-    ],
-    [
      "2026-12-18T18:05:23.367940+09:00",
      "대법원으로 가습기 다시 경영진 애경산업 살균제 SK케미칼"
     ],
@@ -198,11 +186,13 @@
     [
      "2026-12-18T23:45:55.664259+09:00",
      "미국증시 나스닥 장초반 혼조 다우 하락 상승"
+    ],
+    [
+     "2026-12-19T00:00:53.118720+09:00",
+     "아산호와 발전사업의 삽교호 수상태양광 김은아 아산시의원 방식"
     ]
    ],
    "seen_urls": [
-    "https://www.geconomy.co.kr/news/article.html?no=327052",
-    "https://www.seoulfn.com/news/articleView.html?idxno=646164",
     "https://www.chosun.com/economy/money/2026/12/18/PHUB3AVR5RENJNBJOH4X7MQEV4/",
     "http://www.joseilbo.com/news/news_read.php?uid=582113&class=10",
     "https://www.newsian.co.kr/news/articleView.html?idxno=103453",
@@ -1700,11 +1690,11 @@
     "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003295650&CMPT_CD=P0010",
     "https://www.topstarnews.net/news/articleView.html?idxno=16304370",
     "https://www.thedailypost.kr/news/articleView.html?idxno=118103",
-    "https://sateconomy.co.kr/news/view/1065623147335175"
+    "https://sateconomy.co.kr/news/view/1065623147335175",
+    "https://www.thedailypost.kr/news/articleView.html?idxno=118099",
+    "https://www.newstnt.com/news/articleView.html?idxno=734978"
    ],
    "seen_titles": [
-    "'토종AI에이전트'페르소나340억수혈…상장절차돌입",
-    "브이엠,식각국산화넘어글로벌본격진출'주목'…\"가파른실적성장...",
     "'AI최대수혜'마이크론,분기매출85조원366%↑쾌거",
     "매출366%뛴마이크론,시간외한때5%↓…삼전·하이닉스는?",
     "美마이크론,AI특수에분기영업이익70조‘사상최대’",
@@ -3202,10 +3192,12 @@
     "\"반도체도깨끗한물도중요\"…추미애,방류수갈등해법찾았다",
     "미국증시장초반혼조…다우0.25%상승·나스닥0.05%하락",
     "SK그룹,31년이어온김장나눔…이웃에전한김치약141만포기",
-    "애플,미국산D램미리확보…삼성·SK하이닉스,美생산거점이수주경..."
+    "애플,미국산D램미리확보…삼성·SK하이닉스,美생산거점이수주경...",
+    "SK네트웍스,FSKL&S인수로반도체·AI인프라물류키운다",
+    "김은아아산시의원,아산호와삽교호수상태양광발전사업의추진방식..."
    ],
    "initialized": true,
-   "last_run": "2026-12-18T23:55:28.913902+09:00"
+   "last_run": "2026-12-19T00:00:53.118720+09:00"
   }
  },
  "press_names": {
