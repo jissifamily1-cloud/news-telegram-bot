@@ -649,7 +649,6 @@
     ]
    ],
    "seen_urls": [
-    "https://www.newspim.com/news/view/20261218000090",
     "https://www.ziksir.com/news/articleView.html?idxno=157480",
     "https://www.yna.co.kr/view/AKR20261218025100008?input=1195m",
     "https://www.sejungilbo.com/news/articleView.html?idxno=61633",
@@ -2148,10 +2147,10 @@
     "https://www.newscj.com/news/articleView.html?idxno=3458723",
     "https://www.news1.kr/sports/basketball/6392151",
     "http://www.yonhapnewstv.co.kr/news/MYH20261218211454nAd",
-    "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612180157&t=NN"
+    "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612180157&t=NN",
+    "https://www.m-i.kr/news/articleView.html?idxno=2033031"
    ],
    "seen_titles": [
-    "[뉴스앤데이터]<2>바이오빅4여성임원2명줄어…여성등기이사늘...",
     "[2026결산-과기·IT]AI가키운기회와위협…'모두의AI'출시·금융권...",
     "구글직원부터군인·아이돌·DJ까지…'나만의길'가는MZ재벌3·4세",
     "[비즈인사이트]<5>건설사엇갈린R&D투자…현대총액1위·대우매출...",
@@ -3650,10 +3649,11 @@
     "SKT,올해SK거래예정액연중38.8%늘려",
     "추락하는프로농구삼성,소노에역전패…5연패수렁",
     "반도체훈풍에도코스피흔들…3거래일만에하락",
-    "작년자존심구겼던삼성전자…1년만에제대로'반격'"
+    "작년자존심구겼던삼성전자…1년만에제대로'반격'",
+    "[건설레이더]SK에코플랜트·IPARK현대산업개발,CP등급평가각AAA·AA등..."
    ],
    "initialized": true,
-   "last_run": "2026-12-18T21:20:29.880388+09:00"
+   "last_run": "2026-12-18T21:25:26.041978+09:00"
   }
  },
  "press_names": {
