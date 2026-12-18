@@ -274,11 +274,17 @@
     [
      "2026-12-19T08:30:37.498398+09:00",
      "김정은 시진핑과 한국에도 관계 좋은"
+    ],
+    [
+     "2026-12-19T08:35:47.185167+09:00",
+     "달러 채권 월가 주식 산타랠리로 기우는"
+    ],
+    [
+     "2026-12-19T08:35:47.185167+09:00",
+     "종가보다 SK하이닉스 웃돈 정규장"
     ]
    ],
    "seen_urls": [
-    "https://vop.co.kr/A00001698143.html",
-    "https://www.topstarnews.net/news/articleView.html?idxno=16303693",
     "https://www.news1.kr/finance/general-stock/6391044",
     "https://www.chosun.com/economy/money/2026/12/18/ZGTY22FQFNDQPO4DPQDGNE72QQ/",
     "https://www.newsverse.kr/news/articleView.html?idxno=12293",
@@ -1776,11 +1782,11 @@
     "https://www.mydaily.co.kr/page/view/2026121821261888190",
     "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612190010&t=NN",
     "https://www.theguru.co.kr/news/article.html?no=111290",
-    "https://www.financialpost.co.kr/news/articleView.html?idxno=307748"
+    "https://www.financialpost.co.kr/news/articleView.html?idxno=307748",
+    "https://news.einfomax.co.kr/news/articleView.html?idxno=4450449",
+    "https://www.tokenpost.kr/news/insights/457562"
    ],
    "seen_titles": [
-    "\"6개월하락한코스피,거의다빠졌다\"…삼성닉스20%이상상승'장밋...",
-    "[특징주]'삼전닉스'장초반보합권⋯美반도체주랠리에도'주춤'",
     "곽노정SK하이닉스사장\"현재성과에자부심갖되겸손해야\"",
     "\"中빅테크,삼성·SK메모리장기계약물량축소추진\"",
     "코스피,美반도체훈풍에도하락출발…외인·기관'팔자'",
@@ -3278,10 +3284,12 @@
     "'에이스'이정현30득점폭발!2연패탈출견인,\"중위권싸움이어가는...",
     "31주째내리막…주유소기름값이번주도하락",
     "[통신리뷰]LG유플러스,고객추천조사IPTV·초고속인터넷2년연속1위...",
-    "[밤사이세계는]\"김정은·시진핑과좋은관계…한국에도좋은일\"外"
+    "[밤사이세계는]\"김정은·시진핑과좋은관계…한국에도좋은일\"外",
+    "[뉴욕마켓워치]산타랠리로기우는월가…주식·달러↑채권↓",
+    "[온체인주식선물]SK하이닉스,정규장종가보다1.81%웃돈"
    ],
    "initialized": true,
-   "last_run": "2026-12-19T08:30:37.498398+09:00"
+   "last_run": "2026-12-19T08:35:47.185167+09:00"
   }
  },
  "press_names": {
