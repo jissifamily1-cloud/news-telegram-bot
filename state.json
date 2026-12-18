@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-18T07:25:21.895096+09:00",
-     "민자 미국 전력 싹쓸이 발전주 몸값 치솟나 데이터센터가"
-    ],
-    [
      "2026-12-18T07:30:37.187106+09:00",
      "확장 82호선 국지도 용인특례시 신설 제6차 개량 57과 국도"
     ],
@@ -978,16 +974,17 @@
     [
      "2026-12-18T13:20:28.435093+09:00",
      "무료로 이야기 본다 방송프로그램 우수 김부장 8편"
+    ],
+    [
+     "2026-12-18T13:25:25.756131+09:00",
+     "코스닥 매수세에 기관 코스피 5170선 강세 강보합"
+    ],
+    [
+     "2026-12-18T13:25:25.756131+09:00",
+     "닉스도 방향성 탐색 코스피 5160선 강보합세 삼전"
     ]
    ],
    "seen_urls": [
-    "https://www.huffingtonpost.kr/article/263014",
-    "http://www.newslock.co.kr/news/articleView.html?idxno=142858",
-    "https://www.metroseoul.co.kr/article/20261217500811",
-    "https://www.joongang.co.kr/article/25488512",
-    "https://economist.co.kr/article/view/ecn202612170033",
-    "https://www.newsis.com/view/NISX20261217_0003913606",
-    "https://www.yna.co.kr/view/AKR20261217040251008?input=1195m",
     "http://www.issuenbiz.com/news/articleView.html?idxno=82786",
     "https://www.e-science.co.kr/news/articleView.html?idxno=142564",
     "https://www.etoday.co.kr/news/view/2662327",
@@ -2480,16 +2477,16 @@
     "https://www.viva100.com/article/20261218500473",
     "https://www.news1.kr/photos/8270644",
     "https://www.ajunews.com/view/20261218131308763",
-    "https://www.edaily.co.kr/News/Read?newsId=02935606645679832&mediaCodeNo=257"
+    "https://www.edaily.co.kr/News/Read?newsId=02935606645679832&mediaCodeNo=257",
+    "https://www.ccreview.co.kr/news/articleView.html?idxno=365562",
+    "https://www.cctoday.co.kr/news/articleView.html?idxno=2242427",
+    "https://www.womentimes.co.kr/news/articleView.html?idxno=108956",
+    "https://www.seoultimes.news/news/article.html?no=2000103723",
+    "https://www.press9.kr/news/articleView.html?idxno=90503",
+    "https://www.etoday.co.kr/news/view/2662704",
+    "https://www.g-enews.com/view.php?ud=202612181313074654923c501012_1"
    ],
    "seen_titles": [
-    "SK쉴더스,2026년주요보안사고190건분석…공급망·API취약점이핵심...",
-    "삼성전자전영현'HBM두뇌'베이스다이시장서TSMC에싸움걸었다,엔...",
-    "수도권서부첨단산업벨트조성본격화…계양신도시주거환경변화기...",
-    "AI반도체드림버스,누적체험인원1만4천여명…전국진로교육성과...",
-    "통신사'배짱영업'제동…과도한위약금·해지장벽허문다",
-    "[포커스]연말증시'배당의시간'...삼성전자40조결산배당가능성",
-    "[뉴스TOP5]삼성전자·대한항공·비씨카드·롯데케미칼",
     "[2027증권업대전환④]AI가바꾼고용지형…인력운용도'양극화'",
     "'모두의AI'3종에금융질문11개던져보니…접근성높였지만안전장치...",
     "LG전자TV,1년만에흑자…'프리미엄'카드적중",
@@ -3982,10 +3979,17 @@
     "광명시,주민실천으로온실가스237톤감축우수아파트6곳선정",
     "기획예산처,SK하이닉스와탄소제거산업육성",
     "[食전食후]마이크론실적발표여파,코스피강보합…外人,5000억원대...",
-    "'김부장이야기'등우수방송프로그램8편,무료로본다"
+    "'김부장이야기'등우수방송프로그램8편,무료로본다",
+    "충북반도체클러스터지정시동…충북지자체·기업업무협약",
+    "'\"감곡을전력반도체특화단지로\"음성군,충북반도체클러스터지정...",
+    "SK하이닉스,기획예산처와'탄소제거산업육성'위해생태계조성나서",
+    "SK하이닉스,기획예산처와기후테크미래탄소감축성과선구매추진",
+    "에임드바이오,'AMB303'美1상승인…삼성·SK협력",
+    "코스피,기관매수세에5170선강보합전환…코스닥1%대강세",
+    "코스피,5160선강보합세…삼전·닉스도방향성탐색"
    ],
    "initialized": true,
-   "last_run": "2026-12-18T13:20:28.435093+09:00"
+   "last_run": "2026-12-18T13:25:25.756131+09:00"
   }
  },
  "press_names": {
