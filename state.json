@@ -818,16 +818,21 @@
     [
      "2026-12-18T09:25:26.515086+09:00",
      "검색 직후 인기 종목 개장"
+    ],
+    [
+     "2026-12-18T09:30:35.585429+09:00",
+     "폭등했는데 주춤하나 삼성전자 반도체주 하이닉스"
+    ],
+    [
+     "2026-12-18T09:30:35.585429+09:00",
+     "반도체 AI종목 양대증시 훈풍에도 보합권 장초반"
+    ],
+    [
+     "2026-12-18T09:30:35.585429+09:00",
+     "start LEAD Micron after higher downbeat sal on turn shares Seoul weak"
     ]
    ],
    "seen_urls": [
-    "https://biz.heraldcorp.com/article/10972484",
-    "http://www.inews24.com/view/2038348",
-    "https://www.yna.co.kr/view/AKR20261217086000003?input=1195m",
-    "https://www.kpinews.kr/newsView/1065579296625972",
-    "https://biz.heraldcorp.com/article/10972506",
-    "https://byline.network/?p=9004111222632378",
-    "https://www.newsis.com/view/NISX20261217_0003912657",
     "https://www.viva100.com/article/20261217500592",
     "https://www.impacton.net/news/articleView.html?idxno=31168",
     "https://biz.heraldcorp.com/article/10972529",
@@ -2320,16 +2325,16 @@
     "https://news.einfomax.co.kr/news/articleView.html?idxno=4450258",
     "https://www.impacton.net/news/articleView.html?idxno=31181",
     "https://www.newsfreezone.co.kr/news/articleView.html?idxno=725084",
-    "https://www.seoul.co.kr/news/economy/securities/2026/12/18/20261218500030?wlog_tag3=naver"
+    "https://www.seoul.co.kr/news/economy/securities/2026/12/18/20261218500030?wlog_tag3=naver",
+    "https://www.cstimes.com/news/articleView.html?idxno=732508",
+    "https://imnews.imbc.com/news/2026/econo/article/10001505_36932.html",
+    "https://www.smarttoday.co.kr/ko-kr/articles/114736",
+    "https://www.g-enews.com/view.php?ud=202612180914503052923c501012_1",
+    "https://www.hankyung.com/article/2026121880586",
+    "https://www.mt.co.kr/stock/2026/12/18/2026121809193847573",
+    "https://en.yna.co.kr/view/AEN20261218001951320?input=2106m"
    ],
    "seen_titles": [
-    "[단독]몰래상금삭감에체불까지…‘제2의LIV골프’전락우려커지...",
-    "코스피,장중2%안팎상승해5,100대등락…코스닥1%대↑",
-    "공급망한번뚫리자기관30곳이상피해...SK쉴더스가짚은보안의'기...",
-    "SK쉴더스전문팀‘탑서트’가2026년주요침해사고사례에서얻은5가...",
-    "[오늘의증권]메리츠증권·키움증권·한국투자증권·대신자산신탁",
-    "“삼전닉스없이85억만들었다”그가7년째사모으는종목",
-    "광명SK슈글즈,‘통합4연패’정조준…‘속공핸드볼’승부수",
     "‘칩세권’의힘…롯데百동탄점명품매출20%↑",
     "최종현학술원\"韓우주개발,기술확보넘어국가전략으로접근해야\"",
     "삼성,한미정상회담앞두고미국반도체에130조추가투자",
@@ -3822,10 +3827,17 @@
     "[오늘의채권ㆍ외환메모](12월18일)",
     "【데일리ESG정책브리핑】2040년원전발전비중30~50%미만권고·순환...",
     "'양극재외길'에코프로·엘앤에프,포스코퓨처엠과격차커졌다",
-    "[서울데이터랩]개장직후인기검색종목20選"
+    "[서울데이터랩]개장직후인기검색종목20選",
+    "SK하이닉스곽노정\"AI투자불확실성커져\"…본원경쟁력강화주문",
+    "코스피소폭하락출발뒤강보합‥5,100선등락",
+    "코스피,미증시급등에도강보합..마이크론시간외급락탓",
+    "마이크론호실적에美반도체강세…코스피,약세출발후낙폭축소",
+    "美반도체주8%폭등했는데…삼성전자·하이닉스왜주춤하나",
+    "美AI종목發반도체훈풍에도양대증시장초반보합권",
+    "(LEAD)SeoulsharesturnhigherafterweakstartonMicron'sdownbeats"
    ],
    "initialized": true,
-   "last_run": "2026-12-18T09:25:26.515086+09:00"
+   "last_run": "2026-12-18T09:30:35.585429+09:00"
   }
  },
  "press_names": {
