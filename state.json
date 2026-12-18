@@ -290,10 +290,13 @@
     [
      "2026-12-19T08:45:34.182143+09:00",
      "현물가는 계약가는 시장의 D램 얼굴 오르는데"
+    ],
+    [
+     "2026-12-19T08:55:26.271391+09:00",
+     "배당 국민 은행권 꺼내들었다 인상 대출금리"
     ]
    ],
    "seen_urls": [
-    "https://www.impacton.net/news/articleView.html?idxno=31181",
     "https://www.newsfreezone.co.kr/news/articleView.html?idxno=725084",
     "https://www.seoul.co.kr/news/economy/securities/2026/12/18/20261218500030?wlog_tag3=naver",
     "https://www.cstimes.com/news/articleView.html?idxno=732508",
@@ -1792,10 +1795,10 @@
     "https://www.seoulfn.com/news/articleView.html?idxno=646256",
     "https://www.betanews.net/article/view/beta202612190008",
     "https://www.seoulfn.com/news/articleView.html?idxno=645793",
-    "https://it.chosun.com/news/articleView.html?idxno=3000000003790"
+    "https://it.chosun.com/news/articleView.html?idxno=3000000003790",
+    "http://www.srtimes.kr/news/articleView.html?idxno=220783"
    ],
    "seen_titles": [
-    "이원일'맛도사스페셜'24일첫방송",
     "KB證\"2028년메모리공급과잉우려시기상조…삼전닉스최선호\"",
     "코스피,마이크론실적전망부진에혼조세...0.16%내린5145.57출발",
     "中빅테크메모리구매전략급변…삼성전자·하이닉스긴장",
@@ -3294,10 +3297,11 @@
     "[뉴욕증시]사흘째상승랠리,반도체주춤···앤트로픽12%↑·마이크...",
     "성시경,거미·양희은등과28일SBS송년무대방송",
     "계약가는오르는데현물가는뚝···D램시장의두얼굴",
-    "나스닥1.9%상승…엔비디아반등에도마이크론6%급락"
+    "나스닥1.9%상승…엔비디아반등에도마이크론6%급락",
+    "[주간브리핑]與,'국민배당'꺼내들었다…은행권,'대출금리인상'에..."
    ],
    "initialized": true,
-   "last_run": "2026-12-19T08:50:29.591488+09:00"
+   "last_run": "2026-12-19T08:55:26.271391+09:00"
   }
  },
  "press_names": {
