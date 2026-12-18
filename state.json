@@ -4,14 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-19T00:30:46.273089+09:00",
-     "미래를 AI의 확정적이라 누가 말하나"
-    ],
-    [
-     "2026-12-19T00:30:46.273089+09:00",
-     "상승 핵심 지표는 약해 증시 내년 2차전지 다음은 반도체 가를 동력"
-    ],
-    [
      "2026-12-19T00:40:35.292250+09:00",
      "기업 한국 거쳐 밀반입 첨단"
     ],
@@ -98,12 +90,21 @@
     [
      "2026-12-19T06:20:32.115660+09:00",
      "경기 오늘의 19일"
+    ],
+    [
+     "2026-12-19T06:30:47.321909+09:00",
+     "소송으로 돌파 질주 승부수 정면 지정 제재에도 CATL 취소"
+    ],
+    [
+     "2026-12-19T06:30:47.321909+09:00",
+     "3대 반도체 지수 동반 사흘째 랠리는 주춤해도 계속"
+    ],
+    [
+     "2026-12-19T06:30:47.321909+09:00",
+     "장중 약세 사상 마이크론 메모리주 실적에도"
     ]
    ],
    "seen_urls": [
-    "https://dealsite.co.kr/articles/174924",
-    "https://www.sentv.co.kr/article/view/sentv202612180024",
-    "http://www.choicenews.co.kr/news/articleView.html?idxno=174137",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515551",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515549",
     "http://www.ferrotimes.com/news/articleView.html?idxno=52161",
@@ -1600,12 +1601,12 @@
     "https://it.chosun.com/news/articleView.html?idxno=3000000003628",
     "https://www.joongang.co.kr/article/25489007",
     "https://www.mk.co.kr/article/12238221",
-    "https://www.yna.co.kr/view/AKR20261217073751007?input=1195m"
+    "https://www.yna.co.kr/view/AKR20261217073751007?input=1195m",
+    "https://www.the-today.com/news/articleView.html?idxno=95396",
+    "https://news.einfomax.co.kr/news/articleView.html?idxno=4450418",
+    "https://www.yna.co.kr/view/AKR20261219010300009?input=1195m"
    ],
    "seen_titles": [
-    "[뉴욕마켓워치]반도체가되살린산타랠리기대…주식↑채권·달러↓",
-    "[데스크칼럼]똑똑한AI에서쓸모있는AI로...대한민국의반격",
-    "[개장전주요공시]SK이노베이션·롯데칠성음료·HD현대마린솔루션·N...",
     "[마켓프리뷰]美마이크론실적발표영향권…코스피,5100대사수할까",
     "마이크론,내년HBM물량완판·가격인상예고...메모리슈퍼사이클이...",
     "하나증권\"미국엔비디아주가급등,삼성전자SK하이닉스훈풍기대\"",
@@ -3102,10 +3103,13 @@
     "4대그룹총수빠지는CES…국내외CEO누가뛰나",
     "“항공사,왜돈못벌었겠나”버핏일침으로본‘AI거품’실체",
     "삼전60만원vs23만원·하닉380만원vs105만원…극과극목표주가,왜...",
-    "◇오늘의경기(19일)"
+    "◇오늘의경기(19일)",
+    "\"美제재에도44.6%질주\"…CATL,지정취소소송으로정면돌파승부수",
+    "[뉴욕증시]반도체주춤해도랠리는계속…3대지수사흘째동반↑",
+    "마이크론,사상최대실적에도장중11%↓…메모리주약세"
    ],
    "initialized": true,
-   "last_run": "2026-12-19T06:25:26.675662+09:00"
+   "last_run": "2026-12-19T06:30:47.321909+09:00"
   }
  },
  "press_names": {
