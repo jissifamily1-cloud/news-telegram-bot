@@ -318,10 +318,13 @@
     [
      "2026-12-19T14:05:27.758966+09:00",
      "삭발 물만 수상 시위로 들끓는 내주는 남한강 여주는 없다"
+    ],
+    [
+     "2026-12-19T14:20:29.529383+09:00",
+     "반도체 축소 채용 조절 속도 절반으로 히로시마 확장서"
     ]
    ],
    "seen_urls": [
-    "https://www.nocutnews.co.kr/news/6623890",
     "https://biz.heraldcorp.com/article/10973720",
     "https://it.chosun.com/news/articleView.html?idxno=3000000003699",
     "https://www.ziksir.com/news/articleView.html?idxno=157514",
@@ -1820,10 +1823,10 @@
     "https://www.etoday.co.kr/news/view/2662956",
     "https://news.einfomax.co.kr/news/articleView.html?idxno=4450469",
     "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044622",
-    "https://m.sports.naver.com/basketball/article/065/0000306432"
+    "https://m.sports.naver.com/basketball/article/065/0000306432",
+    "https://www.etnews.com/20261218000457"
    ],
    "seen_titles": [
-    "ChineseBigTechsSeekMemoryContractCuts",
     "[뉴스초점]'통합대한항공'출범…초대형국적항공사탄생",
     "“삼성전자23만원vs60만원”…국내외증권사목표주가2.6배차이",
     "정부,내년청년4만2천명일경험지원…최대6개월인턴신설",
@@ -3322,10 +3325,11 @@
     "트럼프'900억달러무역적자'압박…韓,반도체투자·美에너지구매로...",
     "삼성1천330억弗·SK440억弗…트럼프무역적자압박에꺼낸한국의카드",
     "\"물만내주는여주는없다\"…삭발·수상시위로들끓는남한강",
-    "[웜업터뷰]'2위까지바라본다'전희철감독\"알바노와해먼즈에게더..."
+    "[웜업터뷰]'2위까지바라본다'전희철감독\"알바노와해먼즈에게더...",
+    "日반도체,확장서'속도조절'로…히로시마팹채용절반으로축소"
    ],
    "initialized": true,
-   "last_run": "2026-12-19T14:15:39.262128+09:00"
+   "last_run": "2026-12-19T14:20:29.529383+09:00"
   }
  },
  "press_names": {
