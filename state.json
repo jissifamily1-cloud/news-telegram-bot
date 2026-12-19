@@ -270,11 +270,17 @@
     [
      "2026-12-20T08:35:30.084047+09:00",
      "열애 SSG 운영 미용실 미인 정동윤과 강지은 대회 치어리더"
+    ],
+    [
+     "2026-12-20T08:40:29.261883+09:00",
+     "웹스 머니무브 거래정지 투가경고 예고 에이엘로봇 래블업"
+    ],
+    [
+     "2026-12-20T08:40:29.261883+09:00",
+     "중인 한국가스공사 정관장 연승 연패"
     ]
    ],
    "seen_urls": [
-    "https://www.sidae.com/article/2026121810432017607",
-    "https://www.g-enews.com/view.php?ud=202612181050302326b90aa72290_1",
     "https://www.pointdaily.co.kr/news/articleView.html?idxno=330567",
     "https://www.seoultimes.news/news/article.html?no=2000103711",
     "https://www.econovill.com/news/articleView.html?idxno=761447",
@@ -1772,11 +1778,11 @@
     "https://www.mk.co.kr/article/12238482",
     "https://zdnet.co.kr/view/?no=20261220034315",
     "https://www.tokenpost.kr/news/insights/457712",
-    "https://www.mediafine.co.kr/news/articleView.html?idxno=97152"
+    "https://www.mediafine.co.kr/news/articleView.html?idxno=97152",
+    "https://www.newstnt.com/news/articleView.html?idxno=735040",
+    "https://basketkorea.com/news/newsview.php?ncode=1065569583830518"
    ],
    "seen_titles": [
-    "SK하이닉스,용인클러스터방류수관리강화한다",
-    "SK하이닉스,방류수고삼저수지우회...안성시와상생강화",
     "SK하이닉스,기획예산처와탄소제거산업육성…기후테크기업성장지...",
     "SK하이닉스,용인클러스터방류수관리대책내놨다",
     "SK하이닉스\"지역사회와함께성장\"…Y1팹방류수안성고삼저수지우회",
@@ -3274,10 +3280,12 @@
     "“삼전·하이닉스싸긴한데”…맥쿼리가내년AI투자에던진경고",
     "\"우리도한국처럼\"…해외서호평받는'모두의AI'",
     "[온체인주식선물]현대차,정규장종가보다1.88%웃돈",
-    "SSG정동윤과열애강지은,치어리더-미인대회진-미용실운영"
+    "SSG정동윤과열애강지은,치어리더-미인대회진-미용실운영",
+    "[공시]에이엘로봇·머니무브'거래정지예고',웹스·래블업'투가경고...",
+    "[BK프리뷰]연패중인정관장,연승중인한국가스공사"
    ],
    "initialized": true,
-   "last_run": "2026-12-20T08:35:30.084047+09:00"
+   "last_run": "2026-12-20T08:40:29.261883+09:00"
   }
  },
  "press_names": {
