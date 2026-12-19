@@ -117,9 +117,6 @@
     ]
    ],
    "seen_urls": [
-    "https://www.ajunews.com/view/20261218113800639",
-    "https://www.ajunews.com/view/20261218114430660",
-    "https://biz.newdaily.co.kr/site/data/html/2026/12/18/2026121850134.html",
     "https://biz.heraldcorp.com/article/10973934",
     "https://www.koreaherald.com/article/10973916",
     "https://www.news1.kr/photos/8270563",
@@ -1616,12 +1613,12 @@
     "https://www.thefairnews.co.kr/news/articleView.html?idxno=98166",
     "https://www.thefairnews.co.kr/news/articleView.html?idxno=98162",
     "https://www.thefairnews.co.kr/news/articleView.html?idxno=98164",
-    "http://www.kjdaily.com/article.php?aid=1797692776695832276"
+    "http://www.kjdaily.com/article.php?aid=1797692776695832276",
+    "http://www.osen.co.kr/article/G1112925336",
+    "http://www.kjdaily.com/article.php?aid=1797693029695831276",
+    "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436896"
    ],
    "seen_titles": [
-    "SK하닉-기획예산처,온실가스감축시장키운다...MOU체결",
-    "미래탄소감축성과미리산다…기후테크키우는민관",
-    "박홍근기획예산처장관“전남광주,국가균형발전선도모델로”",
     "마이크론,호실적에도'시간외급락'...삼성전자·SK하이닉스'장중약세...",
     "[오전시황]코스피0.31%상승…외국인11거래일째순매도",
     "최태원표‘환경성과크레딧’본격시동…SK하이닉스,정부와맞손",
@@ -3118,10 +3115,13 @@
     "[더페어돋보기]외국인이탈누적·개인실탄소진…2027년반등국면마...",
     "[심층분석]자사주매입이만든하방경직성·삼성전자·SK하이닉스수급...",
     "[증시프리즘]2027년코스피박스권공방·대형주방어력대소부장탄...",
-    "엠비디주간71.92%상승…바이오·정보보안주강세"
+    "엠비디주간71.92%상승…바이오·정보보안주강세",
+    "'KBL역사상단두명뿐!'워니,26점15리바운드10도움괴력→통산10번...",
+    "삼성전자·SK하이닉스주간거래대금34조원돌파",
+    "'디펜딩챔프잡았다'하남시청,인천도시공사29-26꺾고핸드볼H리그..."
    ],
    "initialized": true,
-   "last_run": "2026-12-20T00:10:32.546196+09:00"
+   "last_run": "2026-12-20T00:15:34.858197+09:00"
   }
  },
  "press_names": {
