@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-20T02:30:38.901493+09:00",
-     "투자로 마러라고 환율 수출로 이후 방정식 달러 나가는"
-    ],
-    [
      "2026-12-20T02:49:59.671198+09:00",
      "공동 EUV 주석 특허 원익머트리얼즈 박막 SK하이닉스와 출원"
     ],
@@ -250,11 +246,17 @@
     [
      "2026-12-20T08:25:23.959868+09:00",
      "안성 클러스터 반도체 공동점 방류수 관리 용인 강화 주민 SK하이닉스"
+    ],
+    [
+     "2026-12-20T08:30:39.521208+09:00",
+     "Deal Peptron CHEM IT CB Issue on Weighs Jumps Rznomics"
+    ],
+    [
+     "2026-12-20T08:30:39.521208+09:00",
+     "펩트론 만에 발행하나 수주에 CB 아이티켐 상장 알지노믹스 1년"
     ]
    ],
    "seen_urls": [
-    "https://biz.heraldcorp.com/article/10973942",
-    "https://www.edaily.co.kr/News/Read?newsId=02961846645679832&mediaCodeNo=257",
     "https://www.dailian.co.kr/news/view/1729092/?sc=Naver",
     "https://zdnet.co.kr/view/?no=20261218104238",
     "https://www.fnnews.com/news/202612181001576371",
@@ -1752,11 +1754,11 @@
     "https://www.etoday.co.kr/news/view/2663012",
     "http://www.hansbiz.co.kr/news/articleView.html?idxno=896313",
     "https://www.mt.co.kr/stock/2026/12/20/2026121923021455271",
-    "https://www.thepublic.kr/news/articleView.html?idxno=332270"
+    "https://www.thepublic.kr/news/articleView.html?idxno=332270",
+    "https://www.edaily.co.kr/News/Read?newsId=01174246645680488&mediaCodeNo=257",
+    "https://www.edaily.co.kr/News/Read?newsId=01167686645680488&mediaCodeNo=257"
    ],
    "seen_titles": [
-    "가동앞둔SK하이닉스용인클러스터…‘방류수우회로설치추진’",
-    "용인반도체방류수,고삼저수지우회한다…SK하이닉스등5개기관상생...",
     "정부,용인반도체산단방류수관리강화…농작물피해보상체계마련",
     "SK하이닉스,용인반도체클러스터상생협력강화…정부와협약체결",
     "용인반도체산단방류수고삼저수지우회…수질관리기준도강화",
@@ -3254,10 +3256,12 @@
     "맥쿼리“삼성전자·SK하이닉스PER2배…실적하향폭이관건”",
     "내년D램가격40.9%↑…매출첫1조달러돌파전망",
     "한라공조팔았던美기업…행동주의펀드에피습에주가급등조짐",
-    "SK하이닉스,용인반도체클러스터방류수관리강화…안성주민공동점..."
+    "SK하이닉스,용인반도체클러스터방류수관리강화…안성주민공동점...",
+    "PeptronJumps11%onIT-CHEMDeal…RznomicsWeighsCBIssue[K-BioPuls",
+    "펩트론,아이티켐수주에11%↑…알지노믹스,상장1년만에CB발행하나..."
    ],
    "initialized": true,
-   "last_run": "2026-12-20T08:25:23.959868+09:00"
+   "last_run": "2026-12-20T08:30:39.521208+09:00"
   }
  },
  "press_names": {
