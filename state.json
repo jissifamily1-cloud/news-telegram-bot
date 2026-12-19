@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-19T06:40:32.148474+09:00",
-     "달러 시대 1조 D램 유력 시장 복귀 삼성전자 연다 매출 연간 1위"
-    ],
-    [
      "2026-12-19T06:50:32.392844+09:00",
      "구매 배터리팩 ESS 9GWh SK온 확대 네오볼타와 계약 사업"
     ],
@@ -402,12 +398,17 @@
     [
      "2026-12-19T12:35:25.102986+09:00",
      "알루코 7조 장기 수주 리스크 감소 K배터리 계약액 포스코퓨처엠"
+    ],
+    [
+     "2026-12-19T12:45:27.767331+09:00",
+     "삼성전자와 합산 SK하이닉스 8조원 거래대금"
+    ],
+    [
+     "2026-12-19T12:45:27.767331+09:00",
+     "줄어 43만달러어치가 Rowe 토큰 A주 Price 앤트로픽"
     ]
    ],
    "seen_urls": [
-    "https://www.dailian.co.kr/news/view/1729012/?sc=Naver",
-    "https://www.ajunews.com/view/20261217120928985",
-    "https://biz.heraldcorp.com/article/10973667",
     "https://www.news1.kr/economy/employment-labor/6391062",
     "https://www.yna.co.kr/view/AKR20261217174000530?input=1195m",
     "https://www.koreajoongangdaily.com/bilingual-news/taxpayerfunded-ai-must-remain-politically-neutral/13029692",
@@ -1904,12 +1905,12 @@
     "https://kidd.co.kr/news/248552",
     "https://www.koreareport.co.kr/news/articleView.html?idxno=56200",
     "https://www.m-i.kr/news/articleView.html?idxno=2032966",
-    "https://www.g-enews.com/view.php?ud=2026121912265984632bd56fbc3c_1"
+    "https://www.g-enews.com/view.php?ud=2026121912265984632bd56fbc3c_1",
+    "https://news.mtn.co.kr/article/2026121912340187537",
+    "http://www.kjdaily.com/article.php?aid=1797651695695820276",
+    "https://www.tokenpost.kr/news/blockchain/457615"
    ],
    "seen_titles": [
-    "원주DB엘런슨17초전역전결승포,현대모비스70-67로제압",
-    "마이크론호실적에도증시하락할수있다?…관건은주주환원책[양태원...",
-    "[테크家]HBM⑤ㅣ마이크론1분기매출636억달러사상최대…HBM완판·...",
     "[특징주]삼성전자·SK하이닉스동반상승…美반도체주강세영향",
     "코스피,개인순매수에5,160선강보합…삼성전자↓·SK하이닉스↑",
     "청년일경험4만2000명지원,최대6개월인턴신설",
@@ -3406,10 +3407,13 @@
     "美AI인프라투자에빚늘었다…韓반도체수출에도변수",
     "뉴욕증시사흘째상승…나스닥3거래일간7.7%급등",
     "경기도,용인반도체방류수세계최고수준관리체계'결실'",
-    "알루코·포스코퓨처엠계약액1.7조감소…K배터리장기수주리스크"
+    "알루코·포스코퓨처엠계약액1.7조감소…K배터리장기수주리스크",
+    "지분절반매각SK인천석유화학…주주변경에신용등급하향검토",
+    "SK하이닉스거래대금53%↑…삼성전자와합산8조원",
+    "[로빈후드온체인]앤트로픽A주토큰43만달러어치가줄어...T.RowePrice..."
    ],
    "initialized": true,
-   "last_run": "2026-12-19T12:40:30.895835+09:00"
+   "last_run": "2026-12-19T12:45:27.767331+09:00"
   }
  },
  "press_names": {
