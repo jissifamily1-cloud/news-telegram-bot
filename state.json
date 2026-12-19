@@ -290,12 +290,17 @@
     [
      "2026-12-19T15:55:24.454034+09:00",
      "주한미군 발언 한미 핵잠 후속협의 철수 내년 안보 재개"
+    ],
+    [
+     "2026-12-19T16:00:41.419290+09:00",
+     "전작권 공감 청구서 숙제 적자 남긴 정상 핵잠 방위비 뇌관"
+    ],
+    [
+     "2026-12-19T16:00:41.419290+09:00",
+     "신규 투자 에너지 해소에 반도체 무역적자 구매"
     ]
    ],
    "seen_urls": [
-    "https://www.chosun.com/economy/tech_it/2026/12/18/QXPFELKYKVHJBCACQ7LKE6KGAA/",
-    "https://www.jnilbo.com/news/articleView.html?idxno=90000094829",
-    "http://www.dailypop.kr/news/articleView.html?idxno=105980",
     "http://www.bizwnews.com/news/articleView.html?idxno=155714",
     "https://sateconomy.co.kr/news/view/1065576847729865",
     "https://www.jemin.com/news/articleView.html?idxno=852759",
@@ -1792,12 +1797,12 @@
     "http://www.newstomato.com/ReadNews.aspx?no=1324800&inflow=N",
     "https://www.sportsseoul.com/news/read/1657631",
     "https://basketkorea.com/news/newsview.php?ncode=1065595896810647",
-    "https://www.newsis.com/view/NISX20261219_0003915990"
+    "https://www.newsis.com/view/NISX20261219_0003915990",
+    "https://www.webeconomy.co.kr/news/articleView.html?idxno=2422181",
+    "https://www.news1.kr/politics/president/6392422",
+    "https://www.polinews.co.kr/news/articleView.html?idxno=751219"
    ],
    "seen_titles": [
-    "SK에코플랜트,CP평가4년연속최고등급…제도도입후첫사례",
-    "구직자·직장인이존경하는리더1위는'실력'…삼성이재용2년연속선...",
-    "코스피,보합권등락하며방향성탐색…삼전·닉스도등락거듭",
     "SK에코플랜트,공정거래자율준수평가최초4년연속최고등급",
     "\"中빅테크,삼성·SK메모리장기계약물량축소추진…美AI칩규제여...",
     "코스피,美반도체주급등에도보합권···5170선",
@@ -3294,10 +3299,13 @@
     "트럼프,900억달러적자정조준…한국,'LNG·반도체'카드정면돌파(종...",
     "SK,31년째이어온김장나눔…누적141만포기이웃에전달",
     "[경기후]양동근현대모비스감독,“선수들이너무잘해줬다”…이...",
-    "靑\"핵잠등한미안보후속협의내년초재개…주한미군철수발언과..."
+    "靑\"핵잠등한미안보후속협의내년초재개…주한미군철수발언과...",
+    "SK하이닉스,기후테크산업육성·용인반도체클러스터환경관리강화",
+    "'전작권·핵잠'공감속'美적자·방위비청구서'뇌관…숙제남긴정상...",
+    "[한미정상회담]靑\"美무역적자해소에반도체신규투자·에너지구매..."
    ],
    "initialized": true,
-   "last_run": "2026-12-19T15:55:24.454034+09:00"
+   "last_run": "2026-12-19T16:00:41.419290+09:00"
   }
  },
  "press_names": {
