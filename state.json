@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-19T06:20:32.115660+09:00",
-     "경기 오늘의 19일"
-    ],
-    [
      "2026-12-19T06:30:47.321909+09:00",
      "소송으로 돌파 질주 승부수 정면 지정 제재에도 CATL 취소"
     ],
@@ -433,7 +429,6 @@
     ]
    ],
    "seen_urls": [
-    "https://www.viva100.com/article/20261218500148",
     "https://www.news2day.co.kr/article/20261218500055",
     "https://www.naeil.com/news/read/612815",
     "https://www.dailian.co.kr/news/view/1729012/?sc=Naver",
@@ -1932,10 +1927,10 @@
     "https://www.financialpost.co.kr/news/articleView.html?idxno=307750",
     "https://www.jibs.co.kr/news/articles/articlesDetail/68871?feed=na",
     "https://www.busan.com/view/busan/view.php?code=2026121912042957810",
-    "https://kidd.co.kr/news/248552"
+    "https://kidd.co.kr/news/248552",
+    "https://www.koreareport.co.kr/news/articleView.html?idxno=56200"
    ],
    "seen_titles": [
-    "[신윤우의외환분석]아래로부는바람…되돌릴타이밍",
     "삼성,美테일러에130조베팅…한미분업으로주문형HBM선점",
     "'수주잔고28조'LIGD&A,내년에도중동수출확대에힘입어성장'청신...",
     "원주DB엘런슨17초전역전결승포,현대모비스70-67로제압",
@@ -3434,10 +3429,11 @@
     "전국기름값31주째내림세…서울휘발유5주연속1800원대",
     "나경원“돈으로표를사고알고리즘으로생각을바꾸면”…‘AI독재...",
     "모건스탠리수석이코노미스트“반도체슈퍼사이클,2028년까지갈것”",
-    "美AI인프라투자에빚늘었다…韓반도체수출에도변수"
+    "美AI인프라투자에빚늘었다…韓반도체수출에도변수",
+    "뉴욕증시사흘째상승…나스닥3거래일간7.7%급등"
    ],
    "initialized": true,
-   "last_run": "2026-12-19T12:20:28.063044+09:00"
+   "last_run": "2026-12-19T12:25:25.710781+09:00"
   }
  },
  "press_names": {
