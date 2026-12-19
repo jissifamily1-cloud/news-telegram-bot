@@ -4,18 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-19T12:05:45.134006+09:00",
-     "정동윤 열애 투수 치어리더 공개 SSG 출신 강지은"
-    ],
-    [
-     "2026-12-19T12:05:45.134006+09:00",
-     "부산시장 전재수"
-    ],
-    [
-     "2026-12-19T12:05:45.134006+09:00",
-     "1인 0원 시대 구하고 등본 비서 약속 떼고 잡고 구독료"
-    ],
-    [
      "2026-12-19T12:15:31.770574+09:00",
      "전국 서울 휘발유 1800원대 내림세 기름값 31주째 연속 5주"
     ],
@@ -290,13 +278,25 @@
     [
      "2026-12-19T18:05:25.407793+09:00",
      "독자 넘어 산업 우주전략 기술 통합해야 한국 개발 안보 외교"
+    ],
+    [
+     "2026-12-19T18:10:31.505220+09:00",
+     "대통령 국방 모든 국가 자기 책임져야"
+    ],
+    [
+     "2026-12-19T18:10:31.505220+09:00",
+     "열애 공개 SSG 투수 강지은 럽스타그램으로 정동윤 치어리더"
+    ],
+    [
+     "2026-12-19T18:10:31.505220+09:00",
+     "1위 똑똑해도 AI가 트라이톤 Axis 제2회 결정권은 사람에게"
+    ],
+    [
+     "2026-12-19T18:10:31.505220+09:00",
+     "한국기업 사회공헌 주이스탄불총영사관 감사패 현지 3곳에"
     ]
    ],
    "seen_urls": [
-    "https://www.ekn.kr/web/view.php?key=20261218024385259",
-    "https://www.gukjenews.com/news/articleView.html?idxno=3785702",
-    "https://www.cnbnews.com/news/articleView.html?idxno=1029128",
-    "https://www.businesspost.co.kr/BP?command=article_view&num=454816",
     "https://www.news1.kr/local/gwangju-jeonnam/6391447",
     "http://www.bizwnews.com/news/articleView.html?idxno=155747",
     "http://www.weeklytoday.com/news/articleView.html?idxno=806085",
@@ -1792,13 +1792,13 @@
     "https://www.mk.co.kr/article/12238408",
     "https://www.starnewskorea.com/star/2026/12/19/2026121917473217722",
     "https://www.webeconomy.co.kr/news/articleView.html?idxno=2420134",
-    "https://www.webeconomy.co.kr/news/articleView.html?idxno=2420150"
+    "https://www.webeconomy.co.kr/news/articleView.html?idxno=2420150",
+    "https://www.dailian.co.kr/news/view/1729456/?sc=Naver",
+    "http://www.tvdaily.co.kr/read.php3?aid=17976711781814083002",
+    "https://www.newsworks.co.kr/news/articleView.html?idxno=907412",
+    "https://www.yna.co.kr/view/AKR20261219055600108?input=1195m"
    ],
    "seen_titles": [
-    "SK렌터카,빌릴때부터반납까지쾌적하게…세스코케어로제주렌터카...",
-    "이재용,2026년가장존경받는기업리더1위…최태원2위",
-    "제너셈,SK하이닉스와80억원규모후공정장비공급계약체결",
-    "KBSecuritiesSays2028MemoryOversupplyFearsArePrematureasAIMem",
     "[2026결산/AI]K-AI,기술추격전끝'돈버는싸움'시작…캐릭터챗·에...",
     "\"내가받을수있는혜택찾아줘\"…'모두의AI'와살아본하루",
     "제주SK렌터카2900대‘세스코인증’…전국확대검토",
@@ -3294,10 +3294,14 @@
     "호실적발표날이주가제삿날…마이크론과함께파랗게끝난코스피",
     "젠슨황불륜파문후..이창섭\"엔비디아매일매일사,하이닉스도단타...",
     "SK프로보노,올해4830명참여전망…사회적기업등680곳지원",
-    "\"한국우주전략,독자기술개발넘어안보·외교·산업통합해야\""
+    "\"한국우주전략,독자기술개발넘어안보·외교·산업통합해야\"",
+    "[데일리안오늘뉴스종합]李대통령\"모든국가,자기국방책임져야\"트...",
+    "SSG투수정동윤·전치어리더강지은,럽스타그램으로열애공개[★한...",
+    "\"AI가더똑똑해도결정권은사람에게\"…제2회트라이톤,'Axis'1위",
+    "주이스탄불총영사관,현지사회공헌한국기업3곳에감사패"
    ],
    "initialized": true,
-   "last_run": "2026-12-19T18:05:25.407793+09:00"
+   "last_run": "2026-12-19T18:10:31.505220+09:00"
   }
  },
  "press_names": {
