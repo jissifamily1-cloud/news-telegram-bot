@@ -289,8 +289,6 @@
     ]
    ],
    "seen_urls": [
-    "http://www.dailypop.kr/news/articleView.html?idxno=105970",
-    "https://www.inthenews.co.kr/news/article.html?no=96115",
     "https://www.m-i.kr/news/articleView.html?idxno=2032775",
     "https://www.smartbizn.com/news/articleView.html?idxno=162874",
     "https://www.businesskorea.co.kr/news/articleView.html?idxno=284116",
@@ -1788,11 +1786,11 @@
     "http://www.stoo.com/article.php?aid=110449980356",
     "http://www.osen.co.kr/article/G1112925314",
     "https://www.mydaily.co.kr/page/view/2026121916043491897",
-    "https://www.yna.co.kr/view/AKR20261219051700007?input=1195m"
+    "https://www.yna.co.kr/view/AKR20261219051700007?input=1195m",
+    "https://www.news1.kr/economy/idustry-trade/6392442",
+    "https://www.kukinews.com/article/view/kuk202612190024?mtm_campaign=naver"
    ],
    "seen_titles": [
-    "SK이노베이션,비톨에SK인천석유화학지분50%매각…공동경영추진",
-    "원,원스토어100%완전자회사편입…장현국대표겸직",
     "마이크론,D램부터美서만든다…SK하이닉스는한국산웨이퍼공수",
     "곽노정SK하닉사장\"성과자부심갖되겸손해야\"",
     "연말환율상승주의보…外人배당'53억弗'대기중",
@@ -3290,10 +3288,12 @@
     "'워니트리플더블'SK,연장접전끝에DB에85-83대역전승",
     "'워니트리플더블폭발!'SK,4쿼터10점차열세뒤집고DB에85-83연장...",
     "\"어제(18일)가아쉬움피크였다…40분훈련하고다시갔다\"람보감독진...",
-    "프로농구SK,마지막쿼터12점차뒤집고DB에짜릿한역전승"
+    "프로농구SK,마지막쿼터12점차뒤집고DB에짜릿한역전승",
+    "대미투자약속에도트럼프\"900억달러적자\"압박…한미통상협상지속",
+    "자밀워니트리플더블…서울SK,원주DB와연장혈투끝진땀승"
    ],
    "initialized": true,
-   "last_run": "2026-12-19T16:35:25.224708+09:00"
+   "last_run": "2026-12-19T16:40:32.464570+09:00"
   }
  },
  "press_names": {
