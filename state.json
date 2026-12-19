@@ -402,10 +402,13 @@
     [
      "2026-12-19T12:45:27.767331+09:00",
      "줄어 43만달러어치가 Rowe 토큰 A주 Price 앤트로픽"
+    ],
+    [
+     "2026-12-19T12:55:27.188016+09:00",
+     "양자보안 다비오 급등 바이오주 강세 상장 첫날"
     ]
    ],
    "seen_urls": [
-    "https://www.news1.kr/economy/employment-labor/6391062",
     "https://www.yna.co.kr/view/AKR20261217174000530?input=1195m",
     "https://www.koreajoongangdaily.com/bilingual-news/taxpayerfunded-ai-must-remain-politically-neutral/13029692",
     "https://www.lcnews.co.kr/news/articleView.html?idxno=213319",
@@ -1904,10 +1907,10 @@
     "https://www.g-enews.com/view.php?ud=2026121912265984632bd56fbc3c_1",
     "https://news.mtn.co.kr/article/2026121912340187537",
     "http://www.kjdaily.com/article.php?aid=1797651695695820276",
-    "https://www.tokenpost.kr/news/blockchain/457615"
+    "https://www.tokenpost.kr/news/blockchain/457615",
+    "http://www.kjdaily.com/article.php?aid=1797651824695821276"
    ],
    "seen_titles": [
-    "[특징주]삼성전자·SK하이닉스동반상승…美반도체주강세영향",
     "코스피,개인순매수에5,160선강보합…삼성전자↓·SK하이닉스↑",
     "청년일경험4만2000명지원,최대6개월인턴신설",
     "마이크론역대급실적에도외인'팔자'…코스피1%대상승세[시황]",
@@ -3406,10 +3409,11 @@
     "알루코·포스코퓨처엠계약액1.7조감소…K배터리장기수주리스크",
     "지분절반매각SK인천석유화학…주주변경에신용등급하향검토",
     "SK하이닉스거래대금53%↑…삼성전자와합산8조원",
-    "[로빈후드온체인]앤트로픽A주토큰43만달러어치가줄어...T.RowePrice..."
+    "[로빈후드온체인]앤트로픽A주토큰43만달러어치가줄어...T.RowePrice...",
+    "다비오상장첫날180%급등…양자보안·바이오주강세"
    ],
    "initialized": true,
-   "last_run": "2026-12-19T12:50:49.328807+09:00"
+   "last_run": "2026-12-19T12:55:27.188016+09:00"
   }
  },
  "press_names": {
