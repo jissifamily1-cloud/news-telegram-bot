@@ -4,14 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-19T06:00:49.864939+09:00",
-     "일이 퇴근까지 삼전닉스 복지 없다 들여다보니"
-    ],
-    [
-     "2026-12-19T06:00:49.864939+09:00",
-     "펀더멘털이 시장에서 ETF 퀄리티 중요해진 투자 찾는"
-    ],
-    [
      "2026-12-19T06:05:28.069885+09:00",
      "코스피 외국인 PCE 물가 지킨 9조 5000선 매도에도"
     ],
@@ -434,11 +426,17 @@
     [
      "2026-12-19T11:50:31.669835+09:00",
      "D램 법원 미국 SK하이닉스 아직 사실확인 소송 기각 거부 2건"
+    ],
+    [
+     "2026-12-19T12:01:01.621344+09:00",
+     "썼나 어디에 LG의 투자 지도 삼성"
+    ],
+    [
+     "2026-12-19T12:01:01.621344+09:00",
+     "키즈폰 이통3사 크리스마스까지 신학기 넘어 경쟁 앞당겼다"
     ]
    ],
    "seen_urls": [
-    "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612180035&t=NN",
-    "http://www.hansbiz.co.kr/news/articleView.html?idxno=895900",
     "https://www.sedaily.com/article/20128301",
     "https://www.cstimes.com/news/articleView.html?idxno=732518",
     "https://www.widedaily.com/news/articleView.html?idxno=306635",
@@ -1936,11 +1934,11 @@
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515973",
     "https://www.segye.com/newsView/20261219504029?OutUrl=naver",
     "https://www.g-enews.com/view.php?ud=202612191144567163fbbec65dfb_1",
-    "https://www.cbci.co.kr/news/articleView.html?idxno=637666"
+    "https://www.cbci.co.kr/news/articleView.html?idxno=637666",
+    "https://it.chosun.com/news/articleView.html?idxno=3000000003760",
+    "http://www.inews24.com/view/2039244"
    ],
    "seen_titles": [
-    "[특징주]삼성전자·SK하이닉스,美반도체주급등에도..소폭'상승'",
-    "“AI가뚫었다”우리은행1만4000건유출…금융권해킹8곳확산",
     "미국발반도체훈풍에도코스피보합권등락…마이크론시간외급락여...",
     "‘7만전자’예상한이주완“고점회복30년걸릴수도”",
     "외국인,코스피서10거래일연속13조원매도…반도체덜고2차전지·바...",
@@ -3438,10 +3436,12 @@
     "미국은행권보안투자확대…사이버보안관련주날개달았다",
     "[속보]민주“‘모두의AI’,진보와보수가르는도구아냐…국민눈...",
     "미국법원기각거부...SK하이닉스D램소송2건,아직‘사실확인’단...",
-    "전고체배터리주약세…삼성SDI1%가까이내림,SK이노베이션1%대상승"
+    "전고체배터리주약세…삼성SDI1%가까이내림,SK이노베이션1%대상승",
+    "[아듀2026]삼성·SK·LG의AI투자지도…어디에돈썼나",
+    "신학기넘어크리스마스까지…이통3사,키즈폰경쟁앞당겼다"
    ],
    "initialized": true,
-   "last_run": "2026-12-19T11:55:26.591633+09:00"
+   "last_run": "2026-12-19T12:01:01.621344+09:00"
   }
  },
  "press_names": {
