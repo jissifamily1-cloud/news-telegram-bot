@@ -4,18 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-19T09:40:32.475362+09:00",
-     "HD현대에너지솔루션 신재생에너지주 혼조 약세 상승 코미코"
-    ],
-    [
-     "2026-12-19T09:40:32.475362+09:00",
-     "4년 최고등급 공정거래 평가 자율준수 연속"
-    ],
-    [
-     "2026-12-19T09:45:31.083681+09:00",
-     "무역흑자 트럼프가 미치나 대미투자에 콕집은 관세 대미 영향"
-    ],
-    [
      "2026-12-19T09:50:31.991524+09:00",
      "김민재 완파 선발 연패 뮌헨 탈출 복귀 브레멘"
     ],
@@ -294,10 +282,13 @@
     [
      "2026-12-19T15:40:30.305868+09:00",
      "뒤집어야 했던 4Q 롱은 코트에 없었다"
+    ],
+    [
+     "2026-12-19T15:45:38.725636+09:00",
+     "연말 반등하는데 롤러코스터 산타랠 증시 코스피"
     ]
    ],
    "seen_urls": [
-    "https://www.ziksir.com/news/articleView.html?idxno=157528",
     "https://www.news2day.co.kr/article/20261218500067",
     "http://www.seouleconews.com/news/articleView.html?idxno=95745",
     "https://www.ajunews.com/view/20261218100516277",
@@ -1796,10 +1787,10 @@
     "https://www.koreatimes.co.kr/path/A2026121914410000063",
     "https://weekly.chosun.com/news/articleView.html?idxno=60893",
     "https://basketkorea.com/news/newsview.php?ncode=1065594845250259",
-    "https://basketkorea.com/news/newsview.php?ncode=1065594957975951"
+    "https://basketkorea.com/news/newsview.php?ncode=1065594957975951",
+    "https://www.ekn.kr/web/view.php?key=20261219027145669"
    ],
    "seen_titles": [
-    "[건설업계동향]삼성물산ㆍDL이앤씨ㆍSK에코플랜트(12.18)",
     "블룸에너지대박SKSPE,성진종합전기에550억베팅",
     "비만약부터ADC까지…'빅딜'노리는K바이오,샌프란시스코집결",
     "삼전닉스7조원팔아치운외국인…삼성SDI는왜샀을까[stock&톡]",
@@ -3298,10 +3289,11 @@
     "TrumppressesKoreaformorechipinvestmenttonarrowUStradedeficit",
     "李대통령\"핵잠협의속도내달라\"…트럼프는무역적자·방위비압박",
     "[BK리뷰]‘외국선수와국내선수의시너지’현대모비스,KCC격파…...",
-    "뒤집어야했던4Q,숀롱은코트에없었다"
+    "뒤집어야했던4Q,숀롱은코트에없었다",
+    "[이슈+]美·日증시반등하는데코스피‘롤러코스터’…연말‘산타랠..."
    ],
    "initialized": true,
-   "last_run": "2026-12-19T15:40:30.305868+09:00"
+   "last_run": "2026-12-19T15:45:38.725636+09:00"
   }
  },
  "press_names": {
