@@ -4,14 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-19T08:35:47.185167+09:00",
-     "달러 채권 월가 주식 산타랠리로 기우는"
-    ],
-    [
-     "2026-12-19T08:35:47.185167+09:00",
-     "종가보다 SK하이닉스 웃돈 정규장"
-    ],
-    [
      "2026-12-19T08:45:34.182143+09:00",
      "방송 송년 SBS 무대 등과 양희은 28일 거미 성시경"
     ],
@@ -317,7 +309,6 @@
     ]
    ],
    "seen_urls": [
-    "https://it.chosun.com/news/articleView.html?idxno=3000000003699",
     "https://www.ziksir.com/news/articleView.html?idxno=157514",
     "https://www.job-post.co.kr/news/articleView.html?idxno=246280",
     "https://view.asiae.co.kr/article/2026121810153164649",
@@ -1816,10 +1807,10 @@
     "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044622",
     "https://m.sports.naver.com/basketball/article/065/0000306432",
     "https://www.etnews.com/20261218000457",
-    "https://www.dailian.co.kr/news/view/1729424/?sc=Naver"
+    "https://www.dailian.co.kr/news/view/1729424/?sc=Naver",
+    "http://www.ftoday.co.kr/news/articleView.html?idxno=372440"
    ],
    "seen_titles": [
-    "“삼성전자23만원vs60만원”…국내외증권사목표주가2.6배차이",
     "정부,내년청년4만2천명일경험지원…최대6개월인턴신설",
     "마이크론,사상최대실적에도정점논란..시간외주가4.6%하락",
     "노동부,'청년일자리'3조5천억원편성…4만2천명실무기회",
@@ -3318,10 +3309,11 @@
     "\"물만내주는여주는없다\"…삭발·수상시위로들끓는남한강",
     "[웜업터뷰]'2위까지바라본다'전희철감독\"알바노와해먼즈에게더...",
     "日반도체,확장서'속도조절'로…히로시마팹채용절반으로축소",
-    "전국주유소기름값31주째하락…서울휘발유5주연속1800원대"
+    "전국주유소기름값31주째하락…서울휘발유5주연속1800원대",
+    "전국주유소기름값31주연속하락…휘발유평균L당1,833.5원"
    ],
    "initialized": true,
-   "last_run": "2026-12-19T14:35:42.874841+09:00"
+   "last_run": "2026-12-19T14:40:31.529612+09:00"
   }
  },
  "press_names": {
