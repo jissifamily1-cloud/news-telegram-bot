@@ -350,10 +350,13 @@
     [
      "2026-12-19T09:25:37.193414+09:00",
      "찍었나 반도체 엔비디아 주가 바닥 투심 회복 AMD"
+    ],
+    [
+     "2026-12-19T09:35:28.972980+09:00",
+     "민주당 모두의 나경원 대신해 선거운동"
     ]
    ],
    "seen_urls": [
-    "https://www.mediapen.com/news/view/1145093",
     "https://www.viva100.com/article/20261218500084",
     "https://news.tf.co.kr/read/economy/2402698.htm",
     "https://www.newspim.com/news/view/20261218000258",
@@ -1852,10 +1855,10 @@
     "https://www.g-enews.com/view.php?ud=202612190912502813906806b77b_1",
     "https://www.mediapen.com/news/view/1145936",
     "https://www.segye.com/newsView/20261219503114?OutUrl=naver",
-    "http://www.hansbiz.co.kr/news/articleView.html?idxno=896263"
+    "http://www.hansbiz.co.kr/news/articleView.html?idxno=896263",
+    "https://www.munhwa.com/article/11639877"
    ],
    "seen_titles": [
-    "올랐다내렸다다시반등…삼성전자·SK하이닉스,결국웃을까[핫스탁]",
     "코스피,하락출발뒤5170선까지반등…코스닥은750선회복",
     "SK에코플랜트,공정거래자율준수평가4년연속‘AAA’",
     "13조던진외국인,반도체팔고2차전지·바이오·손보주담았다",
@@ -3354,10 +3357,11 @@
     "[김대호진단]낸드플래시빨간불...마이크론주가하락의비밀",
     "[김이코의시장분석]엔비디아·AMD주가회복...반도체투심바닥찍었나",
     "주유소기름값31주째하락…국제유가도하락세",
-    "7개월넘게떨어진기름값…휘발유1700원대진입할까"
+    "7개월넘게떨어진기름값…휘발유1700원대진입할까",
+    "나경원“민주당선거운동대신해줄‘모두의AI’”"
    ],
    "initialized": true,
-   "last_run": "2026-12-19T09:30:38.625866+09:00"
+   "last_run": "2026-12-19T09:35:28.972980+09:00"
   }
  },
  "press_names": {
