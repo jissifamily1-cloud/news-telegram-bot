@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-19T09:35:28.972980+09:00",
-     "민주당 모두의 나경원 대신해 선거운동"
-    ],
-    [
      "2026-12-19T09:40:32.475362+09:00",
      "HD현대에너지솔루션 신재생에너지주 혼조 약세 상승 코미코"
     ],
@@ -294,12 +290,13 @@
     [
      "2026-12-19T15:35:27.768396+09:00",
      "Korea for trade deficit chip investment narrow more to Trump US presses"
+    ],
+    [
+     "2026-12-19T15:40:30.305868+09:00",
+     "뒤집어야 했던 4Q 롱은 코트에 없었다"
     ]
    ],
    "seen_urls": [
-    "https://www.newsway.co.kr/news/view?ud=2026121809581594331",
-    "https://www.polinews.co.kr/news/articleView.html?idxno=751081",
-    "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8742480",
     "https://www.ziksir.com/news/articleView.html?idxno=157528",
     "https://www.news2day.co.kr/article/20261218500067",
     "http://www.seouleconews.com/news/articleView.html?idxno=95745",
@@ -1796,12 +1793,12 @@
     "https://www.webeconomy.co.kr/news/articleView.html?idxno=2422801",
     "https://www.insight.co.kr/news/586793",
     "https://www.mt.co.kr/politics/2026/12/19/2026121915051577512",
-    "https://www.koreatimes.co.kr/path/A2026121914410000063"
+    "https://www.koreatimes.co.kr/path/A2026121914410000063",
+    "https://weekly.chosun.com/news/articleView.html?idxno=60893",
+    "https://basketkorea.com/news/newsview.php?ncode=1065594845250259",
+    "https://basketkorea.com/news/newsview.php?ncode=1065594957975951"
    ],
    "seen_titles": [
-    "이원일'맛도사스페셜'24일컴백…넉살·전희철부녀출연",
-    "[위클리오늘]산업일반소식_SK이노베이션,KCC(12.18)",
-    "삼성물산패션,홍성봉상무영입",
     "[건설업계동향]삼성물산ㆍDL이앤씨ㆍSK에코플랜트(12.18)",
     "블룸에너지대박SKSPE,성진종합전기에550억베팅",
     "비만약부터ADC까지…'빅딜'노리는K바이오,샌프란시스코집결",
@@ -3298,10 +3295,13 @@
     "[ESG]SK그룹,31년째김장나눔…에쓰오일,서울역구도일트리운영",
     "야구장에서사라졌던SSG치어리더강지은...같은팀투수와열애중이...",
     "트럼프무역적자압박,왜?…靑\"투자·에너지·반도체로대처\"",
-    "TrumppressesKoreaformorechipinvestmenttonarrowUStradedeficit"
+    "TrumppressesKoreaformorechipinvestmenttonarrowUStradedeficit",
+    "李대통령\"핵잠협의속도내달라\"…트럼프는무역적자·방위비압박",
+    "[BK리뷰]‘외국선수와국내선수의시너지’현대모비스,KCC격파…...",
+    "뒤집어야했던4Q,숀롱은코트에없었다"
    ],
    "initialized": true,
-   "last_run": "2026-12-19T15:35:27.768396+09:00"
+   "last_run": "2026-12-19T15:40:30.305868+09:00"
   }
  },
  "press_names": {
