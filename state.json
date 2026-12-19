@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-19T22:00:54.864539+09:00",
-     "광주 정치인 그리고 아시아나 전남 반도체 이철승"
-    ],
-    [
      "2026-12-19T22:05:38.980520+09:00",
      "예산은 이용 내년 나눈다 GPU 따라 모두의 성적표 실적 사흘 출시"
     ],
@@ -78,11 +74,17 @@
     [
      "2026-12-20T03:35:25.690406+09:00",
      "3사는 반고체 로봇으로 차별화 기존 양산차 설비 출시 잇단 국내"
+    ],
+    [
+     "2026-12-20T04:05:25.899791+09:00",
+     "주목 5200선 삼성물산 코스피 네이버 시도 안착"
+    ],
+    [
+     "2026-12-20T04:05:25.899791+09:00",
+     "역대급 전북 해결 가지 연봉에 벤투 데려온 돈으로"
     ]
    ],
    "seen_urls": [
-    "https://www.mt.co.kr/economy/2026/12/18/2026121810584387944",
-    "https://www.koreatimes.co.kr/path/A2026121717060001822",
     "http://www.00news.co.kr/news/articleView.html?idxno=108951",
     "https://www.businessplus.kr/news/articleView.html?idxno=121705",
     "https://www.wsobi.com/news/articleView.html?idxno=400641",
@@ -1580,11 +1582,11 @@
     "https://www.hani.co.kr/arti/politics/bluehouse/1292751.html",
     "https://news.einfomax.co.kr/news/articleView.html?idxno=4450477",
     "https://zdnet.co.kr/view/?no=20261220024538",
-    "https://www.g-enews.com/view.php?ud=2026121920205419352bd56fbc3c_1"
+    "https://www.g-enews.com/view.php?ud=2026121920205419352bd56fbc3c_1",
+    "https://www.pointdaily.co.kr/news/articleView.html?idxno=330574",
+    "https://weekly.chosun.com/news/articleView.html?idxno=60853"
    ],
    "seen_titles": [
-    "주택경기한파에…건설사,AIDC수주로활로찾는다",
-    "최태원의EPC구상,민관협력으로구체화…SK하이닉스-기획예산처맞손",
     "기획예산처,탄소제거산업육성위해SK하이닉스와업무협약체결",
     "SK하이닉스·기획예산처,최태원표탄소감축보상모델도입나선다",
     "반도체판'미국을다시위대하게'…바빠진월가",
@@ -3082,10 +3084,12 @@
     "핵잠·전작권‘속도’공감했지만,트럼프,‘무역적자’새청구서내...",
     "수출로번달러,투자로나가는달러…마러라고이후'환율방정식'",
     "원익머트리얼즈,SK하이닉스와EUV주석박막특허공동출원",
-    "中반고체양산차잇단출시,국내3사는기존설비·로봇으로차별화"
+    "中반고체양산차잇단출시,국내3사는기존설비·로봇으로차별화",
+    "[증시UP&DOWN]코스피5200선안착시도…삼성물산·네이버등주목",
+    "역대급연봉에벤투데려온전북,돈으로해결못할한가지"
    ],
    "initialized": true,
-   "last_run": "2026-12-20T04:00:44.235535+09:00"
+   "last_run": "2026-12-20T04:05:25.899791+09:00"
   }
  },
  "press_names": {
