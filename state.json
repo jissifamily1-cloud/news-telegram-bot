@@ -350,19 +350,17 @@
     [
      "2026-12-20T09:10:35.244060+09:00",
      "밖으로 네이버 향하는 가능성은 수익모델"
+    ],
+    [
+     "2026-12-20T09:15:28.335490+09:00",
+     "경제팀 vs 격화에 대결 베센트 러트닉 세기의 긴장 갈등"
+    ],
+    [
+     "2026-12-20T09:15:28.335490+09:00",
+     "반등 모멘텀 백화점 늦깎이 찾나 추위에 한파가 온다"
     ]
    ],
    "seen_urls": [
-    "https://www.newsworks.co.kr/news/articleView.html?idxno=907298",
-    "https://www.koreajoongangdaily.com/world/washingtons-battery-import-probe-may-compel-korean-companies-to-shift-more-production-to-us/13029853",
-    "https://www.fnnews.com/news/202612181352051851",
-    "https://www.koreaittimes.com/news/articleView.html?idxno=160321",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008899560&plink=ORI&cooper=NAVER",
-    "https://www.donga.com/news/Economy/article/all/20261218/135225394/1",
-    "https://www.gokorea.kr/news/articleView.html?idxno=889713",
-    "https://www.newstopkorea.com/ko-kr/articles/49821",
-    "https://biz.heraldcorp.com/article/10974052",
-    "http://www.smedaily.co.kr/news/articleView.html?idxno=367739",
     "https://www.mediapen.com/news/view/1145777",
     "https://www.newsis.com/view/NISX20261218_0003914831",
     "https://www.boannews.com/news/articleView.html?idxno=148081",
@@ -1852,18 +1850,19 @@
     "https://www.newsis.com/view/NISX20261218_0003915704",
     "https://www.e-science.co.kr/news/articleView.html?idxno=142679",
     "https://www.seoulfn.com/news/articleView.html?idxno=646191",
-    "https://www.bloter.net/news/articleView.html?idxno=681891"
+    "https://www.bloter.net/news/articleView.html?idxno=681891",
+    "https://sports.donga.com/region/article/all/20261220/135230654/1",
+    "https://www.asiaa.co.kr/news/articleView.html?idxno=276844",
+    "https://daily.hankooki.com/news/articleView.html?idxno=1437134",
+    "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096891",
+    "https://www.jasm.co.kr/news/view/328627/?sc=Naver",
+    "https://www.financialpost.co.kr/news/articleView.html?idxno=307698",
+    "https://www.pointdaily.co.kr/news/articleView.html?idxno=330633",
+    "https://www.press9.kr/news/articleView.html?idxno=90528",
+    "https://biz.newdaily.co.kr/site/data/html/2026/12/20/2026122050015.html",
+    "https://www.newsis.com/view/NISX20261218_0003915230"
    ],
    "seen_titles": [
-    "NCAI·과기정통부\"에이전틱AI첫해,현장연결기반다졌다\"",
-    "Washington’sbatteryimportprobemaycompelKoreancompaniestoshif",
-    "구글,오픈AI·앤트로픽앞선'최상위보안AI'티타늄발표...참여사9곳...",
-    "SK하이닉스,정부와탄소제거산업육성나선다…기후테크초기시장창...",
-    "코스피,미증시급등에도보합권…외국인11거래일째'팔자'",
-    "용인첫클린룸앞두고…SK하이닉스,방류수‘안성고삼저수지우회’...",
-    "SK에코플랜트,공정거래자율준수평가4년연속'AAA'…공정위도입후...",
-    "SK하이닉스,최태원제안‘EPC’로기후테크판로지원",
-    "탄소제거기술에20억내건정부·SK하이닉스…미래실적선구매추진",
     "최태원의'EPC구상'2년만에첫결실",
     "마이크론역대급실적에도주가하락…반도체주고점론힘받나",
     "SK하이닉스,용인클러스터방류수관리강화…안성에'수생태계연구센...",
@@ -3354,10 +3353,19 @@
     "우리은행,국내최대'해남태양광'사업…5819억금융주선",
     "우리은행,해남태양광으로SK하이닉스RE100지원…반도체·재생에너지...",
     "[연말기획/반도체호황의몫①]파업문턱넘긴삼성,왜다시성과급...",
-    "[네이버버드]네이버밖으로향하는AI…새수익모델가능성은"
+    "[네이버버드]네이버밖으로향하는AI…새수익모델가능성은",
+    "안성시SK방류수갈등,추가협약으로해법찾았나?…‘남은과제는’...",
+    "반도체독주끝나나...2027년증시,전력·방산·코스닥순환매주목",
+    "우리은행,국내최대해남태양광사업에5819억원금융주선",
+    "우리은행,국내최대해남태양광5819억금융주선",
+    "우리은행,국내최대'해남태양광'금융주선…5819억규모",
+    "우리은행,해남태양광발전사업지원…생산적금융확대",
+    "우리은행,해남태양광5819억원금융주선",
+    "'베센트vs러트닉'세기의대결…美경제팀갈등격화에韓도긴장",
+    "\"한파가온다\"…늦깎이추위에백화점株반등모멘텀찾나"
    ],
    "initialized": true,
-   "last_run": "2026-12-20T09:10:35.244060+09:00"
+   "last_run": "2026-12-20T09:15:28.335490+09:00"
   }
  },
  "press_names": {
