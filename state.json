@@ -526,12 +526,21 @@
     [
      "2026-12-20T20:05:25.519859+09:00",
      "선두 꺾고 정관장과 삼성 KT 5경기 탈출 5연패"
+    ],
+    [
+     "2026-12-20T20:15:29.912627+09:00",
+     "초읽기 직접 노태우 공소청 사건 비자금 종료 30일 수사 홈플러스"
+    ],
+    [
+     "2026-12-20T20:15:29.912627+09:00",
+     "내년 가격 내년엔 D램 비싸진다 상승률 전망"
+    ],
+    [
+     "2026-12-20T20:15:29.912627+09:00",
+     "무역적자 트럼프 6차례나 선물보따리 안찬 언급 대미투자"
     ]
    ],
    "seen_urls": [
-    "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8742741",
-    "https://www.industrynews.co.kr/news/articleView.html?idxno=91831",
-    "https://www.jemin.com/news/articleView.html?idxno=852882",
     "https://ccn.hcn.co.kr/user/news/BD_newsView.do?news_category=01&story_id=NS2026121800041&story_seq=0&soCode=114&socttSn=NS2026121800041&socttSeq=0",
     "https://www.g-enews.com/view.php?ud=20261218162354147783d402397f_1",
     "http://www.beyondpost.co.kr/view.php?ud=202612181612452467be44c0aacd_30",
@@ -2028,12 +2037,12 @@
     "http://www.rookie.co.kr/news/articleView.html?idxno=132854",
     "https://www.hankyung.com/article/2026121892736",
     "https://www.gukjenews.com/news/articleView.html?idxno=3787756",
-    "https://www.segye.com/newsView/20261220508306?OutUrl=naver"
+    "https://www.segye.com/newsView/20261220508306?OutUrl=naver",
+    "https://www.hani.co.kr/arti/society/society_general/1292858.html",
+    "https://www.wikitree.co.kr/articles/1184837",
+    "https://www.hani.co.kr/arti/economy/economy_general/1292856.html"
    ],
    "seen_titles": [
-    "신용한지사,반도체클러스터유치본격화...\"충북은대한민국최고수...",
-    "‘모두의AI’하루이용자,200만명돌파…활성이용자는63만명",
-    "SK하이닉스,용인클러스터'방류수해법'매듭…내년2월첫클린룸가...",
     "코스피,외국인6,043억원매도에5,150선마감…반도체혼조·자동차강...",
     "\"전주기에물류망까지\"...충북,반도체클러스터'승부수'",
     "주요건설사,공정위CP평가서우수등급…SK에코플랜트4년연속'AAA'",
@@ -3530,10 +3539,13 @@
     "3쿼터부터시작된'판정에대한불만'그리고결국터져버린사고…오...",
     "외인5.7조던져도버틴코스피…개미반도체팔고로봇주에베팅[한경...",
     "삼성,KT꺾고5연패탈출…선두정관장과0.5경기차",
-    "외국인2026년230조던질때코스피자사주로버텨"
+    "외국인2026년230조던질때코스피자사주로버텨",
+    "공소청직접수사‘30일종료’초읽기…홈플러스·노태우비자금사건...",
+    "내년엔더비싸진다?…내년D램가격상승률40.9%전망",
+    "대미투자‘선물보따리’성안찬트럼프…“무역적자”6차례나언급"
    ],
    "initialized": true,
-   "last_run": "2026-12-20T20:10:31.837078+09:00"
+   "last_run": "2026-12-20T20:15:29.912627+09:00"
   }
  },
  "press_names": {
