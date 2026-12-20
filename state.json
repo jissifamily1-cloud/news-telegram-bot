@@ -577,9 +577,6 @@
     ]
    ],
    "seen_urls": [
-    "https://www.womentimes.co.kr/news/articleView.html?idxno=108967",
-    "https://daily.hankooki.com/news/articleView.html?idxno=1437105",
-    "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087659",
     "http://www.thevaluenews.co.kr/news/view.php?idx=204570",
     "https://www.thebigdata.co.kr/view.php?ud=202612181358363950d0a8833aad_23",
     "https://www.niceeconomy.co.kr/news/articleView.html?idxno=92415",
@@ -2076,12 +2073,12 @@
     "https://www.starnewskorea.com/sports/2026/12/20/2026122016162183055",
     "https://biz.heraldcorp.com/article/10974353",
     "https://www.sedaily.com/article/20128888",
-    "https://www.greened.kr/news/articleView.html?idxno=358026"
+    "https://www.greened.kr/news/articleView.html?idxno=358026",
+    "https://www.starnewskorea.com/sports/2026/12/20/2026122016433197428",
+    "https://www.mk.co.kr/article/12238631",
+    "https://www.newsis.com/view/NISX20261220_0003916473"
    ],
    "seen_titles": [
-    "SK네트웍스,FSKL&S1280억원에인수…AI물류사업키운다",
-    "SK그룹,31년째사랑담뿍담은김장나눠...김치2만4000포기취약층전...",
-    "SK네트웍스,FSKL&S지분100%1280억원에인수",
     "코스피5150선보합권마감…현대차2.83%급등",
     "[건설레이더]IPARK현대산업개발·SK에코플랜트·삼성물산,준법·수주...",
     "SK에코플랜트,공정거래자율준수평가4년연속'AAA'...11월관심도30...",
@@ -3578,10 +3575,13 @@
     "[포토]'지금은슈팅이아니지!'워니",
     "마이크론호실적에살아난반도체株…산타랠리,韓수출·美물가에달...",
     "의대도반도체과도아닌데“경쟁률무려120대1”…수험생들몰려간...",
-    "[단독]SK동박특허소송에뛰어든테슬라…유럽법원서무슨일이"
+    "[단독]SK동박특허소송에뛰어든테슬라…유럽법원서무슨일이",
+    "[포토]'이건들어간다!'안영준",
+    "[매일경제TV]코스피5000공방…산타랠리올까",
+    "SSG서방출된잠수함투수박종훈,호주멜버른입단"
    ],
    "initialized": true,
-   "last_run": "2026-12-20T16:45:30.354838+09:00"
+   "last_run": "2026-12-20T16:50:29.971192+09:00"
   }
  },
  "press_names": {
