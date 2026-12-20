@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-20T12:00:41.400039+09:00",
-     "자본시장조사단 부친상 검사 파견 금융위원회 정성두씨"
-    ],
-    [
      "2026-12-20T12:05:27.142895+09:00",
      "지분 인수 관심도 회사 SK네트웍스 1280억원에 11월 FSK"
     ],
@@ -630,16 +626,17 @@
     [
      "2026-12-20T18:00:40.854545+09:00",
      "성산소방서 SK테크노파크 겨울철 안전행보 방문"
+    ],
+    [
+     "2026-12-20T18:05:26.532527+09:00",
+     "순매도 수급 외면 3대 SK하이닉스 모두 5조 주체"
+    ],
+    [
+     "2026-12-20T18:05:26.532527+09:00",
+     "테라헤르츠 HBM 미세결함 잡는 뜬다"
     ]
    ],
    "seen_urls": [
-    "https://www.hankyung.com/article/202612189213i",
-    "https://www.ziksir.com/news/articleView.html?idxno=157615",
-    "http://www.joseilbo.com/news/news_read.php?uid=582182&class=1",
-    "https://www.joongangenews.com/news/articleView.html?idxno=572174",
-    "https://www.yna.co.kr/view/AKR20261218124951008?input=1195m",
-    "https://www.thelec.kr/news/articleView.html?idxno=67048",
-    "https://www.edaily.co.kr/News/Read?newsId=03466966645679832&mediaCodeNo=257",
     "https://www.namdonews.com/news/articleView.html?idxno=932719",
     "https://www.koreatimes.co.kr/path/A2026121815080005481",
     "https://www.kpinews.kr/newsView/1065595489505910",
@@ -2132,16 +2129,16 @@
     "https://www.asiatoday.co.kr/kn/view.php?key=20261220010008141",
     "https://www.joongang.co.kr/article/25489178",
     "http://www.gndomin.com/news/articleView.html?idxno=501785",
-    "http://www.gndomin.com/news/articleView.html?idxno=501767"
+    "http://www.gndomin.com/news/articleView.html?idxno=501767",
+    "https://www.starnewskorea.com/sports/2026/12/20/2026122018024647787",
+    "https://www.starnewskorea.com/sports/2026/12/20/2026122018013582225",
+    "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553799889",
+    "https://www.ajunews.com/view/20261220150915303",
+    "https://www.ccdn.co.kr/news/articleView.html?idxno=1118821",
+    "https://www.etoday.co.kr/news/view/2662834",
+    "https://www.hankyung.com/article/2026122012561"
    ],
    "seen_titles": [
-    "SK네트웍스,FSKL&S지분100%인수…AI물류사업키운다",
-    "SK렌터카,제주렌터카2900대에‘세스코카케어’적용",
-    "SK네트웍스,FSKL&S지분전량인수결정…반도체·이차전지물류사업...",
-    "기획처-하이닉스,탄소제거산업육성'맞손'",
-    "'모두의AI'출시사흘간하루평균203만명접속...활성이용자는63만...",
-    "코스피,보합권등락하다0.06%↓…사흘만에하락마감(종합)",
-    "졸업전부터모셔간다…보안전공생,취업난에도'행복한비명'",
     "삼성180조美투자승부수…SK하이닉스도고객곁으로가나",
     "호남반도체국가산단명칭공모대상'한반도체인밸리'",
     "KOSPIfailstorideWallStreetrallyasforeignsellingpersists",
@@ -3634,10 +3631,17 @@
     "[여의대로]'오도된낙관론'심어주는한은의내년경제전망",
     "모두의AI예견된실망…닮은꼴서비스에성급출시[팩플]",
     "기고-기업유치도중요하지만,근로자와가족이머무는고성을만들어야",
-    "성산소방서SK테크노파크겨울철안전행보방문"
+    "성산소방서SK테크노파크겨울철안전행보방문",
+    "[포토]'아..놓쳤다'김낙현",
+    "[포토]'아..잡고싶다'",
+    "[오피셜]'빠르면26일첫등판'65억잠수함,호주에서재기모색한다…...",
+    "[한미정상회담]美'다음청구서'는D램공장?…삼성·SK,내달USTR공청...",
+    "SK하이닉스,기후테크기업성장돕는다",
+    "[주간수급리포트]3대수급주체모두외면…SK하이닉스2.5조순매도",
+    "HBM미세결함잡는'테라헤르츠'가뜬다"
    ],
    "initialized": true,
-   "last_run": "2026-12-20T18:00:40.854545+09:00"
+   "last_run": "2026-12-20T18:05:26.532527+09:00"
   }
  },
  "press_names": {
