@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-20T21:55:36.975327+09:00",
-     "포기의 기부 움츠러든 김치 무게"
-    ],
-    [
      "2026-12-20T22:15:41.341135+09:00",
      "5819억원 주도 태양광 해남 생산적 금융 우리은행 발전"
     ],
@@ -174,10 +170,13 @@
     [
      "2026-12-21T03:55:22.404869+09:00",
      "도전 300m 태권도 장타 4단의 윤경식의"
+    ],
+    [
+     "2026-12-21T04:00:58.933336+09:00",
+     "담거나 용량 쌓거나 낸드플래시 전쟁"
     ]
    ],
    "seen_urls": [
-    "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612181643067480002",
     "http://www.finomy.com/news/articleView.html?idxno=270499",
     "http://www.finomy.com/news/articleView.html?idxno=270495",
     "https://www.mk.co.kr/article/12237902",
@@ -1676,10 +1675,10 @@
     "https://basketkorea.com/news/newsview.php?ncode=1065547237360447",
     "https://www.g-enews.com/view.php?ud=202612201712493799fbbec65dfb_1",
     "https://www.farminsight.net/news/articleView.html?idxno=17404",
-    "http://www.hansbiz.co.kr/news/articleView.html?idxno=896385"
+    "http://www.hansbiz.co.kr/news/articleView.html?idxno=896385",
+    "https://www.mt.co.kr/industry/2026/12/21/2026122019265890095"
    ],
    "seen_titles": [
-    "[마켓24시]이브이첨단소재,폐자석서고순도희토류재생기술검증外",
     "모두의AI’출시사흘간하루평균203만명접속",
     "SK네트웍스,FSKL&S1280억원에인수···AI물류키운다",
     "[증시in&put]코스피,외인매도에5150선약보합마감",
@@ -3178,10 +3177,11 @@
     "주전대거이탈한‘3연패’정관장,불안한선두유지",
     "[기획연재]메모리호황의수명을묻다①최대이익낸SK하이닉스,주...",
     "[현장탐방]50여년간굴뚝이멈추지않았기에,우리논밭은멈추지않...",
-    "[2027주목,이선수]태권도4단의300m장타…윤경식의도전"
+    "[2027주목,이선수]태권도4단의300m장타…윤경식의도전",
+    "더쌓거나,더담거나…낸드플래시'용량전쟁'"
    ],
    "initialized": true,
-   "last_run": "2026-12-21T03:55:22.404869+09:00"
+   "last_run": "2026-12-21T04:00:58.933336+09:00"
   }
  },
  "press_names": {
