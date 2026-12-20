@@ -4,14 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-20T08:40:29.261883+09:00",
-     "웹스 머니무브 거래정지 투가경고 예고 에이엘로봇 래블업"
-    ],
-    [
-     "2026-12-20T08:40:29.261883+09:00",
-     "중인 한국가스공사 정관장 연승 연패"
-    ],
-    [
      "2026-12-20T08:45:33.737900+09:00",
      "자사주가 떠받치고 팔까 계속 내년에도 외국인은"
     ],
@@ -534,12 +526,17 @@
     [
      "2026-12-20T14:35:44.462582+09:00",
      "물가 촉각 미국 코스피 연말 한국 수출 반등 모색하는"
+    ],
+    [
+     "2026-12-20T14:40:29.939535+09:00",
+     "내년 비중확대 수주 제시 ESS 2차전지 의견 하나증권 걷혔지만 우려"
+    ],
+    [
+     "2026-12-20T14:40:29.939535+09:00",
+     "신성 지역 데이터센터산업"
     ]
    ],
    "seen_urls": [
-    "https://www.datanet.co.kr/news/articleView.html?idxno=301447",
-    "https://www.newsworker.co.kr/news/articleView.html?idxno=520622",
-    "https://www.asiaa.co.kr/news/articleView.html?idxno=276847",
     "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308410",
     "https://www.topdaily.kr/articles/113539",
     "https://www.asiatime.co.kr/article/20261218500300",
@@ -2036,12 +2033,12 @@
     "https://www.inews365.com/news/article.html?no=948624",
     "https://news.tf.co.kr/read/economy/2403303.htm",
     "https://www.m-i.kr/news/articleView.html?idxno=2033159",
-    "https://www.mt.co.kr/stock/2026/12/20/2026122014143354555"
+    "https://www.mt.co.kr/stock/2026/12/20/2026122014143354555",
+    "https://www.the-today.com/news/articleView.html?idxno=95447",
+    "http://www.kdfnews.com/news/articleView.html?idxno=192521",
+    "https://www.etnews.com/20261218000333"
    ],
    "seen_titles": [
-    "[뉴스워커_SK에코플랜트]공정거래자율준수평가4년연속'AAA'…제도...",
-    "삼성,2026년글로벌D램매출점유율1위탈환전망",
-    "[뉴스워커_SK하이닉스]탄소감축성과나오기전선구매…기획예산처와...",
     "SK에코플랜트,공정거래준법체계성과...CP평가4년연속AAA",
     "[2026환경경제대상]호반건설,친환경과상생을쌓아미래를짓다",
     "[TOP'sPick][전자·IT]LG전자,서울대와‘피지컬AI공동연구센터’...",
@@ -3538,10 +3535,13 @@
     "음성군,충북반도체클러스터지정공동건의",
     "97주만에꺾인서울아파트값…강남권넘어외곽도'흔들'",
     "[기자수첩]진짜해양수도되려면",
-    "연말반등모색하는코스피…한국수출·미국물가촉각"
+    "연말반등모색하는코스피…한국수출·미국물가촉각",
+    "SK노태우비자금의혹…노소영증인신문내년1월로",
+    "하나증권,2차전지비중확대의견제시…ESS수주우려걷혔지만내년...",
+    "[지역데이터센터집적단지활성화지원사업]데이터센터산업지역신성..."
    ],
    "initialized": true,
-   "last_run": "2026-12-20T14:35:44.462582+09:00"
+   "last_run": "2026-12-20T14:40:29.939535+09:00"
   }
  },
  "press_names": {
