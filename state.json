@@ -577,10 +577,6 @@
     ]
    ],
    "seen_urls": [
-    "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087655",
-    "http://www.ftoday.co.kr/news/articleView.html?idxno=372408",
-    "https://www.jasm.co.kr/news/view/328618/?sc=Naver",
-    "https://www.dailian.co.kr/news/view/1729230/?sc=Naver",
     "https://www.yna.co.kr/view/AKR20261218116500017?input=1195m",
     "https://www.kado.net/news/articleView.html?idxno=2092464",
     "http://www.inews24.com/view/2039161",
@@ -2076,13 +2072,13 @@
     "https://www.metroseoul.co.kr/article/20261220500507",
     "https://www.sidae.com/article/2026121910050196715",
     "https://www.kukinews.com/article/view/kuk202612200031?mtm_campaign=naver",
-    "https://www.g-enews.com/view.php?ud=202612181455172076a141c47927_1"
+    "https://www.g-enews.com/view.php?ud=202612181455172076a141c47927_1",
+    "https://m.sports.naver.com/basketball/article/065/0000306541",
+    "https://www.topstarnews.net/news/articleView.html?idxno=16305267",
+    "https://www.mt.co.kr/industry/2026/12/20/2026122015595718072",
+    "https://www.newspim.com/news/view/20261220000116"
    ],
    "seen_titles": [
-    "'모두의AI'출시사흘간일평균203만명접속",
-    "SK네트웍스FSKL&S지분100%인수해물류사업확대",
-    "SK하이닉스,기획예산처와탄소제거산업육성협력",
-    "코스피,外人11거래일째'팔자'에도…5100선이틀째방어",
     "SK네트웍스,통합물류기업FSKL&S1280억원에인수",
     "'모두의AI'하루203만명씩찾았다…활성이용자는63만명",
     "외인11거래일째'팔자'…코스피,5200선터치후하락마감",
@@ -3578,10 +3574,14 @@
     "마이크론,ASML에선급금까지…삼전닉스EUV확보전",
     "첫주진통'모두의AI',국민비서로자리잡을까",
     "3점슛성공률12%그친SK…전희철감독“넣는것보다막는게승산있...",
-    "[기획]지역의이익을지키는행정…김보라시장의안성발전전략"
+    "[기획]지역의이익을지키는행정…김보라시장의안성발전전략",
+    "U15형들과준우승함께한분당SK도유찬-노승우\"내년엔우리도!\"",
+    "김민규22점폭발…대구한국가스공사,안양정관장꺾고5연승질주",
+    "솔루스첨단소재,유럽전지박특허소송1심판결에항소",
+    "[AI상보]가스공사,선두정관장잡고5연승...공동3위로점프"
    ],
    "initialized": true,
-   "last_run": "2026-12-20T16:30:38.936571+09:00"
+   "last_run": "2026-12-20T16:35:23.971382+09:00"
   }
  },
  "press_names": {
