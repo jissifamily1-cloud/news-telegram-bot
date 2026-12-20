@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-20T18:55:25.163842+09:00",
-     "감안한 2026년 변동성의 극단적 변동성 대응이 필요하다 새해도"
-    ],
-    [
      "2026-12-20T19:00:43.760222+09:00",
      "문경은 주말 2가지가 공격 효율과 감독 백투백 문제였다 수비 2연패"
     ],
@@ -278,10 +274,13 @@
     [
      "2026-12-21T00:45:30.322413+09:00",
      "우리금융 우리투자증권 기업금융의 성장축으로"
+    ],
+    [
+     "2026-12-21T00:55:31.415521+09:00",
+     "김정관은 시작부터 참석 도쿄행 이상했다 러트닉은"
     ]
    ],
    "seen_urls": [
-    "https://www.ppss.kr/news/articleView.html?idxno=327485",
     "https://news.einfomax.co.kr/news/articleView.html?idxno=4450364",
     "https://zdnet.co.kr/view/?no=20261218164910",
     "https://www.yna.co.kr/view/AKR20261218143000017?input=1195m",
@@ -1780,10 +1779,10 @@
     "http://www.kjdaily.com/article.php?aid=1797780923695840276",
     "https://www.chosun.com/economy/money/2026/12/21/TJD4BIF3CFHN3CJ74MLBMB3K3E/",
     "http://www.kjdaily.com/article.php?aid=1797781160695839276",
-    "https://www.press9.kr/news/articleView.html?idxno=90553"
+    "https://www.press9.kr/news/articleView.html?idxno=90553",
+    "https://www.chosun.com/economy/industry-company/2026/12/21/TLONRMDZFRGALJBWM26OUNBRLI/"
    ],
    "seen_titles": [
-    "[KDF시황]코스피,3거래일만에하락마감…외국인11거래일순매도에...",
     "[증시마감]코스피,외국인11거래일째'팔자'에도5150선방어…조선·...",
     "SK스퀘어,SK네트웍스에물류기업FSKL&S지분매각",
     "SK네트웍스,FSKL&S1280억원에인수...AI물류사업확대",
@@ -3282,10 +3281,11 @@
     "외국인11거래일연속'팔자'…내년증시최대변수",
     "기초부터실전활용까지배당주투자심층정리",
     "코스피대형주약세속중소형주'선방'",
-    "우리투자증권,우리금융기업금융의새성장축으로"
+    "우리투자증권,우리금융기업금융의새성장축으로",
+    "러트닉은참석,김정관은도쿄행…시작부터이상했다"
    ],
    "initialized": true,
-   "last_run": "2026-12-21T00:50:31.247952+09:00"
+   "last_run": "2026-12-21T00:55:31.415521+09:00"
   }
  },
  "press_names": {
