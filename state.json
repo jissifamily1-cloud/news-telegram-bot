@@ -4,14 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-20T14:40:29.939535+09:00",
-     "내년 비중확대 수주 제시 ESS 2차전지 의견 하나증권 걷혔지만 우려"
-    ],
-    [
-     "2026-12-20T14:40:29.939535+09:00",
-     "신성 지역 데이터센터산업"
-    ],
-    [
      "2026-12-20T14:45:30.393452+09:00",
      "방류수 추미애 반도체 내건 5개월간 끝에 갈등 조율 속도전"
     ],
@@ -486,10 +478,13 @@
     [
      "2026-12-20T20:25:25.807151+09:00",
      "물류사업 SK네트웍스 확대 인수 FSK"
+    ],
+    [
+     "2026-12-20T20:45:29.939357+09:00",
+     "금액 통장에 전청조 잔고 남현희 찍힌 51조 보냈는데 보여주고"
     ]
    ],
    "seen_urls": [
-    "https://www.news1.kr/finance/market-exr/6391861",
     "https://www.pointdaily.co.kr/news/articleView.html?idxno=330618",
     "https://www.fnnews.com/news/202612181433010200",
     "http://amenews.kr/news/view.php?idx=69198",
@@ -1988,10 +1983,10 @@
     "https://imnews.imbc.com/replay/2026/nwdesk/article/10001913_37004.html",
     "https://www.ekn.kr/web/view.php?key=20261220027055820",
     "https://www.koit.co.kr/news/articleView.html?idxno=210540",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901702&plink=ORI&cooper=NAVER"
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901702&plink=ORI&cooper=NAVER",
+    "https://www.tenasia.co.kr/article/2026122013994"
    ],
    "seen_titles": [
-    "삼성전자올해세계D램시장서1위탈환전망,SK하이닉스에10%포인트...",
     "호재에반응없는반도체…조선·원전·자동차상승[핫종목](종합)",
     "SK그룹,세밑온정나누기...취약계층에김치전달",
     "\"2028년반도체공급과잉우려는시기상조\"",
@@ -3490,10 +3485,11 @@
     "연말'산타랠리'올까‥열쇠는'외국인수급'",
     "현물가격만보면놓치는‘D램호황’…내년가격41%오른다",
     "SK네트웍스,FSKL&S인수…AI물류사업확대",
-    "오늘도펄펄'슈퍼루키'이주영…가스공사5연승"
+    "오늘도펄펄'슈퍼루키'이주영…가스공사5연승",
+    "전청조,51조잔고보여주고돈보냈는데…남현희통장에찍힌금액('이..."
    ],
    "initialized": true,
-   "last_run": "2026-12-20T20:40:28.854278+09:00"
+   "last_run": "2026-12-20T20:45:29.939357+09:00"
   }
  },
  "press_names": {
