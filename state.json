@@ -446,12 +446,13 @@
     [
      "2026-12-20T11:02:32.110847+09:00",
      "뭐길래 5G 상용화 7년인데 순수"
+    ],
+    [
+     "2026-12-20T11:05:24.232813+09:00",
+     "집값 3주째 서울 부동산이면 자산 삼전닉스보다 하락 위험"
     ]
    ],
    "seen_urls": [
-    "https://www.fnnews.com/news/202612181410210935",
-    "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065591136681810",
-    "https://www.fnnews.com/news/202612181353216498",
     "https://www.seoul.co.kr/news/society/2026/12/18/20261218500177?wlog_tag3=naver",
     "https://www.businesskorea.co.kr/news/articleView.html?idxno=284162",
     "https://www.press9.kr/news/articleView.html?idxno=90514",
@@ -1948,12 +1949,12 @@
     "https://www.news1.kr/finance/market-exr/6392657",
     "https://www.ddaily.co.kr/page/view/2026122000425352931",
     "https://www.startuptoday.co.kr/news/articleView.html?idxno=822435",
-    "https://news.bizwatch.co.kr/article/mobile/2026/12/18/0017"
+    "https://news.bizwatch.co.kr/article/mobile/2026/12/18/0017",
+    "https://biz.newdaily.co.kr/site/data/html/2026/12/20/2026122050024.html",
+    "https://www.ppss.kr/news/articleView.html?idxno=327634",
+    "https://www.newsis.com/view/NISX20261220_0003916175"
    ],
    "seen_titles": [
-    "SK그룹,31년째김장나눔…취약계층에김치2만4920포기전달",
-    "SK하이닉스,용인반도체방류수10%줄인다…고삼저수지우회추진",
-    "SK,31년째김장나눔…취약계층에김치2만4920포기전달",
     "'주주변경'SK인천석유화학,계열지원효과배제전망[fn마켓워치]",
     "용인반도체공장방류수‘따로배출’…우회관로만든다",
     "SK그룹,취약계층에김전달…31년째나눔지속",
@@ -3450,10 +3451,13 @@
     "맥쿼리\"삼전닉스,싸다고사면낭패…이익꺾일때버틸지가관건\"",
     "美배터리관세변수부상…K-배터리업계긴장[위클리배터리]",
     "[오경이뽑은증권10대이슈]9000피축포,1.6조과징금찬물…'천당과...",
-    "[챗ICT]5G상용화7년인데…'순수5G'뭐길래"
+    "[챗ICT]5G상용화7년인데…'순수5G'뭐길래",
+    "\"18만전자회복에30년\"vs\"53만전자간다\"…극과극전망에개미들...",
+    "9440억원의재산분할…최태원·노소영재상고심과SK의향방",
+    "서울집값3주째하락…\"자산80%가부동산이면삼전닉스보다위험\""
    ],
    "initialized": true,
-   "last_run": "2026-12-20T11:02:32.110847+09:00"
+   "last_run": "2026-12-20T11:05:24.232813+09:00"
   }
  },
  "press_names": {
