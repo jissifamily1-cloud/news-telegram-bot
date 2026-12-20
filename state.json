@@ -574,12 +574,13 @@
     [
      "2026-12-20T16:45:30.354838+09:00",
      "법원서 무슨 뛰어든 유럽 테슬라 일이 특허소송에 동박"
+    ],
+    [
+     "2026-12-20T16:52:55.048994+09:00",
+     "아침의 비즈니스포스트 주요기사"
     ]
    ],
    "seen_urls": [
-    "http://www.thevaluenews.co.kr/news/view.php?idx=204570",
-    "https://www.thebigdata.co.kr/view.php?ud=202612181358363950d0a8833aad_23",
-    "https://www.niceeconomy.co.kr/news/articleView.html?idxno=92415",
     "https://www.jnilbo.com/news/articleView.html?idxno=90000095060",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515818",
     "https://www.lcnews.co.kr/news/articleView.html?idxno=213351",
@@ -2076,12 +2077,12 @@
     "https://www.greened.kr/news/articleView.html?idxno=358026",
     "https://www.starnewskorea.com/sports/2026/12/20/2026122016433197428",
     "https://www.mk.co.kr/article/12238631",
-    "https://www.newsis.com/view/NISX20261220_0003916473"
+    "https://www.newsis.com/view/NISX20261220_0003916473",
+    "https://www.starnewskorea.com/sports/2026/12/20/2026122016455652215",
+    "https://www.starnewskorea.com/sports/2026/12/20/2026122016475785316",
+    "https://www.businesspost.co.kr/BP?command=article_view&num=454909"
    ],
    "seen_titles": [
-    "코스피5150선보합권마감…현대차2.83%급등",
-    "[건설레이더]IPARK현대산업개발·SK에코플랜트·삼성물산,준법·수주...",
-    "SK에코플랜트,공정거래자율준수평가4년연속'AAA'...11월관심도30...",
     "[산업브리핑]SK하이닉스·LG전자·삼성전자",
     "마이크론호실적에도주춤…삼성전자하락·SK하이닉스강보합",
     "[거래소기관]SK하이닉스현대모비스폭풍매수...삼성SDI삼성전자대량...",
@@ -3578,10 +3579,13 @@
     "[단독]SK동박특허소송에뛰어든테슬라…유럽법원서무슨일이",
     "[포토]'이건들어간다!'안영준",
     "[매일경제TV]코스피5000공방…산타랠리올까",
-    "SSG서방출된잠수함투수박종훈,호주멜버른입단"
+    "SSG서방출된잠수함투수박종훈,호주멜버른입단",
+    "[포토]'좀더빠르게'전희철감독",
+    "[포토]'속공시도하다파울당하는'안영준",
+    "[12월21일자]비즈니스포스트아침의주요기사"
    ],
    "initialized": true,
-   "last_run": "2026-12-20T16:50:29.971192+09:00"
+   "last_run": "2026-12-20T16:52:55.048994+09:00"
   }
  },
  "press_names": {
