@@ -4,18 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-20T18:10:44.172931+09:00",
-     "기타법인 삼전 89조 팔자 순매수의 8조 빼면 착시 하닉"
-    ],
-    [
-     "2026-12-20T18:15:28.431322+09:00",
-     "금요일 의정보고회 동네한바퀴는 이훈기 2026년 의원 나의"
-    ],
-    [
-     "2026-12-20T18:15:28.431322+09:00",
-     "넓히고 과제 한미 통상은 경제외교 정상화"
-    ],
-    [
      "2026-12-20T18:20:30.496847+09:00",
      "여론조사 대법 최태원 무상 노소영도 판단"
     ],
@@ -314,13 +302,21 @@
     [
      "2026-12-21T00:10:29.782785+09:00",
      "산업 확대에 성장의 커진다 반도체 신성이엔지 투자 수요도 클린룸"
+    ],
+    [
+     "2026-12-21T00:20:29.278711+09:00",
+     "혼합형 해외 반도체 신규 줄고 늘어 판도 변화 ETF"
+    ],
+    [
+     "2026-12-21T00:20:29.278711+09:00",
+     "전망 반도체가 올린다 사상 삼성전기 끌어 4분기 실적"
+    ],
+    [
+     "2026-12-21T00:20:29.278711+09:00",
+     "에이전트 뮤즈 경쟁 이어 피클 불붙었다 네이버까지"
     ]
    ],
    "seen_urls": [
-    "https://www.mk.co.kr/article/12237880",
-    "https://www.100ssd.co.kr/news/articleView.html?idxno=215478",
-    "https://biz.chosun.com/topics/law_firm/2026/12/18/4QUT2JXS25BHLCNQFYORNBKZBA/",
-    "https://www.newsian.co.kr/news/articleView.html?idxno=103496",
     "https://www.fntimes.com/html/view.php?ud=2026121815082760620f4390e77d_18",
     "https://www.businesskorea.co.kr/news/articleView.html?idxno=284176",
     "https://www.mt.co.kr/stock/2026/12/18/2026121816495121638",
@@ -1816,13 +1812,13 @@
     "http://www.gjdream.com/news/articleView.html?idxno=675253",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515948",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515967",
-    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515965"
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515965",
+    "http://www.kjdaily.com/article.php?aid=1797779744695845276",
+    "http://www.kjdaily.com/article.php?aid=1797779548695843276",
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515946",
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515992"
    ],
    "seen_titles": [
-    "日금리두배뛰었는데…코스피'엔캐리공포'잠잠한이유",
-    "“초기상권활성화추진”…반도건설,계양신도시카이브유보라상업...",
-    "[백세시대/뉴스브리핑]'모두의AI'서비스12월15일개시…국민이신...",
-    "공소청,SK케미칼·애경前대표가습기살균제무죄에상고",
     "SK하이닉스·기후부·경기도등'방류수10%저감·고삼저수지우회'추...",
     "KB자산운용차기사령탑외부영입…'AI전문가'이현경,ETF·연금성장동...",
     "[ClosingMarket]KOSPISlidesAfterRallyDespiteMicron-LedGains",
@@ -3318,10 +3314,14 @@
     "[AI데이터센터빛과그림자]정말유해할까",
     "특허소송불확실성걷히는예스티…내년반도체장비시장정조준",
     "건설·유통·바이오거느린코오롱…숨은기업가치재평가될까",
-    "반도체투자확대에클린룸수요도커진다…신성이엔지,AI산업성장의..."
+    "반도체투자확대에클린룸수요도커진다…신성이엔지,AI산업성장의...",
+    "내년D램가격40%↑…1조달러시대전망",
+    "신규ETF판도변화…반도체줄고해외·혼합형늘어",
+    "삼성전기,4분기사상최대실적전망…AI반도체가끌어올린다",
+    "피클·뮤즈이어네이버까지…AI에이전트경쟁불붙었다"
    ],
    "initialized": true,
-   "last_run": "2026-12-21T00:10:29.782785+09:00"
+   "last_run": "2026-12-21T00:20:29.278711+09:00"
   }
  },
  "press_names": {
