@@ -638,17 +638,21 @@
     [
      "2026-12-21T08:30:50.818681+09:00",
      "임상 SK바이오사이언스 RSM01 예방항체 승인 남아공 1b상 RSV"
+    ],
+    [
+     "2026-12-21T08:35:38.805404+09:00",
+     "정규장 현대차 웃돈 종가보다"
+    ],
+    [
+     "2026-12-21T08:35:38.805404+09:00",
+     "최태원 선고 9년 세기의 노소영 24일 최종 이혼 끌어온 5개월 스스로"
+    ],
+    [
+     "2026-12-21T08:35:38.805404+09:00",
+     "3거래 150선 12월18일 미국 코스피 2026년 보합권 증시"
     ]
    ],
    "seen_urls": [
-    "https://www.businesskorea.co.kr/news/articleView.html?idxno=284183",
-    "http://www.enewstoday.co.kr/news/articleView.html?idxno=2506296",
-    "https://byline.network/?p=9004111222632634",
-    "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8742890",
-    "http://www.breaknews.com/1261797",
-    "https://news.einfomax.co.kr/news/articleView.html?idxno=4450385",
-    "https://it.chosun.com/news/articleView.html?idxno=3000000003785",
-    "https://www.businesskorea.co.kr/news/articleView.html?idxno=284184",
     "http://www.breaknews.com/1261792",
     "https://www.betanews.net/article/view/beta202612180154",
     "https://www.dailian.co.kr/news/view/1729354/?sc=Naver",
@@ -2140,17 +2144,17 @@
     "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612162115012160106461",
     "http://www.hansbiz.co.kr/news/articleView.html?idxno=896420",
     "http://www.babytimes.co.kr/news/articleView.html?idxno=75110",
-    "http://www.ftoday.co.kr/news/articleView.html?idxno=372466"
+    "http://www.ftoday.co.kr/news/articleView.html?idxno=372466",
+    "http://www.inews24.com/view/9990140",
+    "http://www.hansbiz.co.kr/news/articleView.html?idxno=896425",
+    "https://www.sentv.co.kr/article/view/sentv202612210013",
+    "https://www.the-today.com/news/articleView.html?idxno=95469",
+    "https://www.polinews.co.kr/news/articleView.html?idxno=751231",
+    "https://www.tokenpost.kr/news/insights/457858",
+    "http://www.newsbrite.net/news/articleView.html?idxno=202216",
+    "https://www.the-today.com/news/articleView.html?idxno=95473"
    ],
    "seen_titles": [
-    "[2026년결산-회사채]회사채시장위축…신용등급별양극화여전",
-    "[WeeklyITReport]삼성·TSMC2나노패권전쟁,격전지는텍사스",
-    "음성군,상우산단'충북반도체클러스터'지정공동건의",
-    "‘모두의AI’출시사흘간하루평균203만명접속…실제질문이용자...",
-    "충북반도체클러스터지정공동대응협약",
-    "충북대학부생팀,외부데이터융합으로정상...빅콘테스트AI·데이터...",
-    "모두의AI,평균이용자203만명·앱다운로드120만건",
-    "SK네트웍스,1280억원에FSKL&S인수…AI공급망물류사업확대",
     "[WeeklyITReport]Samsung,TSMCClashOver2-NanometerFabsinTexas",
     "충북도·시군·반도체5개사와‘충북반도체클러스터지정’맞손",
     "코스피,개인외인순매도세에약보합마감",
@@ -3642,10 +3646,18 @@
     "[더벨]'한앤코·IMM출신포진'브룩필드,국내PE투자시동",
     "SK하이닉스,일본반도체공장신설검토…\"확정된바없어\"",
     "SK에코플랜트,고강터널발파공사'주민생명위협'비판",
-    "SK바이오사이언스,RSV예방항체'RSM01'남아공임상1b상승인"
+    "SK바이오사이언스,RSV예방항체'RSM01'남아공임상1b상승인",
+    "美상원,대중반도체규제안가결⋯삼성·SK도영향권",
+    "[사이렌]SK시그넷영광공장근로자사망…\"조사성설히협조\"",
+    "삼성·SK하이닉스,올해설비투자120조쏟아붓는다",
+    "[NZSIINDEX]2026년12월16일…코스피5,039선반등·미국증시동반상...",
+    "[2026반도체·AI10대뉴스]삼성전자·SK하이닉스분기이익190조···...",
+    "[온체인주식선물]현대차,정규장종가보다1.31%웃돈",
+    "9년5개월끌어온최태원-노소영'세기의이혼'24일최종선고…스스로...",
+    "[NZSIINDEX]2026년12월18일…코스피5,150선보합권·미국증시3거래..."
    ],
    "initialized": true,
-   "last_run": "2026-12-21T08:30:50.818681+09:00"
+   "last_run": "2026-12-21T08:35:38.805404+09:00"
   }
  },
  "press_names": {
