@@ -4,14 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-20T11:50:30.131840+09:00",
-     "연말 커진다 솔솔 배당투자 실적에 기대감 늘어난 배당도"
-    ],
-    [
-     "2026-12-20T11:50:30.131840+09:00",
-     "trillion state wants of chief to risk the share bet"
-    ],
-    [
      "2026-12-20T11:55:25.950876+09:00",
      "탈환 박광순 꺾고 9골 SK호크스 충남도청 핸드볼 3승 H리그 선두"
     ],
@@ -598,17 +590,25 @@
     [
      "2026-12-20T17:45:31.669911+09:00",
      "대미투자 끝없는 청구서 풀었지만 보따리"
+    ],
+    [
+     "2026-12-20T17:50:34.060611+09:00",
+     "아직 반도체 빅테크 메모리까지 이르다 선점 2028년 경쟁 공급과잉"
+    ],
+    [
+     "2026-12-20T17:50:34.060611+09:00",
+     "93조 취득 코스피 소각은 자사주 9000억 2000억 결정 102조"
+    ],
+    [
+     "2026-12-20T17:50:34.060611+09:00",
+     "1조 돌파 내년 글로벌 오른다 매출 D램값"
+    ],
+    [
+     "2026-12-20T17:50:34.060611+09:00",
+     "9곳 현대차 커진 AIDC에 은행 GPU금융 새만금"
     ]
    ],
    "seen_urls": [
-    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515804",
-    "https://www.safetimes.co.kr/news/articleView.html?idxno=248756",
-    "https://www.segye.com/newsView/20261218511675?OutUrl=naver",
-    "https://news.unn.net/news/articleView.html?idxno=602648",
-    "http://www.newsprime.co.kr/news/article.html?no=759913",
-    "http://www.koreastocknews.com/news/articleView.html?idxno=122968",
-    "https://www.sedaily.com/article/20128548",
-    "https://www.banronbodo.com/news/articleView.html?idxno=33582",
     "https://www.nextdaily.co.kr/news/articleView.html?idxno=256181",
     "https://www.jnilbo.com/news/articleView.html?idxno=90000095066",
     "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723850",
@@ -2100,17 +2100,17 @@
     "https://www.starnewskorea.com/sports/2026/12/20/2026122017384710628",
     "https://www.starnewskorea.com/sports/2026/12/20/2026122017405542187",
     "https://www.ccdn.co.kr/news/articleView.html?idxno=1118814",
-    "https://www.mk.co.kr/article/12238780"
+    "https://www.mk.co.kr/article/12238780",
+    "https://www.starnewskorea.com/sports/2026/12/20/2026122017423794972",
+    "https://www.hankyung.com/article/2026122013081",
+    "https://www.sedaily.com/article/20128931",
+    "https://www.hankookilbo.com/news/article/A2026122012440004342?did=NA",
+    "https://view.asiae.co.kr/article/2026121808340390510",
+    "https://gj.newdaily.co.kr/site/data/html/2026/12/19/2026121950050.html",
+    "https://www.sedaily.com/article/20128927",
+    "https://www.sedaily.com/article/20128843"
    ],
    "seen_titles": [
-    "SK,31년간'141만포기'김장나눔…사회적기업성장까지돕는다",
-    "코스피,美기술주급등에도외국인매도에약보합...5150선마감",
-    "노동부,삼전·하이닉스등반도체5개사안전투자확대요청",
-    "59억적자에도매출3.7배큰SK스토아노리는‘퀸잇’…이번엔통할까",
-    "[앵커선도대학을가다/가톨릭상지대학교]치유·바이오맞춤형인재양...",
-    "코스피,外人·개인'쌍끌이매도'에'5150선마감'…코스닥0.47%↑",
-    "SK네트웍스,1280억원에FSKL&S인수···유통·무역망과시너지모색",
-    "美증시훈풍에도힘못쓴코스피…5150선약보합마감[코주부]",
     "삼성·SK가그리는미래산업지도…반도체·AI'메가프로젝트'본격화",
     "SK,취약계층에김치2만4920포기전달…31년째'행복나눔김장'",
     "'모두의AI'하루203만명접속…실제명령어입력63만명",
@@ -3602,10 +3602,18 @@
     "[포토]'워니따돌리는'올루조비",
     "[포토]'오브라이언트따돌리는'워니",
     "'반도체생산전국2위'충북,클러스터유치승부수",
-    "[뉴스&분석]대미투자보따리풀었지만…끝없는美청구서"
+    "[뉴스&분석]대미투자보따리풀었지만…끝없는美청구서",
+    "[포토]'워니따돌리며슈팅'올루조비",
+    "트럼프\"무역적자해결하라\"으름장…삼전닉스투자압박세질듯",
+    "반도체빼면韓손해봤는데…AI초호황무시하고막무가내압박",
+    "반도체호황의역설…수출늘수록커지는美현지생산압박",
+    "\"반도체공급과잉아직이르다\"빅테크,2028년메모리까지선점경쟁[주...",
+    "코스피자사주취득결정102조2000억원…소각은93조9000억원",
+    "“내년D램값41%오른다…글로벌매출1조弗돌파”",
+    "현대차새만금AIDC에은행9곳…판커진GPU금융[시그널INSIDE]"
    ],
    "initialized": true,
-   "last_run": "2026-12-20T17:45:31.669911+09:00"
+   "last_run": "2026-12-20T17:50:34.060611+09:00"
   }
  },
  "press_names": {
