@@ -397,7 +397,6 @@
     ]
    ],
    "seen_urls": [
-    "http://www.newsprime.co.kr/news/article.html?no=759851",
     "http://www.opinionnews.co.kr/news/articleView.html?idxno=148575",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515733",
     "http://www.the-biz.co.kr/news/articleView.html?idxno=733705",
@@ -1896,10 +1895,10 @@
     "https://weekly.hankooki.com/news/articleView.html?idxno=7199481",
     "https://www.hankyung.com/article/2026122008027",
     "https://www.globalepic.co.kr/view.php?ud=2026122010042654267cc35ccc5c_29",
-    "https://www.mk.co.kr/article/12238502"
+    "https://www.mk.co.kr/article/12238502",
+    "https://www.straightnews.co.kr/news/articleView.html?idxno=318124"
    ],
    "seen_titles": [
-    "SK하이닉스,용인클러스터수질관리약속…안성에연구센터설립",
     "정부\"PQC에QKD까지적극도입\"…'국가공인인증끝낸'하이브리드양자...",
     "SK하이닉스,정부와'탄소제거생태계'마중물놓는다…기후테크초기...",
     "\"영하163도방어막이돈된다\"...한국카본향하는외국인매수강도",
@@ -3398,10 +3397,11 @@
     "신현송의물가전쟁…韓·美'금리'더오르나",
     "D램시장첫1조달러시대열린…\"삼전닉스돈쓸어담을것\"[분석+]",
     "국민성장펀드1호태양광떴다…우리은행,‘해남태양광’5천819억금...",
-    "코스피죽쑤는데금융·전력·조선내달리는이유"
+    "코스피죽쑤는데금융·전력·조선내달리는이유",
+    "AI투자살아나도금리부담…연말증시'성장과긴축'사이"
    ],
    "initialized": true,
-   "last_run": "2026-12-20T10:15:29.803139+09:00"
+   "last_run": "2026-12-20T10:20:32.182204+09:00"
   }
  },
  "press_names": {
