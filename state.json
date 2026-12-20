@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-20T06:25:26.004579+09:00",
-     "국내 ETF 미국 키워드 채권혼합 올해 신규 반도체"
-    ],
-    [
      "2026-12-20T06:35:25.909936+09:00",
      "오름폭 쌓이고 집값 벨트 들썩인 줄었다 성과급에 경기 반도체 매물"
     ],
@@ -446,11 +442,17 @@
     [
      "2026-12-20T12:10:28.955139+09:00",
      "10년째 아동 LG유플러스 영락보린원 아이들의 11월 희망산타"
+    ],
+    [
+     "2026-12-20T12:25:26.821587+09:00",
+     "5원 하락 기름값 연속 휘발유 평균 전국 31주 주유소"
+    ],
+    [
+     "2026-12-20T12:25:26.821587+09:00",
+     "KLPGA 전성기 선수들의 만드는 제2의 챔피언이 모였다 엘스피릿"
     ]
    ],
    "seen_urls": [
-    "http://www.hansbiz.co.kr/news/articleView.html?idxno=896096",
-    "https://www.news1.kr/industry/general-industry/6391684",
     "https://www.asiatoday.co.kr/kn/view.php?key=20261218010007787",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515771",
     "https://www.newsquest.co.kr/news/articleView.html?idxno=307437",
@@ -1948,11 +1950,11 @@
     "https://www.viva100.com/article/20261220500283",
     "https://www.newsis.com/view/NISX20261220_0003916356",
     "https://www.seoulfn.com/news/articleView.html?idxno=646283",
-    "https://www.viva100.com/article/20261219500267"
+    "https://www.viva100.com/article/20261219500267",
+    "https://www.jemin.com/news/articleView.html?idxno=853523",
+    "https://www.edaily.co.kr/News/Read?newsId=01544886645680488&mediaCodeNo=257"
    ],
    "seen_titles": [
-    "SK,올해도김장김치2만4920포기나눔…31년전통이어간다",
-    "경기도,용인반도체방류수관리강화…세계최고수준기준적용",
     "SK,이웃에김장김치2.5만포기전달…31년째나눔지속",
     "정재헌SK텔레콤CEO,AI승부수…HYAICO·하이퍼에석달새7000억투입",
     "2차전지소재주다시움직이…POSCO홀딩스·LG화학거래집중",
@@ -3450,10 +3452,12 @@
     "우리은행,국민성장펀드첫태양광사업금융주선…5819억규모",
     "SK넥실리스,미국이어유럽서도솔루스첨단소재에특허승소",
     "내년D램시장매출1조달러돌파전망···가격40.9%상승",
-    "[주간증시전망]성탄절앞둔코스피…美물가·외국인반도체주매매주..."
+    "[주간증시전망]성탄절앞둔코스피…美물가·외국인반도체주매매주...",
+    "주유소기름값31주연속하락…전국휘발유평균1,833.5원",
+    "KLPGA챔피언이모였다...선수들의‘제2의전성기’만드는'엘스피릿'..."
    ],
    "initialized": true,
-   "last_run": "2026-12-20T12:20:33.714349+09:00"
+   "last_run": "2026-12-20T12:25:26.821587+09:00"
   }
  },
  "press_names": {
