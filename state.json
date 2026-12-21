@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-22T00:30:43.163410+09:00",
-     "상승 현대차 삼성바이오로직스 코스피 하락"
-    ],
-    [
      "2026-12-22T00:40:32.481824+09:00",
      "소부장 반도체 리스크 눈여겨볼 지나 태양광 최악은"
     ],
@@ -314,14 +310,17 @@
     [
      "2026-12-22T06:30:41.192149+09:00",
      "뉴욕증시 이어졌다 전력기기주에 반도체 온기 퍼지나 산타랠리 국내"
+    ],
+    [
+     "2026-12-22T06:35:41.213115+09:00",
+     "이익 삼전닉스 전망 꺾였지만 이미 반영됐다 주가에"
+    ],
+    [
+     "2026-12-22T06:35:41.213115+09:00",
+     "반도체의 내년 질주 삼성전자 시장서 잡을 선두 메모리"
     ]
    ],
    "seen_urls": [
-    "https://biz.sbs.co.kr/article_hub/20000354004?division=NAVER",
-    "http://www.worktoday.co.kr/news/articleView.html?idxno=94148",
-    "http://www.joseilbo.com/news/news_read.php?uid=582256&class=53",
-    "https://www.etnews.com/20261221000051",
-    "https://www.mediapen.com/news/view/1146134",
     "http://www.ttlnews.com/news/articleView.html?idxno=3174210",
     "http://www.dailypop.kr/news/articleView.html?idxno=106044",
     "http://www.newskr.kr/news/articleView.html?idxno=109063",
@@ -1816,14 +1815,14 @@
     "https://www.womennews.co.kr/news/articleView.html?idxno=285968",
     "https://news.sbs.co.kr/news/endPage.do?news_id=N1008903671&plink=ORI&cooper=NAVER",
     "https://it.chosun.com/news/articleView.html?idxno=3000000003893",
-    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516504"
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516504",
+    "https://biz.sbs.co.kr/article_hub/20000354232?division=NAVER",
+    "https://www.hankyung.com/article/2026120995596",
+    "https://www.hankyung.com/article/2026122132326",
+    "https://www.hankyung.com/article/2026122133956",
+    "https://www.goodkyung.com/news/articleView.html?idxno=294697"
    ],
    "seen_titles": [
-    "DS투자\"주가누르기방지법시행전승계힘든지주사주목\"",
-    "SKT,크리스마스·연말맞이고객혜택확대…외식할인부터여행·체험...",
-    "NH투자증권,AX본부신설…카카오페이증권출신이형주상무영입",
-    "NH투자증권,카카오페이증권출신AI전문가영입…AX본부신설",
-    "코스피,장초반1%상승중…외국인여전히'순매도'",
     "NH투자증권,이형주상무AX본부장영입…전사AI전환가속",
     "우리은행,해남태양광발전사업5819억원금융주선마쳐",
     "美증시훈풍에코스피5200선터치…코스닥1.6%상승",
@@ -3318,10 +3317,15 @@
     "뉴욕증시,기술주강세에4거래일째상승...S&P0.7%↑",
     "시행령고쳐도입하더니…이제는상폐논의",
     "빅테크반등에나스닥0.5%상승…AI불안감은여전",
-    "뉴욕증시산타랠리이어졌다…국내반도체·전력기기주에온기퍼지나"
+    "뉴욕증시산타랠리이어졌다…국내반도체·전력기기주에온기퍼지나",
+    "17개그룹서1천500명임원승진…전체5%늘때삼성은16%↓",
+    "\"코스피내년4200까지밀릴수도…주식늘릴시점은3월말\"[2027증시를...",
+    "\"20년중17번이겼다\"…코스닥산타랠리올까[분석+]",
+    "삼전닉스이익전망꺾였지만…\"주가에이미반영됐다\"[분석+]",
+    "[심층분석]\"반도체의질주\"…삼성전자,내년메모리시장서선두잡을..."
    ],
    "initialized": true,
-   "last_run": "2026-12-22T06:30:41.192149+09:00"
+   "last_run": "2026-12-22T06:35:41.213115+09:00"
   }
  },
  "press_names": {
