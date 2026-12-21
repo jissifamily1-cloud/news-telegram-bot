@@ -1297,8 +1297,6 @@
     ]
    ],
    "seen_urls": [
-    "https://dealsite.co.kr/articles/174903",
-    "https://www.itbiznews.com/news/articleView.html?idxno=235390",
     "https://www.goodmorningcc.com/news/articleView.html?idxno=458073",
     "https://dealsite.co.kr/articles/174827",
     "http://www.4th.kr/news/articleView.html?idxno=2124546",
@@ -2796,11 +2794,11 @@
     "https://www.mediawatch.kr/news/article.html?no=262216",
     "https://www.consumernews.co.kr/news/articleView.html?idxno=771007",
     "https://kidd.co.kr/news/248568",
-    "https://biz.heraldcorp.com/article/10975863"
+    "https://biz.heraldcorp.com/article/10975863",
+    "https://www.nspna.com/news/?newsid=841762",
+    "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087912"
    ],
    "seen_titles": [
-    "마이크론은버린모바일낸드,SK하이닉스가놓지않는이유",
-    "솔루스첨단소재,UPC뮌헨지역부전지박특허소송항소결정",
     "[굿모닝퓨처]호남권메가프로젝트의국가균형발전적의미",
     "[新회계제도시대개막]삼성·SK,주주환원재원9조'증발'…FCF셈법...",
     "SK시그넷영광공장서근로자사망…퇴근중지게차에머리부딪혀",
@@ -4298,10 +4296,12 @@
     "SKT·LG유플러스,자동차시장서맞붙는다…차량용AI경쟁본격화",
     "기아,CES2027서PBV와로보틱스결합한미래모빌리티선보인다",
     "[기자수첩]넉달만에바뀐전력수요전망,시민은몇번을골라야하...",
-    "AI발해킹공포에‘화이트해커’쟁탈전"
+    "AI발해킹공포에‘화이트해커’쟁탈전",
+    "[안성시정책브리핑]안성시,용인반도체방류수우회관로2031년말구...",
+    "안성시용인반도체방류수4대안전대책추진"
    ],
    "initialized": true,
-   "last_run": "2026-12-21T18:45:42.311351+09:00"
+   "last_run": "2026-12-21T18:50:30.662842+09:00"
   }
  },
  "press_names": {
