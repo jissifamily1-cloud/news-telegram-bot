@@ -270,11 +270,17 @@
     [
      "2026-12-22T06:10:28.897320+09:00",
      "보조금 업계 사라진 배터리 보상금 약발"
+    ],
+    [
+     "2026-12-22T06:15:37.094347+09:00",
+     "빅테크 증설의 삼성 투자 변수 영끌"
+    ],
+    [
+     "2026-12-22T06:15:37.094347+09:00",
+     "SK브로드밴드 달성 다졌다 올해 내실 영업익 영업이익률"
     ]
    ],
    "seen_urls": [
-    "https://biz.chosun.com/stock/stock_general/2026/12/21/FNRAINGKSVCV7NAHIYHOQERPYI/",
-    "https://www.news1.kr/finance/market-exr/6393242",
     "https://www.mt.co.kr/stock/2026/12/21/2026122109191362813",
     "https://www.edaily.co.kr/News/Read?newsId=01643286645680816&mediaCodeNo=257",
     "https://imnews.imbc.com/news/2026/econo/article/10002000_36932.html",
@@ -1772,11 +1778,11 @@
     "https://www.hitnews.co.kr/news/articleView.html?idxno=81915",
     "https://www.sedaily.com/article/20129424",
     "https://www.smartbizn.com/news/articleView.html?idxno=163085",
-    "https://www.livebiz.today/news/articleView.html?idxno=207877"
+    "https://www.livebiz.today/news/articleView.html?idxno=207877",
+    "https://www.newspim.com/news/view/20261221000554",
+    "https://www.consumernews.co.kr/news/articleView.html?idxno=770899"
    ],
    "seen_titles": [
-    "산타랠리오나…코스피,1%대오르며5200선회복",
-    "마이크론6%급락에도삼전·SK하닉장초반보합권등락[핫종목]",
     "코스피5200·코스닥760공방…美훈풍에상승출발",
     "SKB,대학교육전산망사업2회연속1순위…\"교육ICT시장입지확대\"",
     "코스피,1%대상승출발‥'산타랠리'이어갈까",
@@ -3274,10 +3280,12 @@
     "[경력채용]동구바이오제약,부광유니파마,구주제약,SK플라즈마",
     "해외무기한선물투자韓개미70%가손실...올해평균5.3회강제청산",
     "SK스퀘어,티맵·FSKL&S매각추진으로'리밸런싱'넘어'AI투자사'체...",
-    "[2027생생車산업전망]③보조금·보상금약발사라진배터리업계,..."
+    "[2027생생車산업전망]③보조금·보상금약발사라진배터리업계,...",
+    "[메모리초호황이후]②빅테크'영끌투자'…삼성·SK증설의변수",
+    "SK브로드밴드내실다졌다...올해영업익70%↑,영업이익률10%대달성..."
    ],
    "initialized": true,
-   "last_run": "2026-12-22T06:10:28.897320+09:00"
+   "last_run": "2026-12-22T06:15:37.094347+09:00"
   }
  },
  "press_names": {
