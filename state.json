@@ -4,14 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-22T00:50:33.448151+09:00",
-     "추적한다 작전 위치도 고사"
-    ],
-    [
-     "2026-12-22T00:50:33.448151+09:00",
-     "출렁임에도 반도체 피크아웃 현물가격 시기상조 D램 서버 판단은"
-    ],
-    [
      "2026-12-22T01:00:48.749198+09:00",
      "대중 삼성전자 한국선 수출 뉴욕선 올라 18만5600원"
     ],
@@ -334,13 +326,13 @@
     [
      "2026-12-22T06:50:30.738545+09:00",
      "마이크론 반도체지수 SK하닉 약세 ADR 하락 브로드컴"
+    ],
+    [
+     "2026-12-22T06:55:25.301178+09:00",
+     "데자뷔 합의 트럼프 청구서 플라자 드리워진 마러라고"
     ]
    ],
    "seen_urls": [
-    "https://www.munhwa.com/article/11640088",
-    "https://news.bizwatch.co.kr/article/market/2026/12/21/0007",
-    "https://www.jasm.co.kr/news/view/328757/?sc=Naver",
-    "https://www.etnews.com/20261221000064",
     "https://news.tf.co.kr/read/economy/2403404.htm",
     "https://www.topstarnews.net/news/articleView.html?idxno=16305695",
     "http://www.newsdream.kr/news/articleView.html?idxno=124827",
@@ -1836,13 +1828,13 @@
     "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065562675847749",
     "https://www.enetnews.co.kr/news/articleView.html?idxno=57708",
     "https://www.enetnews.co.kr/news/articleView.html?idxno=57702",
-    "https://www.news1.kr/world/international-economy/6394460"
+    "https://www.news1.kr/world/international-economy/6394460",
+    "https://www.dailian.co.kr/news/view/1730177/?sc=Naver",
+    "https://www.ebn.co.kr/news/articleView.html?idxno=1734966",
+    "https://www.sedaily.com/article/20129489",
+    "https://www.newsverse.kr/news/articleView.html?idxno=12327"
    ],
    "seen_titles": [
-    "“기업·인재몰려들고청년이떠나지않는도시…전남광주대전환”[...",
-    "SK에코플랜트완전자회사편입…SK,중복상장할인벗어나나",
-    "SK자회사SK시그넷영광공장서중대재해…근로자1명사망",
-    "코스피0.9%상승해5190선출발…코스닥1.6%↑",
     "美훈풍속코스피소폭반등…외국인은여전히'팔자'",
     "유니테스트,SK하이닉스와반도체검사장비공급계약체결",
     "\"외식할인부터로밍이벤트까지\"…SKT연말프로모션진행",
@@ -3338,10 +3330,14 @@
     "뉴욕증시,빅테크랠리에4거래일연속상승…나스닥2만5000선회복·반...",
     "[브랜드평판]현대건설디에이치,하이엔드주거12월1위...롯데건설...",
     "[이넷뉴스브랜드평판]삼성SDI,전력저장장치ESS상장기업12월1위.......",
-    "美반도체지수0.7%하락…마이크론·SK하닉ADR약세,브로드컴2.4%상..."
+    "美반도체지수0.7%하락…마이크론·SK하닉ADR약세,브로드컴2.4%상...",
+    "[속보]뉴욕증시,빅테크질주에산타랠리기대…나스닥0.52%↑",
+    "뉴욕증시나흘째상승…연말반등기대속반도체향방주목",
+    "美증시,기술주반등에상승...‘나스닥100편입’앤트로픽4%↓[데일...",
+    "트럼프'마러라고청구서'에드리워진플라자합의데자뷔"
    ],
    "initialized": true,
-   "last_run": "2026-12-22T06:50:30.738545+09:00"
+   "last_run": "2026-12-22T06:55:25.301178+09:00"
   }
  },
  "press_names": {
