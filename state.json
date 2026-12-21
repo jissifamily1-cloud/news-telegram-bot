@@ -4,14 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-21T22:50:31.831826+09:00",
-     "금감원장의 찍고 10억 집팔아 안보려 노력 몰락 계좌 ETF 고백"
-    ],
-    [
-     "2026-12-21T22:50:31.831826+09:00",
-     "국무총 SK하이닉스 공정 반도체 AI로 더에이스컴퍼니 사내벤처서 출발한"
-    ],
-    [
      "2026-12-21T23:10:33.099803+09:00",
      "신약개발 강화 리가켐바이오 금융위원장 지원 이억원 방문 글로벌"
     ],
@@ -162,10 +154,13 @@
     [
      "2026-12-22T04:35:27.940545+09:00",
      "우려 AI칩 강화 튈까 상원 대폭 불똥 삼전닉스 수출통제"
+    ],
+    [
+     "2026-12-22T04:55:24.928251+09:00",
+     "웃었다 투자 돈의 보안 바뀌나 소프트웨어 울고 방향 반도체"
     ]
    ],
    "seen_urls": [
-    "https://www.epnc.co.kr/news/articleView.html?idxno=411484",
     "https://www.fnnews.com/news/202612210855193952",
     "https://view.asiae.co.kr/article/2026122109114155283",
     "https://www.gukjenews.com/news/articleView.html?idxno=3787998",
@@ -1664,10 +1659,10 @@
     "https://www.donga.com/news/Economy/article/all/20261222/135243098/2",
     "https://www.mediapen.com/news/view/1146318",
     "https://www.donga.com/news/Economy/article/all/20261222/135242729/2",
-    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516495"
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516495",
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516496"
    ],
    "seen_titles": [
-    "SKT,크리스마스·연말혜택풍성하게…각종할인부터전시까지제공",
     "\"산타랠리20번중17번코스닥이이겼다…변수는美연기금\"",
     "SK바이오사이언스,RSV예방항체임상1b상시험계획승인",
     "코스피1.21%오른5212.94출발…삼성전자·SK하이닉스동반강세",
@@ -3166,10 +3161,11 @@
     "[단독]전력난-주민반대에,데이터센터철회작년의2배",
     "[美증시특징주]반도체,대중국수출규제에조정…장비주폭락,메모리...",
     "美상원,AI칩中수출통제대폭강화…삼전닉스불똥튈까우려",
-    "AI데이터센터투자확산…삼성전자·SK하이닉스다음수혜주는?"
+    "AI데이터센터투자확산…삼성전자·SK하이닉스다음수혜주는?",
+    "AI투자돈의방향바뀌나…반도체울고보안·소프트웨어웃었다"
    ],
    "initialized": true,
-   "last_run": "2026-12-22T04:50:28.277116+09:00"
+   "last_run": "2026-12-22T04:55:24.928251+09:00"
   }
  },
  "press_names": {
