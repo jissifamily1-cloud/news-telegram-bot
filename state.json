@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-21T18:55:25.815540+09:00",
-     "세발낙지 1세대 고수 어디로 선물옵션 갔나"
-    ],
-    [
      "2026-12-21T19:00:50.907218+09:00",
      "유출 국가대표 개인정보 업스테이지 뚫렸다 고객"
     ],
@@ -274,11 +270,17 @@
     [
      "2026-12-22T00:50:33.448151+09:00",
      "출렁임에도 반도체 피크아웃 현물가격 시기상조 D램 서버 판단은"
+    ],
+    [
+     "2026-12-22T01:00:48.749198+09:00",
+     "대중 삼성전자 한국선 수출 뉴욕선 올라 18만5600원"
+    ],
+    [
+     "2026-12-22T01:00:48.749198+09:00",
+     "막히나 장비도 HBM 표결 수출 수출통제법 하원"
     ]
    ],
    "seen_urls": [
-    "https://www.joongangenews.com/news/articleView.html?idxno=572430",
-    "https://www.dailian.co.kr/news/view/1729653/?sc=Naver",
     "https://www.viva100.com/article/20261221500159",
     "https://www.etoday.co.kr/news/view/2663233",
     "https://www.fnnews.com/news/202612210904259168",
@@ -1776,11 +1778,11 @@
     "https://www.edaily.co.kr/News/Read?newsId=01170966645681144&mediaCodeNo=257",
     "https://www.newsian.co.kr/news/articleView.html?idxno=103597",
     "https://www.chosun.com/economy/tech_it/2026/12/22/VKOUSR7PEFHODJCGL2BYLZFBM4/",
-    "https://www.newsis.com/view/NISX20261221_0003916807"
+    "https://www.newsis.com/view/NISX20261221_0003916807",
+    "https://www.thefairnews.co.kr/news/articleView.html?idxno=98428",
+    "https://www.news1.kr/world/usa-canada/6394416"
    ],
    "seen_titles": [
-    "삼성전자,올해영업익70%D램서번다...HBM은미래수익성방어카드",
-    "“주사1번에5달예방”…SK바사,RSV예방항체글로벌임상",
     "[개장시황]코스피,美증시강세에5200선회복…코스닥2%대상승",
     "“D램·HBM공급부족2028년까지…낸드는단기조정가능성”",
     "SK바이오사이언스,RSV예방항체영아임상1b상승인",
@@ -3278,10 +3280,12 @@
     "금리뛰자...AA급은은행으로,BBB급은시장밖으로[only이데일리]",
     "뉴욕증시,대형기술주강세에상승…알파벳4.6%↑·앤트로픽11%↓",
     "칩위치도추적한다…美‘中AI고사작전’",
-    "서버D램현물가격출렁임에도\"반도체피크아웃판단은시기상조\""
+    "서버D램현물가격출렁임에도\"반도체피크아웃판단은시기상조\"",
+    "[뉴욕증시개장]한국선삼성전자4%올라18만5600원…뉴욕선대중수출...",
+    "韓HBM장비도中수출막히나…美하원,오늘수출통제법표결"
    ],
    "initialized": true,
-   "last_run": "2026-12-22T00:55:24.227385+09:00"
+   "last_run": "2026-12-22T01:00:48.749198+09:00"
   }
  },
  "press_names": {
