@@ -318,12 +318,21 @@
     [
      "2026-12-22T00:20:33.495979+09:00",
      "신화 노린다 재현 한전"
+    ],
+    [
+     "2026-12-22T00:25:27.945899+09:00",
+     "생산 메모리 삼성 규제에 촉각"
+    ],
+    [
+     "2026-12-22T00:25:27.945899+09:00",
+     "범용 올해 전망 영업이익 삼성전자 D램 HBM은"
+    ],
+    [
+     "2026-12-22T00:25:27.945899+09:00",
+     "최선호주 부족 지속 공급 메모리 삼성전자 KB증권 SK하이닉스"
     ]
    ],
    "seen_urls": [
-    "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724042",
-    "https://www.viva100.com/article/20261221500142",
-    "http://www.econonews.co.kr/news/articleView.html?idxno=448954",
     "https://www.medipana.com/news/articleView.html?idxno=424658",
     "https://www.wikitree.co.kr/articles/1184925",
     "https://daily.hankooki.com/news/articleView.html?idxno=1437312",
@@ -1820,12 +1829,12 @@
     "https://www.kado.net/news/articleView.html?idxno=2092998",
     "http://www.newstown.co.kr/news/articleView.html?idxno=726378",
     "https://www.joongang.co.kr/article/25489606",
-    "http://www.gjdream.com/news/articleView.html?idxno=675306"
+    "http://www.gjdream.com/news/articleView.html?idxno=675306",
+    "https://www.kmib.co.kr/article/20261221502593",
+    "http://www.kjdaily.com/article.php?aid=1797866473695977276",
+    "http://www.kjdaily.com/article.php?aid=1797866490695980276"
    ],
    "seen_titles": [
-    "SK브로드밴드,교육전산망위탁운영2기연속1순위사업자선정",
-    "[특징주]삼성전자·SK하이닉스,美증시훈풍에동반상승",
-    "SK텔레콤,연말고객혜택확대…외식·로밍할인부터AI체험까지",
     "SK바이오사이언스,RSV예방항체글로벌개발본격화",
     "코스피5212.94출발…시총상위5개중가장많이뛴뜻밖의종목은?",
     "[천안소식]문화재단,31일'2026제야행사'개최외",
@@ -3322,10 +3331,13 @@
     "강릉AIDC조사제동에도…도의회특위자체활동나서",
     "안산시,기업저탄소전환과시민실천으로탄소중립추진",
     "금감원장의후회“단일종목레버리지ETF상폐논의”",
-    "[2차공공기관이전발표임박]'한전신화'재현노린다"
+    "[2차공공기관이전발표임박]'한전신화'재현노린다",
+    "삼성·SK,中서메모리최대40%생산…美규제에촉각",
+    "삼성전자올해영업이익70%는범용D램…HBM은7%전망",
+    "KB증권\"메모리공급부족지속\"…삼성전자·SK하이닉스최선호주"
    ],
    "initialized": true,
-   "last_run": "2026-12-22T00:20:33.495979+09:00"
+   "last_run": "2026-12-22T00:25:27.945899+09:00"
   }
  },
  "press_names": {
