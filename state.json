@@ -4,58 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-21T17:55:27.644193+09:00",
-     "걸고 반도체 고민 깊어진 빗장 투자하라 K칩"
-    ],
-    [
-     "2026-12-21T17:55:27.644193+09:00",
-     "9천피에서 증시 반토막까지 증권가 롤러코스터"
-    ],
-    [
-     "2026-12-21T17:55:27.644193+09:00",
-     "배당주 주가누르기 해킹 변수된 방지법"
-    ],
-    [
-     "2026-12-21T17:55:27.644193+09:00",
-     "삼성 증산 메모리 기술력 자신감 불확실성에도 HBM 붙었다"
-    ],
-    [
-     "2026-12-21T17:55:27.644193+09:00",
-     "한국가스공사 이주영 12월 전승 골밑에 돌풍 든든한 동력 김민규"
-    ],
-    [
-     "2026-12-21T17:55:27.644193+09:00",
-     "삼성 20조 HBM에 물량 총공세"
-    ],
-    [
-     "2026-12-21T17:55:27.644193+09:00",
-     "불확실성 가격 중국발 LNG 우려도 알래스카 덮친 철강주 하락"
-    ],
-    [
-     "2026-12-21T17:55:27.644193+09:00",
-     "기로 밀리고 CB에 생존 치이고 2차전지"
-    ],
-    [
-     "2026-12-21T18:00:49.765929+09:00",
-     "제자리 개정에도 상법 보호 소액주주"
-    ],
-    [
-     "2026-12-21T18:00:49.765929+09:00",
-     "반도체 도전 세계 변방서 중심지로 산업화"
-    ],
-    [
-     "2026-12-21T18:00:49.765929+09:00",
-     "D램도 DDR6 범용 기술 삼전닉스 검증 본격화 내년 진화"
-    ],
-    [
-     "2026-12-21T18:00:49.765929+09:00",
-     "바다에 들어서는 처용의 AI데이터센터"
-    ],
-    [
-     "2026-12-21T18:00:49.765929+09:00",
-     "지역사회의 ESG경영과 기업의 참여"
-    ],
-    [
      "2026-12-21T18:05:26.188451+09:00",
      "연말 크리스마스 외식부터 해외여행까지 SKT 케이크도 싸게"
     ],
@@ -390,11 +338,17 @@
     [
      "2026-12-21T23:50:33.538950+09:00",
      "and Hynix Shares Seagate Micron Fall Western Monday Digital"
+    ],
+    [
+     "2026-12-22T00:01:08.100245+09:00",
+     "나스닥100 2조 시총 달러 앤트로픽 8조원으로 지분 SKT 입성 불었다"
+    ],
+    [
+     "2026-12-22T00:01:08.100245+09:00",
+     "SK바이오사이언스 유유제약 GC메디아이 HLB제넥스"
     ]
    ],
    "seen_urls": [
-    "http://www.medisobizanews.com/news/articleView.html?idxno=145764",
-    "https://www.edaily.co.kr/News/Read?newsId=01521926645680816&mediaCodeNo=257",
     "https://www.newsis.com/view/NISX20261221_0003916844",
     "https://www.koreareport.co.kr/news/articleView.html?idxno=56218",
     "https://www.dailian.co.kr/news/view/1729648/?sc=Naver",
@@ -1892,11 +1846,11 @@
     "https://www.topstarnews.net/news/articleView.html?idxno=16306331",
     "https://www.edaily.co.kr/News/Read?newsId=05028246645680816&mediaCodeNo=257",
     "https://news.sbs.co.kr/news/endPage.do?news_id=N1008903581&plink=ORI&cooper=NAVER",
-    "https://econotimes.com/Seagate-SK-Hynix-Western-Digital-and-Micron-Shares-Fall-Monday-1788467"
+    "https://econotimes.com/Seagate-SK-Hynix-Western-Digital-and-Micron-Shares-Fall-Monday-1788467",
+    "https://www.ajunews.com/view/20261221144857392",
+    "https://www.econovill.com/news/articleView.html?idxno=761776"
    ],
    "seen_titles": [
-    "SK바이오사이언스,남아공서RSV백신임상1b상승인",
-    "SKT,연말맞이고객혜택총정리…\"크리스마스외식할인·로밍이벤트...",
     "하나證\"삼전·하이닉스,이익하향조정우려선반영…향후반등계기...",
     "범용D램이영업이익주력…HBM2028년이익창출주도",
     "SK브로드밴드,대학전용인터넷망사업2회연속1순위",
@@ -3394,10 +3348,12 @@
     "미국증시나스닥0.91%상승…알파벳·엔비디아강세,서학개미보관금...",
     "회사채발행톱5싹쓸이…주인공된증권사[only이데일리]",
     "마레이2경기연속트리플더블…LG,5연승·4위도약",
-    "Seagate,SKHynix,WesternDigitalandMicronSharesFallMonday"
+    "Seagate,SKHynix,WesternDigitalandMicronSharesFallMonday",
+    "시총2조달러앤트로픽,나스닥100입성…SKT지분8조원으로불었다",
+    "[바이오브리프]GC메디아이·SK바이오사이언스·HLB제넥스·유유제약"
    ],
    "initialized": true,
-   "last_run": "2026-12-21T23:55:25.649959+09:00"
+   "last_run": "2026-12-22T00:01:08.100245+09:00"
   }
  },
  "press_names": {
