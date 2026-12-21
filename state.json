@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-21T23:50:33.538950+09:00",
-     "and Hynix Shares Seagate Micron Fall Western Monday Digital"
-    ],
-    [
      "2026-12-22T00:01:08.100245+09:00",
      "나스닥100 2조 시총 달러 앤트로픽 8조원으로 지분 SKT 입성 불었다"
     ],
@@ -210,11 +206,13 @@
     [
      "2026-12-22T05:50:29.497493+09:00",
      "이미 C는 시작일 영하권이다 서민경제는"
+    ],
+    [
+     "2026-12-22T05:55:34.516608+09:00",
+     "티서 야당 정지 302동 청원 삼성SDI 사용승인 괴드 돌린"
     ]
    ],
    "seen_urls": [
-    "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087784",
-    "http://www.inews24.com/view/9990162",
     "https://biz.heraldcorp.com/article/10975515",
     "https://www.thefairnews.co.kr/news/articleView.html?idxno=98301",
     "https://www.press9.kr/news/articleView.html?idxno=90586",
@@ -1712,11 +1710,11 @@
     "https://www.thesportstimes.co.kr/news/articleView.html?idxno=378556",
     "https://www.mt.co.kr/industry/2026/12/22/2026122113224291832",
     "https://www.g-enews.com/view.php?ud=202612211734577033fbbec65dfb_1",
-    "https://kpenews.com/View.aspx?No=4368991"
+    "https://kpenews.com/View.aspx?No=4368991",
+    "http://www.yonhapnewstv.co.kr/news/MYH20261222055247Qfb",
+    "https://www.the-today.com/news/articleView.html?idxno=95544"
    ],
    "seen_titles": [
-    "SK텔레콤연말연시멤버십·로밍·AI전시혜택총출동",
-    "[특징주]'삼전닉스'장초반보합권⋯美반도체수출규제경계감",
     "NH투자증권,AX본부장에이형주상무선임",
     "SK바이오사이언스,RSV예방항체글로벌임상1b상승인…영아76명대상",
     "NH투자증권,이형주AX본부장영입…AI전환속도",
@@ -3214,10 +3212,12 @@
     "'마레이2경기연속트리플더블'LG,KCC에90-86승리...5연승4위점프",
     "로봇·드론이키운소형'K-배터리'…새수출동력으로",
     "[美반도체공장,사람이없다②]美반도체인력,대학이길러도6만...",
-    "[여의도에서]0°C는시작일뿐,서민경제는이미영하권이다"
+    "[여의도에서]0°C는시작일뿐,서민경제는이미영하권이다",
+    "코스피2%대올라5,290선마감…현대차강세",
+    "[속보]삼성SDI괴드301·302동사용승인정지…야당때청원돌린티서..."
    ],
    "initialized": true,
-   "last_run": "2026-12-22T05:50:29.497493+09:00"
+   "last_run": "2026-12-22T05:55:34.516608+09:00"
   }
  },
  "press_names": {
