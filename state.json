@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-22T01:55:25.349678+09:00",
-     "최경주 날개 다시"
-    ],
-    [
      "2026-12-22T03:40:41.027711+09:00",
      "삼성 미국 공장 SK하이닉스 중국"
     ],
@@ -486,15 +482,17 @@
     [
      "2026-12-22T07:50:31.626692+09:00",
      "강세에도 하루 기술주 코스피 주춤 급등 반도체는"
+    ],
+    [
+     "2026-12-22T07:55:25.580087+09:00",
+     "코스피 산타랠리 기대감 선택 외인 업종은"
+    ],
+    [
+     "2026-12-22T07:55:25.580087+09:00",
+     "신전략 공개 아틀라스 CES서 현대차 급등"
     ]
    ],
    "seen_urls": [
-    "https://www.edaily.co.kr/News/Read?newsId=01849926645680816&mediaCodeNo=257",
-    "http://www.finomy.com/news/articleView.html?idxno=270569",
-    "http://www.paxetv.com/news/articleView.html?idxno=289910",
-    "https://www.businesskorea.co.kr/news/articleView.html?idxno=284239",
-    "http://www.newsbrite.net/news/articleView.html?idxno=202217",
-    "https://www.etnews.com/20261221000113",
     "https://www.kado.net/news/articleView.html?idxno=2092790",
     "https://www.yna.co.kr/view/AKR20261221045900008?input=1195m",
     "https://www.koreajoongangdaily.com/korea/lee-seeks-security-gains-at-maralago-gets-trade-demands-instead/13032386",
@@ -1988,15 +1986,15 @@
     "http://www.inews24.com/view/9990614",
     "https://www.edaily.co.kr/News/Read?newsId=02505926645681144&mediaCodeNo=257",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516531",
-    "https://www.newsis.com/view/NISX20261222_0003918479"
+    "https://www.newsis.com/view/NISX20261222_0003918479",
+    "https://news.einfomax.co.kr/news/articleView.html?idxno=4450696",
+    "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005989071",
+    "http://www.yonhapnewstv.co.kr/news/MYH20261222074904XVY",
+    "http://www.popcornnews.net/news/articleView.html?idxno=145018",
+    "https://www.cstimes.com/news/articleView.html?idxno=732785",
+    "https://biz.sbs.co.kr/article_hub/20000354239?division=NAVER"
    ],
    "seen_titles": [
-    "NH증권AX본부신설…본부장엔'카카오출신'이형주",
-    "코스피,美기술주강세에1%대상승출발···5190선",
-    "김성수의SK브로드밴드,교육전산망2기연속1순위사업자선정",
-    "반도체수출호황,미국의무역적자압박으로돌아오다",
-    "우리은행,5,819억규모해남태양광프로젝트주도",
-    "SKB,교육전산망위탁운영사업자1순위선정",
     "국내증시동반상승세…코스피5200선등락",
     "NH증권,신설AX전략총괄에카카오페이증권출신영입",
     "LeeseekssecuritygainsatMar-a-Lago,getstradedemandsinstead",
@@ -3490,10 +3488,16 @@
     "뉴욕증시,빅테크강세에4거래일연속상승",
     "\"삼성전자,내년HBM시장1위전망…SK하이닉스앞지른다\"",
     "미국발반도체규제강화…한미반도체·주성엔지니어링수혜가능성",
-    "[오늘의증시]美기술주강세에도반도체는'주춤'…코스피,급등하루..."
+    "[오늘의증시]美기술주강세에도반도체는'주춤'…코스피,급등하루...",
+    "KB證\"삼전,내년HBM점유율1위탈환…주도권회복가시화\"",
+    "중국겨냥한초강력수출통제…미상원이어하원서도법안통과",
+    "[3분증시]뉴욕증시,기술주강세에나흘연속상승…반도체주는하락",
+    "NH투자증권\"CES2027주인공은'피지컬AI'…삼성전자'로봇손'·LG전자...",
+    "코스피,산타랠리기대감↑…외인선택업종은",
+    "CES서아틀라스신전략공개예정…현대차,급등[애프터마켓리뷰]"
    ],
    "initialized": true,
-   "last_run": "2026-12-22T07:50:31.626692+09:00"
+   "last_run": "2026-12-22T07:55:25.580087+09:00"
   }
  },
  "press_names": {
