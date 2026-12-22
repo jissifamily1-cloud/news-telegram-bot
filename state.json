@@ -262,14 +262,21 @@
     [
      "2026-12-23T06:35:26.289588+09:00",
      "대법원장 총궐기집회 행진 연세로 탄핵 여의도 규탄 23일 대학생"
+    ],
+    [
+     "2026-12-23T06:40:30.012840+09:00",
+     "관련주 불똥 데이터센터 강타 수출통제"
+    ],
+    [
+     "2026-12-23T06:40:30.012840+09:00",
+     "상장기업 LNG 액화천연가스 1위 삼성중공업 12월"
+    ],
+    [
+     "2026-12-23T06:40:30.012840+09:00",
+     "멀수록 옮길까 수도권 전기료 인하 기업"
     ]
    ],
    "seen_urls": [
-    "https://www.mediapen.com/news/view/1146389",
-    "https://kpenews.com/View.aspx?No=4369243",
-    "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/22/2026122280058.html",
-    "https://www.insight.co.kr/news/587051",
-    "https://www.segye.com/newsView/20261222505395?OutUrl=naver",
     "https://www.sedaily.com/article/20129591",
     "http://www.worktoday.co.kr/news/articleView.html?idxno=94241",
     "https://www.sedaily.com/article/20129589",
@@ -1764,14 +1771,14 @@
     "https://www.news2day.co.kr/article/20261222500309",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516958",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516957",
-    "https://www.dailian.co.kr/news/view/1730786/?sc=Naver"
+    "https://www.dailian.co.kr/news/view/1730786/?sc=Naver",
+    "https://www.news1.kr/world/international-economy/6395823",
+    "https://www.seoulfn.com/news/articleView.html?idxno=646553",
+    "https://www.yna.co.kr/view/AKR20261223010900009?input=1195m",
+    "https://www.enetnews.co.kr/news/articleView.html?idxno=57744",
+    "https://imnews.imbc.com/replay/2026/nwtoday/article/10002522_37012.html"
    ],
    "seen_titles": [
-    "[2026건설결산②]AI로짜는新성장공식…수주경쟁불붙었다",
-    "AI비서승부처는‘출입권’..네이버‘버드’,자체생태계무기삼아...",
-    "SK바이오팜,방사성항암제첫환자투여…영상진단으로치료대상선...",
-    "10년전SK하이닉스에1억넣어집샀다던소유...드디어입열었다",
-    "'美반도체수출규제영향'코스피,장초반1%대하락…“산타랠리코...",
     "삼성전자,내년HBM점유율40%전망…SK하이닉스제치고1위",
     "셀트리온,K-브랜드지수제약·바이오부문1위탈환",
     "해외무기한선물거래대금40조…韓투자자70%손실",
@@ -3266,10 +3273,15 @@
     "[2026전자10대뉴스]반도체부터로봇까지…AI가바꾼사업지형도",
     "미중기술전쟁에반도체공급망휘청…전력인프라주는매수기회될까",
     "뉴욕증시낙관론식었다…미국소비둔화에경기방어주노려라",
-    "23일대학생'대법원장탄핵규탄'총궐기집회·행진…연세로·여의도일..."
+    "23일대학생'대법원장탄핵규탄'총궐기집회·행진…연세로·여의도일...",
+    "[뉴욕마감]나스닥1.08%↓…반도체수출규제·엔비디아강등에나흘랠...",
+    "[뉴욕증시]AI무역전쟁으로번지나?기술주휘청···반도체·희토류...",
+    "美수출통제불똥,AI데이터센터관련주강타",
+    "[이넷뉴스브랜드평판]삼성중공업,액화천연가스LNG상장기업12월1위...",
+    "수도권멀수록전기료인하‥기업옮길까?"
    ],
    "initialized": true,
-   "last_run": "2026-12-23T06:35:26.289588+09:00"
+   "last_run": "2026-12-23T06:40:30.012840+09:00"
   }
  },
  "press_names": {
