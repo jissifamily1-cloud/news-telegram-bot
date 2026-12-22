@@ -1129,9 +1129,6 @@
     ]
    ],
    "seen_urls": [
-    "https://www.g-enews.com/view.php?ud=202612220915439703923c501012_1",
-    "https://view.asiae.co.kr/article/2026122209200684955",
-    "https://www.mk.co.kr/article/12239982",
     "https://www.cstimes.com/news/articleView.html?idxno=732887",
     "https://www.newsis.com/view/NISX20261221_0003917971",
     "https://www.newsis.com/view/NISX20261222_0003918718",
@@ -2628,12 +2625,12 @@
     "https://www.fnnews.com/news/202612222018532871",
     "https://www.jnilbo.com/news/articleView.html?idxno=90000096442",
     "https://www.newstnt.com/news/articleView.html?idxno=735495",
-    "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745595"
+    "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745595",
+    "http://www.yonhapnewstv.co.kr/news/AKR202612222026379zg",
+    "http://www.biztribune.co.kr/news/articleView.html?idxno=364940",
+    "http://www.yonhapnewstv.co.kr/news/MYH20261222202440KsR"
    ],
    "seen_titles": [
-    "코스피,美반도체수출통제에하방압력…0.5%내린5260선출발",
-    "미래에셋운용,'TIGER글로벌메모리반도체TOP10'ETF신규상장",
-    "KorearanksNo.2inEconomist‘s2026economicperformancerankings",
     "SKT,침해사고후신뢰지표64~90%회복…\"지속성·진정성이관건\"",
     "울산대,도시와산업을교육의장으로…미래융합인재키운다",
     "악재마다무너지던코스피…드디어'맷집'생기나",
@@ -4130,10 +4127,13 @@
     "SK하이닉스,美실리콘밸리에AI메모리테스트베드구축..고객사와협력...",
     "SK이노베이션,배터리분리막자회사SKIET흡수합병내년2월",
     "[공시]12월23일,코스피상장사43개종목자사주매수신청",
-    "[과·기·부]말하면예약까지척척?…AI에이전트시대"
+    "[과·기·부]말하면예약까지척척?…AI에이전트시대",
+    "SK하이닉스,美실리콘밸리에'AI칩테스트베드'구축",
+    "포스코퓨처엠,LFP양극재첫출하…북미ESS시장본격진입",
+    "코스피,2%대하락마감…반도체주일제히약세"
    ],
    "initialized": true,
-   "last_run": "2026-12-22T20:25:43.317043+09:00"
+   "last_run": "2026-12-22T20:30:39.857772+09:00"
   }
  },
  "press_names": {
