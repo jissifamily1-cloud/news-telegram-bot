@@ -302,13 +302,13 @@
     [
      "2026-12-23T06:55:05.707566+09:00",
      "시대 45조원 열었지만 호황 넘어 반짝"
+    ],
+    [
+     "2026-12-23T07:00:42.284730+09:00",
+     "관세 수출 줄이기로 249만t 철강 지킨 석화"
     ]
    ],
    "seen_urls": [
-    "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065575586339374",
-    "https://www.thepublic.kr/news/articleView.html?idxno=332579",
-    "http://www.ftoday.co.kr/news/articleView.html?idxno=372617",
-    "https://www.sedaily.com/article/20129598",
     "https://www.gpkorea.com/news/articleView.html?idxno=149866",
     "https://www.newsis.com/view/NISX20261222_0003918973",
     "https://www.polinews.co.kr/news/articleView.html?idxno=751381",
@@ -1804,13 +1804,13 @@
     "https://www.financialpost.co.kr/news/articleView.html?idxno=308273",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516969",
     "https://www.jasm.co.kr/news/view/328861/?sc=Naver",
-    "https://www.newsian.co.kr/news/articleView.html?idxno=103682"
+    "https://www.newsian.co.kr/news/articleView.html?idxno=103682",
+    "https://biz.sbs.co.kr/article_hub/20000354521?division=NAVER",
+    "https://www.mt.co.kr/world/2026/12/23/2026122306532768399",
+    "https://www.munhwa.com/article/11640624",
+    "http://www.inews24.com/view/2038906"
    ],
    "seen_titles": [
-    "[메가이슈]美반도체수출통제법하원통과…삼성·SK하이닉스'양날의...",
-    "\"산타랠리시동거나\"기술주가끌어올린美증시...나흘연속상승",
-    "메모리제조사만담았다...미래에셋,'TIGER글로벌메모리반도체TOP10ETF...",
-    "삼전닉스보다더빠졌다…수출규제에소부장株‘된서리’[이런국장저...",
     "이자한푼이아쉬운고금리시대…'중도금무이자'단지부각",
     "하락맞혔는데왜63%손실?…금감원장도후회한'단종레'상폐경고등",
     "폴리뉴스모닝브리핑12월22일화요일",
@@ -3306,10 +3306,14 @@
     "[뉴욕증시]반도체가끊은나흘랠리…나스닥1.08%하락",
     "리츠브랜드관심11%줄었다…SK리츠선두,KB스타리츠약진",
     "'직장인의꽃'대기업임원승진…LG36%늘릴때삼성은16%줄었다",
-    "[아듀2026-유통①백화점]45조원시대열었지만…'반짝호황'넘어지..."
+    "[아듀2026-유통①백화점]45조원시대열었지만…'반짝호황'넘어지...",
+    "SS&P,엔비디아등급'AA-'로강등…전망부정적[증시전략]",
+    "美반도체수출통제강화에휘청…엔비디아4.6%↓[뉴욕마감]",
+    "[속보]엔비디아신용등급강등,뉴욕증시일제하락…필리4.5%↓",
+    "[2026산업결산]관세속수출지킨철강,249만t줄이기로한석화"
    ],
    "initialized": true,
-   "last_run": "2026-12-23T06:55:05.707566+09:00"
+   "last_run": "2026-12-23T07:00:42.284730+09:00"
   }
  },
  "press_names": {
