@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-22T22:30:39.799835+09:00",
-     "삼성전자 반도체 수출규제 타격 파장 엔비디아 미국"
-    ],
-    [
      "2026-12-22T22:50:29.338192+09:00",
      "한국인은 자동차도 패딩도 잃어버렸을까 색깔을"
     ],
@@ -170,10 +166,13 @@
     [
      "2026-12-23T04:25:26.104873+09:00",
      "칩통제법에 후폭풍 보복 반발 예고 강력 글로벌 유럽"
+    ],
+    [
+     "2026-12-23T04:30:40.190910+09:00",
+     "수출통제까지 겹쳤다 엔비디아 미국 반도체 흔들 황제"
     ]
    ],
    "seen_urls": [
-    "https://www.itbiznews.com/news/articleView.html?idxno=235509",
     "http://www.paxetv.com/news/articleView.html?idxno=290040",
     "https://www.news2day.co.kr/article/20261222500081",
     "https://www.mk.co.kr/article/12240022",
@@ -1672,10 +1671,10 @@
     "https://www.fnnews.com/news/202612230219405556",
     "https://www.g-enews.com/view.php?ud=202612222035438151fbbec65dfb_1",
     "https://www.news2day.co.kr/article/20261222500010",
-    "https://biz.sbs.co.kr/article_hub/20000354497?division=NAVER"
+    "https://biz.sbs.co.kr/article_hub/20000354497?division=NAVER",
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516938"
    ],
    "seen_titles": [
-    "SK온,현대글로비스와'맞손'…美ESS·EV용배터리공급망경쟁력강화",
     "[따뜻한경제]SK에코플랜트,용인황토현마을회관개보수…지역맞춤형...",
     "코스피,美대중반도체규제우려속5,230선후퇴…삼전·하이닉스동...",
     "SamsungbetsonfoundrytobuildAIchipempire",
@@ -3174,10 +3173,11 @@
     "이중펀치맞은뉴욕증시닷새만에하락전환",
     "[메모리호황의수명을묻다③]삼성·SK하이닉스HBM경쟁,기초칩·적...",
     "[2026년증권가10대뉴스]'만스피'꿈꾸다반토막…반도체에웃고운...",
-    "美칩통제법에글로벌후폭풍…中보복예고,유럽·日강력반발"
+    "美칩통제법에글로벌후폭풍…中보복예고,유럽·日강력반발",
+    "AI반도체황제엔비디아흔들…미국수출통제까지겹쳤다"
    ],
    "initialized": true,
-   "last_run": "2026-12-23T04:25:26.104873+09:00"
+   "last_run": "2026-12-23T04:30:40.190910+09:00"
   }
  },
  "press_names": {
