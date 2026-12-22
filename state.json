@@ -177,8 +177,6 @@
     ]
    ],
    "seen_urls": [
-    "https://www.news2day.co.kr/article/20261222500081",
-    "https://www.mk.co.kr/article/12240022",
     "https://www.sedaily.com/article/20129567",
     "https://www.lcnews.co.kr/news/articleView.html?idxno=213468",
     "https://www.polinews.co.kr/news/articleView.html?idxno=751371",
@@ -1676,11 +1674,11 @@
     "https://www.news2day.co.kr/article/20261222500010",
     "https://biz.sbs.co.kr/article_hub/20000354497?division=NAVER",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516938",
-    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516939"
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516939",
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516942",
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516941"
    ],
    "seen_titles": [
-    "코스피,美대중반도체규제우려속5,230선후퇴…삼전·하이닉스동...",
-    "SamsungbetsonfoundrytobuildAIchipempire",
     "현대글로비스,SK온과북미권역배터리공급망구축‘맞손’",
     "LG유플러스,'U+무너폰3'출시…이통3사연말키즈폰경쟁",
     "국민연금국내주식비중20.8%로하락추정…31조원매수여력에증시주...",
@@ -3178,10 +3176,12 @@
     "[2026년증권가10대뉴스]'만스피'꿈꾸다반토막…반도체에웃고운...",
     "美칩통제법에글로벌후폭풍…中보복예고,유럽·日강력반발",
     "AI반도체황제엔비디아흔들…미국수출통제까지겹쳤다",
-    "주성엔지니어링·원익IPS긴장?…미국칩통제법에장비업계'촉각'"
+    "주성엔지니어링·원익IPS긴장?…미국칩통제법에장비업계'촉각'",
+    "엔비디아쇼크ETF로번졌다…반도체3배레버리지의추락",
+    "미국기술주매도확산…국내증시반도체·전력기기운명은?"
    ],
    "initialized": true,
-   "last_run": "2026-12-23T04:35:25.890116+09:00"
+   "last_run": "2026-12-23T04:40:42.121554+09:00"
   }
  },
  "press_names": {
