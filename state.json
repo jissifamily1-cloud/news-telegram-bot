@@ -1253,11 +1253,6 @@
     ]
    ],
    "seen_urls": [
-    "https://www.g-enews.com/view.php?ud=20261221154637850923c501012_1",
-    "https://www.khan.co.kr/article/202612211600021",
-    "http://www.thevaluenews.co.kr/news/view.php?idx=204619",
-    "https://www.mk.co.kr/article/12239329",
-    "https://www.straightnews.co.kr/news/articleView.html?idxno=318223",
     "https://www.businesspost.co.kr/BP?command=article_view&num=454956",
     "https://www.thelec.kr/news/articleView.html?idxno=67138",
     "https://www.newsquest.co.kr/news/articleView.html?idxno=307541",
@@ -2752,14 +2747,14 @@
     "https://biz.heraldcorp.com/article/10977170",
     "https://www.goodkyung.com/news/articleView.html?idxno=294728",
     "http://www.4th.kr/news/articleView.html?idxno=2124665",
-    "https://kpenews.com/View.aspx?No=4369534"
+    "https://kpenews.com/View.aspx?No=4369534",
+    "https://kpenews.com/View.aspx?No=4369488",
+    "https://www.dkilbo.com/news/articleView.html?idxno=565443",
+    "http://www.yonhapnewstv.co.kr/news/MYH20261222115318dmP",
+    "https://www.itdaily.kr/news/articleView.html?idxno=243856",
+    "https://www.donga.com/news/Economy/article/all/20261222/135245594/1"
    ],
    "seen_titles": [
-    "외인매도줄고기관매수유입…코스피,2.7%오른5290선마감",
-    "임박해진미대중국반도체수출통제강화에…한국기업경영불확실성...",
-    "NH투자증권,AX본부장에이형주상무선임…카카오페이증권AI센터장출...",
-    "코스피,기관1.4조순매수에2.72%상승…현대차15%대급등",
-    "건설업도최고알짜는반도체…삼성계열사'땅짚고헤엄치기'",
     "SK에코플랜트'반도체특수'지고공장증설특수,김영식원가관리성...",
     "신성이엔지,'331억원규모'삼성전자P5공조사업수주",
     "\"자사주소각·3%룰·집중투표제잇단시행…SK,에코플랜트편입넘자...",
@@ -4254,10 +4249,15 @@
     "SMR·양자컴퓨터…7대미래산업에4조쓴다[2027경제정책방향]",
     "[굿모닝!22일건설업계소식]현대건설·GS건설·포스코이앤씨·롯데건...",
     "국산전투함50년…대형구축함'두뇌'까지국산화",
-    "삼성전자·SK하이닉스,日반도체핵심부품확보비상..국내기업MKP에..."
+    "삼성전자·SK하이닉스,日반도체핵심부품확보비상..국내기업MKP에...",
+    "미국의회대중반도체봉쇄법가결..삼성·SK하이닉스장비수출도압...",
+    "美의회,반도체장비통제법가결···'동맹국동참요구'담아",
+    "코스피,장중내림세지속…반도체주일제히하락",
+    "업스테이지해킹피해…결제내역·카드번호일부유출",
+    "AI에이전트판커진다…LG유플러스,‘피클’과전방위협력"
    ],
    "initialized": true,
-   "last_run": "2026-12-22T11:52:52.018388+09:00"
+   "last_run": "2026-12-22T11:55:24.064959+09:00"
   }
  },
  "press_names": {
