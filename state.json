@@ -286,15 +286,25 @@
     [
      "2026-12-23T06:50:29.428054+09:00",
      "뉴욕증시 반도체주 강등 엔비디아 3대 지수 신용등급 매도세에"
+    ],
+    [
+     "2026-12-23T06:55:05.707566+09:00",
+     "끊은 나흘 랠리 나스닥 하락 반도체가"
+    ],
+    [
+     "2026-12-23T06:55:05.707566+09:00",
+     "선두 약진 SK리츠 브랜드 관심 리츠 KB스타리츠 줄었다"
+    ],
+    [
+     "2026-12-23T06:55:05.707566+09:00",
+     "임원 늘릴 대기업 삼성은 LG 직장인의 승진 줄었다"
+    ],
+    [
+     "2026-12-23T06:55:05.707566+09:00",
+     "시대 45조원 열었지만 호황 넘어 반짝"
     ]
    ],
    "seen_urls": [
-    "https://www.sportschosun.com/entertainment/2026-12-22/202612220100126990009545",
-    "https://www.insight.co.kr/news/587054",
-    "http://www.paxetv.com/news/articleView.html?idxno=290042",
-    "http://www.dailylog.co.kr/news/articleView.html?idxno=26978",
-    "https://www.newsis.com/view/NISX20261222_0003919000",
-    "https://www.the-today.com/news/articleView.html?idxno=95562",
     "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065575586339374",
     "https://www.thepublic.kr/news/articleView.html?idxno=332579",
     "http://www.ftoday.co.kr/news/articleView.html?idxno=372617",
@@ -1788,15 +1798,15 @@
     "https://www.topstarnews.net/news/articleView.html?idxno=16307300",
     "https://www.sedaily.com/article/20129998",
     "https://www.edaily.co.kr/News/Read?newsId=02351766645681472&mediaCodeNo=257",
-    "https://www.dailian.co.kr/news/view/1730793/?sc=Naver"
+    "https://www.dailian.co.kr/news/view/1730793/?sc=Naver",
+    "https://www.topstarnews.net/news/articleView.html?idxno=16307306",
+    "https://www.womennews.co.kr/news/articleView.html?idxno=286022",
+    "https://www.financialpost.co.kr/news/articleView.html?idxno=308273",
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516969",
+    "https://www.jasm.co.kr/news/view/328861/?sc=Naver",
+    "https://www.newsian.co.kr/news/articleView.html?idxno=103682"
    ],
    "seen_titles": [
-    "소유,결혼상대경제력조건밝혔다\"나랑비슷하게돈벌어야\"",
-    "뇌전증넘어항암으로...SK바이오팜,방사성의약품임상본격화",
-    "이동훈의SK바이오팜,방사성의약품임상1상첫환자투여...'테라노스...",
-    "현대글로비스,SK온과북미배터리통합공급망구축협력",
-    "\"外人또팔아?\"…코스피장중5200선붕괴,삼전·닉스낙폭확대",
-    "[핫이슈]미하원331대0대중칩통제법가결…삼성·SK중국공장은...",
     "[메가이슈]美반도체수출통제법하원통과…삼성·SK하이닉스'양날의...",
     "\"산타랠리시동거나\"기술주가끌어올린美증시...나흘연속상승",
     "메모리제조사만담았다...미래에셋,'TIGER글로벌메모리반도체TOP10ETF...",
@@ -3290,10 +3300,16 @@
     "미국증시,엔비디아4.6%급락…반도체매도에나스닥1.08%하락",
     "반도체지수,美수출통제법통과에4.6%급락[데일리국제금융]",
     "나스닥1.1%↓…\"반도체규제,AI붐늦출뿐못끝낸다\"[월스트리트in]",
-    "[속보]뉴욕증시,엔비디아신용등급강등…반도체주매도세에3대지수..."
+    "[속보]뉴욕증시,엔비디아신용등급강등…반도체주매도세에3대지수...",
+    "미국반도체통제법가결…삼성전자·SK하이닉스악재일까,호재일까",
+    "뉴욕증시,수출통제우려에5거래일만에하락...나스닥1%↓",
+    "[뉴욕증시]반도체가끊은나흘랠리…나스닥1.08%하락",
+    "리츠브랜드관심11%줄었다…SK리츠선두,KB스타리츠약진",
+    "'직장인의꽃'대기업임원승진…LG36%늘릴때삼성은16%줄었다",
+    "[아듀2026-유통①백화점]45조원시대열었지만…'반짝호황'넘어지..."
    ],
    "initialized": true,
-   "last_run": "2026-12-23T06:50:29.428054+09:00"
+   "last_run": "2026-12-23T06:55:05.707566+09:00"
   }
  },
  "press_names": {
