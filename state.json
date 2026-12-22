@@ -806,10 +806,13 @@
     [
      "2026-12-22T21:55:23.431645+09:00",
      "마감 5천173선 외국인 13일 연속 팔자 하락 코스피"
+    ],
+    [
+     "2026-12-22T22:00:44.493945+09:00",
+     "자회사 승인 막바지 사업 합병 재편 SK이노 분리막"
     ]
    ],
    "seen_urls": [
-    "http://www.newslock.co.kr/news/articleView.html?idxno=143127",
     "https://www.newspim.com/news/view/20261222000301",
     "https://www.medigatenews.com/news/752998437",
     "https://daily.hankooki.com/news/articleView.html?idxno=1437848",
@@ -2308,10 +2311,10 @@
     "https://www.gokorea.kr/news/articleView.html?idxno=890199",
     "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745707",
     "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745737",
-    "https://www.gokorea.kr/news/articleView.html?idxno=890200"
+    "https://www.gokorea.kr/news/articleView.html?idxno=890200",
+    "http://www.4th.kr/news/articleView.html?idxno=2124728"
    ],
    "seen_titles": [
-    "SK온,현대글로비스와손잡았다...美ESS물류망강화",
     "미래에셋,순수메모리제조사담은'TIGER글로벌메모리반도체TOP10'상...",
     "SK바이오팜,방사성의약품'SKL35501'임상1상첫환자투여",
     "SK바이오팜,방사성의약품임상1상첫환자투여개시",
@@ -3810,10 +3813,11 @@
     "공소청,'노태우비자금은닉'사건중수청이송…노재헌출석불응탓",
     "산업용전기요금최대14.4원↓…부담완화",
     "미,중국반도체본격‘통제’나섰다…중국도강력대응",
-    "코스피2.21%하락5천173선마감…외국인13일연속'팔자'"
+    "코스피2.21%하락5천173선마감…외국인13일연속'팔자'",
+    "SK이노,분리막자회사합병승인…사업재편막바지"
    ],
    "initialized": true,
-   "last_run": "2026-12-22T21:55:23.431645+09:00"
+   "last_run": "2026-12-22T22:00:44.493945+09:00"
   }
  },
  "press_names": {
