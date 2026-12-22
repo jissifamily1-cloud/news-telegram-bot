@@ -273,11 +273,6 @@
     ]
    ],
    "seen_urls": [
-    "https://www.joongdo.co.kr/web/view.php?key=20261222010007547",
-    "http://www.weeklytoday.com/news/articleView.html?idxno=806461",
-    "https://www.seoulfn.com/news/articleView.html?idxno=646440",
-    "https://www.joongdo.co.kr/web/view.php?key=20261222010007568",
-    "https://www.press9.kr/news/articleView.html?idxno=90711",
     "http://www.yonhapnewstv.co.kr/news/MYH20261222101833uaj",
     "http://www.ftoday.co.kr/news/articleView.html?idxno=372613",
     "https://www.sedaily.com/article/20129585",
@@ -1772,14 +1767,14 @@
     "https://www.hitnews.co.kr/news/articleView.html?idxno=81910",
     "https://biz.sbs.co.kr/article_hub/20000354526?division=NAVER",
     "https://www.cbci.co.kr/news/articleView.html?idxno=638462",
-    "https://www.yna.co.kr/view/AKR20261222174500007?input=1195m"
+    "https://www.yna.co.kr/view/AKR20261222174500007?input=1195m",
+    "https://news.einfomax.co.kr/news/articleView.html?idxno=4450911",
+    "https://www.news2day.co.kr/article/20261222500044",
+    "https://biz.sbs.co.kr/article_hub/20000354519?division=NAVER",
+    "https://www.news1.kr/world/international-economy/6395820",
+    "https://www.news1.kr/finance/blockchain-fintech/6394919"
    ],
    "seen_titles": [
-    "서산시,부서장역량강화워크숍개최,'서산호'의2027년도약위한리...",
-    "[위클리오늘]증시안정펀드운영확인…시장안정과투자자신뢰회복이...",
-    "[제약브리핑]HLB제약·HLB글로벌,대한민국강소기업대상수상외",
-    "서산지곡지구,15년만에경제자유구역재도전,이차전지산업거점도...",
-    "신한금융,27년주주환원수익률10%가시권진입하나",
     "코스피,5,200선내림세…코스닥도하락",
     "KB운용AI데이터센터·한화운용나스닥100공략ETF출시",
     "美상원,대중반도체수출통제강화법만장일치통과",
@@ -3274,10 +3269,15 @@
     "다케다제품잇달아챙긴보령,'판토록'도가져가나",
     "올해주식부호100인재산18조원증가…이재용39조원'1위'",
     "CXL주전반약세…SK하이닉스6%대,오킨스전자8%대하락",
-    "◇오늘의경기(23일)"
+    "◇오늘의경기(23일)",
+    "[뉴욕증시]美반도체규제속엔비디아신용강등…필리4.6%급락",
+    "[N2모닝경제브리핑-12월23일]美증시,반도체수출통제우려에3대...",
+    "칩수출통제법통과에中보복예고…딜레마에빠진트럼프[글로벌뉴...",
+    "美반도체지수4.57%급락…대중수출규제·엔비디아신용등급강등",
+    "장마감없는해외코인판…'삼전닉스'무기한선물지난달106조거래"
    ],
    "initialized": true,
-   "last_run": "2026-12-23T06:20:29.863712+09:00"
+   "last_run": "2026-12-23T06:25:24.216075+09:00"
   }
  },
  "press_names": {
