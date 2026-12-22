@@ -501,9 +501,6 @@
     ]
    ],
    "seen_urls": [
-    "https://www.kbmaeil.com/article/20261222500195",
-    "http://www.the-biz.co.kr/news/articleView.html?idxno=733843",
-    "https://www.newspim.com/news/view/20261222000456",
     "https://www.biotimes.co.kr/news/articleView.html?idxno=37151",
     "https://www.newscj.com/news/articleView.html?idxno=3459493",
     "http://www.nongaek.com/news/articleView.html?idxno=97971",
@@ -2000,12 +1997,12 @@
     "https://www.m-economynews.com/news/article.html?no=74721",
     "https://www.the-today.com/news/articleView.html?idxno=95598",
     "https://biz.sbs.co.kr/article_hub/20000354530?division=NAVER",
-    "https://biz.sbs.co.kr/article_hub/20000354529?division=NAVER"
+    "https://biz.sbs.co.kr/article_hub/20000354529?division=NAVER",
+    "https://www.joongang.co.kr/article/25490072",
+    "http://www.opinionnews.co.kr/news/articleView.html?idxno=148752",
+    "https://www.smartbizn.com/news/articleView.html?idxno=163251"
    ],
    "seen_titles": [
-    "K-반도체의숨은심장경북구미,글로벌소·부·장공급망거점으로육...",
-    "반도체호황에잇단증설,'산업안전'시험대",
-    "[글로벌이슈K]美,중국메모리증설막는다…삼성·SK초호황장기화...",
     "SK바이오팜,방사성의약품임상1상개시···항암신약개발가속",
     "[농구]LG,KCC꺾고5연승·4위도약…마레이,2경기연속'트리플더블...",
     "재벌그룹서새임원승진,더욱'바늘구멍'…오너일가사장승진주춤",
@@ -3502,10 +3499,13 @@
     "뉴욕증시,대중반도체수출통제강화에하락...AI데이터센터관련주도...",
     "뉴욕증시,美반도체급락에코스피도긴장…금리·유가부담",
     "美수출규제우려에코스피'휘청'…멀어지는'산타'[마켓프리뷰]",
-    "美의회,대중반도체수출통제초당적가결후폭풍[마켓브리핑]"
+    "美의회,대중반도체수출통제초당적가결후폭풍[마켓브리핑]",
+    "뉴욕증시,반도체통제법·엔비디아강등에하락…나스닥1.1%↓",
+    "[오늘의글로벌마켓]뉴욕증시,반도체주중심하락세...나스닥1.1%↓",
+    "엔비디아신용등급강등에기술주급락···나스닥1.08%↓"
    ],
    "initialized": true,
-   "last_run": "2026-12-23T07:35:36.994807+09:00"
+   "last_run": "2026-12-23T07:40:28.931273+09:00"
   }
  },
  "press_names": {
