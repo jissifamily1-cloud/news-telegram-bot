@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-22T23:55:27.448695+09:00",
-     "조회수 누적 유튜브 한양증권 100만뷰 돌파"
-    ],
-    [
      "2026-12-23T00:01:04.202742+09:00",
      "9억 재산 강상희 김성완 한국전기연구원장 69억 대변인"
     ],
@@ -230,12 +226,21 @@
     [
      "2026-12-23T05:55:24.800914+09:00",
      "BBB급 현금 단기 동화 SK디앤디 두산퓨얼셀도 쓰러뜨린"
+    ],
+    [
+     "2026-12-23T06:00:48.876893+09:00",
+     "확대에도 정부 삼성 시험대 대미 요구 추가 협상력 투자"
+    ],
+    [
+     "2026-12-23T06:00:48.876893+09:00",
+     "반도체 AI가 돌파 부품 명암 세트 가른 독주"
+    ],
+    [
+     "2026-12-23T06:00:48.876893+09:00",
+     "폐기 제자리 13년째 법안 비자 전문직 한국인 이번에도 수순"
     ]
    ],
    "seen_urls": [
-    "https://www.busan.com/view/busan/view.php?code=2026122210013333674",
-    "https://www.seoul.co.kr/news/economy/2026/12/22/20261222500046?wlog_tag3=naver",
-    "https://www.cbci.co.kr/news/articleView.html?idxno=638227",
     "https://www.news1.kr/economy/trend/6394660",
     "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=526835",
     "https://www.koreabiomed.com/news/articleView.html?idxno=34273",
@@ -1732,12 +1737,12 @@
     "https://www.the-today.com/news/articleView.html?idxno=95593",
     "https://www.edaily.co.kr/News/Read?newsId=02000806645681472&mediaCodeNo=257",
     "https://www.mediaus.co.kr/news/articleView.html?idxno=319750",
-    "https://www.edaily.co.kr/News/Read?newsId=02017206645681472&mediaCodeNo=257"
+    "https://www.edaily.co.kr/News/Read?newsId=02017206645681472&mediaCodeNo=257",
+    "https://www.press9.kr/news/articleView.html?idxno=90737",
+    "https://www.financialpost.co.kr/news/articleView.html?idxno=308180",
+    "https://www.chosun.com/international/us/2026/12/23/GGXYGTEIORHNRHLILP3LREMRXU/"
    ],
    "seen_titles": [
-    "현대글로비스,북미배터리물류사업확대…SK온과협력",
-    "“10년전하이닉스1억투자?연예인안하죠”…소유,‘대박설’직...",
-    "미의회,대중반도체수출통제'수출통제현대화법'최종통과…트럼프...",
     "김정관\"美서느낀반도체투자위축체감전혀없어\"…中추격은변수",
     "미래에셋자산운용,HBM부터HDD까지…글로벌메모리제조사10곳담은...",
     "SKBiopharmaceuticalsdoses1stpatientinphase1trialofradiopharm",
@@ -3234,10 +3239,13 @@
     "[핫이슈]엔비디아,파트너데이터센터채무1180억달러보증…S&P\"부채...",
     "\"수능수명다했다,없애거나바꿔야\"…노벨상에가장근접한韓물리학...",
     "모두의AI,모두의것인가",
-    "BBB급셋쓰러뜨린‘단기빚’…동화·SK디앤디·두산퓨얼셀도현금바..."
+    "BBB급셋쓰러뜨린‘단기빚’…동화·SK디앤디·두산퓨얼셀도현금바...",
+    "삼성·SK대미투자확대에도추가요구…정부협상력시험대",
+    "[2027전자·전기전망]AI가가른명암…반도체독주,세트·부품돌파...",
+    "한국인전문직비자법안,13년째제자리…이번에도폐기수순"
    ],
    "initialized": true,
-   "last_run": "2026-12-23T05:55:24.800914+09:00"
+   "last_run": "2026-12-23T06:00:48.876893+09:00"
   }
  },
  "press_names": {
