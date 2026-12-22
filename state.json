@@ -386,11 +386,13 @@
     [
      "2026-12-22T23:25:25.155446+09:00",
      "주요 전망 4주 12월 제조업"
+    ],
+    [
+     "2026-12-22T23:55:27.448695+09:00",
+     "조회수 누적 유튜브 한양증권 100만뷰 돌파"
     ]
    ],
    "seen_urls": [
-    "http://www.inews24.com/view/9990682",
-    "http://www.inews24.com/view/9990679",
     "https://www.mk.co.kr/article/12240004",
     "http://www.popcornnews.net/news/articleView.html?idxno=145064",
     "https://www.dt.co.kr/article/12101836",
@@ -1888,11 +1890,11 @@
     "http://www.ccnnews.co.kr/news/articleView.html?idxno=419938",
     "https://www.laborplus.co.kr/news/articleView.html?idxno=42035",
     "https://www.fnnews.com/news/202612222310469943",
-    "https://www.newspim.com/news/view/20261222001200"
+    "https://www.newspim.com/news/view/20261222001200",
+    "https://www.topstarnews.net/news/articleView.html?idxno=16307264",
+    "http://www.hansbiz.co.kr/news/articleView.html?idxno=897442"
    ],
    "seen_titles": [
-    "[특징주]美반도체규제강화⋯삼성전자·SK하이닉스2%대↓",
-    "코스피,美반도체수출규제우려에장초반1%약세",
     "산타랠리시동거나…3대지수동반상승[뉴욕증시]",
     "현대건설디에이치,12월하이엔드주거브랜드평판1위...롯데건설르엘...",
     "코스피,美반도체수출규제에약세출발…5230선등락",
@@ -3390,10 +3392,12 @@
     "세종시'농·소·정'간담회...농식품소비정책강화해야",
     "12월4주주요제조업전망",
     "美반도체'매치법'통과에韓·日·유럽비상…EU\"모든선택지열어둬...",
-    "뉴욕증시개장전특징주...대중반도체수출규제강화에엔비디아·AM..."
+    "뉴욕증시개장전특징주...대중반도체수출규제강화에엔비디아·AM...",
+    "미국증시,반도체주급락에나스닥하락…엔비디아·마이크론·SOXL약세",
+    "[증권가H]한양증권,공식유튜브누적조회수100만뷰돌파등"
    ],
    "initialized": true,
-   "last_run": "2026-12-22T23:50:29.636911+09:00"
+   "last_run": "2026-12-22T23:55:27.448695+09:00"
   }
  },
  "press_names": {
