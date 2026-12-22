@@ -746,15 +746,13 @@
     [
      "2026-12-23T08:45:27.223700+09:00",
      "일가 감소 100대 빼면 주식부호 삼성 3조"
+    ],
+    [
+     "2026-12-23T08:50:30.401091+09:00",
+     "22일 주요공시 12월 주식시장"
     ]
    ],
    "seen_urls": [
-    "https://www.nocutnews.co.kr/news/6625447",
-    "https://www.todayenergy.kr/news/articleView.html?idxno=307363",
-    "https://www.cnbnews.com/news/articleView.html?idxno=1029778",
-    "https://www.cnbnews.com/news/articleView.html?idxno=1029788",
-    "https://www.cnbnews.com/news/articleView.html?idxno=1029780",
-    "https://www.jemin.com/news/articleView.html?idxno=854199",
     "https://biz.heraldcorp.com/article/10977101",
     "https://biz.sbs.co.kr/article_hub/20000354353?division=NAVER",
     "http://www.hansbiz.co.kr/news/articleView.html?idxno=897088",
@@ -2248,15 +2246,15 @@
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517034",
     "https://www.econovill.com/news/articleView.html?idxno=761967",
     "http://www.choicenews.co.kr/news/articleView.html?idxno=174266",
-    "http://www.srtimes.kr/news/articleView.html?idxno=221117"
+    "http://www.srtimes.kr/news/articleView.html?idxno=221117",
+    "https://www.press9.kr/news/articleView.html?idxno=90795",
+    "https://biz.sbs.co.kr/article_hub/20000354537?division=NAVER",
+    "https://www.sentv.co.kr/article/view/sentv202612230029",
+    "https://www.dailian.co.kr/news/view/1730839/?sc=Naver",
+    "https://www.newsian.co.kr/news/articleView.html?idxno=103696",
+    "https://www.catchnews.kr/news/articleView.html?idxno=131891"
    ],
    "seen_titles": [
-    "美,중국반도체통제강화…삼성·SK중국사업도영향권",
-    "SK온·현대글로비스,북미ESS배터리공급망협력강화부제",
-    "SK에코플랜트,반도체클러스터인근주민과상생",
-    "동부건설,엠코반도체시설준공···첨단산업분야공략",
-    "SK바이오팜,방사성치료제후보물질'SKL35501'첫환자투여",
-    "엔비디아중국사업에규제변수…미국첨단AI칩통제강화주목",
     "SK이노,8년만에SKIET품는다…사업재편막바지",
     "단일종목레버리지거래대금'급감'…고점대비2%수준",
     "SK바이오팜,'제2의세노바메이트'찾는다…항암신약첫투약",
@@ -3750,10 +3748,16 @@
     "미국소비심리급랭에달러주춤…외국인돌아올까",
     "기업투자는호남에,공직자자산은서울에…지역균형발전의설득력[편...",
     "中전고체배터리산업화'속도전'...한국기업들은?",
-    "100대주식부호,삼성일가빼면3조감소"
+    "100대주식부호,삼성일가빼면3조감소",
+    "SKT·싱텔,6G청사진공동제시…AI·센싱·위성연결망주목",
+    "뉴욕증시,美반도체통제법·엔비디아강등에일제히하락",
+    "뉴욕3대지수하락…대중반도체규제에나스닥1.08%↓",
+    "SK쉴더스,협력사안전관리도함께챙긴다…현장위험요인개선나서",
+    "주식부호100인주식가치199조…1년새18조늘었다...이재용39조1위,...",
+    "12월22일주식시장주요공시"
    ],
    "initialized": true,
-   "last_run": "2026-12-23T08:45:27.223700+09:00"
+   "last_run": "2026-12-23T08:50:30.401091+09:00"
   }
  },
  "press_names": {
