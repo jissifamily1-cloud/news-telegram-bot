@@ -1253,8 +1253,6 @@
     ]
    ],
    "seen_urls": [
-    "https://www.seoul.co.kr/news/economy/securities/2026/12/22/20261222500026?wlog_tag3=naver",
-    "https://www.hankyung.com/article/2026122244816",
     "https://www.globalepic.co.kr/view.php?ud=2026122209125644947cc35ccc5c_29",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516585",
     "https://www.sedaily.com/article/20129531",
@@ -2752,11 +2750,11 @@
     "https://www.fetv.co.kr/news/articleView.html?idxno=315828",
     "https://www.polinews.co.kr/news/articleView.html?idxno=751449",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516934",
-    "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745500"
+    "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745500",
+    "https://magazine.hankyung.com/business/article/202612226367b",
+    "http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5237721"
    ],
    "seen_titles": [
-    "[서울데이터랩]코스피,장초반5257.06하락출발…반도체약세속개인...",
-    "코스피,美반도체수출통제강화에약세…코스닥도1%대하락",
     "\"HBM부터HDD·중국CXMT까지\"…미래에셋,국내첫‘순수메모리’ETF...",
     "코스피,장초반0.59%내려5250선등락...반도체대형주약세",
     "KB자산운용,‘RISE코리아AI데이터센터TOP10’ETF출시",
@@ -4254,10 +4252,12 @@
     "SK이노베이션·SKIET합병승인…내년2월통합추진",
     "[2026외교5대뉴스⑤]젠슨황,'AI황제스캔들'충격…전세계AI산업...",
     "중국AI의역습은가성비…HBM·데이터센터기업주목을",
-    "미의회,대중국‘수출통제강화법’통과…한국기업수출영향?"
+    "미의회,대중국‘수출통제강화법’통과…한국기업수출영향?",
+    "SKIET손실떠안는SK이노…주주가치회복시험대",
+    "미의회,만장일치대중반도체수출통제강화…삼전닉스영향권"
    ],
    "initialized": true,
-   "last_run": "2026-12-22T19:30:39.882443+09:00"
+   "last_run": "2026-12-22T19:35:25.571167+09:00"
   }
  },
  "press_names": {
