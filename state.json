@@ -1317,9 +1317,6 @@
     ]
    ],
    "seen_urls": [
-    "https://zdnet.co.kr/view/?no=20261222154722",
-    "https://www.sedaily.com/article/20129796",
-    "https://www.ngonews.kr/news/articleView.html?idxno=246803",
     "https://www.seoul.co.kr/news/economy/securities/2026/12/22/20261222500197?wlog_tag3=naver",
     "https://www.ajunews.com/view/20261222153215777",
     "https://www.sidae.com/article/2026122215455086390",
@@ -2816,12 +2813,12 @@
     "https://www.businesskorea.co.kr/news/articleView.html?idxno=284499",
     "https://biz.sbs.co.kr/article_hub/20000354619?division=NAVER",
     "https://biz.newdaily.co.kr/site/data/html/2026/12/23/2026122350146.html",
-    "https://www.newsworker.co.kr/news/articleView.html?idxno=521417"
+    "https://www.newsworker.co.kr/news/articleView.html?idxno=521417",
+    "https://www.businesspost.co.kr/BP?command=article_view&num=455124",
+    "https://www.globalepic.co.kr/view.php?ud=20261223115335286848439a4874_29",
+    "https://www.ajunews.com/view/20261223114331090"
    ],
    "seen_titles": [
-    "美신규수출통제법안통과앞두고…中,반도체업체소집",
-    "외국인,13거래일연속팔았다…코스피,2%대하락마감[마켓시그널]",
-    "효성중공업,부패방지경영시스템국제표준'ISO37001'인증획득",
     "[마감시황]코스피,외국인1조1319억원순매도에2.21%하락마감",
     "[마감시황]美반도체수출규제에삼전닉스'휘청'…자동차·방산株만웃...",
     "SK브로드밴드,통신망4조투자조건사업분할인가받아",
@@ -4318,10 +4315,13 @@
     "EU마저FTA칼빼드나…美통상압박에겹친'수출쇼크'경고",
     "엔비디아코앞으로간SK하이닉스…왜?",
     "전력·전선'호황'에도긴장…생활가전은돌파구모색[2026결산]",
-    "전남광주시,반도체·우주산업육성...새해133개시책변화"
+    "전남광주시,반도체·우주산업육성...새해133개시책변화",
+    "SK증권\"은행업종조달비용부담당분간지속전망,저원가성예금비중...",
+    "주식부호100명자산1년새18조증가…이재용39조1위",
+    "SKT,싱텔과6G공동백서발간…미래통신기술협력강화"
    ],
    "initialized": true,
-   "last_run": "2026-12-23T11:55:25.856063+09:00"
+   "last_run": "2026-12-23T12:00:43.943200+09:00"
   }
  },
  "press_names": {
