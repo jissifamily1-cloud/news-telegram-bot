@@ -642,20 +642,13 @@
     [
      "2026-12-24T08:30:36.863280+09:00",
      "인피닛블록 서울시장 표창 수상"
+    ],
+    [
+     "2026-12-24T08:35:26.498852+09:00",
+     "SK하이닉스 종가보다 웃돈 정규장"
     ]
    ],
    "seen_urls": [
-    "https://biz.heraldcorp.com/article/10978105",
-    "https://www.tjb.co.kr/news05/bodo/view/id/107579",
-    "https://www.theguru.co.kr/news/article.html?no=111431",
-    "https://zdnet.co.kr/view/?no=20261223095933",
-    "https://www.kgnews.co.kr/news/article.html?no=924844",
-    "https://www.dailian.co.kr/news/view/1730948/?sc=Naver",
-    "http://www.newslock.co.kr/news/articleView.html?idxno=143249",
-    "https://www.newstopkorea.com/ko-kr/articles/49918",
-    "http://www.iminju.net/news/articleView.html?idxno=174559",
-    "https://www.dailian.co.kr/news/view/1730956/?sc=Naver",
-    "http://www.4th.kr/news/articleView.html?idxno=2124742",
     "https://www.moneystorm.kr/news/articleView.html?idxno=9934",
     "https://www.thebigdata.co.kr/view.php?ud=2026122310025161400a47484cf8_23",
     "https://www.newspim.com/news/view/20261223000349",
@@ -2144,20 +2137,20 @@
     "http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5238020",
     "https://www.seoul.co.kr/news/economy/finance/2026/12/24/20261224500020?wlog_tag3=naver",
     "https://www.g-enews.com/view.php?ud=202612240817536284923c501012_1",
-    "https://www.edaily.co.kr/News/Read?newsId=02758486645681800&mediaCodeNo=257"
+    "https://www.edaily.co.kr/News/Read?newsId=02758486645681800&mediaCodeNo=257",
+    "https://www.shinailbo.co.kr/news/articleView.html?idxno=5098940",
+    "http://www.newsprime.co.kr/news/article.html?no=760608",
+    "https://www.newsis.com/view/NISX20261224_0003922275",
+    "https://biz.sbs.co.kr/article_hub/20000354798?division=NAVER",
+    "https://www.etoday.co.kr/news/view/2664899",
+    "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612240020&t=NN",
+    "https://www.sedaily.com/article/20130541",
+    "https://www.sedaily.com/article/20130542",
+    "https://www.moneystorm.kr/news/articleView.html?idxno=9985",
+    "https://www.etoday.co.kr/news/view/2664898",
+    "https://www.tokenpost.kr/news/insights/459864"
    ],
    "seen_titles": [
-    "이재용주식가치39조원'1위'⋯최태원·조현준톱10진입",
-    "AI호황누린반도체장비업계…美규제에판매·유지보수'이중타격'",
-    "외국인13거래일만에‘사자’전환…코스피2.45%급등,5300선탈환[투...",
-    "美칩수출통제법에트럼프선택은…中\"반격\"경고,글로벌파장",
-    "한화에어로,슬로바키아총리까지나서적극'러브콜'…전차수주전힘...",
-    "1534억원차세대지방행정시스템발주임박…클라우드과금기준손질",
-    "[기자의창]방류수협약체결했지만…위험멈출책임자는누구?",
-    "[단독]SK하이닉스·日나믹스,HBM핵심소재공동특허한·일등록",
-    "이재용,주식부호1위유지...최태원·조현준10위권진입",
-    "SKIET품은SK이노,소재효율화",
-    "SKT,싱텔과통신협력3년연장…보안·서비스까지확대",
     "14거래일만에돌아온외국인…코스피2%대상승세[시황]",
     "로봇·자율주행연결하는6G…글로벌표준화경쟁가속",
     "[증시프리즘]코스피5,270선돌파…돌아온외인에기관도저가매수가...",
@@ -3646,10 +3639,21 @@
     "[투데이라인업]윤석열'명태균여론조사'상고심선고/최태원·노소...",
     "“하필코스피9000에”…고점에갇힌개미들,뭐샀다물렸나봤더니...",
     "[개장전주요공시]SK하이닉스·중앙일보·두산에너빌리티·에스텍등",
-    "인피닛블록,서울시장표창수상"
+    "인피닛블록,서울시장표창수상",
+    "'세기의이혼'최태원·노소영,오늘대법원최종판단",
+    "[해외시황]뉴욕증시,미·중무역휴전연장·반도체주강세에'반등'…...",
+    "SK하이닉스,AI투자보폭넓힌다…13.4조원펀드출자",
+    "반도체주춤해도…코스피5200선탈환[어제장오늘장]",
+    "인피닛블록,디지털금융산업발전기여⋯서울시장표창수상",
+    "SK하이닉스,현금'13.4조원'쏜다...AI·반도체펀드출자",
+    "엔비디아4%대반등에…삼전닉스2%안팎상승[코주부]",
+    "SK하이닉스,AI·반도체펀드에13.4조출자",
+    "[비즈인사이트]SK하이닉스,AI·반도체펀드에13.4조출자…미래먹거...",
+    "SK하이닉스,AI·반도체펀드에13.4조출자…유망기업투자",
+    "[온체인주식선물]SK하이닉스,정규장종가보다2.22%웃돈"
    ],
    "initialized": true,
-   "last_run": "2026-12-24T08:30:36.863280+09:00"
+   "last_run": "2026-12-24T08:35:26.498852+09:00"
   }
  },
  "press_names": {
