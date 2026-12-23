@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-23T05:45:33.037325+09:00",
-     "시장 어디까지 D램 2030년까지 성장 전망 호황 삼전닉스"
-    ],
-    [
      "2026-12-23T05:50:31.001663+09:00",
      "파트너 엔비디아 채무 1180억달러 보증 부채 데이터센터"
     ],
@@ -1290,17 +1286,21 @@
     [
      "2026-12-23T11:40:30.740700+09:00",
      "메모리반도체 스티펠 가격 가능성은 복귀 낮아 떨어져도 서비 원점"
+    ],
+    [
+     "2026-12-23T11:45:49.516609+09:00",
+     "알트 2027년 폴더3 적자 급락 수렁 기사회생할까 주가 스타일"
+    ],
+    [
+     "2026-12-23T11:45:49.516609+09:00",
+     "3법 먹으려다 이레 반도체 잔칫날 굶는다 직격탄에"
+    ],
+    [
+     "2026-12-23T11:45:49.516609+09:00",
+     "성과 쓰는 외산 정부 공세에 압박에 모두의 원하는"
     ]
    ],
    "seen_urls": [
-    "https://www.dailian.co.kr/news/view/1730558/?sc=Naver",
-    "https://www.jasm.co.kr/news/view/328915/?sc=Naver",
-    "http://www.newskr.kr/news/articleView.html?idxno=109150",
-    "https://www.mt.co.kr/stock/2026/12/22/2026122215455141678",
-    "http://www.newstomato.com/ReadNews.aspx?no=1325084&inflow=N",
-    "https://www.mk.co.kr/article/12240384",
-    "https://www.yna.co.kr/view/AKR20261222044551008?input=1195m",
-    "https://www.namdonews.com/news/articleView.html?idxno=932993",
     "https://www.kgnews.co.kr/news/article.html?no=924699",
     "https://www.ajunews.com/view/20261222145703562",
     "https://www.discoverynews.kr/news/articleView.html?idxno=1110579",
@@ -2792,17 +2792,17 @@
     "https://www.kgnews.co.kr/news/article.html?no=924821",
     "https://biz.sbs.co.kr/article_hub/20000354611?division=NAVER",
     "https://www.mediapen.com/news/view/1146694",
-    "https://www.businesspost.co.kr/BP?command=article_view&num=455138"
+    "https://www.businesspost.co.kr/BP?command=article_view&num=455138",
+    "https://www.slist.kr/news/articleView.html?idxno=791954",
+    "https://www.munhwa.com/article/11640743",
+    "https://www.tleaves.co.kr/news/articleView.html?idxno=10343",
+    "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8746328",
+    "https://www.pointdaily.co.kr/news/articleView.html?idxno=331110",
+    "https://www.newsquest.co.kr/news/articleView.html?idxno=307672",
+    "https://www.gukjenews.com/news/articleView.html?idxno=3790444",
+    "https://biz.newdaily.co.kr/site/data/html/2026/12/23/2026122350153.html"
    ],
    "seen_titles": [
-    "SK에코플랜트,용인사업장인근노후마을회관개보수",
-    "공소청,'노태우비자금은닉사건'중수청에이첩",
-    "외국인1.38조매도폭탄…코스피5170선추락",
-    "코스피전날급등분대부분반납…美대중수출규제·외국인매도",
-    "대기업임원승진5%늘어…삼성은16%감소",
-    "삼전닉스동반약세에코스피2.21%하락…5200선깨져",
-    "美반도체수출통제법악재?삼전닉스3∼5%대급락마감(종합)",
-    "[마감시황]코스피,美반도체규제우려에2.21%하락…5,173.41마감",
     "안성시SK하이닉스방류수안전대책발표…바이패스완공전까지관리...",
     "SK호라이즌2월출범…SKB,5년간통신망에4조1700억원투자",
     "박인성용인시의원,반도체기술유출예방체계강화촉구",
@@ -4294,10 +4294,18 @@
     "[특집]인천경제청,바이오넘어‘양자·반도체·AI’초격차첨단산업...",
     "[이시각주요뉴스]",
     "대주주양도세회피매물경계…연말증시수급변수는",
-    "메모리반도체가격떨어져도'원점복귀'가능성은낮아,스티펠\"AI서비..."
+    "메모리반도체가격떨어져도'원점복귀'가능성은낮아,스티펠\"AI서비...",
+    "SK렌터카,'세컨카전용관'개설…취득세·보험료부담낮춰",
+    "“한국반도체,고객사와공동설계협력해야”",
+    "최고가에서미끄러진코스피…외인·기관순매수세",
+    "[무등의아침]민형배“반도체8백조투자가부담됐나…전남광주공공...",
+    "HBM잘팔리는데···최종현학술원이경계한'호황의덫'",
+    "\"적자수렁·주가74%급락알트,2027년'스타일폴더3'로기사회생할까...",
+    "[칼럼]\"잔칫날잘먹으려다이레굶는다\"…미'반도체3법'직격탄에바...",
+    "외산AI공세에힘못쓰는‘모두의AI’…성과원하는정부압박에..."
    ],
    "initialized": true,
-   "last_run": "2026-12-23T11:40:30.740700+09:00"
+   "last_run": "2026-12-23T11:45:49.516609+09:00"
   }
  },
  "press_names": {
