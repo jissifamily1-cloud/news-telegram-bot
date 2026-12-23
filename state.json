@@ -334,11 +334,13 @@
     [
      "2026-12-24T06:45:31.370540+09:00",
      "3사 AX로 선택과 데이터센터 서빙로봇 접는 이통"
+    ],
+    [
+     "2026-12-24T06:50:27.405720+09:00",
+     "배터리주 반도체 트럼프 웃을까 손잡았다 다시 시진핑"
     ]
    ],
    "seen_urls": [
-    "http://www.the-biz.co.kr/news/articleView.html?idxno=733953",
-    "https://www.smartbizn.com/news/articleView.html?idxno=163267",
     "https://kpenews.com/View.aspx?No=4371015",
     "https://www.cstimes.com/news/articleView.html?idxno=733082",
     "https://www.peoplewatch.co.kr/article/view/ppw202612230002",
@@ -1836,11 +1838,11 @@
     "https://www.sedaily.com/article/20130525",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517470",
     "https://www.the-today.com/news/articleView.html?idxno=95661",
-    "https://www.news2day.co.kr/article/20261223500268"
+    "https://www.news2day.co.kr/article/20261223500268",
+    "https://www.newsian.co.kr/news/articleView.html?idxno=103782",
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517475"
    ],
    "seen_titles": [
-    "[개장시황]코스피,美반도체주급락에도2%반등…외인·기관'사자'",
-    "'산타랠리'첫날코스피1%상승출발…5200선회복",
     "美반도체지수급락에도코스피5200선상승출발",
     "SK증권“은행저원가성예금비중11년여만에최저..4분기NIM개선제...",
     "코스피,1%대강세...코스닥은하락",
@@ -3338,10 +3340,12 @@
     "뉴욕증시,기술주강세에반등...미중,관세휴전6개월연장[데일리국...",
     "미국기술주다시날았다…SK하이닉스·한미반도체에볕드나",
     "나스닥1.14%반등…코스피5300선재도전",
-    "[N2포커스]서빙로봇접는이통3사…AI데이터센터·AX로‘선택과집..."
+    "[N2포커스]서빙로봇접는이통3사…AI데이터센터·AX로‘선택과집...",
+    "뉴욕증시,반도체규제완화기대에반등…3대지수동반상승",
+    "트럼프·시진핑다시손잡았다…반도체·배터리주웃을까"
    ],
    "initialized": true,
-   "last_run": "2026-12-24T06:45:31.370540+09:00"
+   "last_run": "2026-12-24T06:50:27.405720+09:00"
   }
  },
  "press_names": {
