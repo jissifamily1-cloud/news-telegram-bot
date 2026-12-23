@@ -338,18 +338,25 @@
     [
      "2026-12-24T06:50:27.405720+09:00",
      "배터리주 반도체 트럼프 웃을까 손잡았다 다시 시진핑"
+    ],
+    [
+     "2026-12-24T06:55:26.274730+09:00",
+     "5만선 회복 산타랠리 다우 기대 무역휴전"
+    ],
+    [
+     "2026-12-24T06:55:26.274730+09:00",
+     "물가 3년래 엔비디아 5만 탈환 다우 최고에도"
+    ],
+    [
+     "2026-12-24T06:55:26.274730+09:00",
+     "윤석열 명태균 무상 선고 여론조사 대법원 의혹"
+    ],
+    [
+     "2026-12-24T06:55:26.274730+09:00",
+     "쿠쿠 비중은 꿈꾸는 종합가전 미만"
     ]
    ],
    "seen_urls": [
-    "https://kpenews.com/View.aspx?No=4371015",
-    "https://www.cstimes.com/news/articleView.html?idxno=733082",
-    "https://www.peoplewatch.co.kr/article/view/ppw202612230002",
-    "https://www.dt.co.kr/article/12102081",
-    "https://www.news1.kr/society/general-society/6395963",
-    "https://www.besteleven.com/news/articleView.html?idxno=315117",
-    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517060",
-    "http://www.dailypop.kr/news/articleView.html?idxno=106139",
-    "https://www.ksg.co.kr/news/main_newsView.jsp?pNum=148787",
     "https://www.itooza.com/common/iview.php?no=2026122309140105741",
     "https://www.namdonews.com/news/articleView.html?idxno=933036",
     "https://www.ddaily.co.kr/page/view/2026122309224069447",
@@ -1840,18 +1847,18 @@
     "https://www.the-today.com/news/articleView.html?idxno=95661",
     "https://www.news2day.co.kr/article/20261223500268",
     "https://www.newsian.co.kr/news/articleView.html?idxno=103782",
-    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517475"
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517475",
+    "https://www.mk.co.kr/article/12241860",
+    "https://www.edaily.co.kr/News/Read?newsId=02151686645681800&mediaCodeNo=257",
+    "https://www.munhwa.com/article/11640958",
+    "https://www.news1.kr/world/international-economy/6397311",
+    "https://www.newsian.co.kr/news/articleView.html?idxno=103783",
+    "https://www.financialpost.co.kr/news/articleView.html?idxno=308542",
+    "https://www.edaily.co.kr/News/Read?newsId=02177926645681800&mediaCodeNo=257",
+    "http://www.yonhapnewstv.co.kr/news/MYH20261224065121u2F",
+    "https://www.wolyo.co.kr/news/articleView.html?idxno=322609"
    ],
    "seen_titles": [
-    "美반도체지수급락에도코스피5200선상승출발",
-    "SK증권“은행저원가성예금비중11년여만에최저..4분기NIM개선제...",
-    "코스피,1%대강세...코스닥은하락",
-    "이재용주식가치39조…주식부호상위5명중4명이삼성家",
-    "뉴욕악재딛고반등한코스피5200선탈환…‘삼전닉스’강세",
-    "\"내년부동산하락세,자산비중80%땐?…삼전닉스보다더위험\"경고",
-    "안전보건경영성과인정받았다…충북청주FC모기업SMC엔지니어링,이...",
-    "한국,내년1인당GDP5만달러가시권…\"환율이변수\"",
-    "동부건설,앰코테크놀로지송도사업장반도체테스트동준공…포트폴리...",
     "현대글로비스,SK온과손잡고북미권역배터리공급망구축",
     "[52주]최고가6개,최저가5개...코스피5200선회복",
     "[개장시황]美반도체급락에도코스피2%대반등…'삼전닉스'동반상승",
@@ -3342,10 +3349,19 @@
     "나스닥1.14%반등…코스피5300선재도전",
     "[N2포커스]서빙로봇접는이통3사…AI데이터센터·AX로‘선택과집...",
     "뉴욕증시,반도체규제완화기대에반등…3대지수동반상승",
-    "트럼프·시진핑다시손잡았다…반도체·배터리주웃을까"
+    "트럼프·시진핑다시손잡았다…반도체·배터리주웃을까",
+    "최태원·노소영재산분할오늘결론…9년다툼마침표찍나",
+    "AI반도체판도바뀐다…내년맞춤형칩출하량GPU추월,구글HBM수요...",
+    "[속보]‘산타랠리없다더니’…엔비디아4.36%↑다우5만회복",
+    "美반도체지수1.75%반등…미중무역휴전연장·엔비디아4.4%상승",
+    "대법원,오늘최태원·노소영재산분할최종판단…윤석열'무상여론조...",
+    "[뉴욕증시]美-中무역휴전·산타랠리기대…다우5만선회복",
+    "다우5만탈환…물가3년래최고에도엔비디아4%↑[월스트리트in]",
+    "[AM-PM]'명태균무상여론조사의혹'윤석열대법원선고外",
+    "종합가전꿈꾸는쿠쿠...R&D비중은'1%'미만"
    ],
    "initialized": true,
-   "last_run": "2026-12-24T06:50:27.405720+09:00"
+   "last_run": "2026-12-24T06:55:26.274730+09:00"
   }
  },
  "press_names": {
