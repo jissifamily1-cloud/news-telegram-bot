@@ -178,10 +178,13 @@
     [
      "2026-12-24T04:35:32.585426+09:00",
      "밀거래 국내 중국군 엔비디아 개입 반도 의혹에 주류업체까지 보석"
+    ],
+    [
+     "2026-12-24T04:55:25.047948+09:00",
+     "신한금융 강화 정보보호 조직개편 단행 역량 자본시장"
     ]
    ],
    "seen_urls": [
-    "https://www.cstimes.com/news/articleView.html?idxno=733069",
     "https://www.newspim.com/news/view/20261223000213",
     "https://view.asiae.co.kr/article/2026122308514061169",
     "https://www.getnews.co.kr/news/articleView.html?idxno=891700",
@@ -1680,10 +1683,10 @@
     "https://www.donga.com/news/Economy/article/all/20261223/135249407/2",
     "https://www.donga.com/news/Society/article/all/20261223/135250116/2",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517459",
-    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517460"
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517460",
+    "https://www.econovill.com/news/articleView.html?idxno=762092"
    ],
    "seen_titles": [
-    "주식부호100인지분가치200조육박…이재용39조원1위",
     "SKT-싱텔,6G공동백서펴내…자율네트워크·사이버보안·서비스발굴...",
     "최종현학술원\"HBM호황에안주말고고객사와공동설계나서야\"",
     "국내주식부호100인보유가치18조원증가…이재용39조원으로1위유...",
@@ -3182,10 +3185,11 @@
     "배당-자사주소각…주주환원에투자",
     "기업과시민이모은온기…서울시민의겨울을데우다",
     "보석·주류업체까지엔비디아칩밀거래…중국군개입의혹에국내반도...",
-    "AI열풍에아시아증시달아오르자…월가IB역대급돈벌이"
+    "AI열풍에아시아증시달아오르자…월가IB역대급돈벌이",
+    "신한금융,조직개편단행…자본시장·정보보호역량강화"
    ],
    "initialized": true,
-   "last_run": "2026-12-24T04:50:28.709986+09:00"
+   "last_run": "2026-12-24T04:55:25.047948+09:00"
   }
  },
  "press_names": {
