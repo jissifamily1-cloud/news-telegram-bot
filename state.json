@@ -1145,8 +1145,6 @@
     ]
    ],
    "seen_urls": [
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008905810&plink=ORI&cooper=NAVER",
-    "http://www.yonhapnewstv.co.kr/news/MYH20261223075510GFu",
     "https://biz.heraldcorp.com/article/10977855",
     "https://www.public25.com/news/articleView.html?idxno=60733",
     "https://www.banronbodo.com/news/articleView.html?idxno=33593",
@@ -2644,11 +2642,11 @@
     "http://www.finomy.com/news/articleView.html?idxno=270923",
     "https://news.tvchosun.com/site/data/html_dir/2026/12/23/2026122390237.html",
     "http://www.kjdaily.com/article.php?aid=1798021213696300002",
-    "https://www.hankyung.com/article/2026122390341"
+    "https://www.hankyung.com/article/2026122390341",
+    "https://www.job-post.co.kr/news/articleView.html?idxno=247567",
+    "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8746626"
    ],
    "seen_titles": [
-    "美반도체지수4.57%급락…코스피하락출발전망,삼성전자·SK하이닉...",
-    "뉴욕증시,반도체통제법·엔비디아신용등급강등에일제하락",
     "[3분증시]뉴욕증시美반도체수출규제에일제히하락",
     "SK하이닉스,실리콘밸리‘AI테스트베드’구축…맞춤형HBM경쟁력높...",
     "[코스피·코스닥,KB국민은행동부건설SK이노베이션에코프로비엠현대...",
@@ -4146,10 +4144,12 @@
     "[체험기]KTX잡아주고,끝난적금권하고···'모두의AI'3사써보니",
     "국민의힘,'모두의AI'에'탄핵규탄'질의…\"대학생문제제기타당\"답...",
     "閔시장“통합의힘예상보다커…시민삶개선연결”",
-    "IPTV'점유율3분의1'제한규제폐지"
+    "IPTV'점유율3분의1'제한규제폐지",
+    "신한금융,2027년조직개편·경영진인사단행…미래금융강화",
+    "서울시,‘탄핵규탄’대학생집회안전관리…구조등비상대응체계가..."
    ],
    "initialized": true,
-   "last_run": "2026-12-23T19:30:57.887453+09:00"
+   "last_run": "2026-12-23T19:35:24.401966+09:00"
   }
  },
  "press_names": {
