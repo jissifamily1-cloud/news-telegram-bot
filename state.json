@@ -1065,11 +1065,6 @@
     ]
    ],
    "seen_urls": [
-    "http://www.beyondpost.co.kr/view.php?ud=20261223080004709846a9e4dd7f_30",
-    "https://www.edaily.co.kr/News/Read?newsId=02679766645681472&mediaCodeNo=257",
-    "https://www.datasom.co.kr/news/articleView.html?idxno=211413",
-    "https://www.yna.co.kr/view/AKR20261223015800008?input=1195m",
-    "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723961",
     "https://www.ajunews.com/view/20261223075823104",
     "https://www.hankyung.com/article/2026122258486",
     "http://www.newsdream.kr/news/articleView.html?idxno=125008",
@@ -2564,14 +2559,14 @@
     "https://www.mk.co.kr/article/12241656",
     "https://biz.heraldcorp.com/article/10979006",
     "https://www.m-i.kr/news/articleView.html?idxno=2034881",
-    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517442"
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517442",
+    "https://www.edaily.co.kr/News/Read?newsId=05467766645681472&mediaCodeNo=257",
+    "https://www.webeconomy.co.kr/news/articleView.html?idxno=2428737",
+    "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725078",
+    "http://www.enewstoday.co.kr/news/articleView.html?idxno=2507910",
+    "http://www.enewstoday.co.kr/news/articleView.html?idxno=2507938"
    ],
    "seen_titles": [
-    "S&P,엔비디아신용등급강등...젠슨황'휘청'",
-    "SK리츠,리츠브랜드평판2026년12월...1위",
-    "코스피산타랠리쉽지않네…“연말까지등락장세전망”",
-    "[분석]美는반도체,유럽은배터리···韓수출새변수",
-    "[마켓뷰]반도체수출통제에美산타랠리급제동…코스피향방은",
     "[2026결산⑥/증권]반도체에웃고울었다…내년디지털자산선점경쟁",
     "[아주증시포커스]금감원,증권사모험자본인정범위확대…스몰캡리...",
     "\"삼성전자만쳐다봤는데파란불\"…증권가가꼽은연말투자처[분석+]",
@@ -4066,10 +4061,15 @@
     "핸드볼H리그,SK호크스신재섭10골맹활약으로두산완파…2연승으로...",
     "서울시,대법원장탄핵규탄대학생집회비상대응체계가동",
     "SK,미소금융800억원출연…회수금재대출로지원잇는다",
-    "국제유가3%대급락에항공·화학주웃나…정유주는재고부담"
+    "국제유가3%대급락에항공·화학주웃나…정유주는재고부담",
+    "中보복이냐의회반란이냐…칩통제법쥔트럼프,삼성·SK도촉각",
+    "SK그룹,미소금융재원800억원출연…금융취약계층지원확대",
+    "신한금융,AI보안연구센터·미래금융팀신설…정보보호·디지털자산강...",
+    "SK쉴더스,협력사안전관리체계개선···위험성평가지원확대",
+    "SK텔링크,스타링크활용산업안전시장진출···한전전력연구원과..."
    ],
    "initialized": true,
-   "last_run": "2026-12-23T20:00:47.681475+09:00"
+   "last_run": "2026-12-23T20:05:28.163491+09:00"
   }
  },
  "press_names": {
