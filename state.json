@@ -1013,7 +1013,6 @@
     ]
    ],
    "seen_urls": [
-    "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612230008&t=NN",
     "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005990001",
     "https://biz.newdaily.co.kr/site/data/html/2026/12/23/2026122350022.html",
     "https://www.wikitree.co.kr/articles/1185582",
@@ -2512,10 +2511,10 @@
     "https://www.chosun.com/economy/tech_it/2026/12/23/AAZFGLGBFFA7JOTYJ53PNMHF3U/",
     "https://www.goodnews1.com/news/articleView.html?idxno=467912",
     "https://www.newstnt.com/news/articleView.html?idxno=735707",
-    "https://www.khan.co.kr/article/202612232024015"
+    "https://www.khan.co.kr/article/202612232024015",
+    "https://www.kfenews.co.kr/news/articleView.html?idxno=670610"
    ],
    "seen_titles": [
-    "미칩통제법에중국·EU·일본반발…세계반도체주급락",
     "반도체수출통제법안에발목…뉴욕증시5거래일만에하락-[글로벌마...",
     "국내주식부호100명가치200조원육박…이재용39조원으로1위",
     "[속보]삼전닉스,美반도체4.6%급락에도프리마켓서보합권등락",
@@ -4014,10 +4013,11 @@
     "SK하이닉스,서울강남옛르메르디앙호텔부지인수…사옥건립추진",
     "반도체훈풍에주식부호100명자산18조늘었다…이재용39조'1위'",
     "[공시]12월24일,코스피상장사40개종목자사주매수신청...SIMPAC42...",
-    "포스코인터“LNG베팅”인니가스전인수"
+    "포스코인터“LNG베팅”인니가스전인수",
+    "SK,미소금융재원800억원출연…금융사각지대해소"
    ],
    "initialized": true,
-   "last_run": "2026-12-23T20:30:41.683546+09:00"
+   "last_run": "2026-12-23T20:35:25.143747+09:00"
   }
  },
  "press_names": {
