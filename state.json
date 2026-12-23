@@ -538,15 +538,13 @@
     [
      "2026-12-24T07:50:30.512005+09:00",
      "높은 수익률 샀는데 똑같이 삼전은 담았나 개미들"
+    ],
+    [
+     "2026-12-24T08:00:44.609137+09:00",
+     "대학생 탄핵규탄 집회 국회 수호 삼권분립"
     ]
    ],
    "seen_urls": [
-    "https://vop.co.kr/A00001698242.html",
-    "https://www.fnnews.com/news/202612230939552325",
-    "http://www.inews24.com/view/9991169",
-    "https://www.newspim.com/news/view/20261223000300",
-    "https://it.chosun.com/news/articleView.html?idxno=3000000003995",
-    "http://www.inews24.com/view/9991168",
     "https://www.mediapen.com/news/view/1146640",
     "http://www.whitepaper.co.kr/news/articleView.html?idxno=269999",
     "https://www.metroseoul.co.kr/article/20261222501351",
@@ -2040,15 +2038,15 @@
     "https://imnews.imbc.com/replay/2026/nwtoday/article/10002864_37012.html",
     "https://www.etoday.co.kr/news/view/2664869",
     "https://www.slist.kr/news/articleView.html?idxno=792101",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907750&plink=ORI&cooper=NAVER"
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907750&plink=ORI&cooper=NAVER",
+    "https://www.etoday.co.kr/news/view/2664874",
+    "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065567067416040",
+    "https://news.einfomax.co.kr/news/articleView.html?idxno=4451129",
+    "https://www.ziksir.com/news/articleView.html?idxno=158293",
+    "https://www.cbci.co.kr/news/articleView.html?idxno=638890",
+    "http://www.yonhapnewstv.co.kr/news/MYH20261224075520IIy"
    ],
    "seen_titles": [
-    "코스피,美반도체주급락에도2.6%급등…5,300선회복",
-    "[특징주]삼전닉스,대중AI반도체수출통제법안통과여파에도'강세...",
-    "SK렌터카,‘세컨카전용관’개설생애주기별맞춤형서비스확대",
-    "美반도체악재에도코스피급반등…외국인도돌아왔다[fn오전시황]",
-    "외인14거래일만에'사자'⋯코스피2%대반등'5300선'탈환",
-    "[특징주]美증시약세에도메모리업황개선기대…삼성전자3%·SK하이...",
     "[개장]美반도체쇼크불구코스피반등…5300선회복",
     "[특징주]美반도체규제유탄피하나⋯삼성전자·SK하이닉스'강세'",
     "코스피,장초반2%넘게상승하며5300선회복",
@@ -3542,10 +3540,16 @@
     "뉴욕증시,기술주강세에3대지수상승마감",
     "[전날애프터마켓]삼성전자오름폭확대ㆍSK하이닉스상승전환",
     "SK하이닉스,AI·반도체펀드에13조4000억원출자…내년분할집행",
-    "뉴욕증시,기술주강세에반등…엔비디아4%↑·앤트로픽11%↑"
+    "뉴욕증시,기술주강세에반등…엔비디아4%↑·앤트로픽11%↑",
+    "[증시키워드]반도체낙폭만회...희토류통제가능성에LS에너지'上'",
+    "“반도체시장무너진다”트럼프거부권시사·미중휴전연장…뉴욕증...",
+    "SK하이닉스,AI·반도체펀드에13조4천억원출자",
+    "뉴욕증시3대지수동반반등…다우5만선회복",
+    "[속보]SK하이닉스,13조4000억원규모AI·반도체펀드출자결정…내년...",
+    "[뉴스초점]국회앞탄핵규탄대학생집회…\"삼권분립수호\""
    ],
    "initialized": true,
-   "last_run": "2026-12-24T07:55:24.137139+09:00"
+   "last_run": "2026-12-24T08:00:44.609137+09:00"
   }
  },
  "press_names": {
