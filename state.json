@@ -4,22 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-24T00:25:44.879053+09:00",
-     "ETN WTI원유 레버리지 TIGER 강세 코리아원자력"
-    ],
-    [
-     "2026-12-24T00:25:44.879053+09:00",
-     "반도체 통합 없었다 차질 인센티브 AI도시 지원기관 전무"
-    ],
-    [
-     "2026-12-24T00:30:40.019221+09:00",
-     "오름세 웃돌아도 PCE 한국선 삼성전자 근원 예상"
-    ],
-    [
-     "2026-12-24T00:30:40.019221+09:00",
-     "심텍 삼성물산 하락 상승 코스피"
-    ],
-    [
      "2026-12-24T00:35:26.478083+09:00",
      "D램 공급난 남아 수년간 업계 내년부터 시장"
     ],
@@ -314,13 +298,21 @@
     [
      "2026-12-24T06:25:26.133847+09:00",
      "노소영 재상고심 최태원 9년 법정다툼 마침표 선고 재산분할"
+    ],
+    [
+     "2026-12-24T06:30:50.132503+09:00",
+     "티엘비 엇갈린 파두 오르고 오픈엣지테크놀로지 엑시콘 방향 CXL주"
+    ],
+    [
+     "2026-12-24T06:30:50.132503+09:00",
+     "반도체 03달러 마감 위축 메모리 마이크론 투자심리"
+    ],
+    [
+     "2026-12-24T06:30:50.132503+09:00",
+     "하루 기술주 급등 반등에 만에 엔비디아 상승"
     ]
    ],
    "seen_urls": [
-    "https://www.yna.co.kr/view/AKR20261223037600008?input=1195m",
-    "https://www.news2day.co.kr/article/20261223500080",
-    "https://www.wikileaks-kr.org/news/articleView.html?idxno=196788",
-    "https://www.econovill.com/news/articleView.html?idxno=761983",
     "https://www.gasnews.com/news/articleView.html?idxno=128342",
     "https://www.seoul.co.kr/news/economy/securities/2026/12/23/20261223500023?wlog_tag3=naver",
     "https://www.businesspost.co.kr/BP?command=article_view&num=455125",
@@ -1816,13 +1808,13 @@
     "https://www.yna.co.kr/view/AKR20261223091600007?input=1195m",
     "https://www.mk.co.kr/article/12241829",
     "http://www.ferrotimes.com/news/articleView.html?idxno=52269",
-    "https://www.kukinews.com/article/view/kuk202612240008?mtm_campaign=naver"
+    "https://www.kukinews.com/article/view/kuk202612240008?mtm_campaign=naver",
+    "https://www.hankyung.com/article/2026122493547",
+    "https://www.cbci.co.kr/news/articleView.html?idxno=638871",
+    "https://www.jemin.com/news/articleView.html?idxno=854740",
+    "https://www.fnnews.com/news/202612240623455105"
    ],
    "seen_titles": [
-    "SK쉴더스,협력사안전관리강화…상생협력확대",
-    "[특징주]삼전·닉스,美반도체급락에도장초반2%대강세",
-    "\"은행조달비용부담에4분기NIM개선제한적일듯\"<SK證>",
-    "상반기영업익43%뛰던증권가,연말엔희망퇴직…증시급락·금리인상...",
     "SKT·싱텔6G동맹2029년까지간다",
     "SK이노베이션와SK아이이테크놀로지'합병'한다",
     "[서울데이터랩]개장직후인기검색종목20選",
@@ -3318,10 +3310,14 @@
     "◇내일의경기(25일)",
     "“그냥단타나칠껄”후회하는개미들…‘사팔사팔’수익은더엉망",
     "SK오션플랜트,1.15兆고성신야드투자기간연장…2028년3월까지",
-    "최태원·노소영재산분할재상고심오늘선고…9년법정다툼마침표찍..."
+    "최태원·노소영재산분할재상고심오늘선고…9년법정다툼마침표찍...",
+    "최태원·노소영재산분할오늘결론…9년법정공방끝나나",
+    "CXL주엇갈린방향…파두·엑시콘오르고티엘비·오픈엣지테크놀로지...",
+    "마이크론,771.03달러마감…메모리반도체투자심리위축",
+    "[뉴욕증시]기술주반등에하루만에상승전환…엔비디아,4.4%급등"
    ],
    "initialized": true,
-   "last_run": "2026-12-24T06:25:26.133847+09:00"
+   "last_run": "2026-12-24T06:30:50.132503+09:00"
   }
  },
  "press_names": {
