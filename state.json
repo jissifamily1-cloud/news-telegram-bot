@@ -1270,19 +1270,17 @@
     [
      "2026-12-23T11:30:58.554228+09:00",
      "1500억 회사채 8배 재현할까 발행 미래에셋자산운용 흥행"
+    ],
+    [
+     "2026-12-23T11:35:24.308642+09:00",
+     "가른 재계 기업 바뀌나 경쟁력 투자지도 전기료가"
+    ],
+    [
+     "2026-12-23T11:35:24.308642+09:00",
+     "1467명 계열 선발 확대 첨단학과 한양대 정원"
     ]
    ],
    "seen_urls": [
-    "https://www.donga.com/news/Health/article/all/20261222/135246875/1",
-    "https://www.jnilbo.com/news/articleView.html?idxno=90000096305",
-    "https://www.etoday.co.kr/news/view/2664122",
-    "https://www.asiatime.co.kr/article/20261222500441",
-    "http://mcnews.co.kr/87074",
-    "https://www.khan.co.kr/article/202612221547001",
-    "https://view.asiae.co.kr/article/2026122215460969436",
-    "https://www.m-i.kr/news/articleView.html?idxno=2034190",
-    "https://www.jnilbo.com/news/articleView.html?idxno=90000096302",
-    "https://biz.chosun.com/stock/stock_general/2026/12/22/HOWWQ3NZHNFZJAGHJ3WWKOYTCE/",
     "http://www.iminju.net/news/articleView.html?idxno=174524",
     "https://dealsite.co.kr/articles/175126",
     "https://www.yna.co.kr/view/AKR20261222138700004?input=1195m",
@@ -2772,19 +2770,19 @@
     "https://www.idaegu.com/news/articleView.html?idxno=667913",
     "https://www.theguru.co.kr/news/article.html?no=111422",
     "http://www.smedaily.co.kr/news/articleView.html?idxno=367953",
-    "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262674"
+    "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262674",
+    "https://www.koreaittimes.com/news/articleView.html?idxno=160468",
+    "http://www.smedaily.co.kr/news/articleView.html?idxno=367935",
+    "https://www.inthenews.co.kr/news/article.html?no=96317",
+    "http://www.seouleconews.com/news/articleView.html?idxno=95839",
+    "https://www.kfenews.co.kr/news/articleView.html?idxno=670559",
+    "https://biz.heraldcorp.com/article/10978388",
+    "http://www.bizwnews.com/news/articleView.html?idxno=156205",
+    "https://www.ppss.kr/news/articleView.html?idxno=328234",
+    "http://www.hansbiz.co.kr/news/articleView.html?idxno=897604",
+    "https://view.asiae.co.kr/article/2026122122132896332"
    ],
    "seen_titles": [
-    "SK바이오팜,방사성항암신약첫환자투여…임상돌입",
-    "노태우일가비자금은닉의혹…공소청,수사중수청에넘긴다",
-    "공소청,‘노태우일가비자금은닉의혹’중수청이송예정",
-    "포스코퓨처엠,LFP강자로우뚝…K배터리3사업고中에도전장",
-    "동부건설,앰코테크놀로지송도사업장준공",
-    "“삼성전자,내년HBM1위전망”…HBM경쟁구도바뀌나",
-    "코스피,2%내린5173마감…코스닥도하락",
-    "SKIET,SK이노와합병안가결…SK이노는오후이사회서심의",
-    "삼성전자,내년HBM점유율40%…SK하이닉스제친다",
-    "[마켓뷰]美반도체수출규제우려에…코스피,2%하락마감",
     "코스피,美반도체수출규제우려에2.21%↓…5200선내줘",
     "SK브로드밴드분할조건부인가…5년간통신망투자4조1700억의무화",
     "공소청,'노태우비자금은닉사건'중수청에넘기기로",
@@ -4274,10 +4272,20 @@
     "양향자\"TK의원들도수도권험지나서야…TK,AI냉각·반도체R&D거점...",
     "'삼성SDI·SK온파트너'솔리드파워\"포드에전해질공급중\"",
     "포스코그룹의신성장전략'트리플코어'",
-    "미래에셋자산운용,최대1500억회사채발행···8배흥행재현할까"
+    "미래에셋자산운용,최대1500억회사채발행···8배흥행재현할까",
+    "SK텔레콤,싱텔과6G기술동맹강화…AI기반차세대통신망개발가속",
+    "美의회반도체통제법,韓반도체엔양날의검",
+    "AI로찾는TV콘텐츠…Btv에이닷이가장많이들은말은“틀어줘”",
+    "SK텔레콤,6G경쟁무대넓힌다…AI·센싱·위성통신융합추진",
+    "SK텔레콤·싱텔,6G공동백서발간",
+    "삼성,HBM1위탈환·파운드리흑자노린다",
+    "해외ETF분배금에흔들린원화…연말환율변수된한국주식",
+    "SK이노베이션·SKIET합병안통과…3500억원매수청구권마지막시험대",
+    "전기료가가른기업경쟁력…재계투자지도바뀌나",
+    "[2027정시]한양대,1467명선발…첨단학과확대·정원외계열선발전..."
    ],
    "initialized": true,
-   "last_run": "2026-12-23T11:30:58.554228+09:00"
+   "last_run": "2026-12-23T11:35:24.308642+09:00"
   }
  },
  "press_names": {
