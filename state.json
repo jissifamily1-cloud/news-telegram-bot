@@ -310,16 +310,25 @@
     [
      "2026-12-24T06:30:50.132503+09:00",
      "하루 기술주 급등 반등에 만에 엔비디아 상승"
+    ],
+    [
+     "2026-12-24T06:35:25.163517+09:00",
+     "약가 흔들린 인하에 바이오 제약업계"
+    ],
+    [
+     "2026-12-24T06:35:25.163517+09:00",
+     "12월 LG화 석유화학 SK이노베이션 1위 상장기업"
+    ],
+    [
+     "2026-12-24T06:35:25.163517+09:00",
+     "배터리 전력망 캐즘 돌파 승부수 전기차 3사 ESS로"
+    ],
+    [
+     "2026-12-24T06:35:25.163517+09:00",
+     "5년도 계약 빅테크 물량까지 메모리 짧다는 7년 2033년 삼성"
     ]
    ],
    "seen_urls": [
-    "https://www.gasnews.com/news/articleView.html?idxno=128342",
-    "https://www.seoul.co.kr/news/economy/securities/2026/12/23/20261223500023?wlog_tag3=naver",
-    "https://www.businesspost.co.kr/BP?command=article_view&num=455125",
-    "https://www.raonnews.com/news/article.html?no=63875",
-    "https://www.fnnews.com/news/202612230909254224",
-    "https://www.ajunews.com/view/20261223092041406",
-    "https://www.seoul.co.kr/news/economy/securities/2026/12/23/20261223500024?wlog_tag3=naver",
     "https://www.etnews.com/20261223000072",
     "https://www.jasm.co.kr/news/view/328953/?sc=Naver",
     "http://www.popcornnews.net/news/articleView.html?idxno=145233",
@@ -1812,16 +1821,16 @@
     "https://www.hankyung.com/article/2026122493547",
     "https://www.cbci.co.kr/news/articleView.html?idxno=638871",
     "https://www.jemin.com/news/articleView.html?idxno=854740",
-    "https://www.fnnews.com/news/202612240623455105"
+    "https://www.fnnews.com/news/202612240623455105",
+    "https://news.einfomax.co.kr/news/articleView.html?idxno=4451117",
+    "https://www.enetnews.co.kr/news/articleView.html?idxno=57789",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907633&plink=ORI&cooper=NAVER",
+    "https://www.news2day.co.kr/article/20261222500333",
+    "https://www.enetnews.co.kr/news/articleView.html?idxno=57784",
+    "https://www.news2day.co.kr/article/20261223500202",
+    "https://www.sedaily.com/article/20130492"
    ],
    "seen_titles": [
-    "SKT·싱텔6G동맹2029년까지간다",
-    "SK이노베이션와SK아이이테크놀로지'합병'한다",
-    "[서울데이터랩]개장직후인기검색종목20選",
-    "하나증권\"반도체·AI투심악화에경기방어주로수급이동전망,관련주...",
-    "연말앞두고은행CD순발행전환…두달새약5조원증가",
-    "삼성전자주도'제조AX'판커진다…반도체·로봇·보안공급사주목",
-    "[개장시황]엔비디아신용등급강등에도선방…코스피,장초반1%대상...",
     "[서울데이터랩]코스피,장초반5275.04로1.96%상승…외국인·기관동반...",
     "코스피,美반도체주급락에도1.9%반등출발…5200선회복",
     "이재용회장,올해주식가치14조늘어…방시혁은'반토막'",
@@ -3314,10 +3323,17 @@
     "최태원·노소영재산분할오늘결론…9년법정공방끝나나",
     "CXL주엇갈린방향…파두·엑시콘오르고티엘비·오픈엣지테크놀로지...",
     "마이크론,771.03달러마감…메모리반도체투자심리위축",
-    "[뉴욕증시]기술주반등에하루만에상승전환…엔비디아,4.4%급등"
+    "[뉴욕증시]기술주반등에하루만에상승전환…엔비디아,4.4%급등",
+    "[뉴욕증시]트럼프'반도체규제'제동에랠리재개…3대지수↑",
+    "[브랜드평판]미래에셋증권,채권12월1위...한국투자증권,국민은행...",
+    "최태원·노소영'세기의재산분할'오늘선고",
+    "[2026제약·바이오10대뉴스]약가인하에흔들린제약업계...K-바이오...",
+    "[이넷뉴스브랜드평판]SK이노베이션,석유화학상장기업12월1위...LG화...",
+    "[N2포커스]배터리3사,AI·전력망ESS로'승부수'…전기차캐즘돌파...",
+    "5년도짧다는빅테크…삼성·SK,메모리계약7년“2033년물량까지달..."
    ],
    "initialized": true,
-   "last_run": "2026-12-24T06:30:50.132503+09:00"
+   "last_run": "2026-12-24T06:35:25.163517+09:00"
   }
  },
  "press_names": {
