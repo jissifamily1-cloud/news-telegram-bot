@@ -4,22 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-24T15:45:29.663724+09:00",
-     "삼전닉스 열쇠는 기관 방어에도 달려 내년 반등 상반기"
-    ],
-    [
-     "2026-12-24T15:45:29.663724+09:00",
-     "유입 저점 반도체 매수 반등"
-    ],
-    [
-     "2026-12-24T15:45:29.663724+09:00",
-     "강세에 삼성전자 강보합 SK하이닉스는 기술주"
-    ],
-    [
-     "2026-12-24T15:45:29.663724+09:00",
-     "List Closing KOSPI Price"
-    ],
-    [
      "2026-12-24T15:48:14.848027+09:00",
      "최태원은 쐈다 족쇄 AI에 벗은 소송 9년 100억달러"
     ],
@@ -634,11 +618,13 @@
     [
      "2026-12-24T21:40:32.159938+09:00",
      "파마리서치메디케어 800만 상당 기부 K리그어시스트에 의료물품"
+    ],
+    [
+     "2026-12-24T21:45:30.529981+09:00",
+     "경기 이전 발표 여진 공공기관 이틀째"
     ]
    ],
    "seen_urls": [
-    "http://www.4th.kr/news/articleView.html?idxno=2124843",
-    "https://www.news1.kr/industry/general-industry/6397536",
     "https://www.jemin.com/news/articleView.html?idxno=854791",
     "https://www.businesskorea.co.kr/news/articleView.html?idxno=284594",
     "https://www.the-today.com/news/articleView.html?idxno=95671",
@@ -2136,11 +2122,11 @@
     "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8747848",
     "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8747847",
     "https://www.topstarnews.net/news/articleView.html?idxno=16308933",
-    "https://www.wikitree.co.kr/articles/1186258"
+    "https://www.wikitree.co.kr/articles/1186258",
+    "https://www.businesskorea.co.kr/news/articleView.html?idxno=284685",
+    "https://www.ajunews.com/view/20261224213758249"
    ],
    "seen_titles": [
-    "삼성전자·SK하이닉스주가반등하려면...신중호\"번돈활용법보여줘...",
-    "[신윤우의외환분석]올해산타는트럼프…원화도웃을까",
     "SK트리켐,'노사문화대상'대통령상수상···상생성과인정",
     "전기생산에냉난방도..건설사,수소연료전지사업확대",
     "SK하이닉스,AI·반도체펀드에13.4조출자…잉여현금으로투자수익겨...",
@@ -3638,10 +3624,12 @@
     "“9,440억원재산분할”확정에도세금은‘0원’…‘세기의이혼’의...",
     "SK하이닉스,AI에13조원투자…‘제2의엔비디아’될까",
     "정관장,kt꺾고3연패탈출…단독선두탈환",
-    "파마리서치메디케어,K리그어시스트에800만원상당의료물품기부…유..."
+    "파마리서치메디케어,K리그어시스트에800만원상당의료물품기부…유...",
+    "GoldmanSachstoAcquireControllingStakeinTMAPMobilityforAbout$",
+    "[아주경제오늘의뉴스종합]공공기관이전발표이틀째여진…경기북..."
    ],
    "initialized": true,
-   "last_run": "2026-12-24T21:40:32.159938+09:00"
+   "last_run": "2026-12-24T21:45:30.529981+09:00"
   }
  },
  "press_names": {
