@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-24T21:01:03.360752+09:00",
-     "비즈니스포스트 아침의 주요기사"
-    ],
-    [
      "2026-12-24T21:05:40.779393+09:00",
      "급등 주간 코스피 올라 현대차 240선"
     ],
@@ -170,11 +166,13 @@
     [
      "2026-12-25T03:00:57.363643+09:00",
      "주목 6개월 무역 연장 비트코인 회복 휴전은 4만9800달러"
+    ],
+    [
+     "2026-12-25T03:05:24.186509+09:00",
+     "올림픽 하자 양궁은 10연패 그렇게 못해도 AI도 1위"
     ]
    ],
    "seen_urls": [
-    "http://www.newsbrite.net/news/articleView.html?idxno=202304",
-    "https://biz.heraldcorp.com/article/10979433",
     "https://www.financialpost.co.kr/news/articleView.html?idxno=308598",
     "https://www.sedaily.com/article/20130640",
     "https://zdnet.co.kr/view/?no=20261223184614",
@@ -1672,11 +1670,11 @@
     "https://www.donga.com/news/Economy/article/all/20261224/135264971/2",
     "https://www.donga.com/news/Economy/article/all/20261224/135264979/2",
     "https://www.topstarnews.net/news/articleView.html?idxno=16309013",
-    "https://www.tokenpost.kr/news/cryptocurrency/460180"
+    "https://www.tokenpost.kr/news/cryptocurrency/460180",
+    "https://www.chosun.com/economy/tech_it/2026/12/25/BQMSWARQ4FHDDPBFURHXBE2O2Y/",
+    "https://www.g-enews.com/view.php?ud=2026122418293536379a1f309431_1"
    ],
    "seen_titles": [
-    "교원투어여행이지,몽골런트립패키지선봬…SK인텔릭스,'사랑의희망...",
-    "기관매수가떠받치는코스피강보합미·중휴전연장…삼성전자0.7%↑",
     "SK하이닉스,100억달러AI펀드출자...투자처는펀드설립뒤공개",
     "SK,금융소외계층위한800억대출재원출연",
     "“코스피에도산타가올까요?”…코스피,美·中무역휴전연장에1%상...",
@@ -3174,10 +3172,12 @@
     "‘국내1위내비’티맵,美골드만삭스품으로",
     "[단독]해킹공포에美연준출신등모시기…보안임원1년새36%늘어",
     "최태원,노소영에재산분할금9440억원전액완납",
-    "비트코인4만9800달러회복주목…미·중무역휴전은6개월연장"
+    "비트코인4만9800달러회복주목…미·중무역휴전은6개월연장",
+    "올림픽종합1위못해도양궁은10연패…AI도그렇게하자",
+    "[초점]대만수입증가분27%가한국산…美AI수요에달라진공급망"
    ],
    "initialized": true,
-   "last_run": "2026-12-25T03:00:57.363643+09:00"
+   "last_run": "2026-12-25T03:05:24.186509+09:00"
   }
  },
  "press_names": {
