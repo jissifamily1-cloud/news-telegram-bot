@@ -210,11 +210,17 @@
     [
      "2026-12-25T06:15:48.072773+09:00",
      "전고체배터리 이수스페셜티케미컬 레이크머티리얼즈 하락"
+    ],
+    [
+     "2026-12-25T06:20:28.762985+09:00",
+     "경기 25일 오늘의"
+    ],
+    [
+     "2026-12-25T06:20:28.762985+09:00",
+     "경기 27일 내일의"
     ]
    ],
    "seen_urls": [
-    "https://www.sentv.co.kr/article/view/sentv202612240055",
-    "http://www.inews24.com/view/9991715",
     "https://www.newstree.kr/article/view/ntr202612240005",
     "https://news.einfomax.co.kr/news/articleView.html?idxno=4451192",
     "http://www.hansbiz.co.kr/news/articleView.html?idxno=898043",
@@ -1712,11 +1718,11 @@
     "https://www.dailian.co.kr/news/view/1731689/?sc=Naver",
     "https://www.yna.co.kr/view/AKR20261225007000072?input=1195m",
     "https://www.thesportstimes.co.kr/news/articleView.html?idxno=378641",
-    "https://www.cbci.co.kr/news/articleView.html?idxno=639159"
+    "https://www.cbci.co.kr/news/articleView.html?idxno=639159",
+    "https://www.yna.co.kr/view/AKR20261224060000007?input=1195m",
+    "https://www.yna.co.kr/view/AKR20261224060400007?input=1195m"
    ],
    "seen_titles": [
-    "SK,서민금융지원확대앞장…800억원출연",
-    "대법\"최태원,노소영에현금9440억원지급\"…재산분할확정",
     "코스피,미중무역휴전연장에1%대상승…삼전·하이닉스강세",
     "[속보]최태원,노소영에9440억재산분할확정…'9년송사'종지부",
     "AI로번돈다시AI베팅…SK하닉,13.4조AI·반도체펀드에",
@@ -3214,10 +3220,12 @@
     "한국투자증권이예상하는내년도증시…반도체투자전략까지",
     "美IPO조달액역대최대인데건수는38%↓…초대형기업쏠림",
     "'3연패탈출하며선두탈환'정관장,kt에85-70승리...박지훈22점활약",
-    "이수스페셜티케미컬4%대·레이크머티리얼즈3%대하락…전고체배터리..."
+    "이수스페셜티케미컬4%대·레이크머티리얼즈3%대하락…전고체배터리...",
+    "◇오늘의경기(25일)",
+    "◇내일의경기(26·27일)"
    ],
    "initialized": true,
-   "last_run": "2026-12-25T06:15:48.072773+09:00"
+   "last_run": "2026-12-25T06:20:28.762985+09:00"
   }
  },
  "press_names": {
