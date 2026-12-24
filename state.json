@@ -389,8 +389,6 @@
     ]
    ],
    "seen_urls": [
-    "http://www.seouleconews.com/news/articleView.html?idxno=95864",
-    "https://view.asiae.co.kr/article/2026122318204873987",
     "https://www.k-health.com/news/articleView.html?idxno=103100",
     "http://www.4th.kr/news/articleView.html?idxno=2124848",
     "https://biz.heraldcorp.com/article/10979484",
@@ -1888,11 +1886,11 @@
     "https://www.shinailbo.co.kr/news/articleView.html?idxno=5099028",
     "https://view.asiae.co.kr/article/2026121708051243797",
     "https://www.news1.kr/local/busan-gyeongnam/6398629",
-    "https://www.yna.co.kr/view/AKR20261224157700002?input=1195m"
+    "https://www.yna.co.kr/view/AKR20261224157700002?input=1195m",
+    "https://www.gokorea.kr/news/articleView.html?idxno=890536",
+    "https://www.etoday.co.kr/news/view/2665341"
    ],
    "seen_titles": [
-    "최태원회장측\"대법원판단존중…재산분할의무성실히이행할것\"",
-    "美는유료화,中은개방형,韓은무료공공인프라…AI패권전략분화",
     "[단독]LS일렉트릭,청주공장내년다크팩토리전환추진…휴머노이드투...",
     "[2027년제약·바이오산업10대트렌드전망]비만치료제가끌고AI신약...",
     "기업·대학협력해AI로지역문제해결..기술108개개발",
@@ -3390,10 +3388,12 @@
     "[은행실속한눈에]최고연8%적금부터연금·쇼핑혜택까지",
     "[미리보는CES2027]①\"AI,시연끝내고돈벌러간다\"…60주년라스베...",
     "전재수부산시장\"해수부부산시대1년…청년이모이는해양수도만들...",
-    "잇단해킹에달라진기업들…사이버보험료작년연간추월"
+    "잇단해킹에달라진기업들…사이버보험료작년연간추월",
+    "뉴욕증시,일제히상승마감…'산타랠리'기대에다우0.86%↑",
+    "재계,올해도‘조용한연말’…종무식대신자율휴가"
    ],
    "initialized": true,
-   "last_run": "2026-12-25T08:10:31.004208+09:00"
+   "last_run": "2026-12-25T08:15:28.306206+09:00"
   }
  },
  "press_names": {
