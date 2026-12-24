@@ -226,10 +226,13 @@
     [
      "2026-12-25T06:40:30.337744+09:00",
      "강릉 우상호 데이터센터 공소장 강원도지사 논란 인공지능 입수"
+    ],
+    [
+     "2026-12-25T06:45:29.373194+09:00",
+     "산타랠리 기대감에 다우존스 상승 뉴욕증시"
     ]
    ],
    "seen_urls": [
-    "https://www.thebigdata.co.kr/view.php?ud=202612241017448981d0a8833aad_23",
     "http://www.kdfnews.com/news/articleView.html?idxno=192730",
     "https://www.cbci.co.kr/news/articleView.html?idxno=638941",
     "https://www.asiatime.co.kr/article/20261224500087",
@@ -1728,10 +1731,10 @@
     "https://www.yna.co.kr/view/AKR20261225007600009?input=1195m",
     "https://www.segye.com/newsView/20261225500866?OutUrl=naver",
     "https://it.chosun.com/news/articleView.html?idxno=3000000004127",
-    "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748099"
+    "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748099",
+    "https://www.womennews.co.kr/news/articleView.html?idxno=286117"
    ],
    "seen_titles": [
-    "SK인텔릭스,연말맞아'사랑의희망상자만들기'봉사활동전개",
     "최태원?노소영,재산분할9440억원현금지급확정?‘9년다툼’마무리",
     "[공시해설]SK하이닉스,13조여원AI·반도체펀드출자...\"반도체로벌...",
     "대법\"최태원,노소영에9440억원현금지급\"최종확정",
@@ -3230,10 +3233,11 @@
     "산타랠리문턱서美증시한주간반도체만뒷걸음",
     "성탄케이크부터반도체회사구내식당빵까지…발달장애인제빵사의일...",
     "[미리보는CES]삼성·LG·기아휴머노이드출격…AI홈·부품도총력전",
-    "우상호강원도지사공소장단독입수…강릉인공지능데이터센터논란"
+    "우상호강원도지사공소장단독입수…강릉인공지능데이터센터논란",
+    "뉴욕증시,'산타랠리'기대감에상승…다우존스0.9%↑"
    ],
    "initialized": true,
-   "last_run": "2026-12-25T06:40:30.337744+09:00"
+   "last_run": "2026-12-25T06:45:29.373194+09:00"
   }
  },
  "press_names": {
