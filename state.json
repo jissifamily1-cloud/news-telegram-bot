@@ -1093,8 +1093,6 @@
     ]
    ],
    "seen_urls": [
-    "https://www.newsquest.co.kr/news/articleView.html?idxno=307720",
-    "https://www.sedaily.com/article/20130588",
     "https://www.womennews.co.kr/news/articleView.html?idxno=286081",
     "https://www.smartbizn.com/news/articleView.html?idxno=163419",
     "https://www.kfenews.co.kr/news/articleView.html?idxno=670631",
@@ -2592,11 +2590,11 @@
     "https://kpenews.com/View.aspx?No=4373880",
     "https://www.segye.com/newsView/20261224512257?OutUrl=naver",
     "http://www.breaknews.com/1263973",
-    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517862"
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517862",
+    "https://biz.heraldcorp.com/article/10980092",
+    "https://www.ikbc.co.kr/article/view/kbc202612240072"
    ],
    "seen_titles": [
-    "한국무형자산가치534%폭증…삼전63배·SK닉스9배늘었다",
-    "반세기정유외길넘어14조승부수…에쓰오일‘석유화학’새날개를...",
     "미중무역휴전연장·美기술주강세···코스피5290선상승출발",
     "SK인텔릭스,취약계층에식료품·생필품담은희망상자100개전달",
     "美반도체주훈풍에코스피5300선눈앞…삼전닉스1%대상승[이런국장...",
@@ -4094,10 +4092,12 @@
     "누적3000억돌파..SK,연말이웃사랑성금두배로",
     "9년공방끝낸최태원·노소영…대법“9440억지급”확정",
     "서원대,'27년창업도약패키지주관기관선정…4년간160억원확보",
-    "AI규제기구현실화되나…안랩·샌즈랩·지니언스뭉칫돈몰릴가능성"
+    "AI규제기구현실화되나…안랩·샌즈랩·지니언스뭉칫돈몰릴가능성",
+    "휘발유1724원·경유1713원·등유1320원,2주더…단계적종료수순",
+    "국내1위내비'티맵'주인바뀐다...골드만삭스,6,000억에인수"
    ],
    "initialized": true,
-   "last_run": "2026-12-24T18:30:40.469940+09:00"
+   "last_run": "2026-12-24T18:35:25.532673+09:00"
   }
  },
  "press_names": {
