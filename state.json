@@ -1069,9 +1069,6 @@
     ]
    ],
    "seen_urls": [
-    "https://www.newstopkorea.com/ko-kr/articles/49933",
-    "http://www.inews24.com/view/9991493",
-    "https://www.shinailbo.co.kr/news/articleView.html?idxno=5098823",
     "https://www.edaily.co.kr/News/Read?newsId=04782246645681472&mediaCodeNo=257",
     "https://www.straightnews.co.kr/news/articleView.html?idxno=318457",
     "https://www.etoday.co.kr/news/view/2664665",
@@ -2568,12 +2565,12 @@
     "https://www.joongang.co.kr/article/25490553",
     "https://www.etoday.co.kr/news/view/2665084",
     "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8747453",
-    "http://www.iminju.net/news/articleView.html?idxno=174655"
+    "http://www.iminju.net/news/articleView.html?idxno=174655",
+    "http://www.kjdaily.com/article.php?aid=1798083758696328276",
+    "https://www.sisajournal.com/news/articleView.html?idxno=398701",
+    "https://www.tokenpost.kr/news/blockchain/459994"
    ],
    "seen_titles": [
-    "오늘도판외국인…국내증시,극심한변동성언제까지?[증시인사이트...",
-    "LG유플러스,같은1MW다른수익공식…작지만똘똘한'코로케이션'",
-    "[증시in&put]코스피,기관매수에5200선회복",
     "삼전,美반도체급락에도1%대상승마감…SK하이닉스는0.4%↓",
     "[초점]'모두의AI'출시첫주부터…KT·SKT'주춤'vs피클·네이버'순...",
     "美반도체수출통제에아시아증시희비…日·대만하락,코스피반등",
@@ -4070,10 +4067,13 @@
     "대법“최태원,노소영에재산분할9440억”확정…9년소송종지부",
     "기관1조원순매수에코스피5250선강보합⋯코스닥하락전환",
     "SK하이닉스“AI·반도체펀드13조4천억출자”",
-    "[민주유통가]한샘·우아한형제들·SK인텔릭스"
+    "[민주유통가]한샘·우아한형제들·SK인텔릭스",
+    "삼성전자거래급감…SK하이닉스와격차409억원",
+    "中반도체추격에속도…서울대공대,첫학부계약학과추진",
+    "[로빈후드온체인]트럼프미디어&테크놀로지그룹에보유지갑3만52..."
    ],
    "initialized": true,
-   "last_run": "2026-12-24T12:40:46.770743+09:00"
+   "last_run": "2026-12-24T12:45:30.909662+09:00"
   }
  },
  "press_names": {
