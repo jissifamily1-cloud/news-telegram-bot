@@ -4,14 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-24T06:40:38.456957+09:00",
-     "쏟아붓는 주가에 반도체에 SK하이닉스 삼성전자 스페이스X 334조원"
-    ],
-    [
-     "2026-12-24T06:40:38.456957+09:00",
-     "산업지도 묻는 마오의 용광로 뒷마당 수소환원제철이 포스코의"
-    ],
-    [
      "2026-12-24T06:45:31.370540+09:00",
      "반등 데일리국 미중 기술주 6개월 관세휴전 연장 증시 강세에 뉴욕"
     ],
@@ -1070,12 +1062,13 @@
     [
      "2026-12-24T12:25:25.055214+09:00",
      "Benefit Keep Prices Innovation Refining as Oil Bottlenecks May Fuel"
+    ],
+    [
+     "2026-12-24T12:40:46.770743+09:00",
+     "한샘 SK인텔릭스 우아한형제들"
     ]
    ],
    "seen_urls": [
-    "http://www.finomy.com/news/articleView.html?idxno=270942",
-    "https://www.getnews.co.kr/news/articleView.html?idxno=891802",
-    "http://www.newswatch.kr/news/articleView.html?idxno=82460",
     "https://www.newstopkorea.com/ko-kr/articles/49933",
     "http://www.inews24.com/view/9991493",
     "https://www.shinailbo.co.kr/news/articleView.html?idxno=5098823",
@@ -2572,12 +2565,12 @@
     "https://www.eroun.net/news/articleView.html?idxno=100448",
     "https://www.shinailbo.co.kr/news/articleView.html?idxno=5099074",
     "https://www.lawissue.co.kr/view.php?ud=202612241230165061204ead0791_12",
-    "https://www.joongang.co.kr/article/25490553"
+    "https://www.joongang.co.kr/article/25490553",
+    "https://www.etoday.co.kr/news/view/2665084",
+    "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8747453",
+    "http://www.iminju.net/news/articleView.html?idxno=174655"
    ],
    "seen_titles": [
-    "김동철의한국전력,SK텔링크와AI안전기술·위성통신결합사업화",
-    "[이슈플러스]삼성전자·하이닉스2배ETF,일부'상폐기로'",
-    "동아에스티,美인테론과면역·염증신약공동연구",
     "오늘도판외국인…국내증시,극심한변동성언제까지?[증시인사이트...",
     "LG유플러스,같은1MW다른수익공식…작지만똘똘한'코로케이션'",
     "[증시in&put]코스피,기관매수에5200선회복",
@@ -4074,10 +4067,13 @@
     "민선9기경기도출범첫해…재정혁신으로미래산업·민생해법열었다",
     "'최태원-노소영재산분할'종지부…\"9440억지급\"확정",
     "SK인텔릭스,취약계층에희망상자100개전달",
-    "대법“최태원,노소영에재산분할9440억”확정…9년소송종지부"
+    "대법“최태원,노소영에재산분할9440억”확정…9년소송종지부",
+    "기관1조원순매수에코스피5250선강보합⋯코스닥하락전환",
+    "SK하이닉스“AI·반도체펀드13조4천억출자”",
+    "[민주유통가]한샘·우아한형제들·SK인텔릭스"
    ],
    "initialized": true,
-   "last_run": "2026-12-24T12:35:26.126190+09:00"
+   "last_run": "2026-12-24T12:40:46.770743+09:00"
   }
  },
  "press_names": {
