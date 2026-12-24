@@ -222,11 +222,17 @@
     [
      "2026-12-25T06:30:39.390859+09:00",
      "뒷걸음 문턱서 증시 반도체만 산타랠리 한주간"
+    ],
+    [
+     "2026-12-25T06:35:23.409581+09:00",
+     "성탄 회사 반도체 구내식당 빵까지 제빵사의 발달장애인 케이크부터"
+    ],
+    [
+     "2026-12-25T06:35:23.409581+09:00",
+     "삼성 부품도 출격 총력전 LG 기아 휴머노이드"
     ]
    ],
    "seen_urls": [
-    "https://www.sisajournal.com/news/articleView.html?idxno=398699",
-    "http://www.newsdream.kr/news/articleView.html?idxno=125142",
     "https://www.viva100.com/article/20261224500227",
     "https://www.thebigdata.co.kr/view.php?ud=202612241017448981d0a8833aad_23",
     "http://www.kdfnews.com/news/articleView.html?idxno=192730",
@@ -1724,11 +1730,11 @@
     "https://www.cbci.co.kr/news/articleView.html?idxno=639161",
     "https://news.tvchosun.com/site/data/html_dir/2026/12/25/2026122590007.html",
     "https://biz.sbs.co.kr/article_hub/20000355016?division=NAVER",
-    "https://www.yna.co.kr/view/AKR20261225007600009?input=1195m"
+    "https://www.yna.co.kr/view/AKR20261225007600009?input=1195m",
+    "https://www.segye.com/newsView/20261225500866?OutUrl=naver",
+    "https://it.chosun.com/news/articleView.html?idxno=3000000004127"
    ],
    "seen_titles": [
-    "美中무역휴전연장...한국증시&반도체·소부장주'장중상승'",
-    "[잘먹잘살+]맥도날드·파라다이스·SK인텔릭스·골든블루·G마켓·쿠팡",
     "최태원,노소영에9440억원지급확정…'세기의이혼'9년만에종지부",
     "SK인텔릭스,연말맞아'사랑의희망상자만들기'봉사활동전개",
     "최태원?노소영,재산분할9440억원현금지급확정?‘9년다툼’마무리",
@@ -3226,10 +3232,12 @@
     "네오셈7%대·엑시콘4%대강세이끈CXL주…SK하이닉스는약보합",
     "美증시'산타랠리'기대속일제히상승…반도체주는약세",
     "뉴욕증시,'산타랠리'기대상승마감…美中무역휴전연장낙관론·기...",
-    "산타랠리문턱서美증시한주간반도체만뒷걸음"
+    "산타랠리문턱서美증시한주간반도체만뒷걸음",
+    "성탄케이크부터반도체회사구내식당빵까지…발달장애인제빵사의일...",
+    "[미리보는CES]삼성·LG·기아휴머노이드출격…AI홈·부품도총력전"
    ],
    "initialized": true,
-   "last_run": "2026-12-25T06:30:39.390859+09:00"
+   "last_run": "2026-12-25T06:35:23.409581+09:00"
   }
  },
  "press_names": {
