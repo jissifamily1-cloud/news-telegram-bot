@@ -549,7 +549,6 @@
     ]
    ],
    "seen_urls": [
-    "https://www.news1.kr/industry/general-industry/6396859",
     "https://ilyo.co.kr/?ac=article_view&entry_id=514222",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517645",
     "https://www.epnc.co.kr/news/articleView.html?idxno=411708",
@@ -2048,10 +2047,10 @@
     "https://basketkorea.com/news/newsview.php?ncode=1065576158907351",
     "https://www.hankookilbo.com/news/article/A2026122510130004206?did=NA",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517907",
-    "https://www.seoulfn.com/news/articleView.html?idxno=646523"
+    "https://www.seoulfn.com/news/articleView.html?idxno=646523",
+    "https://www.tjb.co.kr/news05/bodo/view/id/107666"
    ],
    "seen_titles": [
-    "이혼소송끝낸최태원…이제는AI위기론·새성장모델시험대",
     "반려동물진료돕는AI…오진에대한책임도필요하다",
     "전화상담부터예약·결제까지…AI비서가불러온편리함과혼란",
     "탄소중립에수소株다시주목…현대차·비나텍·코오롱인더'부르릉'",
@@ -3550,10 +3549,11 @@
     "[BK프리뷰]현대모비스전6연승소노,베즐리돌아온‘다른모비스’...",
     "해외여행로밍데이터사용량2년새49%증가…최다방문국은일본",
     "AI학습데이터부터GPU까지…분산형인프라시장커지나",
-    "中배터리못끊은유럽···전기차규제또미루나"
+    "中배터리못끊은유럽···전기차규제또미루나",
+    "산타랠리첫날다우0.86%상승…반도체는트럼프발언에하락"
    ],
    "initialized": true,
-   "last_run": "2026-12-25T10:35:25.421664+09:00"
+   "last_run": "2026-12-25T10:40:28.606639+09:00"
   }
  },
  "press_names": {
