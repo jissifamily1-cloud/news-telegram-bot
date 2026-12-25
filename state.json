@@ -485,7 +485,6 @@
     ]
    ],
    "seen_urls": [
-    "https://view.asiae.co.kr/article/2026122410533535889",
     "https://news.mtn.co.kr/article/2026122410175072737",
     "https://www.insight.co.kr/news/587384",
     "https://en.yna.co.kr/view/AEN20261224002251315?input=2106m",
@@ -1984,10 +1983,10 @@
     "http://www.rookie.co.kr/news/articleView.html?idxno=133102",
     "https://www.gukjenews.com/news/articleView.html?idxno=3792863",
     "http://www.joseilbo.com/news/news_read.php?uid=582606&class=33",
-    "https://www.medipana.com/news/articleView.html?idxno=425126"
+    "https://www.medipana.com/news/articleView.html?idxno=425126",
+    "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005991739"
    ],
    "seen_titles": [
-    "취재진질문에답변하는최태원측대리인",
     "‘세기의이혼’9년만에종결,재산분할9440억확정…최태원“대법...",
     "[MTNNOW]최태원-노소영,9년법정공방마침표",
     "\"최태원,노소영에재산분할9440억원지급하라\"대법원확정",
@@ -3486,10 +3485,11 @@
     "꽁꽁언연말,따뜻한소식전해져…남모르게선행베풀어온SK김기만...",
     "용인특례시의회의장단,반도체클러스터현장점검·상임위개편논의",
     "최태원,판결확정당일9440억원송금…SK경영권지켰다",
-    "[초점]감염병신약개발만으론한계…日,허가후매출보장검토"
+    "[초점]감염병신약개발만으론한계…日,허가후매출보장검토",
+    "사이버보험료,11월까지597억원…지난해연간규모추월"
    ],
    "initialized": true,
-   "last_run": "2026-12-25T09:40:26.991292+09:00"
+   "last_run": "2026-12-25T09:45:42.505407+09:00"
   }
  },
  "press_names": {
