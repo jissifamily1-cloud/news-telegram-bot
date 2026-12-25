@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-26T01:15:27.191192+09:00",
-     "앞당겨 칩피크설 주가는 반영했다 금리"
-    ],
-    [
      "2026-12-26T01:30:38.095147+09:00",
      "측에 지분 대금은 미국 증권거 SK하이닉스가 SK텔레콤 기업"
     ],
@@ -214,11 +210,17 @@
     [
      "2026-12-26T07:10:32.408826+09:00",
      "산타가 찾아올까 코스닥에 앞섰다는데 코스피 17번 20년"
+    ],
+    [
+     "2026-12-26T07:15:30.805429+09:00",
+     "수익화 건너뛴 재계 종무식 새해 화두는"
+    ],
+    [
+     "2026-12-26T07:15:30.805429+09:00",
+     "신용도 우위에도 희비 신용등급 올해 경고음 곳곳서 기업 상향"
     ]
    ],
    "seen_urls": [
-    "https://www.topstarnews.net/news/articleView.html?idxno=16308572",
-    "http://www.biztribune.co.kr/news/articleView.html?idxno=365069",
     "https://www.thefairnews.co.kr/news/articleView.html?idxno=98841",
     "https://zdnet.co.kr/view/?no=20261224102103",
     "https://www.kpinews.kr/newsView/1065589598897957",
@@ -1716,11 +1718,11 @@
     "https://www.financialpost.co.kr/news/articleView.html?idxno=308851",
     "https://www.wolyo.co.kr/news/articleView.html?idxno=322713",
     "https://www.yna.co.kr/view/AKR20261225019100008?input=1195m",
-    "https://www.mk.co.kr/article/12243092"
+    "https://www.mk.co.kr/article/12243092",
+    "https://www.financialpost.co.kr/news/articleView.html?idxno=308864",
+    "https://www.yna.co.kr/view/AKR20261225032800008?input=1195m"
    ],
    "seen_titles": [
-    "SK,사회복지공동모금회400억원기탁…누적3065억원",
-    "“이건고소해도할말없다”“어디까지하는거냐”송혜교·공유파...",
     "BTN불교TV·라디오울림,'2026송년특집'프로그램편성",
     "최태원,판결직후노소영에9440억원전액현금지급완료",
     "최태원,노소영에9440억지급확정…9년5개월만에법정공방종지부",
@@ -3218,10 +3220,12 @@
     "삼성·LG·SK·HD현대뭉친'K-휴머노이드연합'…미·중피지컬AI공세...",
     "국산LFP양극재첫양산출하…중국산과가격경쟁가능할까",
     "코스피외국인비중8개월만에최저…새해다시돌아올까",
-    "“산타가코스닥에찾아올까”…20년중17번코스피앞섰다는데"
+    "“산타가코스닥에찾아올까”…20년중17번코스피앞섰다는데",
+    "종무식건너뛴재계,새해화두는'AI수익화'",
+    "올해신용등급상향우위에도곳곳서'경고음'…기업신용도희비"
    ],
    "initialized": true,
-   "last_run": "2026-12-26T07:10:32.408826+09:00"
+   "last_run": "2026-12-26T07:15:30.805429+09:00"
   }
  },
  "press_names": {
