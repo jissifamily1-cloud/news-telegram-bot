@@ -278,12 +278,17 @@
     [
      "2026-12-26T08:25:21.994949+09:00",
      "돌아선 흑자 6000억원에 미래 경쟁력 내비 매각 팔린 티맵 국민"
+    ],
+    [
+     "2026-12-26T08:30:35.187853+09:00",
+     "32주 전국 휘발유값 연속 하락 1850원대 서울은"
+    ],
+    [
+     "2026-12-26T08:30:35.187853+09:00",
+     "NPU GPU보다 생태계 저렴한"
     ]
    ],
    "seen_urls": [
-    "https://www.yna.co.kr/view/AKR20261224103700003?input=1195m",
-    "http://www.inews24.com/view/9991835",
-    "https://www.greened.kr/news/articleView.html?idxno=358530",
     "https://www.heraldmuse.com/article/10979799",
     "https://zdnet.co.kr/view/?no=20261224132447",
     "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612240084&t=NNv",
@@ -1780,12 +1785,12 @@
     "https://www.wikileaks-kr.org/news/articleView.html?idxno=196964",
     "https://www.jasm.co.kr/news/view/329194/?sc=Naver",
     "https://www.sentv.co.kr/article/view/sentv202612260002",
-    "https://www.wolyo.co.kr/news/articleView.html?idxno=322715"
+    "https://www.wolyo.co.kr/news/articleView.html?idxno=322715",
+    "https://www.newsian.co.kr/news/articleView.html?idxno=103897",
+    "https://biz.heraldcorp.com/article/10980470",
+    "https://www.seoulfn.com/news/articleView.html?idxno=646646"
    ],
    "seen_titles": [
-    "자동차가스스로달리는시대…국내자율주행관련주매수폭발",
-    "SK하이닉스,강남에신사옥짓는다…옛르메르디앙호텔부지매입",
-    "\"AI가칩까지설계\"…삼전·하이닉스'장기계약'흔들리나[빈난새의빈...",
     "日반도체장비사고쿠사이,16년만에韓신공장…'삼성·SK하이닉스벨...",
     "\"지난해의두배로늘려이웃돕는다\"SK'희망2027나눔캠페인'에성금400억...",
     "SK하이닉스,AI·반도체펀드에13조4000억원출자…글로벌AI생태계투...",
@@ -3282,10 +3287,13 @@
     "[이코노줌인]1인당GDP3년연속日앞선한국…'경제공동체'내민韓...",
     "코스피서外人비중8개월만에최저…삼성전자는17년만",
     "기름값32주연속하락…서울휘발유1850원대",
-    "흑자돌아선'국민내비'티맵매각…6000억원에팔린미래경쟁력"
+    "흑자돌아선'국민내비'티맵매각…6000억원에팔린미래경쟁력",
+    "주유소기름값32주연속하락…서울휘발유1850원대",
+    "전국휘발유값32주연속하락…서울은1850원대",
+    "[연말기획/국산AI칩청구서②]GPU보다저렴한NPU···AI생태계진..."
    ],
    "initialized": true,
-   "last_run": "2026-12-26T08:25:21.994949+09:00"
+   "last_run": "2026-12-26T08:30:35.187853+09:00"
   }
  },
  "press_names": {
