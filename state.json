@@ -4,14 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-25T06:10:29.862671+09:00",
-     "상장 소식 모아보기 이번주"
-    ],
-    [
-     "2026-12-25T06:10:29.862671+09:00",
-     "없이 재계 연말 집중 종무식 재충전 모드 신년 차분한"
-    ],
-    [
      "2026-12-25T06:15:48.072773+09:00",
      "삼전닉스 반도체 계약학과 새로 쓰나 생긴다 학과순위 서울대"
     ],
@@ -510,12 +502,21 @@
     [
      "2026-12-25T12:05:23.303480+09:00",
      "금융지주 증가폭은 축포 이자이익에 둔화 순익"
+    ],
+    [
+     "2026-12-25T12:15:41.407007+09:00",
+     "패키징 목표가 지속 대신증권 3만3000원 성장 하나마이크론 중심 사업"
+    ],
+    [
+     "2026-12-25T12:15:41.407007+09:00",
+     "하단이 지속 등락장세 상상인증권 긍정적 5000pt 초반이면 연말까지"
+    ],
+    [
+     "2026-12-25T12:15:41.407007+09:00",
+     "승인 SKT SKB 부각 조건부 가치 데이터센터 인적분할 유안타증권"
     ]
    ],
    "seen_urls": [
-    "https://www.industrynews.co.kr/news/articleView.html?idxno=92200",
-    "https://www.livebiz.today/news/articleView.html?idxno=208025",
-    "https://www.joongangenews.com/news/articleView.html?idxno=573314",
     "https://www.koreareport.co.kr/news/articleView.html?idxno=56384",
     "https://www.joongangenews.com/news/articleView.html?idxno=573317",
     "https://www.wikileaks-kr.org/news/articleView.html?idxno=196889",
@@ -2012,12 +2013,12 @@
     "https://www.asiatime.co.kr/article/20261224500305",
     "http://www.kjdaily.com/article.php?aid=1798167432696359276",
     "http://www.rookie.co.kr/news/articleView.html?idxno=133097",
-    "https://news.bizwatch.co.kr/article/finance/2026/12/22/0027"
+    "https://news.bizwatch.co.kr/article/finance/2026/12/22/0027",
+    "http://www.breaknews.com/1264110",
+    "http://www.breaknews.com/1264096",
+    "http://www.breaknews.com/1264097"
    ],
    "seen_titles": [
-    "최태원,노소영과'세기의이혼'마무리…\"앞으로는기업인책임다할...",
-    "SK하이닉스,AI·반도체펀드에13.4조베팅…자금운용다각화시동",
-    "대법\"최태원,노소영에9440억원현금지급\"...'세기의재산분할'9년...",
     "中독점LFP양극재시장...K-소재업계,탈중국수요선점'정조준'",
     "대법원\"노소영에9천440억원지급\"…이혼소송매듭",
     "[종합]최태원,9년재산분할소송마침표…SK지배구조불확실성덜었...",
@@ -3514,10 +3515,13 @@
     "[2026배터리결산]③SK온,EV의존도낮추고ESS승부수…북미생산·공...",
     "뉴욕증시산타랠리기대감에상승…반도체주는약세",
     "오재현정상적으로출전가능!성탄절S-더비앞둔SK에전해진희소식",
-    "[미리보는2027]금융지주,이자이익에'축포'…순익증가폭은둔화"
+    "[미리보는2027]금융지주,이자이익에'축포'…순익증가폭은둔화",
+    "대신증권\"하나마이크론,패키징사업중심성장지속\"..목표가3만3000원",
+    "상상인증권\"연말까지등락장세지속..하단이5000pt초반이면긍정적\"",
+    "유안타증권\"SKB인적분할조건부승인..SKTAI데이터센터가치부각\""
    ],
    "initialized": true,
-   "last_run": "2026-12-25T12:10:29.456937+09:00"
+   "last_run": "2026-12-25T12:15:41.407007+09:00"
   }
  },
  "press_names": {
