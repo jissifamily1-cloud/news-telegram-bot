@@ -233,7 +233,6 @@
     ]
    ],
    "seen_urls": [
-    "http://www.newstomato.com/ReadNews.aspx?no=1325329&inflow=N",
     "https://m.sports.naver.com/basketball/article/065/0000306738",
     "https://www.ajunews.com/view/20261224111629829",
     "https://www.news1.kr/industry/general-industry/6397859",
@@ -1732,10 +1731,10 @@
     "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262787",
     "https://www.mediatoday.co.kr/news/articleView.html?idxno=339361",
     "https://www.kbmaeil.com/article/20261225500147",
-    "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262766"
+    "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262766",
+    "https://www.wikitree.co.kr/articles/1186456"
    ],
    "seen_titles": [
-    "YonhapNewsSummary",
     "AI판키우는SK하이닉스..내년AI·반도체펀드13조투자",
     "SK그룹,금융취약계층자립지원에800억원출연",
     "최태원9,440억재산분할확정…尹여조무죄도",
@@ -3234,10 +3233,11 @@
     "해킹에사이버보험시장커지는데···개인정보배상책임보험료는감...",
     "조선일보\"올해도눈에띄는특종과기획보도\"자평",
     "미국주식20%올라도손해라고?…서학개미덮친환율복병",
-    "[이브닝컷]산타랠리오다말았나···5300선문턱서밀린코스피"
+    "[이브닝컷]산타랠리오다말았나···5300선문턱서밀린코스피",
+    "서울대,학내반발로무산됐던반도체계약학과7년만에재추진…2028학..."
    ],
    "initialized": true,
-   "last_run": "2026-12-25T23:10:31.078917+09:00"
+   "last_run": "2026-12-25T23:15:27.787886+09:00"
   }
  },
  "press_names": {
