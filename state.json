@@ -293,7 +293,6 @@
     ]
    ],
    "seen_urls": [
-    "https://zdnet.co.kr/view/?no=20261224132447",
     "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612240084&t=NNv",
     "https://www.newsmap.co.kr/news/articleView.html?idxno=7361",
     "http://www.4th.kr/news/articleView.html?idxno=2124884",
@@ -1792,10 +1791,10 @@
     "https://www.newsian.co.kr/news/articleView.html?idxno=103897",
     "https://biz.heraldcorp.com/article/10980470",
     "https://www.seoulfn.com/news/articleView.html?idxno=646646",
-    "https://www.tokenpost.kr/news/insights/460504"
+    "https://www.tokenpost.kr/news/insights/460504",
+    "https://www.etoday.co.kr/news/view/2665389"
    ],
    "seen_titles": [
-    "\"지난해의두배로늘려이웃돕는다\"SK'희망2027나눔캠페인'에성금400억...",
     "SK하이닉스,AI·반도체펀드에13조4000억원출자…글로벌AI생태계투...",
     "SK하이닉스,강남신사옥건립예정...옛르메르디앙부지매입",
     "SK하이닉스,강남옛르메르디앙호텔부지매입…서울신사옥추진",
@@ -3294,10 +3293,11 @@
     "주유소기름값32주연속하락…서울휘발유1850원대",
     "전국휘발유값32주연속하락…서울은1850원대",
     "[연말기획/국산AI칩청구서②]GPU보다저렴한NPU···AI생태계진...",
-    "[온체인주식선물]삼성전자,정규장종가보다1.71%할인"
+    "[온체인주식선물]삼성전자,정규장종가보다1.71%할인",
+    "기름값32주째하락⋯서울휘발유도1850원대로"
    ],
    "initialized": true,
-   "last_run": "2026-12-26T08:35:23.518322+09:00"
+   "last_run": "2026-12-26T08:40:40.020171+09:00"
   }
  },
  "press_names": {
