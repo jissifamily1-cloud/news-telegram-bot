@@ -274,10 +274,13 @@
     [
      "2026-12-26T08:10:28.909718+09:00",
      "진입 32주째 주유소 기름값 휘발윳값 하락 서울 1천850원대"
+    ],
+    [
+     "2026-12-26T08:15:30.509962+09:00",
+     "GDP 내민 연속 1인당 경제공동체 3년 한국 앞선"
     ]
    ],
    "seen_urls": [
-    "https://www.ajunews.com/view/20261224142703251",
     "https://www.yna.co.kr/view/PYH20261224105600013?input=1196m",
     "https://www.rapportian.com/news/articleView.html?idxno=244083",
     "https://www.ebn.co.kr/news/articleView.html?idxno=1735146",
@@ -1776,10 +1779,10 @@
     "https://www.mt.co.kr/tech/2026/12/26/2026122414255972804",
     "https://www.sisajournal.com/news/articleView.html?idxno=398658",
     "https://daily.hankooki.com/news/articleView.html?idxno=1438870",
-    "https://www.yna.co.kr/view/AKR20261225041800003?input=1195m"
+    "https://www.yna.co.kr/view/AKR20261225041800003?input=1195m",
+    "https://www.wikileaks-kr.org/news/articleView.html?idxno=196964"
    ],
    "seen_titles": [
-    "SK하이닉스117만6000원약보합…AI메모리설계방향공개",
     "SK,‘희망2027나눔캠페인’성금400억원기부",
     "SK그룹,사회복지공동모금회에성금400억원기탁",
     "SK,연말이웃사랑성금400억원기탁...지난해두배규모",
@@ -3278,10 +3281,11 @@
     "[겜플]NC김택진의'천하제일검'박병무",
     "韓압박에中만웃는다?…트럼프의'주한미군고차방정식'",
     "전기차에울고ESS에웃었다…K배터리,성장전략대전환",
-    "주유소기름값32주째하락…서울휘발윳값1천850원대진입"
+    "주유소기름값32주째하락…서울휘발윳값1천850원대진입",
+    "[이코노줌인]1인당GDP3년연속日앞선한국…'경제공동체'내민韓..."
    ],
    "initialized": true,
-   "last_run": "2026-12-26T08:10:28.909718+09:00"
+   "last_run": "2026-12-26T08:15:30.509962+09:00"
   }
  },
  "press_names": {
