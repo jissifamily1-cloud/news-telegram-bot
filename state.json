@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-26T01:30:38.095147+09:00",
-     "측에 지분 대금은 미국 증권거 SK하이닉스가 SK텔레콤 기업"
-    ],
-    [
      "2026-12-26T01:35:24.772576+09:00",
      "변신해 산타 크리스마스 잠실을 물들이다 서현숙 응원 현장"
     ],
@@ -230,11 +226,17 @@
     [
      "2026-12-26T07:30:35.487104+09:00",
      "쓰는 DRAM 메모리 아니네 삼전닉스 칩에 요즘"
+    ],
+    [
+     "2026-12-26T07:35:22.585342+09:00",
+     "엔딩은 충실한 역전승 기본에 한국가스공사"
+    ],
+    [
+     "2026-12-26T07:35:22.585342+09:00",
+     "거래 주가 마감 4주차 SK하이닉스 117만원대 12월"
     ]
    ],
    "seen_urls": [
-    "https://www.interfootball.co.kr/news/articleView.html?idxno=701399",
-    "https://www.ajunews.com/view/20261224141607202",
     "https://www.newsway.co.kr/news/view?ud=2026122411104653883",
     "https://www.dailian.co.kr/news/view/1731779/?sc=Naver",
     "https://www.topstarnews.net/news/articleView.html?idxno=16308575",
@@ -1732,11 +1734,11 @@
     "https://www.yna.co.kr/view/AKR20261225032800008?input=1195m",
     "https://www.newsway.co.kr/news/view?ud=2026122317271429405",
     "https://imnews.imbc.com/replay/2026/nwtoday/article/10003258_37012.html",
-    "https://view.asiae.co.kr/article/2026122210440661181"
+    "https://view.asiae.co.kr/article/2026122210440661181",
+    "https://basketkorea.com/news/newsview.php?ncode=1065616140153534",
+    "https://www.joongangenews.com/news/articleView.html?idxno=573533"
    ],
    "seen_titles": [
-    "SK,연말이웃사랑성금400억기부···지난해두배",
-    "최태원,노소영에재산분할금9440억원전액지급완료",
     "최태원-노소영재산분할9440억원확정,비자금빼고도'3분의1인정'...",
     "SK하이닉스,강남신사옥추진…옛르메르디앙호텔부지매입",
     "SK,'희망2027나눔캠페인'성금400억기부…전년比200억증액",
@@ -3234,10 +3236,12 @@
     "올해신용등급상향우위에도곳곳서'경고음'…기업신용도희비",
     "코스피급락에황제주도'반토막'…삼바·삼양식품만웃었다",
     "네이버클라우드도뚫렸다‥고객사정보유출",
-    "삼전닉스DRAM아니네…요즘AI칩에쓰는이메모리[테크토크]"
+    "삼전닉스DRAM아니네…요즘AI칩에쓰는이메모리[테크토크]",
+    "[게임리포트]기본에충실한한국가스공사,엔딩은역전승",
+    "12월4주차SK하이닉스주가117만원대거래마감"
    ],
    "initialized": true,
-   "last_run": "2026-12-26T07:30:35.487104+09:00"
+   "last_run": "2026-12-26T07:35:22.585342+09:00"
   }
  },
  "press_names": {
