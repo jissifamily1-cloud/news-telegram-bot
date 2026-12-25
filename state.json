@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-25T12:35:35.518157+09:00",
-     "신장식 이언주 소추 주장 철새는 조희대 철회 탄핵"
-    ],
-    [
      "2026-12-25T12:40:29.961151+09:00",
      "SK이노베이션 흡수합병 승인 분리막 SKIET 투자"
     ],
@@ -366,12 +362,13 @@
     [
      "2026-12-25T18:30:37.882051+09:00",
      "기름값 정부 2조 최고가격제 출구 들었다 넘게 잡는 찾나"
+    ],
+    [
+     "2026-12-25T18:35:45.372885+09:00",
+     "크리스마스 승리하며 터진 공동 삼성 올라 더비 3점슛 꺾으며 선두"
     ]
    ],
    "seen_urls": [
-    "http://www.footballist.co.kr/news/articleView.html?idxno=218229",
-    "https://basketkorea.com/news/newsview.php?ncode=1065616506021109",
-    "https://www.busan.com/view/busan/view.php?code=2026122412540198496",
     "http://www.4th.kr/news/articleView.html?idxno=2124867",
     "https://www.mdtoday.co.kr/news/articleView.html?idxno=633606",
     "https://www.fnnews.com/news/202612241255598671",
@@ -1868,12 +1865,12 @@
     "https://zdnet.co.kr/view/?no=20261225180934",
     "https://www.newsis.com/view/NISX20261225_0003924005",
     "http://www.stoo.com/article.php?aid=110548233384",
-    "https://www.jibs.co.kr/news/articles/articlesDetail/69154?feed=na"
+    "https://www.jibs.co.kr/news/articles/articlesDetail/69154?feed=na",
+    "https://m.sports.naver.com/basketball/article/065/0000306824",
+    "http://www.hansbiz.co.kr/news/articleView.html?idxno=898422",
+    "http://www.rookie.co.kr/news/articleView.html?idxno=133188"
    ],
    "seen_titles": [
-    "[로빈후드온체인]트럼프미디어&테크놀로지그룹에보유지갑3만52...",
-    "한투증권,2027년증시전망특집방송진행",
-    "제논157.5%↑…비에이치23.26%급등",
     "호남반도체산단토지거래허가구역364㎢→21㎢대폭축소조정",
     "대법,최태원·노소영재산분할9440억원확정…9년여법정공방종결",
     "[세기의이혼소송]최태원'9440억청구서'나비효과…지분율↓·재무부...",
@@ -3370,10 +3367,13 @@
     "\"삼성전자,새해HBM매출1위전망\"",
     "\"벌어들인돈,국민에게흘러가지않아\"…일본경제가한국에던진경고",
     "'박성한5골'SK호크스,하남시청32-24완파…3연승+선두질주",
-    "기름값잡는데2조원넘게들었다…정부,최고가격제출구찾나"
+    "기름값잡는데2조원넘게들었다…정부,최고가격제출구찾나",
+    "“이관희를조심해라”적장의예언대로터진‘관희타임’…삼성공...",
+    "맥컬러빠진삼성,성탄절S-더비1점차신승…공동선두도약",
+    "3점슛터진삼성,SK꺾으며크리스마스S-더비승리하며공동선두올라"
    ],
    "initialized": true,
-   "last_run": "2026-12-25T18:30:37.882051+09:00"
+   "last_run": "2026-12-25T18:35:45.372885+09:00"
   }
  },
  "press_names": {
