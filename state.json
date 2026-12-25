@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-25T13:00:41.693017+09:00",
-     "맞춤형 장기렌터카 생애주기 SK렌터카 운영"
-    ],
-    [
      "2026-12-25T13:05:25.779864+09:00",
      "꺾인다 엇갈린 전망에 vs 늘어난다 투자 월가 메모리 내년"
     ],
@@ -358,11 +354,13 @@
     [
      "2026-12-25T18:40:29.862756+09:00",
      "삼성"
+    ],
+    [
+     "2026-12-25T19:01:02.356909+09:00",
+     "내년 현금 반도체 출자 13조 펀드에 SK하이닉스"
     ]
    ],
    "seen_urls": [
-    "https://www.newspim.com/news/view/20261224000573",
-    "https://www.etnews.com/20261224000126",
     "https://www.newsian.co.kr/news/articleView.html?idxno=103802",
     "https://www.thepowernews.co.kr/view.php?ud=202612241233098862204ead0791_7",
     "https://news.dealsitetv.com/articles/180487",
@@ -1860,11 +1858,11 @@
     "http://www.yonhapnewstv.co.kr/news/AKR20261225184700PmG",
     "https://www.newsis.com/view/NISX20261225_0003924044",
     "https://www.edaily.co.kr/News/Read?newsId=01708886645682128&mediaCodeNo=257",
-    "https://www.yna.co.kr/view/AKR20261225045951007?input=1195m"
+    "https://www.yna.co.kr/view/AKR20261225045951007?input=1195m",
+    "http://www.rookie.co.kr/news/articleView.html?idxno=133192",
+    "https://www.jnilbo.com/news/articleView.html?idxno=90000098244"
    ],
    "seen_titles": [
-    "AI가집안일까지관리한다…스마트홈테마거래대금1조원돌파",
-    "'킥오프즉시끝내버린1골2도움활약'여전한권창훈,공격포인트10개...",
     "[BK프리뷰]KT-정관장,크리스마스선물을받을팀은?",
     "SK하이닉스,AI·반도체펀드에13.4조…유망기업에투자",
     "이젠공은노소영에게…'노태우비자금'여진계속",
@@ -3362,10 +3360,12 @@
     "이주영,데뷔최다득점폭발…가스공사,LG6연승저지",
     "삼성,SK와X-마스S-더비잡고공동선두…가스공사·소노승리(종합)",
     "성탄절에8골차대승…SK호크스,3연승으로선두질주",
-    "프로농구삼성,SK꺾고선두복귀…워니는최다트리플더블(종합)"
+    "프로농구삼성,SK꺾고선두복귀…워니는최다트리플더블(종합)",
+    "삼성김상식감독\"경기뛴모든선수들이잘해줬다\"",
+    "SK하이닉스,내년AI·반도체펀드에13조현금출자"
    ],
    "initialized": true,
-   "last_run": "2026-12-25T18:55:24.713442+09:00"
+   "last_run": "2026-12-25T19:01:02.356909+09:00"
   }
  },
  "press_names": {
