@@ -394,12 +394,17 @@
     [
      "2026-12-25T13:45:34.939739+09:00",
      "AI주 뉴욕증시 나스닥 저가매수에 상승"
+    ],
+    [
+     "2026-12-25T13:55:24.426975+09:00",
+     "이통3사 강화 스타트업 속도 영역 피클 파트너십 노타 확장"
+    ],
+    [
+     "2026-12-25T13:55:24.426975+09:00",
+     "베팅 다시 13조원 외신도 AI에 투자 반도체로 SK하이닉스"
     ]
    ],
    "seen_urls": [
-    "https://news.dealsitetv.com/articles/180472",
-    "http://www.dailypop.kr/news/articleView.html?idxno=106244",
-    "https://www.biotimes.co.kr/news/articleView.html?idxno=37231",
     "https://www.topstarnews.net/news/articleView.html?idxno=16308408",
     "https://www.globalepic.co.kr/view.php?ud=2026122411213250327cc35ccc5c_29",
     "https://www.newsis.com/view/NISX20261224_0003922637",
@@ -1896,12 +1901,12 @@
     "https://www.jemin.com/news/articleView.html?idxno=855123",
     "https://www.hankyung.com/article/2026121133756",
     "http://www.ftoday.co.kr/news/articleView.html?idxno=372824",
-    "http://www.smedaily.co.kr/news/articleView.html?idxno=368068"
+    "http://www.smedaily.co.kr/news/articleView.html?idxno=368068",
+    "https://www.kfenews.co.kr/news/articleView.html?idxno=670731",
+    "https://www.shinailbo.co.kr/news/articleView.html?idxno=5098766",
+    "https://biz.newdaily.co.kr/site/data/html/2026/12/25/2026122550037.html"
    ],
    "seen_titles": [
-    "“부동산투자한도턱밑”…김종민號메리츠증권,비부동산IB확대시험...",
-    "[모빌로그]기아,PV5글로벌누적판매7만대돌파外",
-    "[2027년인사]신한금융,종합금융그룹경쟁력강화를위한'조직재설계...",
     "코로나19백신,5주새16품목취하∙∙∙최신변이주중심으로재편",
     "나는솔로35기출연진고스펙공개",
     "한국투자증권,2027증시전망특집…리서치간판총출동",
@@ -3398,10 +3403,13 @@
     "골드만삭스,티맵모빌리티6천억원에경영권인수…SK스퀘어2대주주로",
     "'개미들,이번에도실수하면안됩니다'…뼈때리는조언[2027증시를묻...",
     "[2026전자·반도체업계결산]호황과고전사이…2027년AI수익화승부",
-    "AI주저가매수에뉴욕증시상승…나스닥0.6%↑"
+    "AI주저가매수에뉴욕증시상승…나스닥0.6%↑",
+    "석유최고가'2주더'…단계적종료수순",
+    "이통3사,'노타·피클'AI스타트업파트너십강화…영역확장속도",
+    "반도체로번돈다시AI에베팅…외신도SK하이닉스'13조원투자'주..."
    ],
    "initialized": true,
-   "last_run": "2026-12-25T13:50:29.173070+09:00"
+   "last_run": "2026-12-25T13:55:24.426975+09:00"
   }
  },
  "press_names": {
