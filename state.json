@@ -337,7 +337,6 @@
     ]
    ],
    "seen_urls": [
-    "https://www.edaily.co.kr/News/Read?newsId=03457126645681800&mediaCodeNo=257",
     "http://www.ttlnews.com/news/articleView.html?idxno=3175606",
     "https://kpenews.com/View.aspx?No=4372982",
     "https://biz.heraldcorp.com/article/10979568",
@@ -1836,10 +1835,10 @@
     "https://www.kfenews.co.kr/news/articleView.html?idxno=670735",
     "https://www.ajunews.com/view/20261225134407461",
     "https://www.hidomin.com/news/articleView.html?idxno=735363",
-    "https://m.sports.naver.com/basketball/article/065/0000306805"
+    "https://m.sports.naver.com/basketball/article/065/0000306805",
+    "https://www.ajunews.com/view/20261225144347506"
    ],
    "seen_titles": [
-    "'세기의이혼'9년5개월마침표…최태원,노소영에현금9440억지급확...",
     "최태원,9년법정공방마침표…\"SK그룹미래경쟁력확보에전념\"",
     "한국투자증권,26~27일공식유튜브서'2027증시대전망'특집방송",
     "'9440억확정'최태원SK그룹회장..지분선매각으로추가매도압박낮...",
@@ -3338,10 +3337,11 @@
     "SK하이닉스,AI펀드에100억달러",
     "김보라안성시장,고삼저수지방류논란에대시민메시지...협약이행끝...",
     "이대통령\"잘키운모두아이,열끌로드안부럽다\"…'모두의AI'이용...",
-    "[부상]3연승노리는삼성,맥컬러·정성조독감결장…오재현은이상..."
+    "[부상]3연승노리는삼성,맥컬러·정성조독감결장…오재현은이상...",
+    "이대통령,'모두의AI'이용독려…\"열끌로드안부럽다\""
    ],
    "initialized": true,
-   "last_run": "2026-12-25T14:45:32.102582+09:00"
+   "last_run": "2026-12-25T14:50:29.133201+09:00"
   }
  },
  "press_names": {
