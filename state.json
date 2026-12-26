@@ -94,12 +94,13 @@
     [
      "2026-12-26T21:00:43.889037+09:00",
      "삼성전자 살까말까 28일 마지막 배당 기회"
+    ],
+    [
+     "2026-12-26T21:30:37.691519+09:00",
+     "단호한 경고등 SOXL 중국 대응 28일 3배"
     ]
    ],
    "seen_urls": [
-    "https://www.hankyung.com/article/2026122410406",
-    "https://www.viva100.com/article/20261224500532",
-    "http://www.fieldnews.kr/news/articleView.html?idxno=34214",
     "https://news.mtn.co.kr/article/2026122415412564583",
     "https://biz.sbs.co.kr/article_hub/20000354939?division=NAVER",
     "https://news.einfomax.co.kr/news/articleView.html?idxno=4451258",
@@ -1596,12 +1597,12 @@
     "https://www.sportsseoul.com/news/read/1658847",
     "https://www.lcnews.co.kr/news/articleView.html?idxno=213672",
     "http://www.breaknews.com/1264233",
-    "https://www.straightnews.co.kr/news/articleView.html?idxno=318596"
+    "https://www.straightnews.co.kr/news/articleView.html?idxno=318596",
+    "http://coinreaders.com/281361",
+    "http://coinreaders.com/281362",
+    "http://coinreaders.com/281363"
    ],
    "seen_titles": [
-    "코스피5246.43마감…시총상위5개중4개빨간불",
-    "CES2027진짜주인공은?삼성vs.현대차vs.LG전자[오후장체크포인트...",
-    "안랩\"고민하는사이2배올라\"지금사도될까?[ETF따라잡기]",
     "해킹여파에연간배당금반토막···고배당株'투자주의보'",
     "TV에\"놀면뭐하니?\"물었더니...Btv에이닷은어떻게알아들었을까",
     "\"AI로돈쓸어담더니…\"지구종말준비하는CEO들[셀럽의한수]",
@@ -3098,10 +3099,13 @@
     "“찬스만들어줘서고맙다”데뷔첫덩크‘폭발’이동근,배스에게...",
     "[금융게시판]하나은행,중소기업금융지원대통령표창…신한·농협·...",
     "트럼프통상압박·재긴축속미증시·코스피변동성확대",
-    "28일,삼성전자배당마지막기회…살까말까"
+    "28일,삼성전자배당마지막기회…살까말까",
+    "[야간브리핑]삼성전자·SK하이닉스,중국‘보복’경고28일첫시험",
+    "[서학개미레이더]엔비디아·SK하이닉스28일시험대…중국‘단호한...",
+    "[서학개미생존공식]SOXL3배경고등…중국‘단호한대응’속28일개..."
    ],
    "initialized": true,
-   "last_run": "2026-12-26T21:25:22.441616+09:00"
+   "last_run": "2026-12-26T21:30:37.691519+09:00"
   }
  },
  "press_names": {
