@@ -318,16 +318,21 @@
     [
      "2026-12-27T08:35:34.979458+09:00",
      "전기차 없는 보조금 빈자리 채운 ESS 수익화 과제"
+    ],
+    [
+     "2026-12-27T08:40:31.739265+09:00",
+     "SK하이닉스 완료 7세대 양산 돌입 개발 HBM4E"
+    ],
+    [
+     "2026-12-27T08:40:31.739265+09:00",
+     "삼성 이재용 AX 새해 1년의 외친 화두는 성적표"
+    ],
+    [
+     "2026-12-27T08:40:31.739265+09:00",
+     "보장에도 합격생 취업 연고대 하닉 삼전 포기한 반도체학과 이유"
     ]
    ],
    "seen_urls": [
-    "https://www.econotelling.com/news/articleView.html?idxno=22012",
-    "https://www.smartbizn.com/news/articleView.html?idxno=163527",
-    "https://www.kdpress.co.kr/news/articleView.html?idxno=210513",
-    "https://zdnet.co.kr/view/?no=20261224152840",
-    "https://www.ajunews.com/view/20261224114733908",
-    "https://www.jemin.com/news/articleView.html?idxno=854919",
-    "https://www.newsis.com/view/NISX20261224_0003923428",
     "https://www.etnews.com/20261224000184",
     "https://www.techm.kr/news/articleView.html?idxno=158685",
     "https://www.newsmap.co.kr/news/articleView.html?idxno=7371",
@@ -1820,16 +1825,16 @@
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518048",
     "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723449",
     "https://www.tokenpost.kr/news/insights/460761",
-    "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723454"
+    "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723454",
+    "https://www.mk.co.kr/article/12243443",
+    "https://www.dailian.co.kr/news/view/1732258/?sc=Naver",
+    "https://www.yna.co.kr/view/AKR20261227012100003?input=1195m",
+    "https://www.jnilbo.com/news/articleView.html?idxno=90000098848",
+    "https://www.sentv.co.kr/article/view/sentv202612270004",
+    "https://www.moneystorm.kr/news/articleView.html?idxno=10050",
+    "https://weekly.chosun.com/news/articleView.html?idxno=61122"
    ],
    "seen_titles": [
-    "티맵모빌리티품은골드만삭스…SK스퀘어,6000억에경영권매각",
-    "코스피,성탄절앞두고0.44%소폭상승마감…코스닥은하락",
-    "코스피,기관순매수에5240선상승마감",
-    "제이티,SK하이닉스와47억규모반도체장비공급계약",
-    "[마감시황]코스피,기관1.5조원순매수에강보합…5240선마감",
-    "티맵모빌리티,최대주주골드만삭스로변경…SK스퀘어2대주주로",
-    "트럼프반대에도안심못하는삼성·SK…中추가투자'진퇴양난'",
     "오늘의프리미엄9콘텐츠다이제스트(12월24일)",
     "최태원·노소영재산분할마침표…SK(주)165만주매각이지배구조에미...",
     "동부건설,AI반도체생산시설잇단수주…첨단패키징인프라확대",
@@ -3322,10 +3327,17 @@
     "엔비디아만바라보던HBM시장달라진다…AMD·ASIC확산에삼성웃나",
     "[2026결산⑨/반도체]기념비적메모리호황...내년도공급부족지속",
     "[온체인주식선물]삼성전자,정규장종가보다2.33%할인",
-    "[2026결산⑩/배터리]전기차빈자리채운ESS…보조금없는수익화과제..."
+    "[2026결산⑩/배터리]전기차빈자리채운ESS…보조금없는수익화과제...",
+    "아직도삼전·닉스보단의대가최고?…반도체학과합격생60%등록포기",
+    "SK하이닉스,HBM4E양산돌입…글로벌빅테크고객검증본격화",
+    "SK하이닉스,7세대고대역폭메모리HBM4E개발완료…양산개시",
+    "엔비디아HBM비중71→43%…반도체시장판바뀐다",
+    "SK하이닉스,7세대HBM4E개발완료·양산돌입",
+    "[비즈인사이트]'AX'외친삼성,1년의성적표…이재용새해화두는'A...",
+    "삼전·하닉취업보장에도…연고대반도체학과합격생60%가포기한이유"
    ],
    "initialized": true,
-   "last_run": "2026-12-27T08:35:34.979458+09:00"
+   "last_run": "2026-12-27T08:40:31.739265+09:00"
   }
  },
  "press_names": {
