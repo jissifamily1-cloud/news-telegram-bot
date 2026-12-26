@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-26T03:45:30.653035+09:00",
-     "권장 연말휴가 대신 종무식 대기업"
-    ],
-    [
      "2026-12-26T05:00:45.012789+09:00",
      "단호한 수출통제법 반도체 중국 대응 예고 트럼프 서명"
     ],
@@ -386,11 +382,13 @@
     [
      "2026-12-26T09:35:23.039183+09:00",
      "김근희의 증시 뛰었다 산타 반도체주는 업종 울었다 찾아온"
+    ],
+    [
+     "2026-12-26T09:50:29.151544+09:00",
+     "고삐 가능할까 굴기 반도체 수출통제"
     ]
    ],
    "seen_urls": [
-    "https://www.lcnews.co.kr/news/articleView.html?idxno=213642",
-    "https://www.mydaily.co.kr/page/view/2026122414442279631",
     "https://www.industrynews.co.kr/news/articleView.html?idxno=92222",
     "https://www.news1.kr/industry/general-industry/6398000",
     "https://www.mk.co.kr/article/12242249",
@@ -1888,11 +1886,11 @@
     "https://www.starnewskorea.com/sports/2026/12/26/2026122608383168245",
     "https://www.news1.kr/sports/general-sport/6398952",
     "https://www.kmib.co.kr/article/20261226500020",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910280&plink=ORI&cooper=NAVER"
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910280&plink=ORI&cooper=NAVER",
+    "http://www.newsroad.co.kr/news/articleView.html?idxno=70282",
+    "http://www.4th.kr/news/articleView.html?idxno=2124958"
    ],
    "seen_titles": [
-    "SK그룹,연말맞아이웃사랑성금400억원기부",
-    "SK,연말이웃사랑성금400억...전년대비2배증액",
     "SK텔레콤7만5700원…싱텔과6G협력3년연장",
     "SK,이웃사랑성금400억원기탁…작년보다2배늘었다",
     "최태원·노소영재산분할소송9년만에종결....9440억원확정",
@@ -3390,10 +3388,12 @@
     "이정현에게지고눈물,이현중영상보며공부...무서운신인이주영'...",
     "핸드볼충남도청박재용골키퍼,단일시즌최다24세이브달성",
     "주유소기름값32주연속↓…서울휘발유1850원대진입",
-    "주유소기름값32주째↓…서울휘발유1천850원대진입"
+    "주유소기름값32주째↓…서울휘발유1천850원대진입",
+    "반도체주투매에코스피외국인비중37.27%…8개월만에최저",
+    "美수출통제고삐…中반도체굴기가능할까"
    ],
    "initialized": true,
-   "last_run": "2026-12-26T09:45:30.497615+09:00"
+   "last_run": "2026-12-26T09:50:29.151544+09:00"
   }
  },
  "press_names": {
