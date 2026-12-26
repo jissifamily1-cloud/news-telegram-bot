@@ -433,8 +433,6 @@
     ]
    ],
    "seen_urls": [
-    "https://www.ppss.kr/news/articleView.html?idxno=328527",
-    "https://www.livebiz.today/news/articleView.html?idxno=208037",
     "https://www.metroseoul.co.kr/article/20261224500381",
     "https://www.hani.co.kr/arti/economy/economy_general/1293532.html",
     "https://www.ajunews.com/view/20261224145457339",
@@ -1932,11 +1930,11 @@
     "https://www.mk.co.kr/article/12243136",
     "https://www.sedaily.com/article/20131138",
     "https://www.livebiz.today/news/articleView.html?idxno=208074",
-    "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261226.99099008622"
+    "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261226.99099008622",
+    "http://www.ftoday.co.kr/news/articleView.html?idxno=372908",
+    "https://www.mediapen.com/news/view/1147253"
    ],
    "seen_titles": [
-    "하락장서13.2%p버틴'자사주방패'…내년1분기소각공시앞둔상장사...",
-    "넥스트레이드,내년1분기거래종목630개로확대",
     "[함께가자우리ESG]SK,이웃사랑성금400억기부…누적3065억",
     "SK하이닉스”AI생태계키운다“…13.4조원AI·반도체펀드에출자",
     "[프로농구]'최연소더블더블'현대모비스김건하,몽골리그진출...\"많...",
@@ -3434,10 +3432,12 @@
     "“새해에는제발돌아와라”…코스피외국인비중8개월만에최저",
     "주유소기름값32주째하락…서울휘발유1850원대진입",
     "전국주유소기름값32주연속하락…서울휘발유1천850원대",
-    "부산주유소휘발유평균가ℓ당1794.2원…전주보다24.7원↓"
+    "부산주유소휘발유평균가ℓ당1794.2원…전주보다24.7원↓",
+    "미중무역휴전연장에도반도체충돌…트럼프서명방침에中반격경고",
+    "전국휘발유값32주연속내림세…서울1850원대로"
    ],
    "initialized": true,
-   "last_run": "2026-12-26T10:35:23.739468+09:00"
+   "last_run": "2026-12-26T10:40:32.711901+09:00"
   }
  },
  "press_names": {
