@@ -138,11 +138,13 @@
     [
      "2026-12-27T06:20:30.134416+09:00",
      "27일 오늘의 경기"
+    ],
+    [
+     "2026-12-27T06:30:44.436420+09:00",
+     "쫓아 반토막 떠났다 다시 개미는 증시에도 테마주"
     ]
    ],
    "seen_urls": [
-    "https://www.lcnews.co.kr/news/articleView.html?idxno=213652",
-    "https://www.straightnews.co.kr/news/articleView.html?idxno=318542",
     "https://www.metroseoul.co.kr/article/20261224500446",
     "https://www.ytn.co.kr/_ln/0102_202612241557344392",
     "https://www.1conomynews.co.kr/news/articleView.html?idxno=52339",
@@ -1640,11 +1642,11 @@
     "https://www.kbmaeil.com/article/20261227500048",
     "https://www.yna.co.kr/view/AKR20261225029600008?input=1195m",
     "https://www.kbmaeil.com/article/20261227500051",
-    "https://www.yna.co.kr/view/AKR20261225063800007?input=1195m"
+    "https://www.yna.co.kr/view/AKR20261225063800007?input=1195m",
+    "https://sports.hankooki.com/news/articleView.html?idxno=6945778",
+    "https://www.moneystorm.kr/news/articleView.html?idxno=10049"
    ],
    "seen_titles": [
-    "SK하이닉스,서울강남에신사옥짓나…옛르메르디앙호텔부지매입",
-    "코스피,기관1.8조‘사자’에5240선강보합마감⋯코스닥은반락",
     "내년삼전닉스투자법은…한국투자증권,2027년증시투자전략방송",
     "코스피,강보합으로마감…코스닥은하락전환",
     "코스피,기관1조5000억순매수에0.44%오른5246.43마감…외인은하루...",
@@ -3142,10 +3144,12 @@
     "미·중반도체갈등재점화…코스피연말랠리시험대",
     "하이닉스ADR,국내본주보다40%비싸…괴리율확대왜?",
     "정유업계,석유최고가격제손실보전불복움직임",
-    "◇오늘의경기(27일)"
+    "◇오늘의경기(27일)",
+    "2026스포츠결산…WBC8강에웃은야구,월드컵참사에운축구[스한위...",
+    "[증시프리즘]반토막난증시에도개미는못떠났다…테마주쫓아다시..."
    ],
    "initialized": true,
-   "last_run": "2026-12-27T06:25:26.321548+09:00"
+   "last_run": "2026-12-27T06:30:44.436420+09:00"
   }
  },
  "press_names": {
