@@ -4,14 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-26T07:25:23.614165+09:00",
-     "반토막 코스피 삼양식품만 황제주도 웃었다 급락에 삼바"
-    ],
-    [
-     "2026-12-26T07:25:23.614165+09:00",
-     "유출 네이버 정보 고객사 뚫렸다 클라우드도"
-    ],
-    [
      "2026-12-26T07:30:35.487104+09:00",
      "쓰는 DRAM 메모리 아니네 삼전닉스 칩에 요즘"
     ],
@@ -346,12 +338,17 @@
     [
      "2026-12-26T13:20:29.905003+09:00",
      "순매도 보유비중 코스피 행렬 외국인 최저 4월이래"
+    ],
+    [
+     "2026-12-26T13:25:24.792872+09:00",
+     "동반 여당 쇄신 지지율 대통령 필요하다 전면 국정 급락"
+    ],
+    [
+     "2026-12-26T13:25:24.792872+09:00",
+     "반등이 정관장 vs DB 등극을 필요한 원하는 선두"
     ]
    ],
    "seen_urls": [
-    "https://www.joongangenews.com/news/articleView.html?idxno=573421",
-    "https://biz.newdaily.co.kr/site/data/html/2026/12/24/2026122450220.html",
-    "https://www.newsis.com/view/NISX20261224_0003923209",
     "https://www.koreatimes.co.kr/path/A2026122414500000217",
     "https://www.pointdaily.co.kr/news/articleView.html?idxno=331313",
     "https://www.job-post.co.kr/news/articleView.html?idxno=247819",
@@ -1848,12 +1845,12 @@
     "https://www.financialpost.co.kr/news/articleView.html?idxno=308866",
     "https://www.tokenpost.kr/news/cryptocurrency/460576",
     "https://www.mk.co.kr/article/12243159",
-    "https://www.ytn.co.kr/_ln/0102_202612261314244248"
+    "https://www.ytn.co.kr/_ln/0102_202612261314244248",
+    "https://www.gokorea.kr/news/articleView.html?idxno=890595",
+    "https://www.thescoop.co.kr/news/articleView.html?idxno=312750",
+    "https://basketkorea.com/news/newsview.php?ncode=1065586907697069"
    ],
    "seen_titles": [
-    "넥스트레이드,내년1분기거래종목630개로확대…카카오편입·신풍제...",
-    "거래소,21개증권사와파생상품시장조성계약…한양·DB·IBK證신규진...",
-    "최태원,선고당일‘재산분할9440억’완납…양도세2000억대추산",
     "SKhynixtocommit$10billiontoAI,semiconductorfundtodiversifyca",
     "[마켓H]엔비디아담은고수익개미…저수익그룹은레버리지·테마주",
     "[탐사경]\"기업인의욕꺾지말아달라\"…노태우의마지막소망과9440억...",
@@ -3350,10 +3347,13 @@
     "전국휘발유평균1810원대로뚝…주유소기름값32주째내림세",
     "비트코인4만9800달러시험대…양자컴퓨팅우려완화에반등시도",
     "“주식왜했나,내가밉네요”…예금이자보다못한종목얼마나되나",
-    "코스피외국인순매도행렬...보유비중4월이래최저"
+    "코스피외국인순매도행렬...보유비중4월이래최저",
+    "코스피외국인비중37.27%로8개월만에최저…새해복귀할까",
+    "대통령·여당지지율동반급락…국정'전면쇄신'필요하다",
+    "[BK프리뷰]반등이필요한DBvs단독선두등극을원하는정관장"
    ],
    "initialized": true,
-   "last_run": "2026-12-26T13:20:29.905003+09:00"
+   "last_run": "2026-12-26T13:25:24.792872+09:00"
   }
  },
  "press_names": {
