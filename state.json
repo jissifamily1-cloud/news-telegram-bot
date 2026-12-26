@@ -161,7 +161,6 @@
     ]
    ],
    "seen_urls": [
-    "http://www.hansbiz.co.kr/news/articleView.html?idxno=898174",
     "https://www.sedaily.com/article/20130799",
     "https://www.insightkorea.co.kr/news/articleView.html?idxno=262204",
     "https://www.busan.com/view/busan/view.php?code=2026122415243512335",
@@ -1660,10 +1659,10 @@
     "https://mhnse.com/news/articleView.html?idxno=1750139",
     "https://www.jnilbo.com/news/articleView.html?idxno=90000098650",
     "https://weekly.chosun.com/news/articleView.html?idxno=61090",
-    "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308480"
+    "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308480",
+    "https://www.econovill.com/news/articleView.html?idxno=762285"
    ],
    "seen_titles": [
-    "최태원·노소영,‘세기의이혼’종지부...재산분할9440억확정",
     "SK증권,노후IT기기840대기증…정보취약계층디지털복지지원",
     "자산14억이던회사에1006억주문계획…SK온의이례적배터리거래",
     "LG엔솔,SK와배터리악연도옛말…동박거래4.6배'급증'",
@@ -3162,10 +3161,11 @@
     "연예인주식1위?…소유\"수익으로집샀다고한적없어\"해명[MHN:픽]",
     "삼성전자,최대75조원더푸나…내년1월주주환원에쏠린눈",
     "최태원이다시묻는한국경제의성장공식",
-    "반도체만있는게아니다···한국경제'돌풍'일으킨또다른주역들"
+    "반도체만있는게아니다···한국경제'돌풍'일으킨또다른주역들",
+    "외국인12월에만11조원팔았다…새해증시반등변수는?"
    ],
    "initialized": true,
-   "last_run": "2026-12-26T18:15:30.509881+09:00"
+   "last_run": "2026-12-26T18:20:30.198117+09:00"
   }
  },
  "press_names": {
