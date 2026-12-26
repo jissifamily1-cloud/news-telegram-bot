@@ -198,10 +198,13 @@
     [
      "2026-12-26T16:40:29.794213+09:00",
      "울리는 12년 경고음 상향 깨진 제로 만에 우위 부도"
+    ],
+    [
+     "2026-12-26T16:55:23.315326+09:00",
+     "퍼스트 펭귄 공공기관"
     ]
    ],
    "seen_urls": [
-    "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065594231621271",
     "http://www.newskr.kr/news/articleView.html?idxno=109274",
     "https://www.bloter.net/news/articleView.html?idxno=682334",
     "https://www.fnnews.com/news/202612241520424823",
@@ -1700,10 +1703,10 @@
     "http://www.segyebiz.com/newsView/20261226503684?OutUrl=naver",
     "https://biz.chosun.com/policy/policy_sub/2026/12/26/EC74HQO3JJAPFDKCAHFPD22H3Y/",
     "http://kor.theasian.asia/archives/427245",
-    "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612260029&t=NN"
+    "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612260029&t=NN",
+    "https://www.seoulfn.com/news/articleView.html?idxno=646791"
    ],
    "seen_titles": [
-    "SK,연말이웃사랑성금400억원기탁…지난해보다200억원늘려",
     "SK호크스,신재섭선수10골힘입어두산꺾고2연승",
     "SK그룹,연말이웃사랑성금400억원기탁",
     "대법원\"최태원,노소영에9440억원지급\"확정...세기의재산분할마무...",
@@ -3202,10 +3205,11 @@
     "코스피외국비중8개월만에최저…반도체주집중",
     "메모리정점론·글로벌긴축·AI백래시…한국경제덮칠삼중고",
     "[아시아엔의시각]학생들은왜일어났나,대통령은왜침묵하나,민주...",
-    "12년만에깨진'부도제로'…상향우위뒤울리는경고음"
+    "12년만에깨진'부도제로'…상향우위뒤울리는경고음",
+    "[연말기획/국산AI칩청구서③]'퍼스트펭귄'된공공기관···韓기..."
    ],
    "initialized": true,
-   "last_run": "2026-12-26T16:50:31.861694+09:00"
+   "last_run": "2026-12-26T16:55:23.315326+09:00"
   }
  },
  "press_names": {
