@@ -242,13 +242,25 @@
     [
      "2026-12-27T07:45:32.657964+09:00",
      "한남동 재벌 일가 100명 이태원동에 산다 총수"
+    ],
+    [
+     "2026-12-27T07:55:22.301773+09:00",
+     "대통령 표창 금융지원상 금융지원 중소벤처기업 하나은행 5조3335억원"
+    ],
+    [
+     "2026-12-27T07:55:22.301773+09:00",
+     "골드만삭스에 반도체 경영권 SK스퀘어 티맵모빌리티 6000억원 매각"
+    ],
+    [
+     "2026-12-27T07:55:22.301773+09:00",
+     "100개 취약계층에 전달 맞아 연말 희망상자 SK인텔릭스"
+    ],
+    [
+     "2026-12-27T07:55:22.301773+09:00",
+     "반도체와 CEO 유임 승진 신설은 전력 조선 10대"
     ]
    ],
    "seen_urls": [
-    "https://www.newspim.com/news/view/20261224000885",
-    "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612221522455640108471",
-    "https://www.bloter.net/news/articleView.html?idxno=682387",
-    "https://biz.chosun.com/stock/stock_general/2026/12/24/FXIMTV56PZBN3MUDXLLVS66X3Y/",
     "https://www.etnews.com/20261224000180",
     "https://www.news1.kr/sports/basketball/6398232",
     "https://www.yna.co.kr/view/AKR20261224123251008?input=1195m",
@@ -1744,13 +1756,13 @@
     "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088584",
     "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088587",
     "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088582",
-    "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612270005&t=NN"
+    "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612270005&t=NN",
+    "https://www.thepublic.kr/news/articleView.html?idxno=333188",
+    "https://www.thepublic.kr/news/articleView.html?idxno=333201",
+    "https://www.thepublic.kr/news/articleView.html?idxno=333200",
+    "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088581"
    ],
    "seen_titles": [
-    "[세종소식]국비4억4000만원확보…혼절골천수달·반딧불이서식지복...",
-    "[서울데이터랩]마감직후인기검색종목20選",
-    "노스웰본계약해넘기는로킷헬스케어…수익성개선'2028년부터'",
-    "코리아에너지터미널,900억만기앞두고새해공모채출격[fn마켓워치]",
     "[송년기획]민선9기경기도출범첫해…재정위기넘어미래산업·민생...",
     "SK하이닉스,순현금99조원…AI호황에달라진돈쓰는법",
     "코스피,이틀연속오르며5200선사수…기관1.5조원'사자'",
@@ -3246,10 +3258,14 @@
     "[리더십]최태원,이혼소송9440억원지급…SK㈜지분15.49%로최대주주...",
     "[부자이야기]재벌총수일가100명,한남동·이태원동에산다",
     "[증시전망]코스피5246마감연말마지막3거래일…29일배당락·31일F...",
-    "美中반도체갈등에발목잡힌코스피…연말증시'살얼음판'"
+    "美中반도체갈등에발목잡힌코스피…연말증시'살얼음판'",
+    "하나은행,중소벤처기업금융지원상대통령표창…5조3335억원금융지원...",
+    "SK스퀘어,티맵모빌리티경영권골드만삭스에6000억원매각…AI·반도체...",
+    "SK인텔릭스,연말맞아취약계층에'희망상자'100개전달",
+    "10대그룹CEO81.3%유임속승진·조직신설은AI·반도체와조선·전력..."
    ],
    "initialized": true,
-   "last_run": "2026-12-27T07:50:29.087047+09:00"
+   "last_run": "2026-12-27T07:55:22.301773+09:00"
   }
  },
  "press_names": {
