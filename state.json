@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-26T08:55:25.944292+09:00",
-     "대학가 재편 대법원장 시위 규탄 탄핵소추 속도 사업"
-    ],
-    [
      "2026-12-26T09:01:01.705703+09:00",
      "SK인텔릭스 취약계층에 지역 희망상자 전달 100개"
     ],
@@ -290,14 +286,17 @@
     [
      "2026-12-26T14:50:35.426802+09:00",
      "견뎌라 변동성 반도체 높은 커버드콜 ETF로"
+    ],
+    [
+     "2026-12-26T15:00:58.083365+09:00",
+     "흡족한 칼로 머니워 과징금 개혁의 함정 7조원에 이재명 청와대 만든"
+    ],
+    [
+     "2026-12-26T15:00:58.083365+09:00",
+     "대응 삼성전자 만료 31일 라이선스 단호 중국"
     ]
    ],
    "seen_urls": [
-    "http://www.ttlnews.com/news/articleView.html?idxno=3175726",
-    "http://www.yonhapnewstv.co.kr/news/MYH20261224152238jZu",
-    "https://www.gokorea.kr/news/articleView.html?idxno=890455",
-    "https://www.mhj21.com/news/articleView.html?idxno=255519",
-    "https://www.yna.co.kr/view/AKR20261224118600008?input=1195m",
     "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725329",
     "https://www.thereport.co.kr/news/articleView.html?idxno=94703",
     "https://imnews.imbc.com/replay/2026/nw1400/article/10002981_36974.html",
@@ -1792,14 +1791,14 @@
     "https://www.jemin.com/news/articleView.html?idxno=855314",
     "https://www.stnsports.co.kr/news/articleView.html?idxno=326982",
     "https://www.koreaherald.com/article/10980577",
-    "http://www.hansbiz.co.kr/news/articleView.html?idxno=898482"
+    "http://www.hansbiz.co.kr/news/articleView.html?idxno=898482",
+    "https://www.goodnews1.com/news/articleView.html?idxno=467984",
+    "https://www.job-post.co.kr/news/articleView.html?idxno=247905",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910438&plink=ORI&cooper=NAVER",
+    "https://www.edaily.co.kr/News/Read?newsId=01357926645682456&mediaCodeNo=257",
+    "http://coinreaders.com/281323"
    ],
    "seen_titles": [
-    "산재은폐신고에포상금500만원…정유업계,현장점검수위높인다",
-    "SK“최태원회장,노소영관장에재산분할금9,440억원지급완료”",
-    "거래소,증권사21곳과파생상품시장조성계약…한양·DB·IBK신규참여",
-    "한국투자증권,국내외증시부터반도체·방산까지2027년투자전망짚는...",
-    "외국인13.7조던질때누가받았나…'기타법인'에서'기관'으로바뀐방...",
     "SK하이닉스,강남신사옥추진···옛르메르디앙호텔부지매입",
     "용인특례시의회,반도체공사현장점검…주민불편해소요청",
     "SK,연말이웃사랑성금400억원기탁…전년대비두배늘려",
@@ -3294,10 +3293,15 @@
     "삼성전자,2027년HBM왕좌탈환전망…엔비디아루빈타고SK하이닉스...",
     "하나은행,대통령표창수상...상생금융에서스포츠ESG까지",
     "FuelpricesinKoreafallfor32ndstraightweek",
-    "[피플H]②\"높은반도체변동성,커버드콜ETF로견뎌라\""
+    "[피플H]②\"높은반도체변동성,커버드콜ETF로견뎌라\"",
+    "코스피외국인비중8개월만에최저…새해매수세돌아올까",
+    "[2027증시전망]내년코스피4300~9000선…'1만피'기대낮춘증권가,...",
+    "코스피외국인비중8개월만에최저…새해는어떨까",
+    "과징금4.7조원에흡족한이재명…칼로만든개혁의함정[청와대머니워...",
+    "[주말오후레이더]삼성전자중국라이선스31일만료…中‘단호대응..."
    ],
    "initialized": true,
-   "last_run": "2026-12-26T14:55:23.620198+09:00"
+   "last_run": "2026-12-26T15:00:58.083365+09:00"
   }
  },
  "press_names": {
