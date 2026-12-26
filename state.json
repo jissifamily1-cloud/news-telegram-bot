@@ -134,11 +134,13 @@
     [
      "2026-12-27T06:10:28.605755+09:00",
      "HBM 엔비디아 잡기 주도권 승부수 깨진다 내년 과반 삼성"
+    ],
+    [
+     "2026-12-27T06:15:39.328257+09:00",
+     "ADR 본주보다 하이닉스 괴리율 비싸 확대 국내"
     ]
    ],
    "seen_urls": [
-    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517792",
-    "https://www.newsworker.co.kr/news/articleView.html?idxno=521793",
     "https://www.monews.co.kr/news/articleView.html?idxno=416766",
     "https://www.autodaily.co.kr/news/articleView.html?idxno=603233",
     "https://www.lcnews.co.kr/news/articleView.html?idxno=213652",
@@ -1636,11 +1638,11 @@
     "https://www.yna.co.kr/view/AKR20261224150900003?input=1195m",
     "https://www.news1.kr/society/education/6398530",
     "https://magazine.hankyung.com/business/article/202612236521b",
-    "https://www.yna.co.kr/view/AKR20261226042700003?input=1195m"
+    "https://www.yna.co.kr/view/AKR20261226042700003?input=1195m",
+    "https://www.kbmaeil.com/article/20261227500048",
+    "https://www.yna.co.kr/view/AKR20261225029600008?input=1195m"
    ],
    "seen_titles": [
-    "코스피,기관1.5조순매수전환에상승지켜…코스닥은하락반전",
-    "코스피,기관매수에상승마감…미중휴전연장에반도체강세",
     "코스피,기관매수세에소폭상승마감‥코스닥은하락",
     "코스피,성탄절휴장앞두고5240선강보합마감…외국인은'팔자'",
     "SK하이닉스,서울강남에신사옥짓나…옛르메르디앙호텔부지매입",
@@ -3138,10 +3140,12 @@
     "정유업계,최고가격손실보전이의신청대신행정소송직행하나",
     "삼전닉스취업보다의대?…연고대반도체붙고도10명중6명이탈",
     "바이오에서AI까지,SK장녀최윤정의존재감[박영실의이미지브랜딩...",
-    "내년HBM'엔비디아과반'깨진다…삼성,주도권잡기승부수"
+    "내년HBM'엔비디아과반'깨진다…삼성,주도권잡기승부수",
+    "미·중반도체갈등재점화…코스피연말랠리시험대",
+    "하이닉스ADR,국내본주보다40%비싸…괴리율확대왜?"
    ],
    "initialized": true,
-   "last_run": "2026-12-27T06:10:28.605755+09:00"
+   "last_run": "2026-12-27T06:15:39.328257+09:00"
   }
  },
  "press_names": {
