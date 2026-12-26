@@ -138,11 +138,13 @@
     [
      "2026-12-27T06:15:39.328257+09:00",
      "ADR 본주보다 하이닉스 괴리율 비싸 확대 국내"
+    ],
+    [
+     "2026-12-27T06:20:30.134416+09:00",
+     "27일 오늘의 경기"
     ]
    ],
    "seen_urls": [
-    "https://www.monews.co.kr/news/articleView.html?idxno=416766",
-    "https://www.autodaily.co.kr/news/articleView.html?idxno=603233",
     "https://www.lcnews.co.kr/news/articleView.html?idxno=213652",
     "https://www.straightnews.co.kr/news/articleView.html?idxno=318542",
     "https://www.metroseoul.co.kr/article/20261224500446",
@@ -1640,11 +1642,11 @@
     "https://magazine.hankyung.com/business/article/202612236521b",
     "https://www.yna.co.kr/view/AKR20261226042700003?input=1195m",
     "https://www.kbmaeil.com/article/20261227500048",
-    "https://www.yna.co.kr/view/AKR20261225029600008?input=1195m"
+    "https://www.yna.co.kr/view/AKR20261225029600008?input=1195m",
+    "https://www.kbmaeil.com/article/20261227500051",
+    "https://www.yna.co.kr/view/AKR20261225063800007?input=1195m"
    ],
    "seen_titles": [
-    "코스피,기관매수세에소폭상승마감‥코스닥은하락",
-    "코스피,성탄절휴장앞두고5240선강보합마감…외국인은'팔자'",
     "SK하이닉스,서울강남에신사옥짓나…옛르메르디앙호텔부지매입",
     "코스피,기관1.8조‘사자’에5240선강보합마감⋯코스닥은반락",
     "내년삼전닉스투자법은…한국투자증권,2027년증시투자전략방송",
@@ -3142,10 +3144,12 @@
     "바이오에서AI까지,SK장녀최윤정의존재감[박영실의이미지브랜딩...",
     "내년HBM'엔비디아과반'깨진다…삼성,주도권잡기승부수",
     "미·중반도체갈등재점화…코스피연말랠리시험대",
-    "하이닉스ADR,국내본주보다40%비싸…괴리율확대왜?"
+    "하이닉스ADR,국내본주보다40%비싸…괴리율확대왜?",
+    "정유업계,석유최고가격제손실보전불복움직임",
+    "◇오늘의경기(27일)"
    ],
    "initialized": true,
-   "last_run": "2026-12-27T06:15:39.328257+09:00"
+   "last_run": "2026-12-27T06:20:30.134416+09:00"
   }
  },
  "press_names": {
