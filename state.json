@@ -82,10 +82,13 @@
     [
      "2026-12-27T00:05:25.812361+09:00",
      "경기침체 웃는데 채권시장은 경고음 주가는 신호인가"
+    ],
+    [
+     "2026-12-27T00:20:40.292924+09:00",
+     "외국인 8개월 만에 최저 코스피 비중 보유"
     ]
    ],
    "seen_urls": [
-    "https://en.yna.co.kr/view/AEN20261224006500320?input=2106m",
     "https://www.polinews.co.kr/news/articleView.html?idxno=751603",
     "https://www.viva100.com/article/20261224500551",
     "http://www.sisunnews.co.kr/news/articleView.html?idxno=252285",
@@ -1584,10 +1587,10 @@
     "https://www.newsis.com/view/NISX20261224_0003923261",
     "https://www.theguru.co.kr/news/article.html?no=111551",
     "https://news.tf.co.kr/read/economy/2405547.htm",
-    "https://www.newsis.com/view/NISX20261222_0003918658"
+    "https://www.newsis.com/view/NISX20261222_0003918658",
+    "http://www.kjdaily.com/article.php?aid=1798298198696368276"
    ],
    "seen_titles": [
-    "SK하이닉스,르메르디앙호텔부지매입…강남신사옥짓는다",
     "SK증권,노후IT기기재활용해디지털복지지원",
     "[산업레이더]삼표그룹·SK,연말나눔활동…아동센터가구후원·성금...",
     "코스피,기관1.5조원순매수에이틀연속상승…5246.43마감",
@@ -3086,10 +3089,11 @@
     "\"삼성전자,지금안살이유없다\"…내년1월주주환원책주목",
     "[K-방산AtoZ]독일장갑차보다비쌌는데…호주軍평가표로본한화'레...",
     "9000피땐더오른다고,5000피땐싸다고…'매수'권한증권가",
-    "주가는웃는데채권시장은경고음…경기침체신호인가"
+    "주가는웃는데채권시장은경고음…경기침체신호인가",
+    "코스피외국인보유비중8개월만에최저"
    ],
    "initialized": true,
-   "last_run": "2026-12-27T00:15:32.179511+09:00"
+   "last_run": "2026-12-27T00:20:40.292924+09:00"
   }
  },
  "press_names": {
