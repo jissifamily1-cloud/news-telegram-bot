@@ -369,7 +369,6 @@
     ]
    ],
    "seen_urls": [
-    "https://www.news2day.co.kr/article/20261224500179",
     "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065590944760280",
     "https://theviewers.co.kr/View.aspx?No=4373507",
     "https://www.koreareport.co.kr/news/articleView.html?idxno=56407",
@@ -1868,10 +1867,10 @@
     "https://econotimes.com/Canceled-flights-lead-US-searches-after-winter-storm-1789837",
     "https://biz.sbs.co.kr/article_hub/20000355059?division=NAVER",
     "https://www.the-today.com/news/articleView.html?idxno=95727",
-    "https://en.yna.co.kr/view/AEN20261226000500315?input=2106m"
+    "https://en.yna.co.kr/view/AEN20261226000500315?input=2106m",
+    "https://www.segye.com/newsView/20261226501637?OutUrl=naver"
    ],
    "seen_titles": [
-    "13.4조굴릴AI펀드만든다…SK하이닉스,전액현금출자",
     "SK그룹,이웃사랑성금두배늘려400억원…누적기부3000억원넘어",
     "최태원,노소영에게재산분할금9천440억지급완료",
     "한국투자증권,대표애널리스트총출동...'2027증시대전망'",
@@ -3370,10 +3369,11 @@
     "CanceledflightsleadUSsearchesafterwinterstorm",
     "전국기름값32주째하락…서울휘발유1천850원대",
     "[SK경영권분석]델일가펀드가산SK97만주…우호지분은미지수(2부...",
-    "TopheadlinesinmajorS.Koreannewspapers"
+    "TopheadlinesinmajorS.Koreannewspapers",
+    "주유소기름값32주째하락…국제유가,소폭상승"
    ],
    "initialized": true,
-   "last_run": "2026-12-26T09:15:29.944830+09:00"
+   "last_run": "2026-12-26T09:20:26.951647+09:00"
   }
  },
  "press_names": {
