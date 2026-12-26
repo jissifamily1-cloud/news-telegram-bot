@@ -66,11 +66,17 @@
     [
      "2026-12-27T04:30:57.005036+09:00",
      "고르자 이어질까 보안 반도체 들썩 방산 반등"
+    ],
+    [
+     "2026-12-27T05:00:45.592434+09:00",
+     "연말 28일까지 삼성전자 주식 배당 막차 보유해야"
+    ],
+    [
+     "2026-12-27T05:00:45.592434+09:00",
+     "해군이 이유 HD현대 중국 충남급을 들여다보는 한국"
     ]
    ],
    "seen_urls": [
-    "https://www.joongang.co.kr/article/25490616",
-    "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005991381",
     "https://www.econovill.com/news/articleView.html?idxno=762212",
     "https://www.asiatime.co.kr/article/20261224500321",
     "https://www.wolyo.co.kr/news/articleView.html?idxno=322684",
@@ -1568,11 +1574,11 @@
     "https://www.g-enews.com/view.php?ud=20261226171412953fbbec65dfb_1",
     "https://www.g-enews.com/view.php?ud=2026122622553678792bd56fbc3c_1",
     "https://www.g-enews.com/view.php?ud=202612261723476575fbbec65dfb_1",
-    "https://www.news2day.co.kr/article/20261224500304"
+    "https://www.news2day.co.kr/article/20261224500304",
+    "https://www.sidae.com/article/2026122620520180208",
+    "https://www.g-enews.com/view.php?ud=202612261808425104fbbec65dfb_1"
    ],
    "seen_titles": [
-    "KOSPI200ClosingPriceList-4",
-    "SK증권,노후IT자산840대기증…자원순환·디지털격차해소연계ESG...",
     "[마감시황]코스피,미·중무역갈등완화에5240선상승마감…코스닥...",
     "[이슈체크]최태원·노소영'세기의이혼'…재산분할9440억원이확정되...",
     "프로농구현대모비스연고지명선수출신김건하,몽골리그진출",
@@ -3070,10 +3076,12 @@
     "美반도체장비통제확대추진…삼성·SK中공장예외여지",
     "［배터리인사이드］中정부,2027년배터리생산능력조절추진…K배터...",
     "SK하이닉스'D램·HBM2029년까지사실상완판'…삼성·SK중국공장장비...",
-    "[N2포커스]반도체숨고르자방산·보안株‘들썩’…반등이어질까"
+    "[N2포커스]반도체숨고르자방산·보안株‘들썩’…반등이어질까",
+    "삼성전자연말배당막차…28일까지주식보유해야",
+    "중국77.8%대한국14.1%…美해군이충남급을들여다보는이유,HD현대..."
    ],
    "initialized": true,
-   "last_run": "2026-12-27T04:55:25.426153+09:00"
+   "last_run": "2026-12-27T05:00:45.592434+09:00"
   }
  },
  "press_names": {
