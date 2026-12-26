@@ -74,10 +74,13 @@
     [
      "2026-12-27T03:30:37.996587+09:00",
      "예외 확대 통제 반도체 여지 장비 삼성 공장"
+    ],
+    [
+     "2026-12-27T03:35:25.665664+09:00",
+     "인사이드 생산능력 정부 2027년 배터리 K배터 조절"
     ]
    ],
    "seen_urls": [
-    "https://www.busan.com/view/busan/view.php?code=2026122415483621529",
     "https://www.sedaily.com/article/20130815",
     "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005991375",
     "https://www.joongang.co.kr/article/25490616",
@@ -1576,10 +1579,10 @@
     "http://www.issuenbiz.com/news/articleView.html?idxno=83036",
     "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088565",
     "https://basketkorea.com/news/newsview.php?ncode=1065545282113928",
-    "https://www.g-enews.com/view.php?ud=20261226171412953fbbec65dfb_1"
+    "https://www.g-enews.com/view.php?ud=20261226171412953fbbec65dfb_1",
+    "https://www.g-enews.com/view.php?ud=2026122622553678792bd56fbc3c_1"
    ],
    "seen_titles": [
-    "기관'삼전닉스'방어에도힘달려…반등열쇠는내년상반기",
     "[주간게임주동향]美반도체반등속저점매수유입",
     "美기술주강세에삼성전자1.6%↑…SK하이닉스는강보합[핫스탁](종합)",
     "KOSPI200ClosingPriceList-4",
@@ -3078,10 +3081,11 @@
     "[뉴스이슈&비즈]신약개발AI시장5년새4배성장전망…K바이오에새...",
     "[기자수첩]구글지도가공맡은티맵모빌리티,골드만삭스의속내",
     "[BK프리뷰]크리스마스동반패배한SK-현대모비스,분위기전환할팀은...",
-    "美반도체장비통제확대추진…삼성·SK中공장예외여지"
+    "美반도체장비통제확대추진…삼성·SK中공장예외여지",
+    "［배터리인사이드］中정부,2027년배터리생산능력조절추진…K배터..."
    ],
    "initialized": true,
-   "last_run": "2026-12-27T03:30:37.996587+09:00"
+   "last_run": "2026-12-27T03:35:25.665664+09:00"
   }
  },
  "press_names": {
