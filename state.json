@@ -218,11 +218,13 @@
     [
      "2026-12-27T07:05:26.475132+09:00",
      "리먼사태 232조 7배 사상 외인 순매도"
+    ],
+    [
+     "2026-12-27T07:10:28.301199+09:00",
+     "2027년 가능성도 달러 1200원대 환율 움직일"
     ]
    ],
    "seen_urls": [
-    "http://www.bizwnews.com/news/articleView.html?idxno=156500",
-    "https://daily.hankooki.com/news/articleView.html?idxno=1438665",
     "https://www.seoul.co.kr/news/economy/securities/2026/12/24/20261224500213?wlog_tag3=naver",
     "https://www.asiatime.co.kr/article/20261224500325",
     "https://www.fnnews.com/news/202612241551279778",
@@ -1720,11 +1722,11 @@
     "https://www.yna.co.kr/view/AKR20261222102700054?input=1195m",
     "https://www.shinailbo.co.kr/news/articleView.html?idxno=5099094",
     "https://www.newsis.com/view/NISX20261224_0003923372",
-    "https://it.chosun.com/news/articleView.html?idxno=3000000004138"
+    "https://it.chosun.com/news/articleView.html?idxno=3000000004138",
+    "https://www.dailian.co.kr/news/view/1731580/?sc=Naver",
+    "https://view.asiae.co.kr/article/2026122412364628840"
    ],
    "seen_titles": [
-    "SK그룹,지역사회와동반성장…연말성금400억원기탁",
-    "기관'사자'코스피5240대로…삼성전자1.6%↑",
     "9년소송마침표찍은최태원…지배력유지·AI수익성시험대",
     "[박진영의비즈+]메모리호황에쌓인현금…SK하이닉스,AI펀드에13조...",
     "[마감시황]코스피,성탄연휴앞두고0.44%상승마감…기관순매수에이...",
@@ -3222,10 +3224,12 @@
     "[전남광주새지도]①낙후의역사단절…800조반도체로산업대변혁",
     "[와이파이]2026년마지막주,육아지원요금제무료…LGU+외2가지통신...",
     "연말증시관망세…배당락·美금리·FOMC의사록주목[주간증시전망]",
-    "외인순매도232조'사상최대'…리먼사태7배"
+    "외인순매도232조'사상최대'…리먼사태7배",
+    "연말치킨값벌어볼까…배당막차노릴투자처는",
+    "[주末머니]\"2027년원·달러환율1200원대가능성도\"…환율움직일핵..."
    ],
    "initialized": true,
-   "last_run": "2026-12-27T07:05:26.475132+09:00"
+   "last_run": "2026-12-27T07:10:28.301199+09:00"
   }
  },
  "press_names": {
