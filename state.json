@@ -182,10 +182,13 @@
     [
      "2026-12-26T16:00:43.747663+09:00",
      "이벤트 정답 키움증권 26일 공개 돈버는퀴즈 거래 연금저축 캐시워크"
+    ],
+    [
+     "2026-12-26T16:20:43.386667+09:00",
+     "연말 11개 성금 주요 넘겼다 1500억"
     ]
    ],
    "seen_urls": [
-    "https://www.koreaittimes.com/news/articleView.html?idxno=160532",
     "https://www.ilovepc.co.kr/news/articleView.html?idxno=61773",
     "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088390",
     "https://www.financialpost.co.kr/news/articleView.html?idxno=308697",
@@ -1684,10 +1687,10 @@
     "https://www.job-post.co.kr/news/articleView.html?idxno=247904",
     "http://www.hansbiz.co.kr/news/articleView.html?idxno=898498",
     "https://www.koreaherald.com/article/10977593",
-    "https://www.edaily.co.kr/News/Read?newsId=01387446645682456&mediaCodeNo=257"
+    "https://www.edaily.co.kr/News/Read?newsId=01387446645682456&mediaCodeNo=257",
+    "http://www.smedaily.co.kr/news/articleView.html?idxno=368070"
    ],
    "seen_titles": [
-    "대법\"최태원,노소영재산분할금9440억원확정\"",
     "거래소,21개증권사와내년파생상품시장조성계약체결",
     "SK,사회복지공동모금회에성금400억원기탁",
     "9440억소송끝낸최태원···'AI거품론'넘을새성장모델시험대",
@@ -3186,10 +3189,11 @@
     "SK그룹,이웃사랑성금400억원전달…역대급나눔실천",
     "26일키움증권연금저축이벤트첫거래캐시워크돈버는퀴즈정답공개",
     "WhathadeveryonetalkinginKoreain2026?",
-    "삼전닉스털어낸외국인…코스피비중8개월만에최저"
+    "삼전닉스털어낸외국인…코스피비중8개월만에최저",
+    "주요11개그룹연말성금1500억원넘겼다"
    ],
    "initialized": true,
-   "last_run": "2026-12-26T16:15:36.561552+09:00"
+   "last_run": "2026-12-26T16:20:43.386667+09:00"
   }
  },
  "press_names": {
