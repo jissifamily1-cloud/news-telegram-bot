@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-27T06:15:39.328257+09:00",
-     "ADR 본주보다 하이닉스 괴리율 비싸 확대 국내"
-    ],
-    [
      "2026-12-27T06:20:30.134416+09:00",
      "27일 오늘의 경기"
     ],
@@ -478,11 +474,17 @@
     [
      "2026-12-27T12:10:37.221938+09:00",
      "비중 삼성 깨진다 판도 1위 탈환 흔들리는 HBM 엔비디아 시동"
+    ],
+    [
+     "2026-12-27T12:20:29.813240+09:00",
+     "1년 3배 ETF 간소화 50억원 미만 상장폐지 검토 금융당국"
+    ],
+    [
+     "2026-12-27T12:20:29.813240+09:00",
+     "FT가 허용 레버리지 증시 광풍의 내걸고 코스피 짚은 그늘"
     ]
    ],
    "seen_urls": [
-    "https://futurechosun.com/?p=170751",
-    "https://dealsite.co.kr/articles/175326",
     "https://news.einfomax.co.kr/news/articleView.html?idxno=4451280",
     "http://www.newsroad.co.kr/news/articleView.html?idxno=70256",
     "http://www.finomy.com/news/articleView.html?idxno=271062",
@@ -1980,11 +1982,11 @@
     "https://www.delighti.co.kr/news/articleView.html?idxno=127422",
     "https://www.meconomynews.com/news/articleView.html?idxno=205251",
     "https://www.webeconomy.co.kr/news/articleView.html?idxno=2430976",
-    "http://www.sisafocus.co.kr/news/articleView.html?idxno=369521"
+    "http://www.sisafocus.co.kr/news/articleView.html?idxno=369521",
+    "https://www.m-i.kr/news/articleView.html?idxno=2035126",
+    "https://www.newsis.com/view/NISX20261227_0003924688"
    ],
    "seen_titles": [
-    "[파워인터뷰]KB자산운용육동휘본부장\"내년인컴형·AI인프라분야...",
-    "이달에만2번…AI서버성장전망뚝·뚝",
     "최태원,‘김희영中간첩설’퍼트린유튜버상대‘3000만100원’손배...",
     "현금114조쌓은SK하이닉스…AI생태계에내년13.4조푼다",
     "하나은행,중소기업·소상공인금융지원공로대통령표창",
@@ -3482,10 +3484,12 @@
     "SK하이닉스,7세대HBM4E개발완료…양산돌입",
     "엔비디아HBM비중50%깨진다...흔들리는판도속삼성'1위탈환'시동",
     "SK하이닉스,HBM4E8단32GB조기양산…AI메모리시장공략",
-    "SK하이닉스,HBM4E8단개발완료…본격양산시작"
+    "SK하이닉스,HBM4E8단개발완료…본격양산시작",
+    "50억원미만ETF1년새2.3배…금융당국,상장폐지간소화검토",
+    "'코스피5000'내걸고레버리지허용…FT가짚은증시광풍의그늘"
    ],
    "initialized": true,
-   "last_run": "2026-12-27T12:15:32.628545+09:00"
+   "last_run": "2026-12-27T12:20:29.813240+09:00"
   }
  },
  "press_names": {
