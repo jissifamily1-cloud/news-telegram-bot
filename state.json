@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-27T11:10:29.439632+09:00",
-     "효과 관건 커지는 1월 증시 반도체 금리가 기대 실적"
-    ],
-    [
      "2026-12-27T11:15:29.267645+09:00",
      "경북 우수상 연속 평가 안동시 창출 2년 일자리"
     ],
@@ -494,17 +490,13 @@
     [
      "2026-12-27T17:10:28.916111+09:00",
      "아직은 웃은 현대모비스 최장거리 버저비터에 꼴찌지만"
+    ],
+    [
+     "2026-12-27T17:15:27.725124+09:00",
+     "생산 빅테크 HBM 늘려 요청에 공급 적층단수 낮춰 확대"
     ]
    ],
    "seen_urls": [
-    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517889",
-    "https://biz.heraldcorp.com/article/10980157",
-    "https://m.sports.naver.com/basketball/article/065/0000306791",
-    "http://www.opinionnews.co.kr/news/articleView.html?idxno=148884",
-    "https://imnews.imbc.com/replay/2026/nwtoday/article/10003128_37012.html",
-    "https://www.topstarnews.net/news/articleView.html?idxno=16309049",
-    "https://www.chosun.com/economy/int_economy/2026/12/25/2TL7GTVA3VHD3DYHUOUKIXACCM/",
-    "http://www.breaknews.com/1264053",
     "https://dealsite.co.kr/articles/175238",
     "https://www.gpkorea.com/news/articleView.html?idxno=149970",
     "https://www.theguru.co.kr/news/article.html?no=111478",
@@ -1996,17 +1988,17 @@
     "https://economist.co.kr/article/view/ecn202612270012",
     "https://www.mt.co.kr/industry/2026/12/27/2026122713120697733",
     "https://www.ccdn.co.kr/news/articleView.html?idxno=1120023",
-    "https://www.yna.co.kr/view/AKR20261227048400007?input=1195m"
+    "https://www.yna.co.kr/view/AKR20261227048400007?input=1195m",
+    "https://sports.donga.com/sports/article/all/20261227/135271563/1",
+    "https://www.topstarnews.net/news/articleView.html?idxno=16311049",
+    "https://basketkorea.com/news/newsview.php?ncode=1065600721683760",
+    "https://www.mk.co.kr/article/12243709",
+    "http://www.whitepaper.co.kr/news/articleView.html?idxno=270093",
+    "https://www.financialpost.co.kr/news/articleView.html?idxno=308948",
+    "https://www.mk.co.kr/article/12243705",
+    "https://www.mk.co.kr/article/12243710"
    ],
    "seen_titles": [
-    "'KBL최연소더블더블'김건하,몽골1부리그TLG바가나합류…\"실전감...",
-    "JPM2027앞둔K-바이오,승부수는'임상데이터'",
-    "\"백지화했다다시살렸다가…발전기금할당까지\"지역정치에몸살앓는...",
-    "뉴욕증시,'산타랠리'기대감에상승마감...반도체주약세",
-    "'산타랠리'기대감커진美증시…반도체주는나홀로약세[뉴욕증시브...",
-    "'산타랠리'기대감에뉴욕증시상승마감…반도체는제외",
-    "[AI시프트]LG그룹3조들인파주AI데이터센터…구글이쓴다",
-    "앤트로픽클로드,챗GPT추월…AI·반도체주어디가웃나",
     "헝가리,배터리공장감독기관수장에환경전문법조인임명..한국기업...",
     "미국의반도체압박에중국반발…한국반도체장비주희비갈리나",
     "트럼프,對中AI칩통제법서명키로…中“단호히대응”",
@@ -3498,10 +3490,18 @@
     "객석서바라본루시기타,T1롤드컵우승유니폼이내품에[별걸드림...",
     "삼전닉스,'HBM왕좌쟁탈전'…SK하이닉스,8단으로양산부터",
     "신용한충북지사,대형로펌선임",
-    "아직은꼴찌지만…26.5ｍ최장거리버저비터에웃은현대모비스"
+    "아직은꼴찌지만…26.5ｍ최장거리버저비터에웃은현대모비스",
+    "‘이주영19점·6R’가스공사2연승,삼성꺾고3위유지…현대모비스...",
+    "다리우스베즐리,26.5ｍKBL최장버저비터…현대모비스구했다",
+    "[BK플레이어]4쿼터약해지는부분반성한이우석,“1승했다고분위기...",
+    "큰손엔비디아비중과반깨진다…차세대HBM은맞춤형이승부처",
+    "K하이닉스,7세대HBM4E업계첫양산개시…차세대AID램경쟁본격화",
+    "7세대HBM본격개막…삼성·SK반도체점유율격돌",
+    "삼전·하이닉스취업보장에도연고대반도체60%등록포기",
+    "빅테크공급확대요청에…적층단수낮춰HBM생산50%늘려"
    ],
    "initialized": true,
-   "last_run": "2026-12-27T17:10:28.916111+09:00"
+   "last_run": "2026-12-27T17:15:27.725124+09:00"
   }
  },
  "press_names": {
