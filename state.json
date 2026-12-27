@@ -406,11 +406,13 @@
     [
      "2026-12-27T13:05:26.728323+09:00",
      "2026년 선율로 맞이하는 송년 2027년 경기도 저무는 곳곳서 제야음악"
+    ],
+    [
+     "2026-12-27T13:15:29.431049+09:00",
+     "벤처기업 지난해 수준 3위 매출 재계 251조원"
     ]
    ],
    "seen_urls": [
-    "https://news.mtn.co.kr/article/2026122416062437366",
-    "https://www.goodnews1.com/news/articleView.html?idxno=467958",
     "https://www.hankyung.com/article/2026122413131",
     "https://www.thebigdata.co.kr/view.php?ud=2026122417313818950ecbf9426b_23",
     "https://www.businesskorea.co.kr/news/articleView.html?idxno=284673",
@@ -1908,11 +1910,11 @@
     "https://news.einfomax.co.kr/news/articleView.html?idxno=4451372",
     "https://www.joongboo.com/news/articleView.html?idxno=363746205",
     "https://www.ppss.kr/news/articleView.html?idxno=328761",
-    "https://www.hankookilbo.com/news/article/A2026122712320005778?did=NA"
+    "https://www.hankookilbo.com/news/article/A2026122712320005778?did=NA",
+    "https://www.goodkyung.com/news/articleView.html?idxno=294861",
+    "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005992658"
    ],
    "seen_titles": [
-    "견제하던통신사도손내밀었다…‘피클’돌풍에달라진셈법",
-    "신한금융'전담조직'하나금융'AX겸직'…보안강화온도차",
     "AI생태계키운다…하이닉스,13조출자",
     "삼성전자,레조낙과맞손…韓·日차세대반도체동맹",
     "\"유승민→이준석→한동훈\"보수·우파發'한동훈배신자論'톺아보기",
@@ -3410,10 +3412,12 @@
     "[외환-주간]송구영신(送舊迎新)…14조원배당과새환율의기준",
     "저무는2026년,선율로맞이하는2027년…경기도곳곳서송년·제야음악...",
     "[심층기획]반도체강국의인재확보전략,무엇이부족한가",
-    "삼전·하닉취업보장에도...연고대반도체계약학과10명중6명등록..."
+    "삼전·하닉취업보장에도...연고대반도체계약학과10명중6명등록...",
+    "SK하이닉스,7세대HBM4E조기양산…고객검증시간선점",
+    "벤처기업지난해매출251조원…재계3위수준"
    ],
    "initialized": true,
-   "last_run": "2026-12-27T13:10:38.022243+09:00"
+   "last_run": "2026-12-27T13:15:29.431049+09:00"
   }
  },
  "press_names": {
