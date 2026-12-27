@@ -505,10 +505,6 @@
     ]
    ],
    "seen_urls": [
-    "https://biz.chosun.com/stock/market_trend/2026/12/24/GRLYLBFLMVAC7DTWAVVWW4IHMU/",
-    "http://www.smarttimes.co.kr/news/articleView.html?idxno=51746",
-    "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725375",
-    "https://www.delighti.co.kr/news/articleView.html?idxno=127400",
     "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725359",
     "https://www.donga.com/news/Economy/article/all/20261224/135263915/1",
     "http://www.hansbiz.co.kr/news/articleView.html?idxno=898311",
@@ -2004,13 +2000,13 @@
     "https://www.newscj.com/news/articleView.html?idxno=3460910",
     "https://www.besteleven.com/news/articleView.html?idxno=315245",
     "https://www.huffingtonpost.kr/article/263268",
-    "https://www.edaily.co.kr/News/Read?newsId=01423526645682784&mediaCodeNo=257"
+    "https://www.edaily.co.kr/News/Read?newsId=01423526645682784&mediaCodeNo=257",
+    "https://www.spotvnews.co.kr/news/articleView.html?idxno=1027032",
+    "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748999",
+    "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612270031&t=NN",
+    "https://www.joongangenews.com/news/articleView.html?idxno=573620"
    ],
    "seen_titles": [
-    "티맵,골드만삭스가6000억원에인수…\"고용승계\"(종합)",
-    "AI반도체특수올라탄동부건설…앰코광주사업장서만7189억원따냈다",
-    "삼전·닉스에돈몰리더니…월가투자은행도매출70%급증",
-    "골드만삭스,티맵모빌리티경영권6000억원에인수…SK스퀘어2대주주로",
     "동부건설,반도체시설잇단수주...플랜트사업성장세뚜렷",
     "로밍'반전생존'에화색…통신3사,혜택으로승부",
     "하이닉스‘440억달러’고민중…미국에D램팹지을수도없고",
@@ -3506,10 +3502,14 @@
     "코딩AI노린악성스킬'1만개'포착…인기순위·보안허점공격",
     "2026시즌결산다큐멘터리공개된다…제주SK,27일부터사흘간'활화산...",
     "HBM고객사의수요가달라졌다:SK하이닉스차세대HBM4E8단조기양산",
-    "산타랠리물건너갔나…美금리·연말수급에달렸다[주간증시전망]"
+    "산타랠리물건너갔나…美금리·연말수급에달렸다[주간증시전망]",
+    "그래서LG주전포수가누구야?조인성충격이적후폭풍은3년갔다,박...",
+    "“삼전닉스?안가요”…연·고대반도체학과60%수시등록포기[이런...",
+    "\"같은하이닉스인데\"미장서40%더비싸…괴리율왜?",
+    "삼성전자,내년HBM1위전망…SK하이닉스는HBM4E양산"
    ],
    "initialized": true,
-   "last_run": "2026-12-27T11:50:30.010631+09:00"
+   "last_run": "2026-12-27T11:55:24.635675+09:00"
   }
  },
  "press_names": {
