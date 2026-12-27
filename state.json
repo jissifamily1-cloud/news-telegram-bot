@@ -426,15 +426,17 @@
     [
      "2026-12-27T10:05:24.427935+09:00",
      "뽑은 정책은 클러스터 호남권 시민이 전남광주시 최고 반도체"
+    ],
+    [
+     "2026-12-27T10:10:29.045837+09:00",
+     "부채 1월 부담 인상 빅테크 조건은 강세 완화 금리 코스피 우려"
+    ],
+    [
+     "2026-12-27T10:10:29.045837+09:00",
+     "마켓시그 본주와 상장에도 SK하이닉스 여전 격차 비싼 ADR"
     ]
    ],
    "seen_urls": [
-    "https://www.g-enews.com/view.php?ud=2026122416022389503d7a510102_1",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908925&plink=ORI&cooper=NAVER",
-    "http://www.newsprime.co.kr/news/article.html?no=760754",
-    "https://www.donga.com/news/Society/article/all/20261224/135262501/1",
-    "https://www.newsworks.co.kr/news/articleView.html?idxno=908075",
-    "https://www.koreareport.co.kr/news/articleView.html?idxno=56421",
     "https://www.newsis.com/view/NISX20261224_0003923484",
     "https://www.businesspost.co.kr/BP?command=article_view&num=455279",
     "https://www.wolyo.co.kr/news/articleView.html?idxno=322689",
@@ -1928,15 +1930,15 @@
     "https://www.ddaily.co.kr/page/view/2026122622463117826",
     "https://www.segye.com/newsView/20261227501668?OutUrl=naver",
     "https://www.sedaily.com/article/20130835",
-    "https://www.news1.kr/local/gwangju-jeonnam/6399115"
+    "https://www.news1.kr/local/gwangju-jeonnam/6399115",
+    "https://www.khan.co.kr/article/202612271008001",
+    "https://www.bloter.net/news/articleView.html?idxno=682466",
+    "https://www.joongang.co.kr/article/25491017",
+    "https://www.jnilbo.com/news/articleView.html?idxno=90000098891",
+    "https://www.chosun.com/economy/money/2026/12/27/CV5SCNIUNNDNFCHBOQUU5KXAOQ/",
+    "https://www.sedaily.com/article/20131227"
    ],
    "seen_titles": [
-    "코스피,美반도체불확실성완화에강보합…기관1.5조'사자'",
-    "[오늘의증권]SK증권·교보증권·한국투자증권·키움증권·미래에셋자...",
-    "[코스피지수선물옵션]반도체·자동차웃고배터리·바이오울었다…...",
-    "산업계몫'리더급국가과학기술자'3명모두삼성...삼성전기11월관심...",
-    "넥스트레이드,내년거래대상확대…코스피361·코스닥269개",
-    "티맵모빌리티,골드만삭스품으로…기업가치7300억원평가",
     "구글플레이1~3위'뮤즈·피클·버드'…AI비서가앱마켓휩쓸었다",
     "SK하이닉스,AI·반도체펀드에100억달러출자…유망기업분산투자",
     "SK,연말이웃사랑성금400억원…서민금융에도800억원출연",
@@ -3430,10 +3432,16 @@
     "美반도체수출통제강화·D램현물가하락…삼성은내년사업전략수립...",
     "올리브영가방들고무신사에밤샘줄…15만원‘환승백’의위력",
     "메모리에연료전지·ESS넣어실증…SK하이닉스,美테스트베드갖춘다...",
-    "시민이뽑은전남광주시최고정책은'호남권반도체클러스터'"
+    "시민이뽑은전남광주시최고정책은'호남권반도체클러스터'",
+    "SK하이닉스HBM4E업계첫양산시작…차세대메모리경쟁고조",
+    "SK하이닉스,HBM4E조기양산…빅테크수요대응",
+    "12단보다8단먼저…SK하이닉스,7세대HBM4E조기양산",
+    "12단보다8단먼저…SK하이닉스,HBM4E양산시작",
+    "코스피1월강세조건은?...“美빅테크부채부담,금리인상우려완화...",
+    "美선44%더비싼SK하이닉스…ADR상장에도본주와격차여전[마켓시그..."
    ],
    "initialized": true,
-   "last_run": "2026-12-27T10:05:24.427935+09:00"
+   "last_run": "2026-12-27T10:10:29.045837+09:00"
   }
  },
  "press_names": {
