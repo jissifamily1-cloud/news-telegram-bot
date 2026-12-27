@@ -401,10 +401,6 @@
     ]
    ],
    "seen_urls": [
-    "https://www.yeongnam.com/web/view.php?key=20261224029528721",
-    "http://www.rookie.co.kr/news/articleView.html?idxno=133093",
-    "https://www.bloter.net/news/articleView.html?idxno=682349",
-    "http://www.biztribune.co.kr/news/articleView.html?idxno=365116",
     "http://www.dailypop.kr/news/articleView.html?idxno=106258",
     "https://m.sports.naver.com/basketball/article/065/0000306743",
     "https://sports.hankooki.com/news/articleView.html?idxno=6945891",
@@ -1900,13 +1896,13 @@
     "https://biz.chosun.com/topics/topics_social/2026/12/27/TGRQOLWSVRAJBE5K3A25MPLMPA/",
     "https://biz.sbs.co.kr/article_hub/20000355101?division=NAVER",
     "https://www.press9.kr/news/articleView.html?idxno=91027",
-    "https://econotimes.com/Law-Firm-Investigates-SK-hynix-After-DRAM-Case-Advances-1789912"
+    "https://econotimes.com/Law-Firm-Investigates-SK-hynix-After-DRAM-Case-Advances-1789912",
+    "https://www.hankookilbo.com/news/article/A2026122708590001388?did=NA",
+    "https://biz.chosun.com/real_estate/real_estate_general/2026/12/27/MEPH6AFML5CVDG67B3BREXZ754/",
+    "https://www.hidomin.com/news/articleView.html?idxno=735454",
+    "https://www.dt.co.kr/article/12102472"
    ],
    "seen_titles": [
-    "SK그룹,이웃사랑성금400억원…지난해의2배",
-    "'기관1.6조사자'에코스피0.4%상승5200선…삼전닉스도0~1%↑",
-    "하나은행,금융지원우수기관대통령표창…중기·소상공인지원공로",
-    "최태원·노소영,재산분할9440억확정…비자금빼고SK넣고",
     "티맵모빌리티,골드만삭스품으로…6000억원에경영권인수",
     "SK인텔릭스,연말맞아'사랑의희망상자만들기'봉사...11월관심도급...",
     "SK스퀘어,티맵모빌리티골드만삭스에6000억원에매각",
@@ -3402,10 +3398,14 @@
     "삼전닉스보다의대?…연고대반도체계약학과60%등록포기",
     "본주도오른다더니…SK닉스ADR본주보다40%비싸",
     "SK하이닉스,HBM4E8단양산돌입…고객수요맞춰일정앞당겨",
-    "LawFirmInvestigatesSKhynixAfterDRAMCaseAdvances"
+    "LawFirmInvestigatesSKhynixAfterDRAMCaseAdvances",
+    "SK하이닉스,차세대메모리HBM4E양산시작",
+    "10대건설사,올해분양8만5344가구…목표물량의65%그쳐",
+    "'삼전·닉스'보다의대?…연고대반도체학과10명중6명등록포기",
+    "[증시전망대]한산한연말증시,FOMC의사록·배당락에쏠린눈"
    ],
    "initialized": true,
-   "last_run": "2026-12-27T09:40:31.742737+09:00"
+   "last_run": "2026-12-27T09:45:29.643968+09:00"
   }
  },
  "press_names": {
