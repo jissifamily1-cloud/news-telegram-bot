@@ -481,14 +481,6 @@
     ]
    ],
    "seen_urls": [
-    "https://www.ddaily.co.kr/page/view/2026122413515025724",
-    "http://www.newstomato.com/ReadNews.aspx?no=1325372&inflow=N",
-    "https://www.goodkyung.com/news/articleView.html?idxno=294845",
-    "http://www.smarttimes.co.kr/news/articleView.html?idxno=51740",
-    "https://www.financialpost.co.kr/news/articleView.html?idxno=308725",
-    "https://www.news1.kr/it-science/internet-platform/6398297",
-    "https://thetracker.co.kr/View.aspx?No=4373807",
-    "https://basketkorea.com/news/newsview.php?ncode=1065599863220371",
     "https://www.wikitree.co.kr/articles/1186206",
     "https://www.wsobi.com/news/articleView.html?idxno=400876",
     "https://biz.sbs.co.kr/article_hub/20000354967?division=NAVER",
@@ -1980,17 +1972,17 @@
     "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5238431",
     "https://www.etnews.com/20261223000431",
     "https://economist.co.kr/article/view/ecn202612240029",
-    "https://www.kfenews.co.kr/news/articleView.html?idxno=670744"
+    "https://www.kfenews.co.kr/news/articleView.html?idxno=670744",
+    "https://www.businessplus.kr/news/articleView.html?idxno=122104",
+    "https://www.econovill.com/news/articleView.html?idxno=762316",
+    "https://www.namdonews.com/news/articleView.html?idxno=933210",
+    "https://www.mediapen.com/news/view/1147297",
+    "https://kpenews.com/View.aspx?No=4375302",
+    "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612270938090660843",
+    "http://www.worktoday.co.kr/news/articleView.html?idxno=94455",
+    "https://www.yna.co.kr/view/AKR20261226042751003?input=1195m"
    ],
    "seen_titles": [
-    "[TOP'sPick]아이텍,넥스플렉스인수재원확보'순항'…보유현금으로...",
-    "아서라,재벌걱정은세상가장쓸데없는일이다[아침햇발]",
-    "메쎄이상,돈잘벌고도관리종목위기…LP계약으로한숨돌려",
-    "서원대,2027년창업도약패키지충청권주관기관선정…160억원확보",
-    "추미애경기지사,재정위기속세제개편승부수...반도체·교통혁신으로...",
-    "삼성전자결산배당,28일까지사야받는다",
-    "최태원SK그룹회장,기업인의책무강조-다음성장모델찾아가는열정...",
-    "SK그룹,'희망2027나눔캠페인'성금400억기탁",
     "동부건설,반도체산업시설수주···\"플랜트급성장\"",
     "코스피,미·중무역휴전연장에0.44%상승…환율1천335원대하락",
     "넥스트레이드,내달거래종목630개로확대…카카오·대한항공편입",
@@ -3482,10 +3474,18 @@
     "보안구멍뚫린'AI에이전트'…새롭게떠오른해킹통로",
     "5G식별암호도양자컴에취약…이통사,접속구간에PQC도입검토",
     "삼전닉스레버리지도상폐기로…사라진ETF추적해보니[송현주의재.밌...",
-    "SK하이닉스,차세대AI메모리HBM4E조기양산"
+    "SK하이닉스,차세대AI메모리HBM4E조기양산",
+    "[뉴스+]SK하이닉스,HBM4E8단양산…용량대신물량택한이유",
+    "SK하이닉스,'7세대'HBM4E양산돌입…전력효율20%개선",
+    "[주간증시전망]올해마지막거래주간…코스피상승세이어갈까",
+    "SK하이닉스,HBM4E조기양산…고객사선택폭넓힌다",
+    "트럼프,中반도체수출통제법서명예고..국내산업계공급망변수로",
+    "[2026분양시장결산]②10대건설사올해아파트공급,목표치⅔그쳤다",
+    "SK하이닉스,차세대AI메모리'HBM4E'조기양산돌입…고객수요선...",
+    "내년HBM'엔비디아과반'깨져…삼전닉스7세대경쟁본격화(종합)"
    ],
    "initialized": true,
-   "last_run": "2026-12-27T10:40:28.608248+09:00"
+   "last_run": "2026-12-27T10:45:29.501205+09:00"
   }
  },
  "press_names": {
