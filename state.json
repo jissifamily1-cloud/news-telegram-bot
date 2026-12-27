@@ -4,14 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-27T10:30:41.910456+09:00",
-     "공장 만료 예외에도 삼성 중국 31일 법안 허가"
-    ],
-    [
-     "2026-12-27T10:30:41.910456+09:00",
-     "희토류 금지 전면 반도체법 보복 카드 중국 검토"
-    ],
-    [
      "2026-12-27T10:35:24.400014+09:00",
      "반도체 경고 가려진 창원의 호황에"
     ],
@@ -406,19 +398,17 @@
     [
      "2026-12-27T16:30:38.637960+09:00",
      "코스닥150 베팅 KODEX 무색 코스닥의 대차거래는 하락 계절"
+    ],
+    [
+     "2026-12-27T16:35:23.971854+09:00",
+     "영업이익 시대 5조원 통신3사 사상"
+    ],
+    [
+     "2026-12-27T16:35:23.971854+09:00",
+     "저력 정치 빛났다 K컬처 혼돈의 속에서도 K메모리"
     ]
    ],
    "seen_urls": [
-    "https://www.segye.com/newsView/20261225500862?OutUrl=naver",
-    "https://www.theguru.co.kr/news/article.html?no=111335",
-    "https://www.sedaily.com/article/20130999",
-    "https://www.businesspost.co.kr/BP?command=article_view&num=455281",
-    "http://www.inews24.com/view/9991899",
-    "https://www.sedaily.com/article/20130958",
-    "https://biz.chosun.com/distribution/food/2026/12/25/X4NRLNXOUJAV5NR3GVWQVQQ2OM/",
-    "https://www.ebn.co.kr/news/articleView.html?idxno=1735121",
-    "https://www.yeongnam.com/web/view.php?key=20261224023218771",
-    "https://www.seoultimes.news/news/article.html?no=2000103993",
     "https://www.newsis.com/view/NISX20261224_0003922612",
     "https://www.newspim.com/news/view/20261224000818",
     "https://www.joongang.co.kr/article/25490759",
@@ -1908,19 +1898,19 @@
     "https://www.kmib.co.kr/article/20261227500725",
     "https://m.sports.naver.com/basketball/article/065/0000306929",
     "https://www.thebigdata.co.kr/view.php?ud=202612271611261267d0a8833aad_23",
-    "https://www.fnnews.com/news/202612261803509254"
+    "https://www.fnnews.com/news/202612261803509254",
+    "https://www.chosun.com/sports/basketball/2026/12/27/5WCMRFFCSFAX5DOG2BH6G3U55Q/",
+    "https://m.sports.naver.com/basketball/article/065/0000306930",
+    "https://www.news1.kr/sports/basketball/6399507",
+    "https://www.ajunews.com/view/20261227155953049",
+    "https://www.kbmaeil.com/article/20261227500201",
+    "https://www.munhwa.com/article/11641471",
+    "https://www.mdtoday.co.kr/news/articleView.html?idxno=633822",
+    "https://www.ajunews.com/view/20261227130535624",
+    "https://www.etnews.com/20261227000074",
+    "https://www.mk.co.kr/article/12243615"
    ],
    "seen_titles": [
-    "[오늘의신문]美中무역휴전6개월연장·대학생공동행동정치권면담...",
-    "[단독]BYD세게드공장,시험가동허가도없이400대조립…헝가리당국...",
-    "[아침신문깊이읽기·12.25]광장의대학생,시험장의수험생…국가에...",
-    "[시선집중]고점대비42%빠진코스피,지난해말보다는25%위…CNBC\"한...",
-    "동맹국에도수출통제...셈법복잡해진K-반도체",
-    "[요즘호텔은]호텔업계,연말연시고객잡기'분주'···신년호캉스부...",
-    "중국미국과AI경쟁'두뇌'보다'몸'쓴다,산업현장보급에속도내반...",
-    "하나은행,중기·소상공인지원공로로대통령표창",
-    "반도체비상했지만,자동차·배터리·석유화학은주춤…주요그룹‘202...",
-    "[美증시]미중무역휴전연장에산타랠리'시동'…빅테크·금융주주도",
     "SK하이닉스,AI·반도체펀드에13.4조푼다",
     "퀸잇,SK스토아사도500억남는다는데…보유액엔판매자에줄돈도",
     "[JPM2027대진표㊤]‘미래전략’쥔신유열·최윤정·서진석…새해벽...",
@@ -3410,10 +3400,20 @@
     "미국발‘적자청구서’에반도체딜레마…공급망주도권약화우려",
     "[기록]무려26.5m!현대모비스베즐리,KBL역대최장거리버저비터성...",
     "[주간재계동향]철강·소재정보량42%증가...고려아연2.6배·한화에어...",
-    "'코스닥의계절'무색…대차거래는KODEX코스닥150하락베팅"
+    "'코스닥의계절'무색…대차거래는KODEX코스닥150하락베팅",
+    "26.5m3점슛...현대모비스베즐리,프로농구역대최장거리포",
+    "승리에도냉정했던양동근감독“경기가끝나지않았는데다뛰어들어...",
+    "'루키돌풍'이주영19득점…가스공사,삼성잡고단독3위",
+    "'모두의AI'서비스고도화…답변오류개선하고KTX예매확대",
+    "국민생활속으로들어온국가AI서비스‘모두아이’",
+    "시비옹테크도사발렌카도속수무책…19세안드레예바,‘더식스’우승...",
+    "미라안드레예바,인천더식스결승서사발렌카꺾고초대우승",
+    "연말관망세짙어진코스피…새해반등열쇠는'반도체·금리'",
+    "통신3사영업이익,사상첫5조원시대",
+    "혼돈의정치속에서도…K메모리·K컬처저력빛났다"
    ],
    "initialized": true,
-   "last_run": "2026-12-27T16:30:38.637960+09:00"
+   "last_run": "2026-12-27T16:35:23.971854+09:00"
   }
  },
  "press_names": {
