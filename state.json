@@ -4,26 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-27T09:00:54.744983+09:00",
-     "성과 한미약품 K바이오 봇물 한올바이오파마 내년 임상"
-    ],
-    [
-     "2026-12-27T09:00:54.744983+09:00",
-     "재계 압수 현대차 연말 행렬 기부 한화오션 LG"
-    ],
-    [
-     "2026-12-27T09:00:54.744983+09:00",
-     "컴퍼니 경영 SK로 직책 집중 줄이고 대외 재정의 최태원"
-    ],
-    [
-     "2026-12-27T09:00:54.744983+09:00",
-     "더비 YES vs 올루조비 연패 연승 소노 NO LG"
-    ],
-    [
-     "2026-12-27T09:00:54.744983+09:00",
-     "퍼질까 내수의 미국발 수출과 호황 온기 온도차"
-    ],
-    [
      "2026-12-27T09:05:24.407180+09:00",
      "부상 공백 이탈 LG KBL 메워야 마레이 창원 27일 소노전"
     ],
@@ -414,16 +394,13 @@
     [
      "2026-12-27T15:00:43.473076+09:00",
      "에선 단종레 없었을 투자 상장됐어도"
+    ],
+    [
+     "2026-12-27T15:05:23.276162+09:00",
+     ""
     ]
    ],
    "seen_urls": [
-    "https://www.insight.co.kr/news/587483",
-    "https://www.obsnews.co.kr/news/articleView.html?idxno=1548306",
-    "https://www.financialpost.co.kr/news/articleView.html?idxno=308766",
-    "https://it.chosun.com/news/articleView.html?idxno=3000000004181",
-    "https://imnews.imbc.com/replay/2026/nwdesk/article/10003062_37004.html",
-    "https://news.jtbc.co.kr/article/NB12334714?influxDiv=NAVER",
-    "https://www.econovill.com/news/articleView.html?idxno=762249",
     "https://www.insight.co.kr/news/587484",
     "http://www.yonhapnewstv.co.kr/news/MYH20261224202015hpJ",
     "http://www.beyondpost.co.kr/view.php?ud=2026122420300666484c878f8fa1_30",
@@ -1916,16 +1893,16 @@
     "https://www.starnewskorea.com/sports/2026/12/27/2026122714533048914",
     "https://www.kgnews.co.kr/news/article.html?no=925124",
     "https://www.vegannews.co.kr/news/article.html?no=431460",
-    "https://www.mk.co.kr/article/12243544"
+    "https://www.mk.co.kr/article/12243544",
+    "http://www.osen.co.kr/article/G1112928636",
+    "http://www.osen.co.kr/article/G1112928635",
+    "http://www.osen.co.kr/article/G1112928634",
+    "http://www.osen.co.kr/article/G1112928637",
+    "https://www.sportschosun.com/basketball/2026-12-27/202612270100155580011706",
+    "https://www.metroseoul.co.kr/article/20261223500968",
+    "https://www.yna.co.kr/view/AKR20261227038300011?input=1195m"
    ],
    "seen_titles": [
-    "키움증권연금저축…캐시워크돈버는퀴즈정답공개",
-    "코스피추락에도“이렇게잘벌줄이야”…이자·수수료장사로만‘2...",
-    "“K바이오?제가잘한겁니다만”…삼성에피스나홀로급등한이유",
-    "연패에빠진KT·정관장,크리스마스선물을꿈꾼다",
-    "[이슈5]'9년소송'끝낸최태원…\"SK그룹미래에전력\"外",
-    "‘국민내비’티맵,골드만에팔렸다…개인정보는국내법으로보호한다...",
-    "한국거래소,차기이사장후보추천위구성완료…민간출신발탁주목",
     "코스피,기관매수세에올랐지만...'산타랠리'보단미약",
     "이혼소송마침표찍은날…최태원,9440억완납",
     "용인시의회,반도체클러스터현장점검…상임위원회개편논의",
@@ -3418,10 +3395,17 @@
     "[포토]톨렌티노,완벽한3점슛",
     "동부건설반도체시설증축7189억원수주…연간매출의40%상회",
     "식기세척기아래칸부터꺼내면윗칸물방울낙하막아",
-    "“단종레,日에선상장됐어도투자없었을것”"
+    "“단종레,日에선상장됐어도투자없었을것”",
+    "[사진]박기량치어리더,환하게",
+    "[사진]박기량치어리더,열정적인무대",
+    "[사진]박기량치어리더,매력적인미소",
+    "[사진]박기량치어리더,머리카락휘날리며",
+    "[포토]김명진,쉽게는못보낸다",
+    "美대중규제강화,K-반도체,기대·우려교차",
+    "[연합뉴스이시각헤드라인]-15:00"
    ],
    "initialized": true,
-   "last_run": "2026-12-27T15:00:43.473076+09:00"
+   "last_run": "2026-12-27T15:05:23.276162+09:00"
   }
  },
  "press_names": {
