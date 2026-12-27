@@ -402,20 +402,13 @@
     [
      "2026-12-27T14:15:27.230027+09:00",
      "안긴 벗고 중복상장 티맵모빌리티 받나 골드만삭스 탄력 IPO 규제"
+    ],
+    [
+     "2026-12-27T14:20:29.321717+09:00",
+     "영업익 6배 비중 벤처 5조3000억 지난해 대기업의"
     ]
    ],
    "seen_urls": [
-    "https://www.metroseoul.co.kr/article/20261224500492",
-    "https://www.ajunews.com/view/20261224170027816",
-    "https://www.nocutnews.co.kr/news/6627012",
-    "https://view.asiae.co.kr/article/2026122418011774071",
-    "https://biz.chosun.com/policy/policy_sub/2026/12/24/5OXTT27QA5C5LJVKG4NMLIBZI4/",
-    "https://www.chosun.com/economy/economy_general/2026/12/24/U4QRGJ5M5FFIXJJXC46SVHJIYU/",
-    "http://www.yonhapnewstv.co.kr/news/AKR20261224151447G0t",
-    "https://www.yna.co.kr/view/AKR20261224116100003?input=1195m",
-    "https://www.newspim.com/news/view/20261224001031",
-    "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612240128&t=NN",
-    "https://www.fnnews.com/news/202612241552102272",
     "https://www.rapportian.com/news/articleView.html?idxno=244098",
     "https://www.segye.com/newsView/20261224512676?OutUrl=naver",
     "https://www.mk.co.kr/article/12242576",
@@ -1904,20 +1897,20 @@
     "https://www.sportschosun.com/basketball/2026-12-27/202612270100154850011659",
     "https://www.sportsseoul.com/news/read/1658951",
     "https://www.businesspost.co.kr/BP?command=article_view&num=455354",
-    "https://www.mt.co.kr/tech/2026/12/27/2026122713083072700"
+    "https://www.mt.co.kr/tech/2026/12/27/2026122713083072700",
+    "https://www.sportsworldi.com/newsView/20261227505926",
+    "http://www.osen.co.kr/article/G1112928598",
+    "http://www.osen.co.kr/article/G1112928600",
+    "http://www.osen.co.kr/article/G1112928596",
+    "http://www.osen.co.kr/article/G1112928597",
+    "https://www.starnewskorea.com/sports/2026/12/27/2026122714163399107",
+    "https://www.sportschosun.com/basketball/2026-12-27/202612270100154860011660",
+    "https://www.starnewskorea.com/sports/2026/12/27/2026122714141968241",
+    "https://www.dailian.co.kr/news/view/1732329/?sc=Naver",
+    "https://www.nocutnews.co.kr/news/6627444",
+    "https://www.joongangenews.com/news/articleView.html?idxno=573631"
    ],
    "seen_titles": [
-    "韓国きょうのニュース（12月24日）",
-    "9000찍고급락‘롤러코스피’[2026국내10대뉴스]",
-    "CES2027이찍은로봇·자율주행[한경프리미엄9TODAY]",
-    "SNUseekstoopenchipdepartmentthatguaranteesjobsatSamsung,SKhy",
-    "[뉴스락특별기획]한국판IRA공개임박...기업발길돌릴까",
-    "서울대,'반도체기업취업연계'계약학과신설추진한다",
-    "14차석유최고가격동결…정유사3분기손실보전1조78억",
-    "3분기정유사손실보전금1조78억원확정…최고가격동결",
-    "‘석유최고가격제’고수하던정부…정유사에3분기1조지급한다",
-    "14차석유최고가격'동결'…추후단계적정상화검토",
-    "日엘레판테크,111억엔투자유치…AI반도체칩간통신병목해결나...",
     "석유최고가격동결…산업부“국제유가안정세,단계적정상화검토”",
     "석유최고가격제누적손실보전액2조원돌파…정부,단계적정상화검...",
     "석유최고가격또동결…정유사에손실보전금1조원지급",
@@ -3406,10 +3399,21 @@
     "[포토]베즐리,SK워니를넘어야한다",
     "SK하이닉스,차세대AI메모리‘HBM4E’조기양산",
     "SK하이닉스,HBM4E8단조기양산돌입\"AI가속기수요정조준\"",
-    "골드만삭스품안긴티맵모빌리티…'중복상장규제'벗고IPO탄력받나"
+    "골드만삭스품안긴티맵모빌리티…'중복상장규제'벗고IPO탄력받나",
+    "[토크박스]“제가목발짚어도좋으니…”양동근감독의간절한새해...",
+    "[사진]김승우,내가먼저",
+    "[사진]이우석,어디로줄까",
+    "[사진]서효원코치,탁구공시투나도놀라워",
+    "[사진]이우석,빠르게",
+    "[포토]김낙현,돌파는나의",
+    "[포토]서효원,행복한농구장나들이",
+    "[포토]김낙현,스피도로이승현제압",
+    "삼전닉스취업길열렸는데…연고대반도체학과합격자60%등록포기",
+    "10대건설사분양실적3년째내리막…목표치2/3수준",
+    "벤처지난해영업익5조3000억…R&D비중대기업의2.6배"
    ],
    "initialized": true,
-   "last_run": "2026-12-27T14:15:27.230027+09:00"
+   "last_run": "2026-12-27T14:20:29.321717+09:00"
   }
  },
  "press_names": {
