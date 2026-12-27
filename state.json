@@ -505,9 +505,6 @@
     ]
    ],
    "seen_urls": [
-    "http://www.dailysmart.co.kr/news/articleView.html?idxno=134611",
-    "http://www.newstomato.com/ReadNews.aspx?no=1325378&inflow=N",
-    "https://www.ilyosisa.co.kr/news/article.html?no=259789",
     "https://biz.chosun.com/stock/market_trend/2026/12/24/GRLYLBFLMVAC7DTWAVVWW4IHMU/",
     "http://www.smarttimes.co.kr/news/articleView.html?idxno=51746",
     "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725375",
@@ -2004,12 +2001,12 @@
     "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=929040",
     "https://www.ekn.kr/web/view.php?key=20261227026208395",
     "https://www.jemin.com/news/articleView.html?idxno=855448",
-    "https://www.newscj.com/news/articleView.html?idxno=3460910"
+    "https://www.newscj.com/news/articleView.html?idxno=3460910",
+    "https://www.besteleven.com/news/articleView.html?idxno=315245",
+    "https://www.huffingtonpost.kr/article/263268",
+    "https://www.edaily.co.kr/News/Read?newsId=01423526645682784&mediaCodeNo=257"
    ],
    "seen_titles": [
-    "SK그룹,이웃사랑성금400억원기탁...지난해보다두배늘려",
-    "코스피,기관매수세에0.44%상승…5200선마감",
-    "최태원,선고직후노소영에‘9440억완납’…‘세기의재산분할’9년...",
     "티맵,골드만삭스가6000억원에인수…\"고용승계\"(종합)",
     "AI반도체특수올라탄동부건설…앰코광주사업장서만7189억원따냈다",
     "삼전·닉스에돈몰리더니…월가투자은행도매출70%급증",
@@ -3506,10 +3503,13 @@
     "세종시,지역방송사와재난방송협력강화",
     "“지금이가장저렴하다”는李대통령…코스피,내년에웃을까[머니+]",
     "제주SK,시즌결산다큐멘터리'활화산'공개",
-    "코딩AI노린악성스킬'1만개'포착…인기순위·보안허점공격"
+    "코딩AI노린악성스킬'1만개'포착…인기순위·보안허점공격",
+    "2026시즌결산다큐멘터리공개된다…제주SK,27일부터사흘간'활화산...",
+    "HBM고객사의수요가달라졌다:SK하이닉스차세대HBM4E8단조기양산",
+    "산타랠리물건너갔나…美금리·연말수급에달렸다[주간증시전망]"
    ],
    "initialized": true,
-   "last_run": "2026-12-27T11:45:27.235668+09:00"
+   "last_run": "2026-12-27T11:50:30.010631+09:00"
   }
  },
  "press_names": {
