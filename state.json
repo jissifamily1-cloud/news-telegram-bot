@@ -573,8 +573,6 @@
     ]
    ],
    "seen_urls": [
-    "https://www.hankookilbo.com/news/article/A2026122510130004206?did=NA",
-    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517907",
     "https://www.seoulfn.com/news/articleView.html?idxno=646523",
     "https://www.tjb.co.kr/news05/bodo/view/id/107666",
     "https://news.jtbc.co.kr/article/NB12334787?influxDiv=NAVER",
@@ -2072,11 +2070,11 @@
     "https://imnews.imbc.com/news/2026/econo/article/10003421_36932.html",
     "http://www.segyebiz.com/newsView/20261227508596?OutUrl=naver",
     "https://www.hankyung.com/article/2026122742747",
-    "https://www.mk.co.kr/article/12243772"
+    "https://www.mk.co.kr/article/12243772",
+    "https://www.fnnews.com/news/202612271827397697",
+    "https://www.aitimes.com/news/articleView.html?idxno=218902"
    ],
    "seen_titles": [
-    "해킹사고에기업손실은보험방어…고객피해배상은‘외면’",
-    "사이버보험시장커진다…기업자체피해보장보험료45%급증",
     "美증시연말상승세…반도체주는대중수출규제에약세",
     "[마켓펄스]뉴욕증시찾아온산타…반도체는'트럼프암초'",
     "달러7.9%급등했는데원화는7.8%강세…대한항공·진에어에'쏠리는눈...",
@@ -3574,10 +3572,12 @@
     "'모두의AI'기능확대·답변오류개선‥KT에서도KTX예매",
     "9.11이9.9보다크다고?…오류논란‘모두의AI’개선",
     "\"세차장갈때걸어가라\"던모두의AI…황당오류손본다",
-    "한손으로던진26.5m슛이그대로버저비터로…현대모비스베즐리,KB..."
+    "한손으로던진26.5m슛이그대로버저비터로…현대모비스베즐리,KB...",
+    "모두의AI,오류줄이고일상기능고도화",
+    "SK하이닉스,7세대HBM4E8단조기양산...삼성추격에대응"
    ],
    "initialized": true,
-   "last_run": "2026-12-27T18:25:23.568945+09:00"
+   "last_run": "2026-12-27T18:30:35.925700+09:00"
   }
  },
  "press_names": {
