@@ -389,8 +389,6 @@
     ]
    ],
    "seen_urls": [
-    "https://www.mediapen.com/news/view/1147089",
-    "https://it.chosun.com/news/articleView.html?idxno=3000000004149",
     "https://www.businesspost.co.kr/BP?command=article_view&num=455291",
     "http://www.queen.co.kr/news/articleView.html?idxno=468532",
     "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908900&plink=ORI&cooper=NAVER",
@@ -1888,11 +1886,11 @@
     "https://www.mt.co.kr/industry/2026/12/27/2026122708473162083",
     "https://www.venturesquare.net/1140197/",
     "https://www.ekn.kr/web/view.php?key=20261227022448208",
-    "https://www.ddaily.co.kr/page/view/2026122708481241633"
+    "https://www.ddaily.co.kr/page/view/2026122708481241633",
+    "https://view.asiae.co.kr/article/2026122709175511215",
+    "https://www.joongang.co.kr/article/25491013"
    ],
    "seen_titles": [
-    "티맵모빌리티,최대주주골드만삭스로변경…6000억원규모",
-    "SK그룹연말이웃돕기성금400억원기탁",
     "미·중무역휴전에반도체·희토류주희비···美수출규제'변수'",
     "(2ndLD)Seoulstocksclosehigherfor2nddayamideasedU.S.-Chinatra",
     "기관1.5조방어에도코스피5,246선‘턱걸이’…연말수급공백에힘겨...",
@@ -3390,10 +3388,12 @@
     "SK하이닉스,HBM4E양산개시…'삼전닉스'7세대경쟁본격화",
     "“GPU,많이보다잘쓰는시대”…매니코어소프트,냉각으로AI인프라...",
     "반도체가끌어올린건설수주77조…온기는대형사에쏠렸다",
-    "[IT백과]같은금융전산인데…증권사차세대만유독진땀(?)빼는이유"
+    "[IT백과]같은금융전산인데…증권사차세대만유독진땀(?)빼는이유",
+    "SK하이닉스,7세대‘HBM4E’조기양산돌입",
+    "“엔비디아HBM점유율,내년50%밑돌아…AMD·ASIC비중높아져”"
    ],
    "initialized": true,
-   "last_run": "2026-12-27T09:15:46.299294+09:00"
+   "last_run": "2026-12-27T09:20:28.976747+09:00"
   }
  },
  "press_names": {
