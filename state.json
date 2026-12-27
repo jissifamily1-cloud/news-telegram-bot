@@ -605,7 +605,6 @@
     ]
    ],
    "seen_urls": [
-    "https://news.bizwatch.co.kr/article/finance/2026/12/22/0027",
     "http://www.breaknews.com/1264110",
     "http://www.breaknews.com/1264096",
     "http://www.breaknews.com/1264097",
@@ -2104,10 +2103,10 @@
     "https://news.jtbc.co.kr/article/NB12335000?influxDiv=NAVER",
     "https://view.asiae.co.kr/article/2026122719281825294",
     "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725522",
-    "https://www.khan.co.kr/article/202612271925025"
+    "https://www.khan.co.kr/article/202612271925025",
+    "https://www.newspim.com/news/view/20261227000200"
    ],
    "seen_titles": [
-    "앤트로픽·스페이스X·SK하이닉스,올해IPO조달액80%독식",
     "골드만삭스,티맵모빌리티경영권확보..SK스퀘어는2대주주로남는다!",
     "기름값32주연속하락…석유최고가격제손실보전금2조원넘어",
     "[머니플로우]반도체레버리지빼고앤트로픽·보안·로봇…‘3년만의...",
@@ -3606,10 +3605,11 @@
     "'업계최초'HBM4E양산…SK하닉,AI메모리경쟁선두",
     "'모두의AI'황당답변바로잡고서비스개선…\"서버증설·실행강화\"",
     "'세차장까지걸어서?'…'모두의AI',답변정확도높이고KTX예매확대",
-    "시속190㎞강서브…한국테니스팬들홀린안드레예바"
+    "시속190㎞강서브…한국테니스팬들홀린안드레예바",
+    "[프로농구]'한손으로던진26.5m'현대모비스베즐리,KBL최장거리버..."
    ],
    "initialized": true,
-   "last_run": "2026-12-27T19:30:48.447696+09:00"
+   "last_run": "2026-12-27T19:35:24.132845+09:00"
   }
  },
  "press_names": {
