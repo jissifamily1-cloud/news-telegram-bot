@@ -401,14 +401,6 @@
     ]
    ],
    "seen_urls": [
-    "http://www.dailypop.kr/news/articleView.html?idxno=106258",
-    "https://m.sports.naver.com/basketball/article/065/0000306743",
-    "https://sports.hankooki.com/news/articleView.html?idxno=6945891",
-    "http://www.nongaek.com/news/articleView.html?idxno=98020",
-    "https://www.businesspost.co.kr/BP?command=article_view&num=455297",
-    "https://www.newsian.co.kr/news/articleView.html?idxno=103853",
-    "https://www.getnews.co.kr/news/articleView.html?idxno=891960",
-    "https://biz.newdaily.co.kr/site/data/html/2026/12/24/2026122450252.html",
     "https://www.delighti.co.kr/news/articleView.html?idxno=127391",
     "https://vop.co.kr/A00001698298.html",
     "http://www.queen.co.kr/news/articleView.html?idxno=468535",
@@ -1900,17 +1892,17 @@
     "https://www.hankookilbo.com/news/article/A2026122708590001388?did=NA",
     "https://biz.chosun.com/real_estate/real_estate_general/2026/12/27/MEPH6AFML5CVDG67B3BREXZ754/",
     "https://www.hidomin.com/news/articleView.html?idxno=735454",
-    "https://www.dt.co.kr/article/12102472"
+    "https://www.dt.co.kr/article/12102472",
+    "https://www.busan.com/view/busan/view.php?code=2026122709393711931",
+    "https://view.asiae.co.kr/article/2026122709475948617",
+    "https://biz.sbs.co.kr/article_hub/20000355102?division=NAVER",
+    "https://www.chosun.com/economy/money/2026/12/27/BL3F2NRSMZCMJONTYDKZHJRE7E/",
+    "http://www.kdfnews.com/news/articleView.html?idxno=192785",
+    "https://www.jemin.com/news/articleView.html?idxno=855421",
+    "https://www.dt.co.kr/article/12102482",
+    "https://www.mt.co.kr/policy/2026/12/27/2026122709360870823"
    ],
    "seen_titles": [
-    "티맵모빌리티,골드만삭스품으로…6000억원에경영권인수",
-    "SK인텔릭스,연말맞아'사랑의희망상자만들기'봉사...11월관심도급...",
-    "SK스퀘어,티맵모빌리티골드만삭스에6000억원에매각",
-    "코스피,기관1.5조순매수에5246마감…코스닥하락전환",
-    "SK하이닉스,서울강남에신사옥짓는다…옛르메르디앙호텔부지매입",
-    "티맵모빌리티,골드만삭스품으로…6천억원에인수",
-    "SK하이닉스,강남에신사옥짓는다…역삼동3135평부지매입",
-    "연승끊긴가스공사,‘5연승’LG잡고분위기반전노린다",
     "[유노유농]훈련성과보여준분당발리U13대표팀,양구사과배에서준...",
     "[거버넌스리포트]LG,자산10조비상장사'견제기능'살펴보니",
     "하나은행,기업그룹에외환사업본부신설…수출기업공략강화",
@@ -3402,10 +3394,18 @@
     "SK하이닉스,차세대메모리HBM4E양산시작",
     "10대건설사,올해분양8만5344가구…목표물량의65%그쳐",
     "'삼전·닉스'보다의대?…연고대반도체학과10명중6명등록포기",
-    "[증시전망대]한산한연말증시,FOMC의사록·배당락에쏠린눈"
+    "[증시전망대]한산한연말증시,FOMC의사록·배당락에쏠린눈",
+    "SK하이닉스,7세대고대역폭메모리‘HBM4E’개발…8단첫양산개시",
+    "반도체호황에도식지않는'의대열풍'…SK하이닉스계약학과75%등록...",
+    "HBM,'수성'SK하이닉스에'역전'노리는삼성",
+    "내년반등기대?...국내‘빚투’15거래일연속증가세",
+    "SK하이닉스,HBM4E8단양산돌입...\"AI메모리수요변화에선제대응\"",
+    "SK하이닉스,HBM4E생산시계앞당겼다…32GB제품으로AI메모리선점",
+    "10대건설사분양목표65%그쳐…내년공급도‘안갯속’",
+    "연·고대반도체계약학과수시최초합격60%포기…\"의대선호\""
    ],
    "initialized": true,
-   "last_run": "2026-12-27T09:45:29.643968+09:00"
+   "last_run": "2026-12-27T09:50:27.638470+09:00"
   }
  },
  "press_names": {
