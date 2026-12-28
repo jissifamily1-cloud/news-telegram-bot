@@ -326,14 +326,17 @@
     [
      "2026-12-29T06:45:34.432288+09:00",
      "대우 스페이스X 엔비디아 공급 특별 반도체 우선 파트너사 가격"
+    ],
+    [
+     "2026-12-29T06:50:29.981747+09:00",
+     "공습에도 반도체 마이크론 필라델피아반도체지수 쿠바"
+    ],
+    [
+     "2026-12-29T06:50:29.981747+09:00",
+     "코웨이 정수기 1위 SK매직 뒤이어 12월 LG전자"
     ]
    ],
    "seen_urls": [
-    "https://www.handmk.com/news/articleView.html?idxno=46354",
-    "https://www.thebigdata.co.kr/view.php?ud=202612240833288970d0a8833aad_23",
-    "https://www.donga.com/news/Culture/article/all/20261224/135263156/1",
-    "https://www.sedaily.com/article/20131460",
-    "https://www.etnews.com/20261224000162",
     "https://news.bizwatch.co.kr/article/healthcare/2026/12/28/0004",
     "https://www.seoulfn.com/news/articleView.html?idxno=646792",
     "http://www.srtimes.kr/news/articleView.html?idxno=220976",
@@ -1828,14 +1831,14 @@
     "https://www.financialpost.co.kr/news/articleView.html?idxno=308871",
     "https://www.cbci.co.kr/news/articleView.html?idxno=639684",
     "https://www.sidae.com/article/2026122717192253090",
-    "https://www.edaily.co.kr/News/Read?newsId=02135286645683440&mediaCodeNo=257"
+    "https://www.edaily.co.kr/News/Read?newsId=02135286645683440&mediaCodeNo=257",
+    "https://biz.chosun.com/international/international_economy/2026/12/29/VOGR4J3TQZADBJ7TLIQC7SWDBM/",
+    "https://www.cbci.co.kr/news/articleView.html?idxno=639685",
+    "https://www.kmib.co.kr/article/20261229500015",
+    "http://www.beyondpost.co.kr/view.php?ud=202612290639164922aaae0046f_30",
+    "https://www.enetnews.co.kr/news/articleView.html?idxno=57889"
    ],
    "seen_titles": [
-    "SK,이웃사랑성금400억원기탁…누적기부액3천억돌파",
-    "[개인정보유출시대생존법]⑤\"털렸다면72시간이골든타임\"...대응부...",
-    "교육생20명모집하는‘노노스쿨’…1960~1972년생은퇴자대상",
-    "“하이닉스목표가280만원”…실적전망낮추고도추천한이유[줍줍...",
-    "행복에프앤씨재단노노스쿨,식문화·인문교양교육연계한사회공헌활...",
     "[2026제약바이오결산]국산신약4개탄생…5년만에최다",
     "[2027금융리포트/증시]다시팔천피?···증권가가바라본정미년증시...",
     "[2026조선·해운결산]수익성높아진조선사…운임급등에실적뛴해...",
@@ -3330,10 +3333,15 @@
     "[뉴리더십]LPG넘어LNG·발전…SK가스'송경열'호도약승부수",
     "대주전자재료7%대강세전고체배터리주…삼성SDI1%대·한농화성약세",
     "싱가포르제친서울…\"G3조건은삶의질\"",
-    "“스페이스X,엔비디아특별대우파트너사”…반도체우선공급·가격..."
+    "“스페이스X,엔비디아특별대우파트너사”…반도체우선공급·가격...",
+    "뉴욕증시,美반도체수출통제강화·쿠바공격여파에하락마감",
+    "엑시콘4%대홀로강세…CXL주약세속SK하이닉스3%대·티엘비4%대하...",
+    "미쿠바공습여파에뉴욕증시하락마감…나스닥0.38%↓",
+    "필라델피아반도체지수0.84%↑마이크론1.8%↓...쿠바공습에도반도체...",
+    "[브랜드평판]코웨이,정수기12월1위...LG전자,SK매직뒤이어"
    ],
    "initialized": true,
-   "last_run": "2026-12-29T06:45:34.432288+09:00"
+   "last_run": "2026-12-29T06:50:29.981747+09:00"
   }
  },
  "press_names": {
