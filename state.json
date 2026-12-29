@@ -630,11 +630,17 @@
     [
      "2026-12-29T22:25:27.608362+09:00",
      "영향은 우려 증시 제한적 장기화는 수출 영향"
+    ],
+    [
+     "2026-12-29T22:30:45.798530+09:00",
+     "지역난방공사 유치 공공기관 잰걸음 광양시 4개"
+    ],
+    [
+     "2026-12-29T22:30:45.798530+09:00",
+     "1기 필드워커 인재육성 프로그램 용인FC 스포츠산업"
     ]
    ],
    "seen_urls": [
-    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518546",
-    "https://www.sedaily.com/article/20131894",
     "https://www.goodkyung.com/news/articleView.html?idxno=294902",
     "https://www.news1.kr/world/international-economy/6400985",
     "https://www.labortoday.co.kr/news/articleView.html?idxno=238447",
@@ -2132,11 +2138,11 @@
     "https://www.medigatenews.com/news/1590974980",
     "https://www.topstarnews.net/news/articleView.html?idxno=16313147",
     "https://www.laborplus.co.kr/news/articleView.html?idxno=42074",
-    "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8751172"
+    "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8751172",
+    "https://www.kjdaily.com/article.php?aid=1798539584696684008",
+    "https://www.ibabynews.com/news/articleView.html?idxno=159169"
    ],
    "seen_titles": [
-    "CXMT규제명단서빠졌다…메모리반도체시장판도흔들리나",
-    "쿠바공습·반도체규제에뉴욕증시하락…나스닥0.4%↓[데일리국제금...",
     "[심층분석]치열해지는HBM경쟁…삼성VSSK하이닉스의본격주도권잡...",
     "美반도체지수0.84%상승에도메모리주하락…中CXMT군사기업명단제...",
     "노조조직률5년만에반등,초기업노조가끌어올렸다",
@@ -3634,10 +3640,12 @@
     "올해국산신약4개탄생…CAR-T부터비만까지개발영역넓어진다",
     "미국증시전망,나스닥선물약세…국채금리·반도체규제변수",
     "12월5주주요제조업전망",
-    "수출·증시영향은제한적…영향장기화는‘우려’"
+    "수출·증시영향은제한적…영향장기화는‘우려’",
+    "광양시,지역난방공사등4개공공기관유치잰걸음",
+    "[청년뉴스]용인FC,스포츠산업인재육성프로그램‘필드워커’1기성..."
    ],
    "initialized": true,
-   "last_run": "2026-12-29T22:25:27.608362+09:00"
+   "last_run": "2026-12-29T22:30:45.798530+09:00"
   }
  },
  "press_names": {
