@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-29T23:55:25.419481+09:00",
-     "관제펀드 반년 녹고 1200억 세금이 있다 수익률 만에"
-    ],
-    [
      "2026-12-30T00:00:46.005146+09:00",
      "수비수 김민재 맨유 새로운 이을 호재 괴물 대형 박지성 축구"
     ],
@@ -158,11 +154,17 @@
     [
      "2026-12-30T05:45:48.657977+09:00",
      "해킹 청구서 키운 플랫폼 통신 치른"
+    ],
+    [
+     "2026-12-30T06:00:44.519846+09:00",
+     "반도체 경쟁 엔비디아 균열 GPU 독주에 본격화"
+    ],
+    [
+     "2026-12-30T06:00:44.519846+09:00",
+     "중수청 넘겨받는다 비자금 직접수사 공소청 노태우 종료"
     ]
    ],
    "seen_urls": [
-    "https://www.topstarnews.net/news/articleView.html?idxno=16312392",
-    "https://www.g-enews.com/view.php?ud=2026122822303137529a1f309431_1",
     "https://news.einfomax.co.kr/news/articleView.html?idxno=4451592",
     "https://news.einfomax.co.kr/news/articleView.html?idxno=4451588",
     "https://news.einfomax.co.kr/news/articleView.html?idxno=4451591",
@@ -1660,11 +1662,11 @@
     "http://www.yonhapnewstv.co.kr/news/MYH20261230051924mDF",
     "https://www.news1.kr/it-science/security-hacking/6402039",
     "https://www.the-today.com/news/articleView.html?idxno=95906",
-    "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612291054324250123"
+    "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612291054324250123",
+    "https://it.chosun.com/news/articleView.html?idxno=3000000004193",
+    "https://www.newsis.com/view/NISX20261229_0003928442"
    ],
    "seen_titles": [
-    "삼성전자·SK하이닉스주가전망…코스피배당락에미국쿠바공습·반도...",
-    "[글로벌이코노믹선정2026년10대국제뉴스]세계경제뒤흔든이란戰...",
     "[2027산업전망④]네카오·통신3사,2027년'AI비서'대전",
     "[2027산업전망⑥]철강은투자하고석화는줄인다…관건은재무체력",
     "[2027산업전망①]반도체,메모리만2조달러…'피크'우려는여전",
@@ -3162,10 +3164,12 @@
     "코스피5,200선회복마감…코스닥3%대급등",
     "해킹기업엔호통치더니…대책논의외면한野의책임[기자의눈]",
     "[시선집중]SK온서산증설2년째정지…집행액9363억9000만원1년내내...",
-    "[2026산업계결산⑥]‘해킹청구서’치른통신,AI판키운플랫폼"
+    "[2026산업계결산⑥]‘해킹청구서’치른통신,AI판키운플랫폼",
+    "[AI대격변2026]엔비디아GPU독주에균열…AI반도체경쟁본격화",
+    "공소청직접수사오늘종료…중수청,'노태우비자금'등넘겨받는다"
    ],
    "initialized": true,
-   "last_run": "2026-12-30T05:55:25.077970+09:00"
+   "last_run": "2026-12-30T06:00:44.519846+09:00"
   }
  },
  "press_names": {
