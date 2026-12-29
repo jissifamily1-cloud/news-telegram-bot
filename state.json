@@ -1125,8 +1125,6 @@
     ]
    ],
    "seen_urls": [
-    "https://platum.kr/archives/302323",
-    "http://www.biztribune.co.kr/news/articleView.html?idxno=365168",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518377",
     "https://kpenews.com/View.aspx?No=4376783",
     "https://www.mk.co.kr/article/12244155",
@@ -2624,11 +2622,11 @@
     "https://www.koscaj.com/news/articleView.html?idxno=328250",
     "https://www.naeil.com/news/read/613966",
     "https://www.naeil.com/news/read/613943",
-    "https://www.financialpost.co.kr/news/articleView.html?idxno=309291"
+    "https://www.financialpost.co.kr/news/articleView.html?idxno=309291",
+    "https://www.naeil.com/news/read/613917",
+    "http://www.worktoday.co.kr/news/articleView.html?idxno=94572"
    ],
    "seen_titles": [
-    "벤처기업순이익흑자전환,매출대비연구개발비비율은하락",
-    "SK하이닉스,AI메모리수요변화에선제대응…HBM4E8단조기양산",
     "삼성자산운용,KODEX200커버드콜액티브143원분배...반도체특별배당...",
     "SK증권,임직원주도나눔문화확산..소아암환아에자투리급여·헌혈증...",
     "AI비서‘피클’주간이용자300만돌파…네이버‘버드’약진",
@@ -4126,10 +4124,12 @@
     "2026건설사경영성적표···안전·상생·준법역량엇갈려",
     "돈벼락과날벼락…격동의2026",
     "쿠바공습으로미국항로도긴장",
-    "두산에너빌리티,수주10조원에도주가60%하락…현금유출·보증부담과..."
+    "두산에너빌리티,수주10조원에도주가60%하락…현금유출·보증부담과...",
+    "연말연시통신품질‘이상없다’",
+    "SK오션플랜트,올해지역사회나눔에2억1000만원투입…봉사시간4300..."
    ],
    "initialized": true,
-   "last_run": "2026-12-29T13:03:59.171143+09:00"
+   "last_run": "2026-12-29T13:05:25.167319+09:00"
   }
  },
  "press_names": {
