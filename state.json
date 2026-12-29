@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-29T18:32:35.572715+09:00",
-     "빠진 호남 반도체 메가투자 전북 10대"
-    ],
-    [
      "2026-12-29T18:35:28.480412+09:00",
      "난리난 초대박 개미들 이유 나왔다 삼성전자 전망"
     ],
@@ -274,12 +270,13 @@
     [
      "2026-12-30T00:30:42.848656+09:00",
      "상승 삼천당제약 코스피 오르며 올라 코스닥"
+    ],
+    [
+     "2026-12-30T00:35:25.477520+09:00",
+     "늘었는데 소득 지역 오히려 반도체 썼다 경기 돈은 몰린 충북 상권"
     ]
    ],
    "seen_urls": [
-    "https://www.hankyung.com/article/2026122971546",
-    "https://www.news2day.co.kr/article/20261228500092",
-    "https://www.slist.kr/news/articleView.html?idxno=793212",
     "https://www.newscj.com/news/articleView.html?idxno=3461455",
     "https://www.financialpost.co.kr/news/articleView.html?idxno=309192",
     "https://www.news1.kr/world/international-economy/6400992",
@@ -1776,12 +1773,12 @@
     "https://www.spotvnews.co.kr/news/articleView.html?idxno=1027502",
     "https://www.thefairnews.co.kr/news/articleView.html?idxno=99298",
     "https://www.cbci.co.kr/news/articleView.html?idxno=639884",
-    "https://www.cbci.co.kr/news/articleView.html?idxno=639888"
+    "https://www.cbci.co.kr/news/articleView.html?idxno=639888",
+    "http://www.e2news.com/news/articleView.html?idxno=337622",
+    "https://www.donga.com/news/Economy/article/all/20261229/135286711/2",
+    "https://www.kmib.co.kr/article/20261229502022"
    ],
    "seen_titles": [
-    "美쿠바공습·대중반도체규제에기술주약세…나스닥0.38%↓[뉴욕증...",
-    "[N2모닝경제브리핑-12월29일]美증시,쿠바공습·반도체수출규제...",
-    "美국방부,中군사기업명단서CXMT제외…메모리주약세",
     "김태성\"쿠바사태영향제한적…내년코스피5500~5700선분기점\"",
     "삼성전자·SK하이닉스·삼성전기,대만과엇갈린'탈중국'딜레마",
     "美,中최대D램업체CXMT군사기업명단서제외…메모리3사위협",
@@ -3278,10 +3275,13 @@
     "[오피셜]KIA가선택한FA보상선수끝내은퇴선언…늦깎이성공신화마...",
     "[뉴욕증시개장]3대지수혼조출발…서학개미3조9천억원보유아이온...",
     "한화솔루션20%대·HD현대에너지솔루션28%대상승…신재생에너지관련...",
-    "코스피1.93%오르며5,238…코스닥3.27%상승,삼천당제약20.3%올라"
+    "코스피1.93%오르며5,238…코스닥3.27%상승,삼천당제약20.3%올라",
+    "양기욱前산업부산업자원안보실장내달한전사장취임",
+    "연말연시통신량폭주대비…통신3사,AI로실시간관리",
+    "반도체몰린경기·충북소득늘었는데돈은안썼다…지역상권오히려..."
    ],
    "initialized": true,
-   "last_run": "2026-12-30T00:30:42.848656+09:00"
+   "last_run": "2026-12-30T00:35:25.477520+09:00"
   }
  },
  "press_names": {
