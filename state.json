@@ -4,14 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-29T18:45:30.715502+09:00",
-     "삼성행은 양기욱 산업부 취업 한전 출신 실장 노동부 사장 승인"
-    ],
-    [
-     "2026-12-29T18:45:30.715502+09:00",
-     "국고 반영 장세 연말 증시 대외 1bp 10년"
-    ],
-    [
      "2026-12-29T18:50:32.913743+09:00",
      "경상 속살을 병오년을 보내며 돌아보다 대한민국의 임규홍"
     ],
@@ -261,7 +253,6 @@
     ]
    ],
    "seen_urls": [
-    "https://www.financialpost.co.kr/news/articleView.html?idxno=309192",
     "https://www.news1.kr/world/international-economy/6400992",
     "http://www.beyondpost.co.kr/view.php?ud=2026122906512338632aaae0046f_30",
     "https://www.safetimes.co.kr/news/articleView.html?idxno=249003",
@@ -1760,10 +1751,10 @@
     "http://www.e2news.com/news/articleView.html?idxno=337622",
     "https://www.donga.com/news/Economy/article/all/20261229/135286711/2",
     "https://www.kmib.co.kr/article/20261229502022",
-    "https://www.chosun.com/economy/tech_it/2026/12/30/EO73BVLQ6BCEVE6L7S6HG4WJ44/"
+    "https://www.chosun.com/economy/tech_it/2026/12/30/EO73BVLQ6BCEVE6L7S6HG4WJ44/",
+    "https://sports.khan.co.kr/article/202612300040006?pt=nv"
    ],
    "seen_titles": [
-    "삼성전자·SK하이닉스·삼성전기,대만과엇갈린'탈중국'딜레마",
     "美,中최대D램업체CXMT군사기업명단서제외…메모리3사위협",
     "美국방부,중국CXMT'군사기업'명단에서제외...삼성전자SK하이닉스에...",
     "[오늘의주요일정·29일]조희대대법원장탄핵심판첫변론준비기일",
@@ -3262,10 +3253,11 @@
     "양기욱前산업부산업자원안보실장내달한전사장취임",
     "연말연시통신량폭주대비…통신3사,AI로실시간관리",
     "반도체몰린경기·충북소득늘었는데돈은안썼다…지역상권오히려...",
-    "美,中창신메모리軍기업명단서제외…국내메모리업계중장기경쟁..."
+    "美,中창신메모리軍기업명단서제외…국내메모리업계중장기경쟁...",
+    "야구는단골,축구는귀환…오키나와겨울이뜨겁다"
    ],
    "initialized": true,
-   "last_run": "2026-12-30T00:40:32.528128+09:00"
+   "last_run": "2026-12-30T00:45:33.537169+09:00"
   }
  },
  "press_names": {
