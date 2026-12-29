@@ -406,16 +406,21 @@
     [
      "2026-12-30T07:40:29.336679+09:00",
      "코스피 올해 거래일 반도체지수 긴장 마지막"
+    ],
+    [
+     "2026-12-30T07:50:27.939599+09:00",
+     "전망은 꼬리표 반도체 창신"
+    ],
+    [
+     "2026-12-30T07:50:27.939599+09:00",
+     "주가상승률 안랩 1위는 올해 전선주도 훨훨"
+    ],
+    [
+     "2026-12-30T07:50:27.939599+09:00",
+     "무분규 연봉 연속 총정리 기아 송호성 복지 대표와 6년 채용"
     ]
    ],
    "seen_urls": [
-    "https://www.news1.kr/finance/market-exr/6401047",
-    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518597",
-    "https://www.bloter.net/news/articleView.html?idxno=682504",
-    "https://www.sedaily.com/article/20131909",
-    "https://www.sedaily.com/article/20131907",
-    "http://coinreaders.com/281714",
-    "https://www.fnnews.com/news/202612290817361787",
     "https://www.financialpost.co.kr/news/articleView.html?idxno=309210",
     "https://www.goodkyung.com/news/articleView.html?idxno=294917",
     "https://www.datanet.co.kr/news/articleView.html?idxno=301706",
@@ -1908,16 +1913,16 @@
     "https://www.etoday.co.kr/news/view/2666623",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519016",
     "https://www.newsis.com/view/NISX20261230_0003928556",
-    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519018"
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519018",
+    "https://news.mtn.co.kr/article/2026123007384783120",
+    "https://www.getnews.co.kr/news/articleView.html?idxno=892419",
+    "https://www.m-economynews.com/news/article.html?no=74936",
+    "https://imnews.imbc.com/replay/2026/nwtoday/article/10004113_37012.html",
+    "https://biz.sbs.co.kr/article_hub/20000355743?division=NAVER",
+    "https://www.ajunews.com/view/20261230074322619",
+    "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089106"
    ],
    "seen_titles": [
-    "美반도체주반등에프리마켓서SK하닉2%↑…삼성전자강보합",
-    "새해국내증시반등열쇠는반도체…AI대형기술주반등에반도체도...",
-    "의지하던日최대주주도자금난…WCP,ESS사업성공'절실'",
-    "SK바이오사이언스,폐렴구균백신으로글로벌시장선점기대[Why바이오...",
-    "美쿠바공습에도반발매수세…삼전·하닉·희토류주상승[마켓시그널...",
-    "[서학개미레이더]마이크론주가2.25%털렸다…AI칩규제우려",
-    "반도체지수회복에...SK하이닉스프리마켓서2%가량상승",
     "[2027경영전략]최태원,상의임기마치고경영전념…AI·반도체중심...",
     "양띠재계2027년거취·승계동시시험대…60세전문경영인vs70대오너...",
     "[평가와전망:AI반도체]GPU·클라우드전용칩·국산NPU경합",
@@ -3410,10 +3415,17 @@
     "[전날애프터마켓]삼전·닉스오름폭줄어⋯코스닥로봇주강세",
     "국제에너지시장흔들리자S-Oil·SK이노베이션정제마진에시선",
     "[오늘의증시]올해마지막거래일…美반도체지수2%↓코스피'긴장'",
-    "S&P500·다우동반데드크로스…산타랠리끝나나,월가에경고등"
+    "S&P500·다우동반데드크로스…산타랠리끝나나,월가에경고등",
+    "美국채금리상승·기술주약세에3대지수하락[뉴욕마감]",
+    "마이크론,中발변수에7일째하락...기술주도약세",
+    "뉴욕증시‘데드크로스’출현...AI·반도체주약세에산타랠리흔들",
+    "미국국채금리상승·기술주약세‥3대지수동반하락",
+    "軍꼬리표뗀창신…반도체전망은?[비즈나우]",
+    "[아주증시포커스]올해주가상승률1위는'안랩'…전선주도'훨훨'外",
+    "기아채용·연봉·복지총정리…송호성대표와6년연속무분규"
    ],
    "initialized": true,
-   "last_run": "2026-12-30T07:45:29.160216+09:00"
+   "last_run": "2026-12-30T07:50:27.939599+09:00"
   }
  },
  "press_names": {
