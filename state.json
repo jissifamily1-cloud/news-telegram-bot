@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-30T01:50:33.892755+09:00",
-     "성과급 잔치 전에 시한폭탄되기"
-    ],
-    [
      "2026-12-30T02:15:37.159496+09:00",
      "9주 컴백 프림 현대모비스 30일 만에 vs 한국가스공사 3위 최하위"
     ],
@@ -418,14 +414,21 @@
     [
      "2026-12-30T07:50:27.939599+09:00",
      "무분규 연봉 연속 총정리 기아 송호성 복지 대표와 6년 채용"
+    ],
+    [
+     "2026-12-30T07:55:33.740519+09:00",
+     "업황 선반영한 내년 주주환원 하락 주가 시나리오 삼성전자 신한"
+    ],
+    [
+     "2026-12-30T07:55:33.740519+09:00",
+     "국방부 명단서 마이크론 군사기업 제외 중국 CXMT SK하이닉스"
+    ],
+    [
+     "2026-12-30T07:55:33.740519+09:00",
+     "생산량 급등 관련주 리뷰 발표에 애프터마켓 중국 태양광 조정 국내"
     ]
    ],
    "seen_urls": [
-    "https://www.financialpost.co.kr/news/articleView.html?idxno=309210",
-    "https://www.goodkyung.com/news/articleView.html?idxno=294917",
-    "https://www.datanet.co.kr/news/articleView.html?idxno=301706",
-    "https://kpenews.com/View.aspx?No=4377670",
-    "https://www.g-enews.com/view.php?ud=202612290823281718906806b77b_1",
     "http://coinreaders.com/281717",
     "http://www.popcornnews.net/news/articleView.html?idxno=145709",
     "https://www.fnnews.com/news/202612290751580144",
@@ -1920,14 +1923,14 @@
     "https://imnews.imbc.com/replay/2026/nwtoday/article/10004113_37012.html",
     "https://biz.sbs.co.kr/article_hub/20000355743?division=NAVER",
     "https://www.ajunews.com/view/20261230074322619",
-    "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089106"
+    "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089106",
+    "https://www.thebigdata.co.kr/view.php?ud=202612300745153334d0a8833aad_23",
+    "https://www.economytalk.kr/news/articleView.html?idxno=426159",
+    "https://www.etoday.co.kr/news/view/2666633",
+    "https://www.hankookilbo.com/news/article/A2026123007250000566?did=NA",
+    "https://biz.sbs.co.kr/article_hub/20000355744?division=NAVER"
    ],
    "seen_titles": [
-    "[2027경영전략]최태원,상의임기마치고경영전념…AI·반도체중심...",
-    "양띠재계2027년거취·승계동시시험대…60세전문경영인vs70대오너...",
-    "[평가와전망:AI반도체]GPU·클라우드전용칩·국산NPU경합",
-    "증권사토큰증권협력구도재편..연합별시장공략법살펴보니",
-    "[김대호진단]메모리주가돌연급락...XCMT중국반도체충격?",
     "[서학개미생존공식]SOXL에4.8조쏠린서학개미…‘음의복리’경고",
     "NH투자증권\"SK스퀘어,올해주주환원4.9조…목표가↓\"",
     "美,中창신메모리제재일부풀어...D램업계'초긴장'",
@@ -3422,10 +3425,15 @@
     "미국국채금리상승·기술주약세‥3대지수동반하락",
     "軍꼬리표뗀창신…반도체전망은?[비즈나우]",
     "[아주증시포커스]올해주가상승률1위는'안랩'…전선주도'훨훨'外",
-    "기아채용·연봉·복지총정리…송호성대표와6년연속무분규"
+    "기아채용·연봉·복지총정리…송호성대표와6년연속무분규",
+    "LG에너지솔루션,12월전기제품상장기업브랜드평판빅데이터1위...삼...",
+    "반도체황산키우는고려아연…온산제련소다음무대는'미국'",
+    "신한證“삼성전자,업황하락시나리오선반영한주가⋯내년주주환원...",
+    "미국방부,중국CXMT'군사기업'명단서제외…마이크론·SK하이닉스주...",
+    "중국'태양광생산량조정'발표에국내관련주급등[애프터마켓리뷰..."
    ],
    "initialized": true,
-   "last_run": "2026-12-30T07:50:27.939599+09:00"
+   "last_run": "2026-12-30T07:55:33.740519+09:00"
   }
  },
  "press_names": {
