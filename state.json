@@ -142,10 +142,13 @@
     [
      "2026-12-30T04:45:32.516518+09:00",
      "경고등 증시 반년만에 한국 사던 부러움"
+    ],
+    [
+     "2026-12-30T04:55:24.536784+09:00",
+     "가격 상승세 비즈 사이클 전망 글로벌 메모리 다했나 둔화 브리"
     ]
    ],
    "seen_urls": [
-    "https://m.sports.naver.com/basketball/article/065/0000307034",
     "https://news.einfomax.co.kr/news/articleView.html?idxno=4451590",
     "https://news.einfomax.co.kr/news/articleView.html?idxno=4451587",
     "https://news.einfomax.co.kr/news/articleView.html?idxno=4451586",
@@ -1644,10 +1647,10 @@
     "https://www.donga.com/news/Society/article/all/20261229/135278817/2",
     "https://www.donga.com/news/Society/article/all/20261229/135278849/2",
     "https://www.donga.com/news/Society/article/all/20261229/135278688/2",
-    "https://biz.sbs.co.kr/article_hub/20000355724?division=NAVER"
+    "https://biz.sbs.co.kr/article_hub/20000355724?division=NAVER",
+    "https://biz.sbs.co.kr/article_hub/20000355728?division=NAVER"
    ],
    "seen_titles": [
-    "[뒷북STAT]44점과37점,전반최다점수차1-2위현장이규섭감독있었...",
     "[2027산업전망⑦]조선은경계고조·방산은확장기회…美정치는'변...",
     "[2027산업전망⑨]'유통의꽃'내년에도백화점일까",
     "[2027산업전망⑩]제약바이오,옥석가리기의해",
@@ -3146,10 +3149,11 @@
     "실험-실습비중50%…현장형공학인재육성",
     "수능90%-학생부10%반영…전자-미래차-데이터첨단학과증원",
     "수학의귀환,사탐런의확산…정시합격공식이바뀐다",
-    "부러움사던한국증시...반년만에'경고등'"
+    "부러움사던한국증시...반년만에'경고등'",
+    "메모리사이클다했나?...가격상승세둔화전망外[글로벌비즈브리..."
    ],
    "initialized": true,
-   "last_run": "2026-12-30T04:50:47.585205+09:00"
+   "last_run": "2026-12-30T04:55:24.536784+09:00"
   }
  },
  "press_names": {
