@@ -1029,8 +1029,6 @@
     ]
    ],
    "seen_urls": [
-    "https://www.yna.co.kr/view/AKR20261228034151008?input=1195m",
-    "https://view.asiae.co.kr/article/2026122815494349554",
     "https://biz.sbs.co.kr/article_hub/20000355316?division=NAVER",
     "https://biz.sbs.co.kr/article_hub/20000355317?division=NAVER",
     "https://biz.sbs.co.kr/article_hub/20000355315?division=NAVER",
@@ -2528,11 +2526,11 @@
     "https://www.topstarnews.net/news/articleView.html?idxno=16312771",
     "https://www.m-i.kr/news/articleView.html?idxno=2036220",
     "https://www.thebigdata.co.kr/view.php?ud=202612291401511069d0a8833aad_23",
-    "https://zdnet.co.kr/view/?no=20261229101708"
+    "https://zdnet.co.kr/view/?no=20261229101708",
+    "https://www.m-i.kr/news/articleView.html?idxno=2036345",
+    "https://www.etnews.com/20261229000326"
    ],
    "seen_titles": [
-    "[특징주]삼전닉스,미중반도체전운에2∼3%대급락마감(종합)",
-    "코스피,개인순매도에2%대급락…코스닥은강보합",
     "로봇·삼전분수령온다이제'기민한전략'이살길[투자전략따라잡기...",
     "돈이풀려도다못간다센터장일침\"'표적유동성'의시대\"[셀럽의한...",
     "반도체,2027년엔삐그덕?\"AI생태계의구심해소가우선\"[오후장체크...",
@@ -4030,10 +4028,12 @@
     "인터엑스주가22%급등…삼성전자·SK하이닉스·마이크론AI검사승인...",
     "협력사뚫리자대기업도속수무책…연말재계덮친연쇄해킹",
     "달라진재계신년사...'고객·본업'에서'AI·연결·실행'으로",
-    "삼성·SK,새해도낸드'전환투자'집중…국내팹설비도입논의"
+    "삼성·SK,새해도낸드'전환투자'집중…국내팹설비도입논의",
+    "양띠주식부자1위이해진…뒤이어정몽윤·신동빈·담철곤·김택진",
+    "글로벌통신솔루션기업컴팍스,알뜰폰협회합류…풀MVNO전환수요공..."
    ],
    "initialized": true,
-   "last_run": "2026-12-29T14:15:30.687826+09:00"
+   "last_run": "2026-12-29T14:20:36.212299+09:00"
   }
  },
  "press_names": {
