@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-29T23:10:33.926885+09:00",
-     "CXMT 글로벌 빠진 흔들리나 D램 판도 블랙리스트"
-    ],
-    [
      "2026-12-29T23:40:32.936287+09:00",
      "마이크론 출발 미국증시 하락 혼조 급등 아이온큐 엔비디아 상승"
     ],
@@ -150,10 +146,13 @@
     [
      "2026-12-30T05:10:31.322759+09:00",
      "성장률 경기 비수도권 겨우 한파에 역성장 건설 9곳"
+    ],
+    [
+     "2026-12-30T05:15:31.868136+09:00",
+     "신뢰 억지 부양보다 시장 29조 개미 회복이 손실 우선"
     ]
    ],
    "seen_urls": [
-    "https://www.sedaily.com/article/20131895",
     "https://www.socialvalue.kr/news/view/1065596674717042",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518563",
     "https://shindonga.donga.com/3/all/13/6517441/1",
@@ -1652,10 +1651,10 @@
     "https://www.lawtimes.co.kr/news/articleView.html?idxno=231455",
     "https://www.nocutnews.co.kr/news/6628659",
     "https://www.etoday.co.kr/news/view/2666343",
-    "https://www.seoul.co.kr/news/economy/2026/12/30/20261230029001?wlog_tag3=naver"
+    "https://www.seoul.co.kr/news/economy/2026/12/30/20261230029001?wlog_tag3=naver",
+    "https://www.seoul.co.kr/news/editOpinion/editorial/2026/12/30/20261230027001?wlog_tag3=naver"
    ],
    "seen_titles": [
-    "“미중휴머노이드싸움은한국에기회...산업AI로승부해야”[김창영...",
     "12단샘플이어8단HBM4E조기양산…공급전략다변화하는SK하이닉스",
     "알뜰폰브랜드평판1위프리티…SK세븐모바일약진,KT엠모바일하락",
     "2027글로벌금융시장읽는4가지키워드",
@@ -3154,10 +3153,11 @@
     "2026년10대법조뉴스",
     "과열엔'레버리지'기름,급락엔뒤늦은처방…어긋난타이밍",
     "바다밑에'전력고속도로'구축⋯韓日'전기섬'허물까[대한민국전기...",
-    "건설경기한파에9곳역성장…비수도권성장률겨우0.2%"
+    "건설경기한파에9곳역성장…비수도권성장률겨우0.2%",
+    "[사설]개미29조손실,억지부양보다시장신뢰회복이우선"
    ],
    "initialized": true,
-   "last_run": "2026-12-30T05:10:31.322759+09:00"
+   "last_run": "2026-12-30T05:15:31.868136+09:00"
   }
  },
  "press_names": {
