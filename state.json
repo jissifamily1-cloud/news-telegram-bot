@@ -485,16 +485,6 @@
     ]
    ],
    "seen_urls": [
-    "https://www.kjdaily.com/article.php?aid=1798501074696603276",
-    "https://www.newspim.com/news/view/20261229000105",
-    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518612",
-    "http://www.newsprime.co.kr/news/article.html?no=761023",
-    "https://www.thefairnews.co.kr/news/articleView.html?idxno=99170",
-    "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612290010&t=NN",
-    "https://biz.chosun.com/stock/stock_general/2026/12/29/LJZUZL7MAREJRAO32DXY2SL5GI/",
-    "https://www.ekn.kr/web/view.php?key=20261229026429023",
-    "http://www.newsroad.co.kr/news/articleView.html?idxno=70398",
-    "http://www.popcornnews.net/news/articleView.html?idxno=145712",
     "https://www.jasm.co.kr/news/view/329366/?sc=Naver",
     "http://www.choicenews.co.kr/news/articleView.html?idxno=174394",
     "https://zdnet.co.kr/view/?no=20261229083637",
@@ -1984,19 +1974,19 @@
     "https://www.hankyung.com/article/2026123098486",
     "https://www.dailian.co.kr/news/view/1733531/?sc=Naver",
     "https://www.newsis.com/view/NISX20261230_0003928602",
-    "https://www.bntnews.co.kr/article/view/bnt202612300051"
+    "https://www.bntnews.co.kr/article/view/bnt202612300051",
+    "https://m.sports.naver.com/basketball/article/065/0000307066",
+    "https://www.ajunews.com/view/20261230080613673",
+    "https://www.etoday.co.kr/news/view/2666632",
+    "https://www.etoday.co.kr/news/view/2666636",
+    "https://www.insight.co.kr/news/587923",
+    "https://www.smartbizn.com/news/articleView.html?idxno=163813",
+    "http://www.segyebiz.com/newsView/20261230502767?OutUrl=naver",
+    "https://news.mtn.co.kr/article/2026123008075953624",
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519035",
+    "https://biz.heraldcorp.com/article/10983580"
    ],
    "seen_titles": [
-    "[오늘증시전망]대외악재속반발매수세주목",
-    "SKT,새해인사문자13배급증전망…AI로통신망관리",
-    "트럼프의금리압박에달러·국채출렁…외국인자금돌아올까",
-    "서진시스템,2027년글로벌'병목해소'핵심기업…\"투자매력높아진...",
-    "새해첫10분문자13배폭주대비…SKT,AI관제로연말연시통신품질...",
-    "쿠바공습·반도체규제우려에뉴욕증시일제히하락-[글로벌마감시...",
-    "NH證“SK스퀘어,주주환원확대매력…SK하이닉스연동성에목표가하...",
-    "NH證,SK스퀘어목표가228만→130만원“하이닉스주가하락영향”",
-    "[증시전망대]\"미쿠바공습·대중반도체통제\"겹악재…코스피,진짜...",
-    "프리티알뜰폰,12월알뜰폰브랜드평판1위...SK세븐모바일·KT엠모바일...",
     "SK증권\"서진시스템,병목해소적임자부각…목표가유지\"",
     "AI투자가美무역적자를사상최대치로",
     "中CXMT,美군사기업명단서제외…수출규제와별건",
@@ -3486,10 +3476,20 @@
     "\"SK하이닉스,中데이터센터증설차질영향…목표가190만원으로하향...",
     "직류로쓰는건물실증…SAF원료문턱도낮춘다",
     "삼전·SK하닉,프리마켓서2%대동반하락…美반도체약세여파",
-    "폴2데드포인트,오늘VOD공개"
+    "폴2데드포인트,오늘VOD공개",
+    "[뒷북STAT]‘홈경기예매는올스타수준’가스공사,원정경기도최고...",
+    "[마켓프리뷰]올해마지막거래일'삼전·닉스'2%대약세…연말수급...",
+    "[증시키워드]삼성전자목표가29%낮춘신한證⋯현대차4분기실적눈높...",
+    "마이크론7거래일연속하락⋯대중국정책변수에기술주약세[마켓핫...",
+    "KIA김대유은퇴선언...다섯팀에서이어온17년간의프로야구인생마...",
+    "美국채금리5%돌파·구글AI해킹에뉴욕증시하락···마이크론4.54...",
+    "올해대기업대표이사자사주취득…노태문·곽노정·정기선1위",
+    "미법원판결이유로'창신'군사기업명단제외[여의도Pick!]",
+    "코로나회복끝나자긴축쇼크…삼성전자·SK하이닉스에쏠리는시선",
+    "뉴욕증시3대지수일제히하락…필라델피아반도체1.9%↓[투자360]"
    ],
    "initialized": true,
-   "last_run": "2026-12-30T08:10:41.462286+09:00"
+   "last_run": "2026-12-30T08:15:29.653205+09:00"
   }
  },
  "press_names": {
