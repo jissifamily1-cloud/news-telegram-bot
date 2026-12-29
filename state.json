@@ -374,10 +374,13 @@
     [
      "2026-12-29T23:10:33.926885+09:00",
      "CXMT 글로벌 빠진 흔들리나 D램 판도 블랙리스트"
+    ],
+    [
+     "2026-12-29T23:40:32.936287+09:00",
+     "마이크론 출발 미국증시 하락 혼조 급등 아이온큐 엔비디아 상승"
     ]
    ],
    "seen_urls": [
-    "https://news.einfomax.co.kr/news/articleView.html?idxno=4451578",
     "https://www.news1.kr/world/international-economy/6400986",
     "https://www.jasm.co.kr/news/view/329327/?sc=Naver",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518552",
@@ -1876,10 +1879,10 @@
     "https://www.greened.kr/news/articleView.html?idxno=358973",
     "https://www.segye.com/newsView/20261229514685?OutUrl=naver",
     "https://www.kmib.co.kr/article/20261229501868",
-    "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089069"
+    "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089069",
+    "https://www.topstarnews.net/news/articleView.html?idxno=16313177"
    ],
    "seen_titles": [
-    "[뉴욕증시]산타가는길에칩규제·쿠바돌부리…3대지수하락",
     "[뉴욕마감]나스닥0.38%하락…美쿠바공습·대중반도체규제",
     "경기도주식회사,중소기업미디어마케팅지원해23억매출올려",
     "WTI1.3%떨어졌다…대한항공·제주항공유가하락수혜부각",
@@ -3378,10 +3381,11 @@
     "[2026결산]삼성전자·SK하이닉스,韓기업사새로쓴한해…메모리가...",
     "이통3사연말연시비상근무체제",
     "美‘블랙리스트’서빠진中CXMT…글로벌D램판도흔들리나",
-    "용인특례시화순군과산단및조아용공유"
+    "용인특례시화순군과산단및조아용공유",
+    "미국증시혼조출발,엔비디아상승·마이크론하락…아이온큐14%급등"
    ],
    "initialized": true,
-   "last_run": "2026-12-29T23:35:25.970112+09:00"
+   "last_run": "2026-12-29T23:40:32.936287+09:00"
   }
  },
  "press_names": {
