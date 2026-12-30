@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-30T05:45:48.657977+09:00",
-     "해킹 청구서 키운 플랫폼 통신 치른"
-    ],
-    [
      "2026-12-30T06:00:44.519846+09:00",
      "반도체 경쟁 엔비디아 균열 GPU 독주에 본격화"
     ],
@@ -1178,13 +1174,21 @@
     [
      "2026-12-30T11:45:46.811235+09:00",
      "승부 겨울 한국가스공사 마지막 뜨거운 가장 울산에서"
+    ],
+    [
+     "2026-12-30T11:50:29.732810+09:00",
+     "탄소중립 시간표 2월 청사진 전력 시대 확정 맞출 기후위기"
+    ],
+    [
+     "2026-12-30T11:50:29.732810+09:00",
+     "전면에 K바이오 세운 수주 기술수출 오픈AI MS 글로벌 JP모건 경쟁"
+    ],
+    [
+     "2026-12-30T11:50:29.732810+09:00",
+     "철도망 아직 다시 뛴다 뚝심 끝나지 용인 이상일의 않았다 확충"
     ]
    ],
    "seen_urls": [
-    "https://www.press9.kr/news/articleView.html?idxno=91153",
-    "https://www.inthenews.co.kr/news/article.html?no=96500",
-    "https://www.ilovepc.co.kr/news/articleView.html?idxno=61802",
-    "https://www.ekn.kr/web/view.php?key=20261229029519016",
     "https://chmbc.co.kr/article/14207547",
     "https://www.ddaily.co.kr/page/view/2026122911454186704",
     "https://www.newspost.kr/news/articleView.html?idxno=228893",
@@ -2680,13 +2684,13 @@
     "https://economist.co.kr/article/view/ecn202612300021",
     "https://www.munhwa.com/article/11642264",
     "https://www.jemin.com/news/articleView.html?idxno=856235",
-    "https://dgmbc.com/NewsArticle/881729"
+    "https://dgmbc.com/NewsArticle/881729",
+    "http://www.e2news.com/news/articleView.html?idxno=337639",
+    "https://news-s.kr/view.html?id=L261230114439d38f",
+    "https://biz.newdaily.co.kr/site/data/html/2026/12/30/2026123050116.html",
+    "https://www.tournews21.com/news/articleView.html?idxno=151386"
    ],
    "seen_titles": [
-    "2027년산업계,AI가성장동력재편…미래투자성과시험대",
-    "SK오션플랜트,올해지역사회지원2억1000여만원…봉사4300시간",
-    "\"다음세대의길,열어야할때\"...최태원대한상의회장신년사",
-    "2027년재계화두는‘투자·사람·규제’",
     "권규섭강원중도개발공사신임대표이사선임",
     "보안인증갱신하고도해킹피해…ISMS-P실효성또도마에",
     "SKT,연말연시트래픽대책가동…AI기반네트워크운영기술활용",
@@ -4182,10 +4186,14 @@
     "'32만전자·190만닉스'나란히하향…투자의견들어보니",
     "개인정보보호위“재난사망자휴대전화계정등은유족에도제공불가...",
     "현대차,연말폐장일상승분반납…31만6,000원거래",
-    "이번겨울가장뜨거운한국가스공사···2026마지막승부,울산에서..."
+    "이번겨울가장뜨거운한국가스공사···2026마지막승부,울산에서...",
+    "LPG가격두달연속동결…2월에도동결에무게",
+    "‘기후위기·AI시대’첫전력청사진2월확정…탄소중립시간표맞출...",
+    "오픈AI·MS전면에세운JP모건…K바이오,글로벌수주·기술수출경쟁",
+    "이상일의뚝심…\"아직끝나지않았다\"...용인철도망확충다시뛴다"
    ],
    "initialized": true,
-   "last_run": "2026-12-30T11:45:46.811235+09:00"
+   "last_run": "2026-12-30T11:50:29.732810+09:00"
   }
  },
  "press_names": {
