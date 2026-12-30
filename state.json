@@ -4,26 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-30T06:30:42.214499+09:00",
-     "우려에 투자 나스닥 돌파 국채금리"
-    ],
-    [
-     "2026-12-30T06:35:27.222040+09:00",
-     "쏟아지면 벌어질 컨테이너 내년 올해 운임"
-    ],
-    [
-     "2026-12-30T06:35:27.222040+09:00",
-     "강세 엑시콘도 티엘비 SK하이닉스 CXL주 오름세"
-    ],
-    [
-     "2026-12-30T06:35:27.222040+09:00",
-     "HBM 엔비디아 장기 수요 독주 차지할 흔들려도 삼성 구글과"
-    ],
-    [
-     "2026-12-30T06:35:27.222040+09:00",
-     "ADR 반도체지수 마이크론 SK하닉 하락"
-    ],
-    [
      "2026-12-30T06:40:29.556883+09:00",
      "나스닥 P500 하락 매도세에 연이틀 데드크로스"
     ],
@@ -1166,16 +1146,13 @@
     [
      "2026-12-30T12:30:37.756166+09:00",
      "재생에너지 사용 직류 실증 산업융합 기술 승인 규제특례"
+    ],
+    [
+     "2026-12-30T12:35:35.231262+09:00",
+     "선수단과 감사 100m 보내준 신뢰를 11초 팬분들게 제주"
     ]
    ],
    "seen_urls": [
-    "https://www.naeil.com/news/read/613968",
-    "https://www.s-journal.co.kr/news/articleView.html?idxno=46863",
-    "http://www.hansbiz.co.kr/news/articleView.html?idxno=899290",
-    "https://www.cnbnews.com/news/articleView.html?idxno=1030589",
-    "https://www.ajunews.com/view/20261229114018294",
-    "https://www.thelec.kr/news/articleView.html?idxno=67522",
-    "https://www.businesskorea.co.kr/news/articleView.html?idxno=284862",
     "https://www.globalepic.co.kr/view.php?ud=20261229130819580848439a4874_29",
     "https://www.ajunews.com/view/20261229131301549",
     "https://news.einfomax.co.kr/news/articleView.html?idxno=4451707",
@@ -2668,16 +2645,16 @@
     "https://www.todayenergy.kr/news/articleView.html?idxno=307714",
     "http://www.hansbiz.co.kr/news/articleView.html?idxno=899797",
     "https://www.edaily.co.kr/News/Read?newsId=03440726645683768&mediaCodeNo=257",
-    "https://www.khan.co.kr/article/202612301225001"
+    "https://www.khan.co.kr/article/202612301225001",
+    "https://www.mydaily.co.kr/page/view/2026123010195707212",
+    "http://www.opinionnews.co.kr/news/articleView.html?idxno=149085",
+    "https://www.industrynews.co.kr/news/articleView.html?idxno=92536",
+    "https://news.mtn.co.kr/article/2026123011473983266",
+    "https://www.cbci.co.kr/news/articleView.html?idxno=640032",
+    "http://www.popcornnews.net/news/articleView.html?idxno=145953",
+    "https://www.besteleven.com/news/articleView.html?idxno=315337"
    ],
    "seen_titles": [
-    "미국,군사기업명단서중국창신메모리제외",
-    "SK오션플랜트,올해지역사회에2억1000만원지원…봉사4300시간",
-    "탄소배출권3만원시대…기업감축투자늘어날까",
-    "한국화학산업협회,폐플라스틱재활용품가이드라인발간",
-    "국산1호코로나백신'스카이코비원'시장서철수…기술력은차세대범...",
-    "삼성전자,자회사세메스두고테크윙과메모리핸들러공동개발",
-    "[이슈분석]650억달러환율방어막…환율안정과국민연금수익률간의...",
     "K바이오5사,해외투자자에'성장증명'나선다",
     "[食전食후]배당락에도코스피5200선회복…개미5300억'사자'",
     "[외환]마오퍼·外人선물매도에하락…1,330원대초반",
@@ -4170,10 +4147,17 @@
     "E1,1월국내LPG공급가격'동결'...SK가스,31일결정예정",
     "SK오션플랜트,3600톤급최신예호위함'전남함'인도",
     "[마켓인]완판행진에도웃돈얹었다…회사채‘언더발행’3년전으로...",
-    "재생에너지직류사용기술실증…산업융합규제특례승인"
+    "재생에너지직류사용기술실증…산업융합규제특례승인",
+    "[공식발표]제주'스리백의한축'김재우와재계약,\"구단과감독님믿...",
+    "공정위,네이버·두나무기업결합불허…원화스테이블코인독과점우려",
+    "공정위,네이버-두나무기업결합'불허'…\"1위플랫폼결합,독점우려...",
+    "네이버-두나무결합무산오히려호재…주가향방은?",
+    "\"노태문144억·곽노정91억\"…올해자사주가장많이받은전문경영인...",
+    "공정위,네이버파이낸셜·두나무결합불허…원화스테이블코인시장선...",
+    "[오피셜]\"신뢰를보내준선수단과팬분들게감사\"…제주SK.'100m11초..."
    ],
    "initialized": true,
-   "last_run": "2026-12-30T12:30:37.756166+09:00"
+   "last_run": "2026-12-30T12:35:35.231262+09:00"
   }
  },
  "press_names": {
