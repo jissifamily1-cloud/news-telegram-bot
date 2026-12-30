@@ -4,22 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-30T08:35:23.753117+09:00",
-     "할인 종가보다 정규장 SK하이닉스"
-    ],
-    [
-     "2026-12-30T08:35:23.753117+09:00",
-     "대기업 안건은 가장 늘어난 이사회서 많이"
-    ],
-    [
-     "2026-12-30T08:35:23.753117+09:00",
-     "클라우드 뚫리면 해커들 표적된"
-    ],
-    [
-     "2026-12-30T08:35:23.753117+09:00",
-     "장기화 우크라이나 전쟁 출자기한 연장 현지법인 SG"
-    ],
-    [
      "2026-12-30T08:40:30.805059+09:00",
      "연초 증시도 코스피 좌우할까 수급이 5200선 회복"
     ],
@@ -1150,14 +1134,17 @@
     [
      "2026-12-30T14:35:22.550846+09:00",
      "해군 3600톤급 호위함 SK오션플랜트 전남함 인도"
+    ],
+    [
+     "2026-12-30T14:40:27.703077+09:00",
+     "HBM 기판 키워드도 주목 증시 MLCC 2027년 병목"
+    ],
+    [
+     "2026-12-30T14:40:27.703077+09:00",
+     "주가 회사길래 어떤 데스틴파워 급등세"
     ]
    ],
    "seen_urls": [
-    "https://www.metroseoul.co.kr/article/20261229500760",
-    "https://www.autodaily.co.kr/news/articleView.html?idxno=603277",
-    "https://www.greened.kr/news/articleView.html?idxno=358892",
-    "https://www.ekn.kr/web/view.php?key=20261229028349123",
-    "http://www.finomy.com/news/articleView.html?idxno=271330",
     "https://www.viva100.com/article/20261229500613",
     "https://www.polinews.co.kr/news/articleView.html?idxno=751843",
     "https://www.donga.com/news/It/article/all/20261229/135284193/1",
@@ -2652,14 +2639,14 @@
     "https://www.mk.co.kr/article/12245991",
     "https://www.gokorea.kr/news/articleView.html?idxno=890991",
     "https://www.huffingtonpost.kr/article/263370",
-    "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065590600262237"
+    "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065590600262237",
+    "https://www.edaily.co.kr/News/Read?newsId=03808086645683768&mediaCodeNo=257",
+    "https://www.s-journal.co.kr/news/articleView.html?idxno=46903",
+    "https://www.sisajournal.com/news/articleView.html?idxno=399211",
+    "https://www.g-enews.com/view.php?ud=202612301433147017153ddfb15a_1",
+    "https://www.ggilbo.com/news/articleView.html?idxno=1202594"
    ],
    "seen_titles": [
-    "지주회사체제밖계열사469개…1년새22%급증",
-    "SK텔레콤,새해메시지평소13배폭증예상⋯AI기반통신비상체제돌...",
-    "반도체에웃고울었던코스피…증권가,내년전력·은행·산업용AI주목",
-    "[‘지균발’테스트베드,동해②]7만명‘건설특수’바통은누가…A...",
-    "中CXMT경쟁우려에도···삼전닉스동반반등",
     "내년,HBM·범용D램값뛴다⋯삼전닉스또‘사상최대실적’예고",
     "서학개미국내증시복귀정책'약발'다했나…RIA잔고37%·레버리지E...",
     "이통3사,연말연시인파대비통신품질관리…‘AI관제’가동",
@@ -4154,10 +4141,15 @@
     "“없어서못팔았다”…AI가바꿔놓은반도체산업[2026반도체결산]",
     "가습기살균제피해자9개단체\"일방적배상기준받아들일수없다\"…산...",
     "SK텔레콤5G통신품질차별화서비스출시타진,정재헌고가요금제유...",
-    "SK오션플랜트,3600톤급해군호위함‘전남함’인도"
+    "SK오션플랜트,3600톤급해군호위함‘전남함’인도",
+    "코스피,AI·반도체우려에5200선아래로",
+    "SK오션플랜트,3600t급'전남함'해군인도…특수선경쟁력입증",
+    "공정위,간편결제·가상자산1위결합불허…네이버·두나무'유감'",
+    "2027년증시키워드도'AI'…HBM·기판·MLCC병목株주목",
+    "데스틴파워주가,급등세...어떤회사길래?"
    ],
    "initialized": true,
-   "last_run": "2026-12-30T14:35:22.550846+09:00"
+   "last_run": "2026-12-30T14:40:27.703077+09:00"
   }
  },
  "press_names": {
