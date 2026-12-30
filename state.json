@@ -550,16 +550,17 @@
     [
      "2026-12-31T07:35:24.790515+09:00",
      "코스피 2027년 롤러코스터 9천 찍고 전망도 반토막"
+    ],
+    [
+     "2026-12-31T07:40:29.461330+09:00",
+     "60주년 CES 회장이 로봇 CTA"
+    ],
+    [
+     "2026-12-31T07:40:29.461330+09:00",
+     "삼성전자 전망 부른 국내증시 SK하이닉 2027년 호황이 고금리 미국"
     ]
    ],
    "seen_urls": [
-    "https://www.ziksir.com/news/articleView.html?idxno=158960",
-    "https://www.jnilbo.com/news/articleView.html?idxno=90000100810",
-    "https://www.arunews.com/news/articleView.html?idxno=71419",
-    "https://news.dealsitetv.com/articles/180684",
-    "https://www.jnilbo.com/news/articleView.html?idxno=90000100819",
-    "https://www.dailian.co.kr/news/view/1733601/?sc=Naver",
-    "https://www.news1.kr/it-science/security-hacking/6402620",
     "https://view.asiae.co.kr/article/2026123009012348594",
     "https://www.yna.co.kr/view/AKR20261230038500530?input=1195m",
     "https://www.ddaily.co.kr/page/view/2026123009402369010",
@@ -2052,16 +2053,16 @@
     "https://www.financialpost.co.kr/news/articleView.html?idxno=309682",
     "https://www.polinews.co.kr/news/articleView.html?idxno=751929",
     "http://www.newsdream.kr/news/articleView.html?idxno=125403",
-    "https://www.ytn.co.kr/_ln/0102_202612310727382422"
+    "https://www.ytn.co.kr/_ln/0102_202612310727382422",
+    "https://www.m-economynews.com/news/article.html?no=74979",
+    "http://www.newsroad.co.kr/news/articleView.html?idxno=70547",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917351&plink=ORI&cooper=NAVER",
+    "https://www.jnilbo.com/news/articleView.html?idxno=90000101404",
+    "https://www.public25.com/news/articleView.html?idxno=61418",
+    "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612282236505840103194",
+    "https://www.topstarnews.net/news/articleView.html?idxno=16314643"
    ],
    "seen_titles": [
-    "동부건설,SK하이닉스용인반도체클러스터공사수주…3213억원규모",
-    "폐장일코스피1.6%대하락5153선…코스닥은1%대반등",
-    "10대건설사,정비사업수주70조원돌파…너도나도'신기록'",
-    "[뉴욕브리핑]美국채금리상승에산타랠리흔들…나스닥0.6%하락",
-    "'전력보강'전남드래곤즈,한종무·이상명·김현석영입",
-    "오늘이2026년마지막거래일…코스피,美악재에‘뚝’[시황]",
-    "개인정보법위반기업,시정조치98%이행…108건중106건완료",
     "개인정보위\"불필요한개인정보파기등시정조치98%이행\"",
     "상반기개보위시정조치이행률98%…\"번호없이키오스크주문\"",
     "'개인정보법위반'상반기시정조치98%이행…투썸·듀오등",
@@ -3554,10 +3555,17 @@
     "[김규태의시선]호남클러스터마지막퍼즐,미워싱턴에달려있다",
     "[2026제약·바이오10대뉴스]국산비만약·CAR-T첫허가,미국공장...",
     "[새해다시뛰는중공업]공장더짓고,줄이고…'투자·구조조정ing'",
-    "[스타트경제]'9천'찍고반토막...롤러코스터탄코스피,2027년전망도..."
+    "[스타트경제]'9천'찍고반토막...롤러코스터탄코스피,2027년전망도...",
+    "뉴욕증시,매파적연준·AI투자우려에사흘째하락...다우5만선붕괴",
+    "연준매파기조·AI불안겹치자뉴욕증시3일째추락…다우,5만선밑으...",
+    "9천피환호,5천피한숨까지…개미들'29조손실'눈물",
+    "뉴욕증시3거래일연속하락…다우5만선아래로",
+    "뉴욕증시,사흘째하락다우0.98%↓나스닥0.83%↓...국제유가급락",
+    "[더벨][thebellinterview|CES2027]CTA회장이본60주년CES\"로봇상...",
+    "2027년국내증시전망…미국AI호황이부른고금리,삼성전자·SK하이닉..."
    ],
    "initialized": true,
-   "last_run": "2026-12-31T07:35:24.790515+09:00"
+   "last_run": "2026-12-31T07:40:29.461330+09:00"
   }
  },
  "press_names": {
