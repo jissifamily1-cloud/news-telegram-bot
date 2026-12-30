@@ -242,10 +242,13 @@
     [
      "2026-12-31T01:30:39.868706+09:00",
      "찍고 용두사미 코스피 직하강 177로"
+    ],
+    [
+     "2026-12-31T02:15:31.659647+09:00",
+     "시제품 위에 SK하이닉스 GPU 검증 2027년 D램 목표 얹는 청주서 sHBM"
     ]
    ],
    "seen_urls": [
-    "http://www.newsprime.co.kr/news/article.html?no=761211",
     "https://kpenews.com/View.aspx?No=4379399",
     "https://www.sedaily.com/article/20132414",
     "https://www.etoday.co.kr/news/view/2666663",
@@ -1744,10 +1747,10 @@
     "https://www.chosun.com/culture-life/culture_general/2026/12/31/ICDP2PAMIZEIPLWO4ETKAO7POM/",
     "https://www.kmib.co.kr/article/20261230501826",
     "https://www.seoulfn.com/news/articleView.html?idxno=647349",
-    "http://www.issuenbiz.com/news/articleView.html?idxno=83198"
+    "http://www.issuenbiz.com/news/articleView.html?idxno=83198",
+    "https://www.wikitree.co.kr/articles/1187864"
    ],
    "seen_titles": [
-    "[해외시황]뉴욕증시,국채금리상승·기술株약세에이틀째'하락'…나...",
     "삼성·SK하이닉스중국허가만료임박..주성엔지니어링·원익IPS등발주...",
     "SK하이닉스영업익100조전망에도목표가300만→190만원[이런국장저...",
     "신한투자證\"에스티아이실적가시화단계진입⋯내년영업이익전망치...",
@@ -3246,10 +3249,11 @@
     "“소방은재정빨대”“문과라치료제성능몰라”“사랑하는사이아...",
     "[사설]반도체가올리고정치가뒤흔든2026년증시",
     "12월30일장마감후주요공시",
-    "[뉴스이슈&비즈]9,000찍고5,177로직하강…코스피,'용두사미'의한..."
+    "[뉴스이슈&비즈]9,000찍고5,177로직하강…코스피,'용두사미'의한...",
+    "SK하이닉스,GPU위에D램얹는sHBM2027년시제품목표…청주서검증착..."
    ],
    "initialized": true,
-   "last_run": "2026-12-31T02:10:34.026588+09:00"
+   "last_run": "2026-12-31T02:15:31.659647+09:00"
   }
  },
  "press_names": {
