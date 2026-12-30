@@ -358,14 +358,21 @@
     [
      "2026-12-31T06:20:29.052441+09:00",
      "성큼 훈풍 다가온 1조까지 시대 타고 수출"
+    ],
+    [
+     "2026-12-31T06:25:25.664024+09:00",
+     "투자 긴축 증시 불안 우려에"
+    ],
+    [
+     "2026-12-31T06:25:25.664024+09:00",
+     "전성기 맞았다 PHC파일 반도체 열풍에 AIDC 건립"
+    ],
+    [
+     "2026-12-31T06:25:25.664024+09:00",
+     "반도체 공사 1조원 돌파 용인 Y2 수주 SK하이닉스 동부건설"
     ]
    ],
    "seen_urls": [
-    "https://www.smarttoday.co.kr/ko-kr/articles/114973",
-    "https://www.datanet.co.kr/news/articleView.html?idxno=301758",
-    "https://www.news1.kr/finance/market-exr/6402573",
-    "https://www.econovill.com/news/articleView.html?idxno=762726",
-    "https://view.asiae.co.kr/article/2026123008011942248",
     "https://magazine.hankyung.com/business/article/202612300116b",
     "https://en.yna.co.kr/view/AEN20261230001551320?input=2106m",
     "https://www.namdonews.com/news/articleView.html?idxno=933491",
@@ -1860,14 +1867,14 @@
     "https://www.news1.kr/finance/general-stock/6403706",
     "https://www.seoul.co.kr/news/economy/2026/12/31/20261231500002?wlog_tag3=naver",
     "https://www.yna.co.kr/view/AKR20261230133500007?input=1195m",
-    "https://www.ytn.co.kr/_ln/0102_202612310614077682"
+    "https://www.ytn.co.kr/_ln/0102_202612310614077682",
+    "https://www.fnnews.com/news/202612310619177433",
+    "https://www.news1.kr/world/international-economy/6403825",
+    "https://www.news2day.co.kr/article/20261231500012",
+    "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612291736223040227",
+    "https://www.businessplus.kr/news/articleView.html?idxno=122372"
    ],
    "seen_titles": [
-    "코스피,마지막거래일5200선하회…반도체약세·보안주강세",
-    "[송년뉴스③]소버린AI경쟁본격화···독자모델3개팀으로압축",
-    "반도체'가격둔화'전망…삼성전자·SK하이닉스2~3%대↓[핫종목]",
-    "삼성물산,광주신가동재개발시공사선정…호남첫래미안",
-    "[2026증시결산]반도체빼곤내수株대박…K콘텐츠는최악",
     "정기선5978억증여받고최태원9440억처분…재계총수들자사주희비",
     "(LEAD)SeoulsharesopenloweronCubastrikes,chipcurbs",
     "[개장시황]코스피,올해마지막거래일1%대하락출발…코스닥은상승",
@@ -3362,10 +3369,15 @@
     "\"한번만살려주면주식안할게요\"…'1만피의꿈'행복했던개미들의연...",
     "[서울데이터랩]미국증시,연말차익실현에일제하락…반도체약세에...",
     "◇내일의경기(1일)",
-    "성큼다가온'AI시대'속...훈풍타고수출1조까지"
+    "성큼다가온'AI시대'속...훈풍타고수출1조까지",
+    "[뉴욕증시]연준추가인상예고속사흘내리하락…엔비디아,2.5%↓",
+    "美반도체지수1.5%하락…엔비디아2.5%·마이크론2%↓",
+    "[N2모닝경제브리핑-12월31일]美증시,AI투자불안·긴축우려에3...",
+    "반도체팹ㆍAIDC건립열풍에…PHC파일전성기맞았다",
+    "[비즈+]동부건설,SK하이닉스용인Y2수주…반도체공사1조원돌파"
    ],
    "initialized": true,
-   "last_run": "2026-12-31T06:20:29.052441+09:00"
+   "last_run": "2026-12-31T06:25:25.664024+09:00"
   }
  },
  "press_names": {
