@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-30T12:55:25.087738+09:00",
-     "게임 앱테크 11번가 11키티즈 속도 종료 서비스 재편"
-    ],
-    [
      "2026-12-30T13:00:41.719299+09:00",
      "더니 바꾼다 에이전트 DX 사내 스피카 DNA 삼성전자"
     ],
@@ -1314,13 +1310,25 @@
     [
      "2026-12-30T18:50:28.595715+09:00",
      "300호 선정 주택 청년 공모 여주 세종대왕릉역에 국토부 고령자"
+    ],
+    [
+     "2026-12-30T18:55:25.210326+09:00",
+     "동반 넘는다 영업익 분기 사상 100조 삼전닉스"
+    ],
+    [
+     "2026-12-30T18:55:25.210326+09:00",
+     "앞둔 출전 맞대결 제한 가스공사와의 감독 프림 없다 양동근 시간"
+    ],
+    [
+     "2026-12-30T18:55:25.210326+09:00",
+     "경제계 이을 새해 최태원 바뀐다 재계 간판 맏형은"
+    ],
+    [
+     "2026-12-30T18:55:25.210326+09:00",
+     "거래대금 반도체가 바꿨다 사상 증시 일본"
     ]
    ],
    "seen_urls": [
-    "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065562975171501",
-    "https://news.tf.co.kr/read/world/2406866.htm",
-    "https://www.slist.kr/news/articleView.html?idxno=793467",
-    "https://www.dailyt.co.kr/article/view/dlt202612290014",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519001",
     "http://www.yonhapnewstv.co.kr/news/MYH20261230065224UTP",
     "https://www.dailyt.co.kr/article/view/dlt202612290015",
@@ -2816,13 +2824,13 @@
     "https://news.einfomax.co.kr/news/articleView.html?idxno=4451979",
     "https://www.news2day.co.kr/article/20261230500302",
     "https://www.kyeonggi.com/article/20261230580504",
-    "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612300163&t=NN"
+    "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612300163&t=NN",
+    "https://www.edaily.co.kr/News/Read?newsId=05244726645683768&mediaCodeNo=257",
+    "http://www.rookie.co.kr/news/articleView.html?idxno=133555",
+    "https://www.edaily.co.kr/News/Read?newsId=05234886645683768&mediaCodeNo=257",
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519415"
    ],
    "seen_titles": [
-    "뉴욕증시,美10년물금리5.07%대상승·반도체규제경계에이틀째하...",
-    "뉴욕증시,반도체주약세에이틀째하락…엔비디아1.23%↓",
-    "[뉴욕증시]美국채금리상승·기술주약세…나스닥0.6%↓",
-    "AI거품론에흔들리는증시…한국반도체최대실적에도불안",
     "LG에너지솔루션12월브랜드평판1위…삼성SDI·에코프로비엠추격",
     "반도체가이끈'수출1조달러'시대…K산업성적표",
     "‘모두의AI’오답개선착수…내년2500억원지원,신뢰성시험대",
@@ -4318,10 +4326,14 @@
     "[외환-마감]마지막MAR거래…하이닉스배당역송금속에2.70원↑",
     "추미애경기지사,국가철도망29개노선반영성과...교통격차해소로...",
     "여주세종대왕릉역에청년·고령자주택300호…국토부공모선정",
-    "[속보]작년꼴찌원유가수익률1위로대반전…고점물린개미는'비명..."
+    "[속보]작년꼴찌원유가수익률1위로대반전…고점물린개미는'비명...",
+    "‘삼전닉스’,사상첫분기영업익동반100조넘는다",
+    "가스공사와의맞대결앞둔양동근감독\"프림,출전시간제한없다\"",
+    "최태원뒤이을경제계맏형은…새해재계간판바뀐다",
+    "일본증시거래대금사상최대…AI·반도체가판바꿨다"
    ],
    "initialized": true,
-   "last_run": "2026-12-30T18:50:28.595715+09:00"
+   "last_run": "2026-12-30T18:55:25.210326+09:00"
   }
  },
  "press_names": {
