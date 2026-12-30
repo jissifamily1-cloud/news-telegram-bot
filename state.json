@@ -494,16 +494,25 @@
     [
      "2026-12-31T07:10:30.487979+09:00",
      "내줘 하락 반도체지수 필라델피아 9500선"
+    ],
+    [
+     "2026-12-31T07:15:33.803975+09:00",
+     "안랩 가까이 사이버보안 ETF 지니언스도 주시 오른"
+    ],
+    [
+     "2026-12-31T07:15:33.803975+09:00",
+     "마이크론 8거래일 하락 붕괴 700달러선"
+    ],
+    [
+     "2026-12-31T07:15:33.803975+09:00",
+     "증시 내렸다 개미가 종목은 올해 많이 사고 가장"
+    ],
+    [
+     "2026-12-31T07:15:33.803975+09:00",
+     "김재우와 재계약 올해 스리백 입단 제주 9경기뿐이던 22경기 첫해"
     ]
    ],
    "seen_urls": [
-    "https://www.etoday.co.kr/news/view/2666758",
-    "https://www.datanet.co.kr/news/articleView.html?idxno=301760",
-    "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065572472642492",
-    "https://www.joongangenews.com/news/articleView.html?idxno=574203",
-    "https://www.joongangenews.com/news/articleView.html?idxno=574205",
-    "https://www.ppss.kr/news/articleView.html?idxno=329194",
-    "https://www.kado.net/news/articleView.html?idxno=2094630",
     "https://biz.newdaily.co.kr/site/data/html/2026/12/30/2026123050062.html",
     "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065573424201125",
     "http://www.newsdream.kr/news/articleView.html?idxno=125380",
@@ -1996,16 +2005,16 @@
     "https://www.itdaily.kr/news/articleView.html?idxno=243929",
     "https://www.ceoscoredaily.com/page/view/2026123015580228092",
     "https://www.businesspost.co.kr/BP?command=article_view&num=455000",
-    "https://www.slist.kr/news/articleView.html?idxno=793763"
+    "https://www.slist.kr/news/articleView.html?idxno=793763",
+    "https://www.womennews.co.kr/news/articleView.html?idxno=286315",
+    "https://www.munhwa.com/article/11642434",
+    "https://www.jnilbo.com/news/articleView.html?idxno=90000101393",
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519454",
+    "https://it.chosun.com/news/articleView.html?idxno=3000000004529",
+    "https://www.dailian.co.kr/news/view/1733976/?sc=Naver",
+    "https://www.wikitree.co.kr/articles/1187877"
    ],
    "seen_titles": [
-    "반도체·AI·바이오·항공등미래산업거점청주북서벨트…‘한화포...",
-    "[송년뉴스⑤]AI데이터센터구축,전력망·냉각·입지가공기좌우",
-    "[2026산업이슈]한쪽은공장짓고,한쪽은문닫고…2026韓제조업'극...",
-    "[개장시황]2026년마지막장,코스피1.77%밀린채출발",
-    "삼성·SK하이닉스CEO3인,자사주287억취득…전문경영인전체절반",
-    "코스피,올해마지막거래일1.62%하락…반도체주동반약세",
-    "올해마지막거래일,코스피1%대하락출발…코스닥보합",
     "올해마지막거래일코스피1%대하락,코스닥은상승…AI우려·美금...",
     "[2026산업이슈]영업익16조축포뒤'담합·노사갈등'…정유4사,호황...",
     "동부건설,앰코이어하이닉스까지…반도체관련'1조수주'돌파",
@@ -3498,10 +3507,17 @@
     "[2027IT산업대전망]SW,'사스포칼립스'넘어성장공식달라진다",
     "동부·코오롱·계룡건설,반도체투자‘낙수효과’...생산부속시설수...",
     "[WhoIs?]정용진신세계그룹회장",
-    "필라델피아반도체지수1.49%하락…9500선내줘"
+    "필라델피아반도체지수1.49%하락…9500선내줘",
+    "뉴욕증시사흘연속하락…다우존스5만선밑으로",
+    "뉴욕증시,추가긴축우려에3일째하락…다우5만선붕괴",
+    "미국반도체수출통제법발효앞두고…뉴욕증시반도체주일제히하락",
+    "90%가까이오른사이버보안ETF…안랩·지니언스도주시",
+    "마이크론8거래일새18.8%하락…700달러선붕괴",
+    "올해증시막내렸다…개미가가장많이사고판종목은?",
+    "제주,입단첫해9경기뿐이던김재우와재계약…올해22경기뛴스리백..."
    ],
    "initialized": true,
-   "last_run": "2026-12-31T07:10:30.487979+09:00"
+   "last_run": "2026-12-31T07:15:33.803975+09:00"
   }
  },
  "press_names": {
