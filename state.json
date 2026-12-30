@@ -1146,11 +1146,13 @@
     [
      "2026-12-30T12:40:45.818800+09:00",
      "at As Opens Price DRAM Outlook We Down KOSPI"
+    ],
+    [
+     "2026-12-30T12:45:27.432988+09:00",
+     "발행돼 13만달러어치 화이트 새로 토큰이 마이크론"
     ]
    ],
    "seen_urls": [
-    "https://www.businesskorea.co.kr/news/articleView.html?idxno=284868",
-    "https://www.ziksir.com/news/articleView.html?idxno=158805",
     "https://www.cstimes.com/news/articleView.html?idxno=733673",
     "https://www.raonnews.com/news/article.html?no=64001",
     "https://www.globalepic.co.kr/view.php?ud=20261229131755720148439a4874_29",
@@ -2648,11 +2650,11 @@
     "https://weekly.hankooki.com/news/articleView.html?idxno=7201266",
     "https://www.kjdaily.com/article.php?aid=1798600629696738276",
     "https://www.imaeil.com/page/view/2026123012342087346",
-    "https://www.businesskorea.co.kr/news/articleView.html?idxno=284969"
+    "https://www.businesskorea.co.kr/news/articleView.html?idxno=284969",
+    "https://www.viva100.com/article/20261230500122",
+    "https://www.tokenpost.kr/news/blockchain/462223"
    ],
    "seen_titles": [
-    "[Insights]SouthKoreaExtends$65BFXSwapwithNationalPension",
-    "통신3사,연말연시비상운영체계가동…AI로통신망집중관리",
     "HBM경쟁,속도에서용량으로…주문형AI칩수요35배전망",
     "中매체들,글로벌HBM시장개편전망...삼성전자시장탈환관측",
     "이통3사,AI로새해트래픽폭증대비한다",
@@ -4150,10 +4152,12 @@
     "공정위,네이버파이낸셜·두나무결합불허…'스테이블코인까지쏠림우...",
     "삼성전자·SK하이닉스거래41%↓…지니언스3위로",
     "공정위,네이버파이낸셜·두나무기업결합불허…'1위+1위'제동",
-    "[OpeningMarket]KOSPIOpensDown1.49%at5,100AsDRAMPriceOutlookW"
+    "[OpeningMarket]KOSPIOpensDown1.49%at5,100AsDRAMPriceOutlookW",
+    "[장중시황]삼전닉스약세속코스피1%대하락?의료AI주급등",
+    "[로빈후드온체인]마이크론토큰이13만달러어치새로발행돼...화이트..."
    ],
    "initialized": true,
-   "last_run": "2026-12-30T12:40:45.818800+09:00"
+   "last_run": "2026-12-30T12:45:27.432988+09:00"
   }
  },
  "press_names": {
