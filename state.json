@@ -4,14 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-30T06:40:29.556883+09:00",
-     "나스닥 P500 하락 매도세에 연이틀 데드크로스"
-    ],
-    [
-     "2026-12-30T06:40:29.556883+09:00",
-     "파란불 마이크론 뉴욕증시 일제히 급락"
-    ],
-    [
      "2026-12-30T06:45:33.085882+09:00",
      "마이크론 7일 연속 중국발 경고등 SK하이닉스에 추락 삼성전자"
     ],
@@ -1150,13 +1142,13 @@
     [
      "2026-12-30T12:35:35.231262+09:00",
      "선수단과 감사 100m 보내준 신뢰를 11초 팬분들게 제주"
+    ],
+    [
+     "2026-12-30T12:40:45.818800+09:00",
+     "at As Opens Price DRAM Outlook We Down KOSPI"
     ]
    ],
    "seen_urls": [
-    "https://www.globalepic.co.kr/view.php?ud=20261229130819580848439a4874_29",
-    "https://www.ajunews.com/view/20261229131301549",
-    "https://news.einfomax.co.kr/news/articleView.html?idxno=4451707",
-    "https://sateconomy.co.kr/news/view/1065580208828498",
     "https://www.businesskorea.co.kr/news/articleView.html?idxno=284868",
     "https://www.ziksir.com/news/articleView.html?idxno=158805",
     "https://www.cstimes.com/news/articleView.html?idxno=733673",
@@ -2652,13 +2644,13 @@
     "https://news.mtn.co.kr/article/2026123011473983266",
     "https://www.cbci.co.kr/news/articleView.html?idxno=640032",
     "http://www.popcornnews.net/news/articleView.html?idxno=145953",
-    "https://www.besteleven.com/news/articleView.html?idxno=315337"
+    "https://www.besteleven.com/news/articleView.html?idxno=315337",
+    "https://weekly.hankooki.com/news/articleView.html?idxno=7201266",
+    "https://www.kjdaily.com/article.php?aid=1798600629696738276",
+    "https://www.imaeil.com/page/view/2026123012342087346",
+    "https://www.businesskorea.co.kr/news/articleView.html?idxno=284969"
    ],
    "seen_titles": [
-    "K바이오5사,해외투자자에'성장증명'나선다",
-    "[食전食후]배당락에도코스피5200선회복…개미5300억'사자'",
-    "[외환]마오퍼·外人선물매도에하락…1,330원대초반",
-    "삼성갤럭시16년째브랜드1위…바디프랜드·코웨이나란히상승",
     "[Insights]SouthKoreaExtends$65BFXSwapwithNationalPension",
     "통신3사,연말연시비상운영체계가동…AI로통신망집중관리",
     "HBM경쟁,속도에서용량으로…주문형AI칩수요35배전망",
@@ -4154,10 +4146,14 @@
     "네이버-두나무결합무산오히려호재…주가향방은?",
     "\"노태문144억·곽노정91억\"…올해자사주가장많이받은전문경영인...",
     "공정위,네이버파이낸셜·두나무결합불허…원화스테이블코인시장선...",
-    "[오피셜]\"신뢰를보내준선수단과팬분들게감사\"…제주SK.'100m11초..."
+    "[오피셜]\"신뢰를보내준선수단과팬분들게감사\"…제주SK.'100m11초...",
+    "공정위,네이버파이낸셜·두나무결합불허…'스테이블코인까지쏠림우...",
+    "삼성전자·SK하이닉스거래41%↓…지니언스3위로",
+    "공정위,네이버파이낸셜·두나무기업결합불허…'1위+1위'제동",
+    "[OpeningMarket]KOSPIOpensDown1.49%at5,100AsDRAMPriceOutlookW"
    ],
    "initialized": true,
-   "last_run": "2026-12-30T12:35:35.231262+09:00"
+   "last_run": "2026-12-30T12:40:45.818800+09:00"
   }
  },
  "press_names": {
