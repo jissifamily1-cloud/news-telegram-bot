@@ -630,10 +630,13 @@
     [
      "2026-12-31T08:10:32.542993+09:00",
      "결정에 총수일가 견제 보수 장치 마련"
+    ],
+    [
+     "2026-12-31T08:15:28.176430+09:00",
+     "시장 주시하라 서버 대덕전자 바꾸는 데이터센터가 하드웨어 부품주"
     ]
    ],
    "seen_urls": [
-    "https://www.segye.com/newsView/20261230504137?OutUrl=naver",
     "https://www.mediapen.com/news/view/1147941",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519134",
     "https://www.arunews.com/news/articleView.html?idxno=71420",
@@ -2132,10 +2135,10 @@
     "https://www.medigatenews.com/news/4192026434",
     "https://www.cstimes.com/news/articleView.html?idxno=733865",
     "https://www.segye.com/newsView/20261231502293?OutUrl=naver",
-    "https://www.bloter.net/news/articleView.html?idxno=682810"
+    "https://www.bloter.net/news/articleView.html?idxno=682810",
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519474"
    ],
    "seen_titles": [
-    "전문경영인자사주취득1·2위삼성전자·SK하이닉스…노태문144억·곽...",
     "동부건설,SK하이닉스용인서3213억계약…올해반도체수주1조돌파",
     "동부건설,SK하이닉스용인반도체클러스터서수주…올해반도체공사...",
     "[조단위수주,건설사성적표갈렸다]압구정·성수·목동12곳서만25조...",
@@ -3634,10 +3637,11 @@
     "올해100억원이상투자유치한한국계바이오텍23곳…어떤기술갖고...",
     "9000피의환호에서급락장까지…2026년증시'롤러코스터'",
     "마지막거래일까지팔아치운외국인…2026년232조원순매도",
-    "[거버넌스리포트]SK,총수일가보수결정에'견제장치'마련"
+    "[거버넌스리포트]SK,총수일가보수결정에'견제장치'마련",
+    "데이터센터가바꾸는하드웨어시장…대덕전자·서버부품주주시하라"
    ],
    "initialized": true,
-   "last_run": "2026-12-31T08:10:32.542993+09:00"
+   "last_run": "2026-12-31T08:15:28.176430+09:00"
   }
  },
  "press_names": {
