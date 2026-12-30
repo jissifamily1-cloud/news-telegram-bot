@@ -534,16 +534,25 @@
     [
      "2026-12-31T07:30:42.828513+09:00",
      "유종의 거둔 코스닥 선물 반쪽 코스피 산타"
+    ],
+    [
+     "2026-12-31T07:35:24.790515+09:00",
+     "달려있다 워싱턴에 호남클러스터 퍼즐 마지막"
+    ],
+    [
+     "2026-12-31T07:35:24.790515+09:00",
+     "허가 국산 미국 공장 CAR 비만약"
+    ],
+    [
+     "2026-12-31T07:35:24.790515+09:00",
+     "구조조정 줄이고 투자 공장 짓고 ing"
+    ],
+    [
+     "2026-12-31T07:35:24.790515+09:00",
+     "코스피 2027년 롤러코스터 9천 찍고 전망도 반토막"
     ]
    ],
    "seen_urls": [
-    "https://www.newsis.com/view/NISX20261230_0003928876",
-    "https://www.mk.co.kr/article/12245819",
-    "https://biz.heraldcorp.com/article/10983749",
-    "http://www.hansbiz.co.kr/news/articleView.html?idxno=899619",
-    "https://m.sports.naver.com/basketball/article/065/0000307070",
-    "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553824593",
-    "https://www.chosun.com/economy/tech_it/2026/12/30/Z3XCNSAFANHOHCUE22EEQ4TPXM/",
     "https://www.ziksir.com/news/articleView.html?idxno=158960",
     "https://www.jnilbo.com/news/articleView.html?idxno=90000100810",
     "https://www.arunews.com/news/articleView.html?idxno=71419",
@@ -2036,16 +2045,16 @@
     "https://biz.sbs.co.kr/article_hub/20000356012?division=NAVER",
     "http://www.newskr.kr/news/articleView.html?idxno=109432",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519460",
-    "https://biz.sbs.co.kr/article_hub/20000356013?division=NAVER"
+    "https://biz.sbs.co.kr/article_hub/20000356013?division=NAVER",
+    "https://www.topstarnews.net/news/articleView.html?idxno=16314635",
+    "https://www.yna.co.kr/view/AKR20261231009351072?input=1195m",
+    "https://www.geconomy.co.kr/news/article.html?no=327276",
+    "https://www.financialpost.co.kr/news/articleView.html?idxno=309682",
+    "https://www.polinews.co.kr/news/articleView.html?idxno=751929",
+    "http://www.newsdream.kr/news/articleView.html?idxno=125403",
+    "https://www.ytn.co.kr/_ln/0102_202612310727382422"
    ],
    "seen_titles": [
-    "동부건설,SK반도체생산부속시설공사수주…3213억규모",
-    "신영證리서치다섯번째반성문…“의심에도편견있었다”",
-    "AI미지의영역,‘국방AX’열린다…기술기업합종연횡가속",
-    "올해개미돈84조ETF로…레버리지·커버드콜위험커졌다",
-    "양홍석·하윤기·다니엘등프로선수24명배출…KBL,2027년장신유망...",
-    "'굿바이'깜짝은퇴발표!박동원보상선수→한국시리즈우승좌완유...",
-    "‘엔비디아천하’에균열…“내년구글AI반도체생산량엔비디아맞...",
     "동부건설,SK하이닉스용인반도체클러스터공사수주…3213억원규모",
     "폐장일코스피1.6%대하락5153선…코스닥은1%대반등",
     "10대건설사,정비사업수주70조원돌파…너도나도'신기록'",
@@ -3538,10 +3547,17 @@
     "AI트레이드회복요원…뉴욕증시연일약세지속[마켓브리핑]",
     "[오늘의이슈]올해마지막날연간물가확정…반도체中공장장비허...",
     "삼성전자·SK하이닉스만보면놓친다…AI수혜주전력·전자부품으로...",
-    "'유종의미'못거둔코스피…코스닥'산타반쪽선물[마켓프리뷰]"
+    "'유종의미'못거둔코스피…코스닥'산타반쪽선물[마켓프리뷰]",
+    "미국증시,연준추가금리인상예고에3일째하락…서학개미반도체부...",
+    "뉴욕증시사흘연속하락…다우1%↓,5만선밑으로(종합)",
+    "[2026년결산]지이코노미가뽑은국내10대뉴스…수출1조달러시대,...",
+    "[김규태의시선]호남클러스터마지막퍼즐,미워싱턴에달려있다",
+    "[2026제약·바이오10대뉴스]국산비만약·CAR-T첫허가,미국공장...",
+    "[새해다시뛰는중공업]공장더짓고,줄이고…'투자·구조조정ing'",
+    "[스타트경제]'9천'찍고반토막...롤러코스터탄코스피,2027년전망도..."
    ],
    "initialized": true,
-   "last_run": "2026-12-31T07:30:42.828513+09:00"
+   "last_run": "2026-12-31T07:35:24.790515+09:00"
   }
  },
  "press_names": {
