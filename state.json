@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-30T04:55:24.536784+09:00",
-     "가격 상승세 비즈 사이클 전망 글로벌 메모리 다했나 둔화 브리"
-    ],
-    [
      "2026-12-30T05:02:36.061955+09:00",
      "타이밍 어긋난 과열엔 급락엔 뒤늦은 처방 레버리지 기름"
     ],
@@ -1046,16 +1042,17 @@
     [
      "2026-12-30T10:55:24.046133+09:00",
      "신규 희귀금속 에스엠국일 성장동력 확보 탐사로"
+    ],
+    [
+     "2026-12-30T11:00:42.016087+09:00",
+     "경제 7대 산업"
+    ],
+    [
+     "2026-12-30T11:00:42.016087+09:00",
+     "고찬유 황금세대의 등장 김승우 이주영"
     ]
    ],
    "seen_urls": [
-    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518690",
-    "https://www.ziksir.com/news/articleView.html?idxno=158785",
-    "https://news.unn.net/news/articleView.html?idxno=603433",
-    "https://biz.heraldcorp.com/article/10982285",
-    "https://www.fnnews.com/news/202612290848146464",
-    "https://www.sedaily.com/article/20132021",
-    "https://www.yna.co.kr/view/AKR20261228145500003?input=1195m",
     "https://www.veritas-a.com/news/articleView.html?idxno=645341",
     "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612291039131850118",
     "https://www.thelec.kr/news/articleView.html?idxno=67504",
@@ -2548,16 +2545,16 @@
     "https://www.yna.co.kr/view/AKR20261230075900009?input=1195m",
     "https://www.thebigdata.co.kr/view.php?ud=202612301030232252d0a8833aad_23",
     "https://www.bloter.net/news/articleView.html?idxno=682626",
-    "https://www.newsis.com/view/NISX20261230_0003929115"
+    "https://www.newsis.com/view/NISX20261230_0003929115",
+    "https://www.mediapen.com/news/view/1147962",
+    "http://www.newstomato.com/ReadNews.aspx?no=1325758&inflow=N",
+    "https://www.esgeconomy.com/news/articleView.html?idxno=17955",
+    "https://www.yna.co.kr/view/AKR20261230076400008?input=1195m",
+    "http://www.fieldnews.kr/news/articleView.html?idxno=34315",
+    "http://www.00news.co.kr/news/articleView.html?idxno=109121",
+    "https://www.newsq.co.kr/news/articleView.html?idxno=501551"
    ],
    "seen_titles": [
-    "서진시스템22%점프에변압기·배터리까지들썩…ESS릴레이시작",
-    "[이슈직썰]美반도체통제강화에中희토류로맞불…AI공급망전면전...",
-    "명지대하상렬교수연구실,웨이퍼본딩산학연구센터참여연구실선...",
-    "AI교육부터현장실습·채용까지…경총,청년취업지원사례집발간",
-    "경총,청년도약멤버십기업11곳사례집발간",
-    "‘최대주주’SK하이닉스,키옥시아‘15%벽’넘는다",
-    "대학생2만명에AI강좌지원구글코리아…청년도약기업사례집",
     "명지대하상렬교수팀SK하이닉스웨이퍼본딩클러스터산학연구센터...",
     "[텔코NOW]SKTㆍKTㆍLGU+",
     "이번엔랜섬웨어공격?...하이플록\"삼성1TB데이터탈취\"주장",
@@ -4050,10 +4047,17 @@
     "美법원,칼시·코인베이스'주식무기한선물'제동",
     "산업부,SK에너지폐식용유바이오디젤로SAF생산임시허가...12월소비...",
     "[디깅노트]독립법인떼는SKIET,이제는'인고'의시간",
-    "에스엠국일,희귀금속탐사로신규성장동력확보추진"
+    "에스엠국일,희귀금속탐사로신규성장동력확보추진",
+    "투수김대유은퇴…17년간5개팀거친프로생활,KIA를끝으로마무리",
+    "노태문144억,곽노정91억…전문경영인자사주나란히1·2위",
+    "노태문삼성전자대표,올해자사주144억원취득...전문경영인중1위",
+    "'계열지원'후광걷히는크레딧시장…자회사자체체력시험대",
+    "이상일용인시장,국가철도망신규사업3개반영결실…처인구철도망...",
+    "[공공뉴스-아듀2026]②경제·산업7대뉴스",
+    "이주영·김승우·고찬유...황금세대의등장?[KBL]"
    ],
    "initialized": true,
-   "last_run": "2026-12-30T10:55:24.046133+09:00"
+   "last_run": "2026-12-30T11:00:42.016087+09:00"
   }
  },
  "press_names": {
