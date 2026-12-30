@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-31T02:15:31.659647+09:00",
-     "시제품 위에 SK하이닉스 GPU 검증 2027년 D램 목표 얹는 청주서 sHBM"
-    ],
-    [
      "2026-12-31T03:35:40.793986+09:00",
      "한국판 승부수 개발 참전 패권전쟁 오픈AI"
     ],
@@ -634,12 +630,17 @@
     [
      "2026-12-31T08:15:28.176430+09:00",
      "시장 주시하라 서버 대덕전자 바꾸는 데이터센터가 하드웨어 부품주"
+    ],
+    [
+     "2026-12-31T08:20:30.256308+09:00",
+     "300만닉스의 그때 팔았어야 씁쓸한 연말 했나 37만전자"
+    ],
+    [
+     "2026-12-31T08:20:30.256308+09:00",
+     "이주영의 챙긴 점점 벌써 커지는 3라운드 6승 3R 가스공사 그러면서"
     ]
    ],
    "seen_urls": [
-    "https://www.mediapen.com/news/view/1147941",
-    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519134",
-    "https://www.arunews.com/news/articleView.html?idxno=71420",
     "https://www.sedaily.com/article/20132486",
     "https://www.greened.kr/news/articleView.html?idxno=359005",
     "https://www.headlinejeju.co.kr/news/articleView.html?idxno=604604",
@@ -2136,12 +2137,12 @@
     "https://www.cstimes.com/news/articleView.html?idxno=733865",
     "https://www.segye.com/newsView/20261231502293?OutUrl=naver",
     "https://www.bloter.net/news/articleView.html?idxno=682810",
-    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519474"
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519474",
+    "https://www.sidae.com/article/2026123108104427188",
+    "https://www.mk.co.kr/article/12246663",
+    "http://www.rookie.co.kr/news/articleView.html?idxno=133591"
    ],
    "seen_titles": [
-    "동부건설,SK하이닉스용인서3213억계약…올해반도체수주1조돌파",
-    "동부건설,SK하이닉스용인반도체클러스터서수주…올해반도체공사...",
-    "[조단위수주,건설사성적표갈렸다]압구정·성수·목동12곳서만25조...",
     "해넘기면기업이익증가율20%P떨어진다고[트럼프스톡커]",
     "[데이터뉴스룸]정보통신업체50곳영업益11%넘게증가…NC·펄어비...",
     "제주SK,수비수김재우와재계약...2026시즌종료후첫재계약오피셜",
@@ -3638,10 +3639,13 @@
     "9000피의환호에서급락장까지…2026년증시'롤러코스터'",
     "마지막거래일까지팔아치운외국인…2026년232조원순매도",
     "[거버넌스리포트]SK,총수일가보수결정에'견제장치'마련",
-    "데이터센터가바꾸는하드웨어시장…대덕전자·서버부품주주시하라"
+    "데이터센터가바꾸는하드웨어시장…대덕전자·서버부품주주시하라",
+    "뉴욕증시,AI관련기술주·반도체주하락…나스닥0.82%↓",
+    "“그때팔았어야했나”…37만전자·300만닉스의씁쓸한연말",
+    "벌써3R6승챙긴가스공사,그러면서점점더커지는이주영의3라운드..."
    ],
    "initialized": true,
-   "last_run": "2026-12-31T08:15:28.176430+09:00"
+   "last_run": "2026-12-31T08:20:30.256308+09:00"
   }
  },
  "press_names": {
