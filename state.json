@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-30T06:20:30.841045+09:00",
-     "미국 하락 약세에 기술주 마감 증시 반도체 일제"
-    ],
-    [
      "2026-12-30T06:25:26.192948+09:00",
      "자립 장비사 공장마다 한국 서두르는데 통제안에 수출길"
     ],
@@ -1158,17 +1154,21 @@
     [
      "2026-12-30T12:15:47.477876+09:00",
      "있어 SK하이닉스 결산배당 배당 내년초 14조"
+    ],
+    [
+     "2026-12-30T12:20:48.410829+09:00",
+     "요율 껑충 상표 HD현대 LX 간판값 동원"
+    ],
+    [
+     "2026-12-30T12:20:48.410829+09:00",
+     "고려아연 복합동박에 주목하는 이유 돌린 드론 로봇으로"
+    ],
+    [
+     "2026-12-30T12:20:48.410829+09:00",
+     "홍현욱 국내 스포츠계 하늘로 백인천 2026년 장창선 장훈 떠난 별들"
     ]
    ],
    "seen_urls": [
-    "https://www.insightkorea.co.kr/news/articleView.html?idxno=262377",
-    "https://www.cbci.co.kr/news/articleView.html?idxno=639783",
-    "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8750744",
-    "https://www.etoday.co.kr/news/view/2666330",
-    "https://www.press9.kr/news/articleView.html?idxno=91165",
-    "http://www.the-biz.co.kr/news/articleView.html?idxno=734280",
-    "https://www.joongangenews.com/news/articleView.html?idxno=573916",
-    "http://www.popcornnews.net/news/articleView.html?idxno=145790",
     "https://www.lawissue.co.kr/view.php?ud=202612291255101489204ead0791_12",
     "https://www.s-journal.co.kr/news/articleView.html?idxno=46862",
     "https://www.koscaj.com/news/articleView.html?idxno=328250",
@@ -2660,17 +2660,17 @@
     "http://www.newsprime.co.kr/news/article.html?no=761265",
     "http://www.worktoday.co.kr/news/articleView.html?idxno=94646",
     "https://www.shinailbo.co.kr/news/articleView.html?idxno=5100645",
-    "https://www.newstopkorea.com/ko-kr/articles/50068"
+    "https://www.newstopkorea.com/ko-kr/articles/50068",
+    "https://www.newsverse.kr/news/articleView.html?idxno=12424",
+    "https://www.energy-news.co.kr/news/articleView.html?idxno=231019",
+    "https://www.busan.com/view/busan/view.php?code=2026123012170382762",
+    "https://www.newsis.com/view/NISX20261230_0003929176",
+    "https://www.ytn.co.kr/_ln/0102_202612301216192693",
+    "http://www.inews24.com/view/9993504",
+    "http://www.the-biz.co.kr/news/articleView.html?idxno=734364",
+    "https://www.smartbizn.com/news/articleView.html?idxno=163893"
    ],
    "seen_titles": [
-    "최태원SK회장,이혼소송후폭풍…수천억세금·이자부담'골머리'",
-    "고체산화물연료전지(SOFC)관련주일제히강세…서진시스템·데스틴파...",
-    "[시사플랫폼]“올해증시구조적한계점확인…내년증시최대변수는...",
-    "코스피·코스닥나란히2%강세⋯배당락우려딛고반등",
-    "KB금융모험자본이키운리벨리온…기업가치3조원돌파",
-    "월덱스,AI반도체시대대응…생산능력·기술경쟁력강화",
-    "SK텔레콤,2900명투입해연말연시통신망관리…5G데이터부스트실증",
-    "\"새해첫안부도무사히\"…통신3사,AI로통신망집중관리",
     "잡플래닛,생산직만족도1위기아…SK하이닉스2위",
     "새해MMS13배증가전망…통신3사,AI로통신망집중관리",
     "2026건설사경영성적표···안전·상생·준법역량엇갈려",
@@ -4162,10 +4162,18 @@
     "네이버파이낸셜·두나무결합'불허'…\"독점력남용방지\"",
     "새해첫분양시장2만354가구공급…수도권에56%집중",
     "이통3사,'캐릭터→AI·보안'…키즈폰경쟁판도바꿨다",
-    "SK하이닉스14조배당...내년초결산배당15兆또있어"
+    "SK하이닉스14조배당...내년초결산배당15兆또있어",
+    "TSMC,2027년1분기반도체가격5~10%인상추진…삼성엔기회",
+    "전기제품상장기업2026년12월브랜드평판...LG에너지솔루션,삼성SDI,...",
+    "공정위,네이버파이낸셜-두나무기업결합불허",
+    "호남반도체산단438만평,산업·정주청사진나왔다",
+    "코스피,장중1%대약세지속...코스닥은강세",
+    "[거버넌스모니터]HD현대·LX·동원,간판값껑충…'단독상표'와'요율...",
+    "드론·로봇으로눈돌린고려아연…복합동박에주목하는이유",
+    "2026년하늘로떠난국내스포츠계별들…백인천,장창선,홍현욱,장훈..."
    ],
    "initialized": true,
-   "last_run": "2026-12-30T12:15:47.477876+09:00"
+   "last_run": "2026-12-30T12:20:48.410829+09:00"
   }
  },
  "press_names": {
