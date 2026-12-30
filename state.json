@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-31T01:30:39.868706+09:00",
-     "찍고 용두사미 코스피 직하강 177로"
-    ],
-    [
      "2026-12-31T02:15:31.659647+09:00",
      "시제품 위에 SK하이닉스 GPU 검증 2027년 D램 목표 얹는 청주서 sHBM"
     ],
@@ -530,14 +526,17 @@
     [
      "2026-12-31T07:25:25.149202+09:00",
      "나선 육양국까지 확보 신규 해저망 통신사 노선 확대"
+    ],
+    [
+     "2026-12-31T07:30:42.828513+09:00",
+     "삼성전자 수혜주 전자부품으로 SK하이닉스만 전력 보면 놓친다"
+    ],
+    [
+     "2026-12-31T07:30:42.828513+09:00",
+     "유종의 거둔 코스닥 선물 반쪽 코스피 산타"
     ]
    ],
    "seen_urls": [
-    "https://view.asiae.co.kr/article/2026123009473030345",
-    "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612300821550860106329",
-    "https://www.news2day.co.kr/article/20261230500072",
-    "https://www.m-economynews.com/news/article.html?no=74945",
-    "http://www.newswell.co.kr/news/articleView.html?idxno=24921",
     "https://www.newsis.com/view/NISX20261230_0003928876",
     "https://www.mk.co.kr/article/12245819",
     "https://biz.heraldcorp.com/article/10983749",
@@ -2032,14 +2031,14 @@
     "https://www.cbci.co.kr/news/articleView.html?idxno=640196",
     "http://www.ferrotimes.com/news/articleView.html?idxno=52375",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519456",
-    "https://www.itdaily.kr/news/articleView.html?idxno=243896"
+    "https://www.itdaily.kr/news/articleView.html?idxno=243896",
+    "https://www.getnews.co.kr/news/articleView.html?idxno=892553",
+    "https://biz.sbs.co.kr/article_hub/20000356012?division=NAVER",
+    "http://www.newskr.kr/news/articleView.html?idxno=109432",
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519460",
+    "https://biz.sbs.co.kr/article_hub/20000356013?division=NAVER"
    ],
    "seen_titles": [
-    "‘시스템에어컨무상’이천대흥2지구…사전관심고객등록이벤트진...",
-    "[더벨][i-point]SG,우크라이나법인출자기한내년말로연장",
-    "코스피,美반도체주약세에5,160선후퇴…삼전닉스동반하락",
-    "코스피,올해마지막거래일1.6%하락...삼전·닉스동반약세",
-    "동부건설,SK하이닉스3213억원추가'연간반도체관련수주액'은?",
     "동부건설,SK반도체생산부속시설공사수주…3213억규모",
     "신영證리서치다섯번째반성문…“의심에도편견있었다”",
     "AI미지의영역,‘국방AX’열린다…기술기업합종연횡가속",
@@ -3534,10 +3533,15 @@
     "6월9,114고점뒤5,177로내려온코스피…연간은22.9%상승",
     "페로타임즈손바닥뉴스12월31일(목)",
     "금리인하기대살아나면성장주반등…한미반도체·이수페타시스에시...",
-    "[해저케이블②]해저망확보나선통신사,신규노선‧육양국까지확대"
+    "[해저케이블②]해저망확보나선통신사,신규노선‧육양국까지확대",
+    "뉴욕증시,연준추가금리인상'확실시'ㆍ기술주약세에사흘연속하락",
+    "AI트레이드회복요원…뉴욕증시연일약세지속[마켓브리핑]",
+    "[오늘의이슈]올해마지막날연간물가확정…반도체中공장장비허...",
+    "삼성전자·SK하이닉스만보면놓친다…AI수혜주전력·전자부품으로...",
+    "'유종의미'못거둔코스피…코스닥'산타반쪽선물[마켓프리뷰]"
    ],
    "initialized": true,
-   "last_run": "2026-12-31T07:25:25.149202+09:00"
+   "last_run": "2026-12-31T07:30:42.828513+09:00"
   }
  },
  "press_names": {
