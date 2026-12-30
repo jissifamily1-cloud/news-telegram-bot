@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-30T23:35:44.738828+09:00",
-     "3조 노광장비 규모 SK하이닉스 DUV ASML서 산다"
-    ],
-    [
      "2026-12-30T23:45:31.960734+09:00",
      "Shares Rise Higher Memory Chip Opens as"
     ],
@@ -266,10 +262,13 @@
     [
      "2026-12-31T05:30:57.337292+09:00",
      "전망 맑음 수출 호조 반도체"
+    ],
+    [
+     "2026-12-31T05:40:29.419341+09:00",
+     "이행률 SK텔레콤 유심 73개 기관 기업 개인정보위 시정조치"
     ]
    ],
    "seen_urls": [
-    "http://news.lghellovision.net/news/articleView.html?idxno=567464",
     "https://www.newspim.com/news/view/20261229000700",
     "https://www.kmaeil.com/news/articleView.html?idxno=663641",
     "http://www.yonhapnewstv.co.kr/news/MYH20261230090845dAD",
@@ -1768,10 +1767,10 @@
     "https://www.sportschosun.com/basketball/2026-12-30/202612300100175710013051",
     "https://basketkorea.com/news/newsview.php?ncode=1065558157188955",
     "https://www.ytn.co.kr/_ln/0102_202612310525566701",
-    "https://www.kukinews.com/article/view/kuk202612310003?mtm_campaign=naver"
+    "https://www.kukinews.com/article/view/kuk202612310003?mtm_campaign=naver",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210619"
    ],
    "seen_titles": [
-    "[2026강원]수소·AI중심지로…동해안산업지도바뀐다",
     "[AI프리뷰]30일KBL울산현대모비스-가스공사전,프림복귀모비스가...",
     "[이준호의N잡러칼럼]경제닥터컨설케이션,한국경제되돌아보기-삼성...",
     "[속보]코스피,1.49%내린5,160.62개장",
@@ -3270,10 +3269,11 @@
     "KBL최고히트상품농구영신이온다!31일오후9시30분정관장-삼성전...",
     "[BK프리뷰]‘선두경쟁’정관장-삼성,2026농구영신승리팀은?",
     "수출전망'맑음'...\"반도체호조전망\"",
-    "오라클,오픈AI칩구매에21조원조달…삼전·SK하닉영향은"
+    "오라클,오픈AI칩구매에21조원조달…삼전·SK하닉영향은",
+    "개인정보위,73개기업·기관시정조치이행률98.1%…SK텔레콤유심인..."
    ],
    "initialized": true,
-   "last_run": "2026-12-31T05:35:24.416627+09:00"
+   "last_run": "2026-12-31T05:40:29.419341+09:00"
   }
  },
  "press_names": {
