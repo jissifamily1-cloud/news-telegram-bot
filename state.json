@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-31T01:15:37.108880+09:00",
-     "정치가 증시 2026년 반도체가 올리고 뒤흔든"
-    ],
-    [
      "2026-12-31T01:30:39.868706+09:00",
      "찍고 용두사미 코스피 직하강 177로"
     ],
@@ -510,13 +506,21 @@
     [
      "2026-12-31T07:15:33.803975+09:00",
      "김재우와 재계약 올해 스리백 입단 제주 9경기뿐이던 22경기 첫해"
+    ],
+    [
+     "2026-12-31T07:20:27.769404+09:00",
+     "지켜보라 낮추고 기대치 내년 금리를 코스피"
+    ],
+    [
+     "2026-12-31T07:20:27.769404+09:00",
+     "대중국 급락 반도체 미국 규제에 엔비디아 랠리 꺾이나"
+    ],
+    [
+     "2026-12-31T07:20:27.769404+09:00",
+     "낸드보다 도전 SK하닉 빠르게 차세대 D램보다 메모리 난제 싸고"
     ]
    ],
    "seen_urls": [
-    "https://biz.newdaily.co.kr/site/data/html/2026/12/30/2026123050062.html",
-    "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065573424201125",
-    "http://www.newsdream.kr/news/articleView.html?idxno=125380",
-    "https://www.shinailbo.co.kr/news/articleView.html?idxno=5100754",
     "https://it.chosun.com/news/articleView.html?idxno=3000000004437",
     "https://biz.heraldcorp.com/article/10983724",
     "http://www.finomy.com/news/articleView.html?idxno=271430",
@@ -2012,13 +2016,13 @@
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519454",
     "https://it.chosun.com/news/articleView.html?idxno=3000000004529",
     "https://www.dailian.co.kr/news/view/1733976/?sc=Naver",
-    "https://www.wikitree.co.kr/articles/1187877"
+    "https://www.wikitree.co.kr/articles/1187877",
+    "http://www.joseilbo.com/news/news_read.php?uid=582904&class=53",
+    "https://www.dailian.co.kr/news/view/1733969/?sc=Naver",
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519455",
+    "https://www.news1.kr/industry/general-industry/6403519"
    ],
    "seen_titles": [
-    "올해마지막거래일코스피1%대하락,코스닥은상승…AI우려·美금...",
-    "[2026산업이슈]영업익16조축포뒤'담합·노사갈등'…정유4사,호황...",
-    "동부건설,앰코이어하이닉스까지…반도체관련'1조수주'돌파",
-    "삼성전자노태문,올해자사주144억취득…전문경영인1위",
     "[개장]美반도체부진에코스피5200선이탈…삼전닉스동반하락",
     "“올해마지막날까지이럴래”후퇴하는코스피…5150선까지,삼전닉스...",
     "코스피,올해마지막거래일1%대하락출발···5170선",
@@ -3514,10 +3518,14 @@
     "90%가까이오른사이버보안ETF…안랩·지니언스도주시",
     "마이크론8거래일새18.8%하락…700달러선붕괴",
     "올해증시막내렸다…개미가가장많이사고판종목은?",
-    "제주,입단첫해9경기뿐이던김재우와재계약…올해22경기뛴스리백..."
+    "제주,입단첫해9경기뿐이던김재우와재계약…올해22경기뛴스리백...",
+    "급락장마다139조받아낸개인…상위10종목모두손실[마켓프리즘]",
+    "내년코스피기대치낮추고금리를지켜보라",
+    "미국대중국반도체규제에엔비디아급락…AI반도체랠리꺾이나",
+    "D램보다싸고낸드보다빠르게…SK하닉,차세대메모리난제도전"
    ],
    "initialized": true,
-   "last_run": "2026-12-31T07:15:33.803975+09:00"
+   "last_run": "2026-12-31T07:20:27.769404+09:00"
   }
  },
  "press_names": {
