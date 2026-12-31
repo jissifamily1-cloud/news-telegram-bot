@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2027-01-01T01:44:54.260203+09:00",
-     "로봇훈련소 K제조 촉각 승부 올인원 생태계 현장이 관절"
-    ],
-    [
      "2027-01-01T01:55:26.349717+09:00",
      "강원에너지 바이넥스 상승 누적"
     ],
@@ -414,12 +410,13 @@
     [
      "2027-01-01T07:40:40.435310+09:00",
      "1260조원 최고 머스크 자산 부자와 격차는 세계 2위"
+    ],
+    [
+     "2027-01-01T07:45:26.411158+09:00",
+     "전망 금리 수출통제가 변수 코스피 연준 반도체"
     ]
    ],
    "seen_urls": [
-    "https://www.edaily.co.kr/News/Read?newsId=04887206645683768&mediaCodeNo=257",
-    "https://www.hankyung.com/article/2026123018631",
-    "https://news.mtn.co.kr/article/2026123015481598377",
     "https://m.sports.naver.com/general/article/065/0000307098",
     "https://m.sports.naver.com/general/article/065/0000307096",
     "https://m.sports.naver.com/general/article/065/0000307097",
@@ -1916,12 +1913,12 @@
     "https://www.shinailbo.co.kr/news/articleView.html?idxno=5101166",
     "https://www.gokorea.kr/news/articleView.html?idxno=891187",
     "http://www.newsdream.kr/news/articleView.html?idxno=125418",
-    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519836"
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519836",
+    "https://www.topstarnews.net/news/articleView.html?idxno=16315743",
+    "https://biz.sbs.co.kr/article_hub/20000356212?division=NAVER",
+    "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089570"
    ],
    "seen_titles": [
-    "“기계설비업종,데이터센터활성화위한로드맵마련,내년초발표”",
-    "삼전닉스,폐장일시총53조증발…2028년실적전망치도줄하향",
-    "롤러코스피겪은개미평단가6300선…내년엔상고하저전망",
     "[포토]DB선수단'DB분위기좋다'",
     "[포토]DB인승찬'속공마무리는레이업슛으로'",
     "[포토]DB이윤수'가볍게올려놓자'",
@@ -3418,10 +3415,13 @@
     "10대건설사도정수주첫70조원돌파…현대건설8년째선두",
     "삼성·SK하이닉스중국공장장비반입…미국연간허가연내갱신불투...",
     "[새해다시뛰는건설]내실경영·선별수주경향짙어질듯",
-    "머스크자산1260조원…세계최고부자와2위격차는?"
+    "머스크자산1260조원…세계최고부자와2위격차는?",
+    "미국증시나흘째하락,유가7%급등…반도체ETF4.86%↓",
+    "美반도체지수작년32%↑마감…4분기26%급락",
+    "2027코스피전망4300~9000…연준금리·반도체수출통제가변수"
    ],
    "initialized": true,
-   "last_run": "2027-01-01T07:40:40.435310+09:00"
+   "last_run": "2027-01-01T07:45:26.411158+09:00"
   }
  },
  "press_names": {
