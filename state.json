@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-31T05:40:29.419341+09:00",
-     "이행률 SK텔레콤 유심 73개 기관 기업 개인정보위 시정조치"
-    ],
-    [
      "2026-12-31T05:45:33.800771+09:00",
      "1등은 반도체 수익률 ETF 100개 넘는 2026년"
     ],
@@ -1166,13 +1162,17 @@
     [
      "2026-12-31T11:35:35.143307+09:00",
      "모두의 접는 낫지 전문가 해몽 사주"
+    ],
+    [
+     "2026-12-31T11:40:31.847164+09:00",
+     "주가 불안 삼전닉 1000조 전망에도 영업익 반등할까"
+    ],
+    [
+     "2026-12-31T11:40:31.847164+09:00",
+     "우려 ASML 10조원 SK하닉 계약에 과잉공급 마이크론"
     ]
    ],
    "seen_urls": [
-    "https://www.ebn.co.kr/news/articleView.html?idxno=1735443",
-    "https://www.koreareport.co.kr/news/articleView.html?idxno=56572",
-    "http://amenews.kr/news/view.php?idx=69325",
-    "https://www.segye.com/newsView/20261230509627?OutUrl=naver",
     "https://www.sportsseoul.com/news/read/1659695",
     "http://www.hansbiz.co.kr/news/articleView.html?idxno=899812",
     "https://www.etoday.co.kr/news/view/2666896",
@@ -2668,13 +2668,13 @@
     "https://www.catchnews.kr/news/articleView.html?idxno=132282",
     "https://view.asiae.co.kr/article/2026123111284280696",
     "https://www.insight.co.kr/news/588087",
-    "https://www.pennmike.com/news/articleView.html?idxno=135723"
+    "https://www.pennmike.com/news/articleView.html?idxno=135723",
+    "https://view.asiae.co.kr/article/2026123111364202034",
+    "https://www.viva100.com/article/20261231500250",
+    "https://www.mhj21.com/news/articleView.html?idxno=255643",
+    "https://www.mt.co.kr/world/2026/12/31/2026123110311056421"
    ],
    "seen_titles": [
-    "'탈중국음극재'닻올린다…HS효성,내년1분기울산착공",
-    "공정위,네이버파이낸셜·두나무기업결합'불허'",
-    "석화구조개편,여수2호·대산2호협의중",
-    "빅3는AI인프라에…IT서비스사는모기업역량앞세운국내SI업계",
     "‘넥스트’양홍석·하윤기·다니엘찾습니다!KBL,31일까지‘2027장신...",
     "엔비디아독주흔들리는데…삼성·SKHBM'양날의칼'쥐었다",
     "외인·기관1.3조‘팔자’에코스피5150선아래로⋯코스닥은1%대↑",
@@ -4170,10 +4170,14 @@
     "\"바이오·AI소재·수소로새돈줄키운다\"롯데,신사업수주·매출잰...",
     "성수석시장,3.5조‘다핵성장’시동…“'동심개신'으로미래이천열...",
     "SK하이닉스건설근로자5개월간3천만원받았다...급여내역인증화제",
-    "[펜앤인터뷰]AI전문가,'모두의AI'에사주·해몽?…\"접는게낫지않..."
+    "[펜앤인터뷰]AI전문가,'모두의AI'에사주·해몽?…\"접는게낫지않...",
+    "SK하이닉스‘행복AI스터디랩’참여자9000명육박",
+    "롯데,신사업투자결실맺는다…바이오·AI·수소사업성장본격화",
+    "삼전닉영업익1000조전망에도'불안'…주가반등할까",
+    "마이크론2%↓…SK하닉·ASML10조원계약에과잉공급우려"
    ],
    "initialized": true,
-   "last_run": "2026-12-31T11:35:35.143307+09:00"
+   "last_run": "2026-12-31T11:40:31.847164+09:00"
   }
  },
  "press_names": {
