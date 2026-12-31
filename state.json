@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2027-01-01T00:55:41.423139+09:00",
-     "국채금리 유가 나스닥 급등에 뉴욕증시 확대 낙폭"
-    ],
-    [
      "2027-01-01T01:20:29.671870+09:00",
      "시대 고금리 은행 버는 바뀐다"
     ],
@@ -298,12 +294,17 @@
     [
      "2027-01-01T06:55:24.561358+09:00",
      "1조 늘었다 펀드 1년새 담았다면 클럽 19개 수익률 ETF"
+    ],
+    [
+     "2027-01-01T07:00:44.337681+09:00",
+     "건설사 반도체 넘어 도시정비 첨단산업으로"
+    ],
+    [
+     "2027-01-01T07:00:44.337681+09:00",
+     "신한 수출대금 서기원은 회사통장 KB 월급통장 김정남은 강성묵은"
     ]
    ],
    "seen_urls": [
-    "https://www.kado.net/news/articleView.html?idxno=2094781",
-    "https://www.sedaily.com/article/20132784",
-    "https://www.munhwa.com/article/11642382",
     "https://www.wikileaks-kr.org/news/articleView.html?idxno=197224",
     "https://www.globalepic.co.kr/view.php?ud=2026123017255271707cc35ccc5c_29",
     "http://www.iminju.net/news/articleView.html?idxno=174900",
@@ -1800,12 +1801,12 @@
     "https://www.cbci.co.kr/news/articleView.html?idxno=640526",
     "https://www.moneystorm.kr/news/articleView.html?idxno=10274",
     "https://www.mk.co.kr/article/12247588",
-    "https://www.mk.co.kr/article/12247586"
+    "https://www.mk.co.kr/article/12247586",
+    "https://www.financialpost.co.kr/news/articleView.html?idxno=309810",
+    "https://www.g-enews.com/view.php?ud=2026123114514032502aa6f4cdad_1",
+    "https://www.huffingtonpost.kr/article/263411"
    ],
    "seen_titles": [
-    "롤러코스터탄'삼전·닉스'…고점대비53%·62%하락",
-    "SK하이닉스,DUV노광장비9.3조추가투자…올해도입결정만21조",
-    "[속보]SK하이닉스,9.3조원규모DUV장비확보…메모리생산대응",
     "동부건설,첨단시설경쟁력이어간다…SK하이닉스용인서3213억원수주",
     "‘삼전·닉스’고점대비반토막넘어…연간47%·73%오르며롤러코스...",
     "SK하이닉스,ASML서9조3135억원규모노광장비구매",
@@ -3302,10 +3303,13 @@
     "CXL주,엑시콘1%대오르고파두는낙폭줄여…SK하이닉스2%대하락",
     "[글로벌마켓뷰]이란재공격검토에유가·금리급등…뉴욕증시4거래...",
     "신동빈·한성숙부터임영웅·안유진까지…‘의기양양’양띠인물열전",
-    "1조클럽ETF,1년새19개늘었다…이펀드담았다면수익률84%"
+    "1조클럽ETF,1년새19개늘었다…이펀드담았다면수익률84%",
+    "K-반도체'HBM내전',2027년글로벌1위는누구",
+    "[2027건설산업전망]건설사,도시정비넘어첨단산업으로…반도체·AI...",
+    "서기원은회사통장,김정남은월급통장,강성묵은수출대금:KB·신한·하..."
    ],
    "initialized": true,
-   "last_run": "2027-01-01T06:55:24.561358+09:00"
+   "last_run": "2027-01-01T07:00:44.337681+09:00"
   }
  },
  "press_names": {
