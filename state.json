@@ -414,11 +414,13 @@
     [
      "2027-01-01T07:45:26.411158+09:00",
      "전망 금리 수출통제가 변수 코스피 연준 반도체"
+    ],
+    [
+     "2027-01-01T07:50:26.506295+09:00",
+     "미국 지니언스도 상승 사이버보안 6개월 기회 ETF 안랩 잡나"
     ]
    ],
    "seen_urls": [
-    "https://m.sports.naver.com/general/article/065/0000307098",
-    "https://m.sports.naver.com/general/article/065/0000307096",
     "https://m.sports.naver.com/general/article/065/0000307097",
     "https://m.sports.naver.com/general/article/065/0000307094",
     "https://m.sports.naver.com/general/article/065/0000307095",
@@ -1916,11 +1918,11 @@
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519836",
     "https://www.topstarnews.net/news/articleView.html?idxno=16315743",
     "https://biz.sbs.co.kr/article_hub/20000356212?division=NAVER",
-    "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089570"
+    "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089570",
+    "https://www.topstarnews.net/news/articleView.html?idxno=16315749",
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519838"
    ],
    "seen_titles": [
-    "[포토]DB선수단'DB분위기좋다'",
-    "[포토]DB인승찬'속공마무리는레이업슛으로'",
     "[포토]DB이윤수'가볍게올려놓자'",
     "[포토]KBLD리그,SK와DB경기점프볼",
     "[포토]DB송재환,김휴범'DB잘한다'",
@@ -3418,10 +3420,12 @@
     "머스크자산1260조원…세계최고부자와2위격차는?",
     "미국증시나흘째하락,유가7%급등…반도체ETF4.86%↓",
     "美반도체지수작년32%↑마감…4분기26%급락",
-    "2027코스피전망4300~9000…연준금리·반도체수출통제가변수"
+    "2027코스피전망4300~9000…연준금리·반도체수출통제가변수",
+    "한국증시전망,코스피5000선위협받나…삼성전자·SK하이닉스에겹친...",
+    "미국사이버보안ETF6개월64%상승…안랩·지니언스도기회잡나"
    ],
    "initialized": true,
-   "last_run": "2027-01-01T07:45:26.411158+09:00"
+   "last_run": "2027-01-01T07:50:26.506295+09:00"
   }
  },
  "press_names": {
