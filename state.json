@@ -4,18 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-31T06:15:31.200237+09:00",
-     "포스코인터내셔널 자원개발 1위 상장기업 12월"
-    ],
-    [
-     "2026-12-31T06:15:31.200237+09:00",
-     "3600t급 인도 전남함 호위함 방사청"
-    ],
-    [
-     "2026-12-31T06:15:31.200237+09:00",
-     "개미들의 살려주면 할게요 1만피의 주식 한번만 행복했던"
-    ],
-    [
      "2026-12-31T06:20:29.052441+09:00",
      "경기 내일의 1일"
     ],
@@ -1102,12 +1090,21 @@
     [
      "2026-12-31T12:10:31.015314+09:00",
      "최악의 물린 개미 2026년 28조"
+    ],
+    [
+     "2026-12-31T12:15:45.048804+09:00",
+     "대전환 조용익 부천의 신년사 부천시장 함께 시민과 실현"
+    ],
+    [
+     "2026-12-31T12:15:45.048804+09:00",
+     "오류 금융 서비스 미리 AI가 검증 송금 결제 잡는다"
+    ],
+    [
+     "2026-12-31T12:15:45.048804+09:00",
+     "증설 선회 서산 3공장 ESS로 전기차 연기 SK온 대신"
     ]
    ],
    "seen_urls": [
-    "https://www.news1.kr/finance/market-exr/6403081",
-    "https://www.idomin.com/news/articleView.html?idxno=2023424",
-    "https://www.newsis.com/view/NISX20261230_0003929425",
     "https://www.ddaily.co.kr/page/view/2026123013065107165",
     "https://www.inews365.com/news/article.html?no=950057",
     "https://www.wolyo.co.kr/news/articleView.html?idxno=322956",
@@ -2604,12 +2601,12 @@
     "https://www.seoulfn.com/news/articleView.html?idxno=647272",
     "https://www.cnbizm.com/news/articleView.html?idxno=326495",
     "https://kpenews.com/View.aspx?No=4381703",
-    "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089407"
+    "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089407",
+    "https://www.gukjenews.com/news/articleView.html?idxno=3797690",
+    "http://www.4th.kr/news/articleView.html?idxno=2125309",
+    "https://www.mdtoday.co.kr/news/articleView.html?idxno=634506"
    ],
    "seen_titles": [
-    "폐장일바이오·배터리'불기둥'코스닥1.2%↑…코스피1.7%↓[장중시황...",
-    "SK오션플랜트,호위함'전남함'해군에인도",
-    "충북경찰피해자보호·지원4년연속증가…역대최대",
     "中CXMT블랙리스트제외에출렁인메모리…애플공급망변화에쏠린눈",
     "SK트리켐㈜,따뜻한나눔실천",
     "[2026CEO성적표①]삼성·SK,AI약속실적으로증명…카카오·KT는숙제...",
@@ -4106,10 +4103,13 @@
     "[신년기획/붉은양의승부사들①]재계를움직이는양띠리더들(종합...",
     "[2026증권시장결산]262조원팔아치운외국인,38조원빚낸개미…'900...",
     "서민난방부담던다..SK가스·E1,1월LPG가격동결",
-    "[뉴스클레임사설]2026년개미28조물린최악의해"
+    "[뉴스클레임사설]2026년개미28조물린최악의해",
+    "조용익부천시장신년사\"부천의대전환,시민과함께실현\"",
+    "결제·송금오류미리잡는다..AI가금융서비스검증",
+    "SK온,서산3공장증설또연기…전기차대신ESS로선회"
    ],
    "initialized": true,
-   "last_run": "2026-12-31T12:10:31.015314+09:00"
+   "last_run": "2026-12-31T12:15:45.048804+09:00"
   }
  },
  "press_names": {
