@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2027-01-01T01:20:29.671870+09:00",
-     "시대 고금리 은행 버는 바뀐다"
-    ],
-    [
      "2027-01-01T01:44:54.260203+09:00",
      "로봇훈련소 K제조 촉각 승부 올인원 생태계 현장이 관절"
     ],
@@ -394,13 +390,17 @@
     [
      "2027-01-01T07:15:25.344952+09:00",
      "가세 아리바이오와 개발 2상 기전 200명 먹는 같은 치매약"
+    ],
+    [
+     "2027-01-01T07:20:45.564157+09:00",
+     "부담 성장세 올라도 대손비용 금리 둔화 이익 조달"
+    ],
+    [
+     "2027-01-01T07:20:45.564157+09:00",
+     "전국 대학생 8일 2차 이재명 1월 신년사 총궐기 예고"
     ]
    ],
    "seen_urls": [
-    "https://www.pointe.co.kr/news/articleView.html?idxno=89980",
-    "https://www.news1.kr/industry/general-industry/6403588",
-    "http://www.inews24.com/view/9993736",
-    "https://www.hankyung.com/article/2026123018601",
     "https://kpenews.com/View.aspx?No=4380538",
     "http://www.newslock.co.kr/news/articleView.html?idxno=143776",
     "https://www.mk.co.kr/article/12246304",
@@ -1896,13 +1896,13 @@
     "https://it.chosun.com/news/articleView.html?idxno=3000000004561",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519829",
     "https://www.yna.co.kr/view/AKR20261228126500003?input=1195m",
-    "https://www.medicopharma.co.kr/news/articleView.html?idxno=71154"
+    "https://www.medicopharma.co.kr/news/articleView.html?idxno=71154",
+    "https://www.maniareport.com/view.php?ud=20270101061154911991b55a0d56_19",
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519830",
+    "https://www.news2day.co.kr/article/20261231500233",
+    "http://kor.theasian.asia/archives/428485"
    ],
    "seen_titles": [
-    "SK하이닉스,ASML서9조3135억원DUV노광장비도입…올해만21조원투자",
-    "SK하이닉스,ASML서9.3조규모DUV노광장비확보",
-    "'아듀2026년'코스피상승률23%'G201위'⋯AI·반도체가끌었다",
-    "삼성·SK中공장장비반입허가해넘길듯",
     "SK하이닉스,올해만ASML에21조베팅..9조3000억노광장비추가확보",
     "SK하이닉스,ASML서DUV노광장비도입…9조3000억투입",
     "1조넘는빅딜19건…M&A최대",
@@ -3398,10 +3398,14 @@
     "새해통신사멤버십재산정…VIP사라지나",
     "이란발유가급등에뉴욕증시급랭…삼성전자·SK하이닉스영향은?",
     "[뚫는AI막는AI]①제조업해킹공포…반도체공장멈추면시간당1천억...",
-    "中도'먹는치매약'개발가세…아리바이오와같은기전,200명2상추진"
+    "中도'먹는치매약'개발가세…아리바이오와같은기전,200명2상추진",
+    "'비공개옵트아웃?MLB재도전?'11년307억시작노시환의열쇠는오직...",
+    "엔비디아27%하락·마이크론138%급등…AI반도체승자갈렸다",
+    "[2027은행업전망]금리올라도이익성장세둔화…조달·대손비용부담...",
+    "[오늘의신문]전국대학생1월8일2차총궐기예고·이재명신년사'양..."
    ],
    "initialized": true,
-   "last_run": "2027-01-01T07:15:25.344952+09:00"
+   "last_run": "2027-01-01T07:20:45.564157+09:00"
   }
  },
  "press_names": {
