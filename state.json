@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-31T18:40:31.643056+09:00",
-     "Fold DRAM After China Over in Samsung Used Surge Prices Plunge"
-    ],
-    [
      "2026-12-31T18:45:30.320995+09:00",
      "연말 320원대 중반 네고로 마무리는"
     ],
@@ -250,11 +246,17 @@
     [
      "2027-01-01T00:35:29.880492+09:00",
      "타는 발목잡힌 반입 K반도체 장비 공장"
+    ],
+    [
+     "2027-01-01T00:40:33.027008+09:00",
+     "예매는 팔방미인 찾는다면 KTX 빅테크로 비서 모두의"
+    ],
+    [
+     "2027-01-01T00:40:33.027008+09:00",
+     "새해 세상을 일꾼 어떻게 휴머노이드 공장 AI는 바꿀 초지능"
     ]
    ],
    "seen_urls": [
-    "https://www.asiatime.co.kr/article/20261230500437",
-    "https://www.niceeconomy.co.kr/news/articleView.html?idxno=92514",
     "https://www.sisaon.co.kr/news/articleView.html?idxno=207385",
     "https://www.ccdailynews.com/news/articleView.html?idxno=2459239",
     "https://www.insightkorea.co.kr/news/articleView.html?idxno=262519",
@@ -1752,11 +1754,11 @@
     "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202701010001&t=NN",
     "https://www.jnilbo.com/news/articleView.html?idxno=90000101673",
     "https://www.yna.co.kr/view/AKR20261231167351007?input=1195m",
-    "https://www.donga.com/news/Economy/article/all/20261231/135300094/2"
+    "https://www.donga.com/news/Economy/article/all/20261231/135300094/2",
+    "https://www.chosun.com/economy/tech_it/2027/01/01/O6DMEQA7BZABNENMXLLV7BW57M/",
+    "https://www.chosun.com/economy/tech_it/2027/01/01/B2EWXVLBO5CCFAEGLSCYA5BPIY/"
    ],
    "seen_titles": [
-    "\"의심에도편견이있었다\"…신영증권애널리스트17명의반성",
-    "[산업브리핑]삼성SDI·부영그룹·삼성물산·동부건설",
     "신약개발'웃음'약가인하'울상'…희비교차한K제약·바이오[2026결...",
     "충북도,최대성과'106조원투자유치'",
     "남기천우리투자증권대표,첨단산업금융리더꿈꾼다...전담조직신설",
@@ -3254,10 +3256,12 @@
     "속터진와중에울린\"배당입금이요\"…하닉개미표정관리",
     "상장사공시절반넘게장마감후나왔다…휴장기투자자'주의보'",
     "안양서도이어진농구영신'흥행불패'…5천500명매진열기(종합)",
-    "발목잡힌中공장장비반입,속타는K반도체"
+    "발목잡힌中공장장비반입,속타는K반도체",
+    "‘팔방미인’AI비서찾는다면빅테크로…KTX예매는‘모두의AI’만",
+    "초지능AI,‘공장일꾼’휴머노이드…새해AI는세상을어떻게바꿀..."
    ],
    "initialized": true,
-   "last_run": "2027-01-01T00:35:29.880492+09:00"
+   "last_run": "2027-01-01T00:40:33.027008+09:00"
   }
  },
  "press_names": {
