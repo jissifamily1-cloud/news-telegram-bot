@@ -926,18 +926,21 @@
     [
      "2026-12-31T09:50:29.381067+09:00",
      "제자리 코스피 9000이었는데 내가 찾아간 결국 왕년엔"
+    ],
+    [
+     "2026-12-31T09:55:23.286195+09:00",
+     "가시화 바이오 롯데 신사업 사업 성과 재편 첨단소재로"
+    ],
+    [
+     "2026-12-31T09:55:23.286195+09:00",
+     "선대 글로벌 9위 톱10 선사 LNG 케이엘엔지 진입 보유량"
+    ],
+    [
+     "2026-12-31T09:55:23.286195+09:00",
+     "6500억 데이터센터 북천안 규모 수주 대우건설"
     ]
    ],
    "seen_urls": [
-    "http://www.seouleconews.com/news/articleView.html?idxno=95952",
-    "https://www.newsquest.co.kr/news/articleView.html?idxno=307979",
-    "https://www.hani.co.kr/arti/economy/economy_general/1294294.html",
-    "https://www.eroun.net/news/articleView.html?idxno=101052",
-    "https://news.dealsitetv.com/articles/180694",
-    "http://www.smedaily.co.kr/news/articleView.html?idxno=368227",
-    "https://www.sisajournal-e.com/news/articleView.html?idxno=426093",
-    "https://www.newsis.com/view/NISX20261230_0003929067",
-    "https://biz.heraldcorp.com/article/10983996",
     "https://www.kado.net/news/articleView.html?idxno=2094657",
     "https://www.mk.co.kr/article/12245891",
     "http://www.worktoday.co.kr/news/articleView.html?idxno=94634",
@@ -2428,18 +2431,18 @@
     "https://news.einfomax.co.kr/news/articleView.html?idxno=4452054",
     "https://www.jbnews.com/news/articleView.html?idxno=1519181",
     "http://www.hellodd.com/news/articleView.html?idxno=114411",
-    "https://www.newsis.com/view/NISX20261231_0003930715"
+    "https://www.newsis.com/view/NISX20261231_0003930715",
+    "https://www.edaily.co.kr/News/Read?newsId=02158246645684096&mediaCodeNo=257",
+    "https://www.ezyeconomy.com/news/articleView.html?idxno=243418",
+    "https://biz.sbs.co.kr/article_hub/20000356048?division=NAVER",
+    "https://www.etoday.co.kr/news/view/2667254",
+    "https://news.ifm.kr/news/articleView.html?idxno=488815",
+    "https://www.news1.kr/industry/distribution/6404071",
+    "https://magazine.hankyung.com/business/article/202612312882b",
+    "https://www.theguru.co.kr/news/article.html?no=111757",
+    "https://www.fetv.co.kr/news/articleView.html?idxno=316249"
    ],
    "seen_titles": [
-    "삼성노태문144억·SK곽노정91억…전문경영인자사주보유1·2위",
-    "SK오션플랜트,해군최신예호위함전남함적기인도…울산급세번째...",
-    "1555.8원에서1314.4원까지…롤러코스터탄외환시장",
-    "민선9기첫해결산③-반도체·AI로미래열고재정개편시동…경기...",
-    "이모션글로벌,웹어워드여행서비스·모바일브랜드2관왕",
-    "美의회반도체규제법D-2…다시고개드는D램값우려",
-    "KB·신한ETF시장서약진···중소형운용사는파킹형상품으로존재감...",
-    "AI열풍에애플등美기업독주…글로벌증시서유럽기업입지축소",
-    "‘국방AX’열린다…기술기업합종연횡가속",
     "올해마지막거래일...코스피,반도체주약세에5150선등락",
     "SamsungElectronics,SKhynixfallaschipconcernsweigh",
     "SK오션플랜트,해군최신예호위함'전남함'적기인도",
@@ -3930,10 +3933,19 @@
     "[오늘의외환분석]22년만의12월31일거래",
     "대구한국가스공사,3쿼터30점역전승…신인이주영또날다",
     "[조간브리핑]9조원짜리한국형AI,그리고GPU를못살수도있는이유",
-    "\"내가왕년엔9000이었는데\"…결국제자리찾아간코스피"
+    "\"내가왕년엔9000이었는데\"…결국제자리찾아간코스피",
+    "공정위,네이버·두나무기업결합불허…20조빅딜좌초",
+    "SK하이닉스,청소년AI교육거점5곳운영…연인원8785명참여",
+    "대신증권\"반도체실적·미중갈등,연초코스피좌우\"",
+    "SK하이닉스,지역청소년AI교육지원…행복AI스터디랩8785명참여",
+    "SK하이닉스'행복AI스터디랩'여주5호점,행안부장관상수상",
+    "롯데,AI커머스·바이오·첨단소재신사업성과본격화",
+    "롯데,AI·바이오·첨단소재로신사업재편…사업성과가시화",
+    "케이엘엔지,글로벌'톱10'LNG선사진입…선대보유량9위",
+    "대우건설,6500억규모북천안AI데이터센터수주"
    ],
    "initialized": true,
-   "last_run": "2026-12-31T09:50:29.381067+09:00"
+   "last_run": "2026-12-31T09:55:23.286195+09:00"
   }
  },
  "press_names": {
