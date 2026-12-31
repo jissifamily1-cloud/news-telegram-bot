@@ -210,11 +210,17 @@
     [
      "2027-01-01T05:05:20.332515+09:00",
      "위기 대전환으로 민생 2027년 지역 회복과 넘어"
+    ],
+    [
+     "2027-01-01T05:10:25.065062+09:00",
+     "배당 안갯속 나침반은 넥스트 새해도 증시"
+    ],
+    [
+     "2027-01-01T05:10:25.065062+09:00",
+     "참여 8785명 SK하이닉스 행복AI스터디랩"
     ]
    ],
    "seen_urls": [
-    "https://www.hani.co.kr/arti/economy/finance/1294370.html",
-    "http://www.econonews.co.kr/news/articleView.html?idxno=449501",
     "https://www.etnews.com/20261230000426",
     "https://www.dt.co.kr/article/12103259",
     "https://news.tvchosun.com/site/data/html_dir/2026/12/30/2026123090211.html",
@@ -1712,11 +1718,11 @@
     "https://www.newsis.com/view/NISX20261231_0003931684",
     "https://www.newsis.com/view/NISX20261229_0003927938",
     "https://www.jnilbo.com/news/articleView.html?idxno=90000101105",
-    "http://www.inews24.com/view/9994012"
+    "http://www.inews24.com/view/9994012",
+    "https://www.seoul.co.kr/news/economy/securities/2027/01/01/20270101029003?wlog_tag3=naver",
+    "https://www.seoul.co.kr/news/economy/industry/2027/01/01/20270101023007?wlog_tag3=naver"
    ],
    "seen_titles": [
-    "‘다사다난’코스피,올해마지막종가5177…‘일장춘몽’뒤씁쓸한...",
-    "추미애지사\"철도망계획반영큰성과…도민삶에직접적인변화만들...",
     "롤러코스터탄올해코스피…고점대비급락에도연간상승률G201위",
     "네이버파이낸셜·두나무독과점…공정위,합병불승인",
     "공정위,네이버-두나무결합불허…\"조건달아도경쟁제한못막아\"",
@@ -3214,10 +3220,12 @@
     "4대그룹총수새해화두는'AI전환·신사업가속'…미래주도권총력전",
     "2027년재계빛낼'양띠경영인'…장인화·신동빈·류재철등활약기대",
     "[사설]2027년,위기넘어민생회복과지역대전환으로",
-    "새해美반도체세액공제종료⋯EU냉매·배터리규제강화"
+    "새해美반도체세액공제종료⋯EU냉매·배터리규제강화",
+    "새해도안갯속증시…나침반은‘넥스트AI·배당’",
+    "SK하이닉스‘행복AI스터디랩’8785명참여"
    ],
    "initialized": true,
-   "last_run": "2027-01-01T05:05:20.332515+09:00"
+   "last_run": "2027-01-01T05:10:25.065062+09:00"
   }
  },
  "press_names": {
