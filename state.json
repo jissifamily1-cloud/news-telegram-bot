@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-31T19:15:46.259949+09:00",
-     "위상 이어 정치 통합LCC 껑충 홈런 전재수 연타석"
-    ],
-    [
      "2026-12-31T19:25:25.969301+09:00",
      "전력기기 경쟁 전선업계 산업 호황에 증설 데이"
     ],
@@ -254,10 +250,13 @@
     [
      "2027-01-01T00:55:41.423139+09:00",
      "국채금리 유가 나스닥 급등에 뉴욕증시 확대 낙폭"
+    ],
+    [
+     "2027-01-01T01:20:29.671870+09:00",
+     "시대 고금리 은행 버는 바뀐다"
     ]
    ],
    "seen_urls": [
-    "https://www.ccdailynews.com/news/articleView.html?idxno=2459240",
     "https://www.mt.co.kr/policy/2026/12/30/2026123016253680139",
     "https://www.hankyung.com/article/202612301112r",
     "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612300141&t=NN",
@@ -1756,10 +1755,10 @@
     "http://www.paxetv.com/news/articleView.html?idxno=290722",
     "https://www.kmib.co.kr/article/20261231501663",
     "https://www.newsian.co.kr/news/articleView.html?idxno=104268",
-    "https://www.joongang.co.kr/article/25492595"
+    "https://www.joongang.co.kr/article/25492595",
+    "http://www.ftoday.co.kr/news/articleView.html?idxno=372754"
    ],
    "seen_titles": [
-    "2026년충청권10대뉴스",
     "추미애\"철도망계획안29개노선반영…도민삶변화만들자\"",
     "미래먹거리찾아뭉쳤는데…두나무투자한금융사'당혹'",
     "SK오션플랜트,한국해군최신예호위함‘전남함’적기인도",
@@ -3258,10 +3257,11 @@
     "이상일용인특례시장,2027년신년사…\"용인대도약에속도내겠다\"",
     "커지는재생플라스틱시장…불황에투자접는K-석화",
     "뉴욕증시,유가·국채금리급등에낙폭확대…나스닥1.09%↓",
-    "“SK하이닉스용인공사장에서5개월일하고3000만원받아”"
+    "“SK하이닉스용인공사장에서5개월일하고3000만원받아”",
+    "[2027금융전망①下]고금리시대,은행돈버는공식바뀐다"
    ],
    "initialized": true,
-   "last_run": "2027-01-01T01:15:46.216993+09:00"
+   "last_run": "2027-01-01T01:20:29.671870+09:00"
   }
  },
  "press_names": {
