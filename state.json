@@ -218,10 +218,13 @@
     [
      "2027-01-01T05:15:26.568474+09:00",
      "조정 메모리 투자노트 가격 수익성 시험대 호황 이어지지만"
+    ],
+    [
+     "2027-01-01T05:40:26.552946+09:00",
+     "반도체 내다본다 경제 날개 성장 새해 달고 한국"
     ]
    ],
    "seen_urls": [
-    "https://www.dt.co.kr/article/12103259",
     "https://news.tvchosun.com/site/data/html_dir/2026/12/30/2026123090211.html",
     "https://www.insightkorea.co.kr/news/articleView.html?idxno=262533",
     "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726372",
@@ -1720,10 +1723,10 @@
     "http://www.inews24.com/view/9994012",
     "https://www.seoul.co.kr/news/economy/securities/2027/01/01/20270101029003?wlog_tag3=naver",
     "https://www.seoul.co.kr/news/economy/industry/2027/01/01/20270101023007?wlog_tag3=naver",
-    "https://www.ekn.kr/web/view.php?key=20261223027576748"
+    "https://www.ekn.kr/web/view.php?key=20261223027576748",
+    "https://www.yna.co.kr/view/AKR20261231145500002?input=1195m"
    ],
    "seen_titles": [
-    "네이버파이낸셜·두나무독과점…공정위,합병불승인",
     "공정위,네이버-두나무결합불허…\"조건달아도경쟁제한못막아\"",
     "최영재삼성물산대표,호남·경남에'첫깃발'…지방에도'래미안바람...",
     "[데일리픽]2026년알트코인투자성적표…석탄화력퇴출에ESS역할확대",
@@ -3222,10 +3225,11 @@
     "새해美반도체세액공제종료⋯EU냉매·배터리규제강화",
     "새해도안갯속증시…나침반은‘넥스트AI·배당’",
     "SK하이닉스‘행복AI스터디랩’8785명참여",
-    "메모리호황이어지지만…가격조정發수익성시험대[2027투자노트-①..."
+    "메모리호황이어지지만…가격조정發수익성시험대[2027투자노트-①...",
+    "새해한국경제,반도체날개달고4%성장내다본다"
    ],
    "initialized": true,
-   "last_run": "2027-01-01T05:35:23.839588+09:00"
+   "last_run": "2027-01-01T05:40:26.552946+09:00"
   }
  },
  "press_names": {
