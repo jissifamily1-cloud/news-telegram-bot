@@ -605,7 +605,6 @@
     ]
    ],
    "seen_urls": [
-    "https://www.newsworks.co.kr/news/articleView.html?idxno=908642",
     "https://www.financialpost.co.kr/news/articleView.html?idxno=309587",
     "http://www.ftoday.co.kr/news/articleView.html?idxno=373214",
     "https://www.newsis.com/view/NISX20261230_0003929568",
@@ -2104,10 +2103,10 @@
     "http://www.breaknews.com/1266112",
     "https://www.energy-news.co.kr/news/articleView.html?idxno=231109",
     "https://www.hankyung.com/article/202612313294g",
-    "http://www.hansbiz.co.kr/news/articleView.html?idxno=900284"
+    "http://www.hansbiz.co.kr/news/articleView.html?idxno=900284",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918784&plink=ORI&cooper=NAVER"
    ],
    "seen_titles": [
-    "[전남광주소식]강진군'드림스타트크리스마스놀이터'운영·순천시...",
     "[현장]5G다음은AI네트워크,통신사들이판을바꾼다",
     "굴곡진한해보낸코스피…5000선지키며마침표",
     "K리그1제주,중앙수비수김재우와재계약체결",
@@ -3606,10 +3605,11 @@
     "삼성전자연구원,마지막출근날반도체공장도면베껴전송",
     "LNG공급망재편본격화…도입전략바뀐다",
     "\"AI비서,시켜보니편하긴한데…아직은'사람손'필요\"[AI비서실력고...",
-    "[마켓H]24조원EWY의변심…한국반도체주수급흔드나"
+    "[마켓H]24조원EWY의변심…한국반도체주수급흔드나",
+    "울산,호주대표팀출신포포비치감독선임…K리그1외국인사령탑4명"
    ],
    "initialized": true,
-   "last_run": "2026-12-31T20:20:43.148790+09:00"
+   "last_run": "2026-12-31T20:25:25.300654+09:00"
   }
  },
  "press_names": {
