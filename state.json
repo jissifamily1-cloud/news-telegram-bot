@@ -274,13 +274,21 @@
     [
      "2027-01-01T06:30:33.528575+09:00",
      "롯데에너지머티리얼즈 오름 전고체배터리주 대주전자재료 일제"
+    ],
+    [
+     "2027-01-01T06:35:20.386655+09:00",
+     "뉴욕증시 휘말리며 반도체 급락 앤트로픽 기술주 소송 가까이"
+    ],
+    [
+     "2027-01-01T06:35:20.386655+09:00",
+     "지하 기업들 5m 사다리까지 협력사 맨홀부터 챙기는 안전"
+    ],
+    [
+     "2027-01-01T06:35:20.386655+09:00",
+     "독자 LG 기술개방 참전한 SKT 네이버 역설 해법은"
     ]
    ],
    "seen_urls": [
-    "https://www.mt.co.kr/stock/2026/12/30/2026123017073134058",
-    "https://m.sports.naver.com/basketball/article/065/0000307091",
-    "https://www.etnews.com/20261230000441",
-    "https://www.sedaily.com/article/20132775",
     "https://it.chosun.com/news/articleView.html?idxno=3000000004502",
     "https://www.ziksir.com/news/articleView.html?idxno=159121",
     "https://www.straightnews.co.kr/news/articleView.html?idxno=318882",
@@ -1776,13 +1784,13 @@
     "https://www.yna.co.kr/view/AKR20261231148800007?input=1195m",
     "https://www.financialpost.co.kr/news/articleView.html?idxno=309952",
     "http://www.yonhapnewstv.co.kr/news/MYH202701010628228VA",
-    "https://www.cbci.co.kr/news/articleView.html?idxno=640523"
+    "https://www.cbci.co.kr/news/articleView.html?idxno=640523",
+    "https://m.sports.naver.com/basketball/article/065/0000307167",
+    "http://www.beyondpost.co.kr/view.php?ud=20270101062510222aaae0046f_30",
+    "https://www.segye.com/newsView/20270101501199?OutUrl=naver",
+    "https://www.financialpost.co.kr/news/articleView.html?idxno=309950"
    ],
    "seen_titles": [
-    "4214.17→9114.55→5177.80…역대급'롤러코스터'탄K-증시",
-    "[D리그]'4명10+득점'SK,공-수조화앞세워DB상대로승리",
-    "SK하이닉스,ASML서9.3조규모DUV노광장비도입…올해만21조베팅",
-    "‘G20상승률1위’코스피…반년새3211조증발",
     "SK하이닉스,9.3조규모ASMLDUV노광장비도입",
     "SK하이닉스,메모리생산핵심장비확보에9조3000억원투입",
     "주식대신ETF샀더니…올해개미가놓친수익률1위는?",
@@ -3278,10 +3286,14 @@
     "◇오늘의경기(1일)",
     "[분석]반도체세수급증이바꾼지방재정지도…불교부지자체7곳시대",
     "\"신사업중심핀셋쇄신\"2026년재계키워드",
-    "대주전자재료·롯데에너지머티리얼즈4~5%대오름…전고체배터리주일제..."
+    "대주전자재료·롯데에너지머티리얼즈4~5%대오름…전고체배터리주일제...",
+    "[기록]4분14초만에실화냐?삼성맥컬러,역대외국선수최단시간5...",
+    "앤트로픽,소송휘말리며6%가까이급락...뉴욕증시,반도체기술주약...",
+    "지하2.5m맨홀부터사다리까지…협력사안전챙기는기업들",
+    "LG·SKT·네이버참전한독자AI…'기술개방역설'풀해법은"
    ],
    "initialized": true,
-   "last_run": "2027-01-01T06:30:33.528575+09:00"
+   "last_run": "2027-01-01T06:35:20.386655+09:00"
   }
  },
  "press_names": {
