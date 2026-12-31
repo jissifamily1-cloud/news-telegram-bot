@@ -181,7 +181,6 @@
     ]
    ],
    "seen_urls": [
-    "https://www.hankookilbo.com/news/article/A2026123010580003773?did=NA",
     "https://www.etnews.com/20261230000306",
     "https://www.seoulfn.com/news/articleView.html?idxno=647307",
     "https://www.goodkyung.com/news/articleView.html?idxno=294989",
@@ -1680,10 +1679,10 @@
     "https://www.newsverse.kr/news/articleView.html?idxno=12433",
     "https://www.news1.kr/entertain/celebrity-topic/6404317",
     "https://www.getnews.co.kr/news/articleView.html?idxno=892568",
-    "https://www.g-enews.com/view.php?ud=2026123121152331532bd56fbc3c_1"
+    "https://www.g-enews.com/view.php?ud=2026123121152331532bd56fbc3c_1",
+    "http://www.bizwnews.com/news/articleView.html?idxno=157215"
    ],
    "seen_titles": [
-    "SK오션플랜트,최신예호위함‘전남함’해군에인도",
     "삼성·SK中반도체공장美장비허가31일만료…'연말막판승인'재...",
     "코스피,2026년마지막거래1.16%하락···5170선마감",
     "코스피,올해마지막거래일1.16%하락…5170선서장마감",
@@ -3182,10 +3181,11 @@
     "[오늘의경제뉴스]새해코스피7,500이냐4,000이냐…반등좌우3대변수",
     "비트코인3배수익낸서동주…미국선부동산,한국선주식투자로'폭...",
     "[피지컬AI,증명의시간]①CJ물류센터에서만난휴머노이드",
-    "[전망2027·배터리지형도③]LG엔솔·삼성SDI·SK온ESS반등,중국보다..."
+    "[전망2027·배터리지형도③]LG엔솔·삼성SDI·SK온ESS반등,중국보다...",
+    "[신년사]이상일용인특례시장,세계반도체중심도시향해'용인대도..."
    ],
    "initialized": true,
-   "last_run": "2027-01-01T04:10:28.572847+09:00"
+   "last_run": "2027-01-01T04:15:28.290204+09:00"
   }
  },
  "press_names": {
