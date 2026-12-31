@@ -4,14 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2027-01-01T02:05:27.092643+09:00",
-     "바이오디젤 항공유 활용 특례 원료 폐식용유"
-    ],
-    [
-     "2027-01-01T02:05:27.092643+09:00",
-     "노광장비 웨이퍼 20만장 감당 확보할 SK하이닉스가"
-    ],
-    [
      "2027-01-01T02:20:31.622414+09:00",
      "성수석 동심개신 2027년 이천시장 선언 반도체"
     ],
@@ -446,11 +438,13 @@
     [
      "2027-01-01T08:05:20.774254+09:00",
      "사업거점으로 생산기지 해외사업 글로벌 바꾼다 넘어 한국 기업 전략"
+    ],
+    [
+     "2027-01-01T08:10:24.018557+09:00",
+     "투자로 시대 성장 두산 적기 기반 박정원 공고히 회장"
     ]
    ],
    "seen_urls": [
-    "https://www.dynews.co.kr/news/articleView.html?idxno=880510",
-    "https://www.mk.co.kr/article/12246309",
     "https://www.news1.kr/finance/general-stock/6403601",
     "https://news.tf.co.kr/read/economy/2407350.htm",
     "https://www.hankookilbo.com/news/article/A2026123016390002630?did=NA",
@@ -1948,11 +1942,11 @@
     "https://www.edaily.co.kr/News/Read?newsId=01902406648593456&mediaCodeNo=257",
     "https://biz.heraldcorp.com/article/10985815",
     "http://www.fieldnews.kr/news/articleView.html?idxno=34386",
-    "https://www.press9.kr/news/articleView.html?idxno=91186"
+    "https://www.press9.kr/news/articleView.html?idxno=91186",
+    "https://www.getnews.co.kr/news/articleView.html?idxno=892567",
+    "https://www.dailian.co.kr/news/view/1734708/?sc=Naver"
    ],
    "seen_titles": [
-    "\"좋은선수보다좋은사람으로\"…아이들꿈키워주는청주한농구교실",
-    "디지털금융미래전략좌초…韓핀테크산업'외딴섬'될우려",
     "올해ETF'국장'이이겼다…국내주식형12.5%vs해외-4.9%",
     "['26증시결산]코스피23%올랐지만…소형주·코스닥은뒷걸음",
     "미·중따라잡을프론티어AI모델개발에9조원...\"이르면내년말첫...",
@@ -3450,10 +3444,12 @@
     "서울도아닌데‘20억클럽’가입한광명이단지[랜선임장]",
     "380조도놀라운데…매분기‘새역사’삼성전자,올해‘영업익500조...",
     "[메자닌워치]장현국,빌린계약금으로'원'최대주주…5월까지134억마...",
-    "생산기지넘어글로벌사업거점으로…한국기업,해외사업전략바꾼다"
+    "생산기지넘어글로벌사업거점으로…한국기업,해외사업전략바꾼다",
+    "[신년특집]반도체·자동차그다음은로봇...삼성·현대차의미래승부...",
+    "박정원두산회장\"적기투자로AI시대성장기반공고히\"[신년사]"
    ],
    "initialized": true,
-   "last_run": "2027-01-01T08:05:20.774254+09:00"
+   "last_run": "2027-01-01T08:10:24.018557+09:00"
   }
  },
  "press_names": {
