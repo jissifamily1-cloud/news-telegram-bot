@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2026-12-31T23:55:23.575863+09:00",
-     "문턱 영업익 통신망은 5조 내보내고 사람 뒷전"
-    ],
-    [
      "2027-01-01T00:05:26.530643+09:00",
      "정만기 한국산업연합포럼 회장"
     ],
@@ -226,12 +222,21 @@
     [
      "2027-01-01T05:55:19.647902+09:00",
      "5870만유로 철회 CATL 공장 배터리 헝가리 2년 매출 데브레첸 협력사"
+    ],
+    [
+     "2027-01-01T06:00:44.515699+09:00",
+     "변동성 뚫는 자본의 재편 위기 파고 고금리"
+    ],
+    [
+     "2027-01-01T06:00:44.515699+09:00",
+     "확대 순익 수익성 격차 역대급 넘어"
+    ],
+    [
+     "2027-01-01T06:00:44.515699+09:00",
+     "키트루다SC 케이캡 제약바이오 결정의 7월 4월 1월 HLB"
     ]
    ],
    "seen_urls": [
-    "https://www.insightkorea.co.kr/news/articleView.html?idxno=262533",
-    "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726372",
-    "https://www.slist.kr/news/articleView.html?idxno=793679",
     "https://www.financialpost.co.kr/news/articleView.html?idxno=309617",
     "https://www.businessplus.kr/news/articleView.html?idxno=122357",
     "https://idsn.co.kr/news/view/1065600542425943",
@@ -1728,12 +1733,12 @@
     "https://www.seoul.co.kr/news/economy/industry/2027/01/01/20270101023007?wlog_tag3=naver",
     "https://www.ekn.kr/web/view.php?key=20261223027576748",
     "https://www.yna.co.kr/view/AKR20261231145500002?input=1195m",
-    "https://www.the-today.com/news/articleView.html?idxno=96017"
+    "https://www.the-today.com/news/articleView.html?idxno=96017",
+    "https://www.financialpost.co.kr/news/articleView.html?idxno=309797",
+    "https://www.ebn.co.kr/news/articleView.html?idxno=1735542",
+    "https://www.medipana.com/news/articleView.html?idxno=424924"
    ],
    "seen_titles": [
-    "최영재삼성물산대표,호남·경남에'첫깃발'…지방에도'래미안바람...",
-    "[데일리픽]2026년알트코인투자성적표…석탄화력퇴출에ESS역할확대",
-    "SK하이닉스,ASML서9조3135억원규모DUV노광장비도입",
     "[2026증시종합]'40%반락'롤러코스터...'금리'가내년우울감원흉",
     "코스피시총760조늘었는데…삼성전자·SK하이닉스가84%차지",
     "K2Safety,건설현장근로자대상겨울철한랭질환예방캠페인실시",
@@ -3230,10 +3235,13 @@
     "SK하이닉스‘행복AI스터디랩’8785명참여",
     "메모리호황이어지지만…가격조정發수익성시험대[2027투자노트-①...",
     "새해한국경제,반도체날개달고4%성장내다본다",
-    "CATL데브레첸협력사,5870만유로공장철회…헝가리배터리매출2년..."
+    "CATL데브레첸협력사,5870만유로공장철회…헝가리배터리매출2년...",
+    "[2027신년기획](3)고금리·변동성파고뚫는'자본의재편'…위기속...",
+    "[2027은행권성장공식①]역대급순익넘어…수익성격차확대",
+    "1월케이캡·4월HLB·7월키트루다SC…K-제약바이오'결정의해'"
    ],
    "initialized": true,
-   "last_run": "2027-01-01T05:55:19.647902+09:00"
+   "last_run": "2027-01-01T06:00:44.515699+09:00"
   }
  },
  "press_names": {
