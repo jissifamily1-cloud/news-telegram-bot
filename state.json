@@ -382,11 +382,17 @@
     [
      "2027-01-01T07:05:19.906301+09:00",
      "부채비율 넘어 관리 미래 충격 숙제 8만 투자"
+    ],
+    [
+     "2027-01-01T07:10:25.331191+09:00",
+     "고성군수 도시 고성인으로서 자부심 느끼는 하학열 만들겠다"
+    ],
+    [
+     "2027-01-01T07:10:25.331191+09:00",
+     "사라지나 멤버십 새해 VIP 통신사 재산정"
     ]
    ],
    "seen_urls": [
-    "https://www.mk.co.kr/article/12246301",
-    "https://news.mtn.co.kr/article/2026123015473512997",
     "https://www.news1.kr/finance/general-stock/6403589",
     "https://www.youthdaily.co.kr/news/article.html?no=231833",
     "https://biz.newdaily.co.kr/site/data/html/2026/12/30/2026123050361.html",
@@ -1884,11 +1890,11 @@
     "https://weekly.hankooki.com/news/articleView.html?idxno=7201326",
     "https://www.jnilbo.com/news/articleView.html?idxno=90000101900",
     "http://www.popcornnews.net/news/articleView.html?idxno=146073",
-    "https://www.news1.kr/industry/general-industry/6404617"
+    "https://www.news1.kr/industry/general-industry/6404617",
+    "https://www.news1.kr/local/busan-gyeongnam/6403231",
+    "https://it.chosun.com/news/articleView.html?idxno=3000000004561"
    ],
    "seen_titles": [
-    "\"그런이익낼줄\"\"그게고점이었네\"…신영증권,5년째연말반성문냈...",
-    "네이버-두나무기업결합불허…1위사업자'대오'깨져",
     "가장높은곳오른'韓증시'…5177로마감'힘겨운한해'",
     "사상첫'9천피'밟았던코스피…5,177마감\"아듀2026\"",
     "SK하이닉스,ASML서9.3조DUV장비확보…메모리증설채비",
@@ -3386,10 +3392,12 @@
     "[김대준의증시산책]격동의한해뒤로…연초주목할3대이벤트",
     "제계신년계획〉광주상의\"반도체는속도…군공항이전서둘러\"",
     "AI로넓힌사업영토…통신3사,2027년성장방정식뚜렷",
-    "[IMF30년]②부채비율8만%의충격…'빚관리'넘어'미래투자'숙제"
+    "[IMF30년]②부채비율8만%의충격…'빚관리'넘어'미래투자'숙제",
+    "하학열고성군수\"고성인으로서자부심느끼는도시만들겠다\"",
+    "새해통신사멤버십재산정…VIP사라지나"
    ],
    "initialized": true,
-   "last_run": "2027-01-01T07:05:19.906301+09:00"
+   "last_run": "2027-01-01T07:10:25.331191+09:00"
   }
  },
  "press_names": {
