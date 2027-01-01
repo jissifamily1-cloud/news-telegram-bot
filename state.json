@@ -4,18 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2027-01-01T09:10:27.031496+09:00",
-     "SK그룹 신년사서 주문 회장 플라이휠 가속 2027년 최태원"
-    ],
-    [
-     "2027-01-01T09:10:27.031496+09:00",
-     "서동주 부동산 손실률 꿀빨아 실패담 하면 들어보니 반대로 주식"
-    ],
-    [
-     "2027-01-01T09:10:27.031496+09:00",
-     "평택 보통교부세 받는다 용인 호황에 이천 반도체"
-    ],
-    [
      "2027-01-01T09:15:37.153546+09:00",
      "노광장비 21조 3조 추가투입 베팅 SK하이닉스"
     ],
@@ -394,14 +382,17 @@
     [
      "2027-01-01T15:10:25.932946+09:00",
      "구상 에너지 서비스까지 반도체부터 최태원의 선순환"
+    ],
+    [
+     "2027-01-01T15:15:25.209642+09:00",
+     "반도체 0원 특수 인데 용인 보통교부세 평택 이천"
+    ],
+    [
+     "2027-01-01T15:15:25.209642+09:00",
+     "전기화가 최태원 회장 활로 돌려야 플라이휠"
     ]
    ],
    "seen_urls": [
-    "https://www.topstarnews.net/news/articleView.html?idxno=16314635",
-    "https://www.yna.co.kr/view/AKR20261231009351072?input=1195m",
-    "https://www.geconomy.co.kr/news/article.html?no=327276",
-    "https://www.financialpost.co.kr/news/articleView.html?idxno=309682",
-    "https://www.polinews.co.kr/news/articleView.html?idxno=751929",
     "http://www.newsdream.kr/news/articleView.html?idxno=125403",
     "https://www.ytn.co.kr/_ln/0102_202612310727382422",
     "https://www.m-economynews.com/news/article.html?no=74979",
@@ -1896,14 +1887,14 @@
     "https://www.seoul.co.kr/news/economy/industry/2027/01/01/20270101500123?wlog_tag3=naver",
     "https://www.busan.com/view/busan/view.php?code=2027010114564028943",
     "http://www.newsprime.co.kr/news/article.html?no=761507",
-    "http://www.newsprime.co.kr/news/article.html?no=761506"
+    "http://www.newsprime.co.kr/news/article.html?no=761506",
+    "https://www.ajunews.com/view/20270101150814232",
+    "https://www.mediafine.co.kr/news/articleView.html?idxno=97834",
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519856",
+    "https://www.newsis.com/view/NISX20270101_0003932333",
+    "https://www.cbci.co.kr/news/articleView.html?idxno=640605"
    ],
    "seen_titles": [
-    "미국증시,연준추가금리인상예고에3일째하락…서학개미반도체부...",
-    "뉴욕증시사흘연속하락…다우1%↓,5만선밑으로(종합)",
-    "[2026년결산]지이코노미가뽑은국내10대뉴스…수출1조달러시대,...",
-    "[김규태의시선]호남클러스터마지막퍼즐,미워싱턴에달려있다",
-    "[2026제약·바이오10대뉴스]국산비만약·CAR-T첫허가,미국공장...",
     "[새해다시뛰는중공업]공장더짓고,줄이고…'투자·구조조정ing'",
     "[스타트경제]'9천'찍고반토막...롤러코스터탄코스피,2027년전망도...",
     "뉴욕증시,매파적연준·AI투자우려에사흘째하락...다우5만선붕괴",
@@ -3398,10 +3389,15 @@
     "정재헌“SKT,고객이체감할때까지새롭게바꿀것”",
     "12월반도체수출사상첫700억달러돌파",
     "AI수요겨냥한두산…박정원회장이주문한투자원칙",
-    "반도체부터에너지·서비스까지…최태원의AI선순환구상"
+    "반도체부터에너지·서비스까지…최태원의AI선순환구상",
+    "[신년사]최태원SK회장\"'상득익창'지혜로AI시대더큰성장이끌자...",
+    "이관희-유시은'솔로지옥'첫부부탄생-연내결혼",
+    "[신년사]최태원SK그룹회장\"상득익창정신으로AI시대더큰성장이...",
+    "'반도체특수'인데…이천·용인·평택,보통교부세'0원'",
+    "최태원SK회장\"AI플라이휠돌려야…전기화가새활로\""
    ],
    "initialized": true,
-   "last_run": "2027-01-01T15:10:25.932946+09:00"
+   "last_run": "2027-01-01T15:15:25.209642+09:00"
   }
  },
  "press_names": {
