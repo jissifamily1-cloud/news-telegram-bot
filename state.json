@@ -310,11 +310,13 @@
     [
      "2027-01-02T08:35:08.858471+09:00",
      "종가보다 SK하이닉스 정규장 할인"
+    ],
+    [
+     "2027-01-02T08:50:23.840932+09:00",
+     "메모리 시대 곽노정 달렸 변화 속도에 주도권 SK하이닉스"
     ]
    ],
    "seen_urls": [
-    "https://www.newspim.com/news/view/20261231000374",
-    "https://www.bntnews.co.kr/article/view/bnt202612310168",
     "http://www.issuenbiz.com/news/articleView.html?idxno=83222",
     "https://kormedi.com/?p=2934366",
     "https://www.munhwa.com/article/11642584",
@@ -1812,11 +1814,11 @@
     "http://www.srtimes.kr/news/articleView.html?idxno=221790",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519898",
     "https://www.tokenpost.kr/news/insights/463777",
-    "https://www.imaeil.com/page/view/2027010208364863338"
+    "https://www.imaeil.com/page/view/2027010208364863338",
+    "https://www.globale.co.kr/news/articleView.html?idxno=42586",
+    "https://www.newspim.com/news/view/20270102000011"
    ],
    "seen_titles": [
-    "美장비허가오늘만료…삼성·SK하이닉스中공장,D램·낸드셈법갈려",
-    "나는솔로35기출연자직업·나이소개",
     "[2027신년기획]최저임금1만700원·주택21만8000호…새해달라지는것...",
     "커피믹스시대연김재명명예회장104세별세⋯개발동료도101세장수",
     "[단독]미국서배운야구,한국서터뜨린92홈런…마이너유턴파김동엽...",
@@ -3314,10 +3316,12 @@
     "[주간브리핑]정부,2차공공기관이전대상140곳고시…물가3년만에...",
     "반도체수출이끌고온라인소비가받친다…삼성전자·SK하이닉스눈여...",
     "[온체인주식선물]SK하이닉스,정규장종가보다4.67%할인",
-    "'탄핵철회vs헌재승복'AI에물은김민석…주진우\"논리없는민주당..."
+    "'탄핵철회vs헌재승복'AI에물은김민석…주진우\"논리없는민주당...",
+    "곽노정SK하이닉스사장\"AI시대변곡점···거안사위·초심불망으로...",
+    "[신년사]SK하이닉스곽노정\"AI시대메모리주도권,변화속도에달렸..."
    ],
    "initialized": true,
-   "last_run": "2027-01-02T08:45:26.106219+09:00"
+   "last_run": "2027-01-02T08:50:23.840932+09:00"
   }
  },
  "press_names": {
