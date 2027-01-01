@@ -222,11 +222,13 @@
     [
      "2027-01-01T21:15:25.711275+09:00",
      "프로선수의 일침 감독의 완패 전희철 자세가 아니다"
+    ],
+    [
+     "2027-01-01T21:30:33.950102+09:00",
+     "후끈 만원 관중 열기 새해맞이 코트에서"
     ]
    ],
    "seen_urls": [
-    "https://www.news1.kr/finance/market-exr/6403984",
-    "https://news.einfomax.co.kr/news/articleView.html?idxno=4452049",
     "https://www.thefairnews.co.kr/news/articleView.html?idxno=99462",
     "https://www.inthenews.co.kr/news/article.html?no=96599",
     "https://www.junggi.co.kr/news/articleView.html?idxno=39115",
@@ -1724,11 +1726,11 @@
     "http://www.breaknews.com/1266362",
     "https://m.skyedaily.com/news_view.html?ID=317107",
     "https://basketkorea.com/news/newsview.php?ncode=1065615090741146",
-    "https://www.stnsports.co.kr/news/articleView.html?idxno=327158"
+    "https://www.stnsports.co.kr/news/articleView.html?idxno=327158",
+    "https://www.webeconomy.co.kr/news/articleView.html?idxno=2436487",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919730&plink=ORI&cooper=NAVER"
    ],
    "seen_titles": [
-    "\"내년AI추론수요급증,수익본격화\"…반도체악재선반영·'수급개...",
-    "[외환]위험회피속DXY한때107돌파…1,330원중반대거래",
     "좋은회사의기준이달라졌다…직장인3년연속최고복지는'식사·식대...",
     "SK하이닉스,‘행복AI스터디랩’으로5년간AI인재8785명배출",
     "네이버·두나무기업결합금지…남은건'재협의'한줄",
@@ -3226,10 +3228,12 @@
     "용인특례시,용인반도체산단물길열다",
     "\"1월수익률이상반기증시주도…SK하닉·삼성전자·대한항공주목\"",
     "‘완패’SK전희철감독의일침“프로선수의자세가아니다”",
-    "'21점차뒤집었다!'DB,알바노36점폭발...LG에93-89로대연전극"
+    "'21점차뒤집었다!'DB,알바노36점폭발...LG에93-89로대연전극",
+    "[신년사]김성수SK브로드밴드사장,창립30주년맞아AI기반사업구...",
+    "코트에서새해맞이…만원관중'열기후끈'"
    ],
    "initialized": true,
-   "last_run": "2027-01-01T21:25:20.558978+09:00"
+   "last_run": "2027-01-01T21:30:33.950102+09:00"
   }
  },
  "press_names": {
