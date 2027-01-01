@@ -4,14 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2027-01-01T10:45:25.900238+09:00",
-     "세종 대표변호사 2027년 오종한 신년사 법무법인"
-    ],
-    [
-     "2027-01-01T10:45:25.900238+09:00",
-     "제미나이에 탄핵소추철회와 어느쪽 헌재심판승복 김민석 질문"
-    ],
-    [
      "2027-01-01T10:50:26.738705+09:00",
      "가격 뛴다 엔비디아 HBM 독주 2배 흔들리나"
     ],
@@ -301,9 +293,6 @@
     ]
    ],
    "seen_urls": [
-    "https://www.tjb.co.kr/news05/bodo/view/id/107831",
-    "https://www.cstimes.com/news/articleView.html?idxno=733956",
-    "https://www.pressian.com/pages/articles/2026123014412531219",
     "http://www.issuenbiz.com/news/articleView.html?idxno=83211",
     "http://www.choicenews.co.kr/news/articleView.html?idxno=174486",
     "https://www.news1.kr/industry/general-industry/6403892",
@@ -1800,12 +1789,12 @@
     "https://www.jejusori.net/news/articleView.html?idxno=509841",
     "https://daily.hankooki.com/news/articleView.html?idxno=1440869",
     "https://www.mk.co.kr/article/12247759",
-    "https://www.hankyung.com/article/202701015116i"
+    "https://www.hankyung.com/article/202701015116i",
+    "https://www.industrynews.co.kr/news/articleView.html?idxno=92641",
+    "https://www.kgnews.co.kr/news/article.html?no=925883",
+    "https://news.dealsitetv.com/articles/180811"
    ],
    "seen_titles": [
-    "뉴욕증시3거래일연속하락…다우1%↓,5만선아래로",
-    "SK하이닉스,메모리수요대비9.3조원규모노광장비선확보",
-    "문재인\"좋은군주가좋은참모만든다\"",
     "뉴욕증시3일째하락...금리인상우려에AI악재까지",
     "中AMEC,반도체식각장비경쟁력확대…한국기업영향은?",
     "SK하이닉스'달라진위상'…2028년그룹심장서린빌딩입주",
@@ -3302,10 +3291,13 @@
     "제주SKFC신임대표에배정한SK에너지부문장",
     "[신년사]최태원SK회장\"AI시대,기업작동원리부터다시설계해야\"",
     "美전기차성장둔화직격탄…K배터리계약해지에'흔들'",
-    "오늘의프리미엄9콘텐츠다이제스트(1월1일)"
+    "오늘의프리미엄9콘텐츠다이제스트(1월1일)",
+    "[신년사]최태원회장,SK의AI사업확장구상…경영체계재설계주문",
+    "용인특례시,‘용인반도체클러스터’1단계공업용수공급시작",
+    "[신년사][2027]박정원두산회장“적기투자로AI성장기반강화”"
    ],
    "initialized": true,
-   "last_run": "2027-01-01T16:45:25.698541+09:00"
+   "last_run": "2027-01-01T16:50:25.583952+09:00"
   }
  },
  "press_names": {
