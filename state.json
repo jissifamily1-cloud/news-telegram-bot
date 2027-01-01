@@ -4,14 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2027-01-01T12:40:25.247268+09:00",
-     "흥행 농구영신 열기 매진 안양서도 5500명"
-    ],
-    [
-     "2027-01-01T12:45:26.350640+09:00",
-     "토큰 신규 발행 A주 42만달러 앤트로픽 오르비오소"
-    ],
-    [
      "2027-01-01T13:05:33.930940+09:00",
      "잔치라니 배당 희망퇴직 잇는데"
     ],
@@ -262,14 +254,21 @@
     [
      "2027-01-01T18:40:24.229834+09:00",
      "기록 KBL 1일 14개 SK전 리바운드 현대모비스"
+    ],
+    [
+     "2027-01-01T18:45:26.836185+09:00",
+     "새해에는 많이 감독 양동근 이기길 완승"
+    ],
+    [
+     "2027-01-01T18:45:26.836185+09:00",
+     "지난해 반도체지수 급락 4분기엔 상승"
+    ],
+    [
+     "2027-01-01T18:45:26.836185+09:00",
+     "달라진다 첫날부터 365일이 나오는 뚫고 금융 달력 새해"
     ]
    ],
    "seen_urls": [
-    "https://www.ekn.kr/web/view.php?key=20261231029589888",
-    "https://www.edaily.co.kr/News/Read?newsId=02000806645684096&mediaCodeNo=257",
-    "https://thetracker.co.kr/View.aspx?No=4380144",
-    "https://kpenews.com/View.aspx?No=4381141",
-    "https://biz.newdaily.co.kr/site/data/html/2026/12/31/2026123150033.html",
     "https://www.seoulfn.com/news/articleView.html?idxno=647360",
     "https://www.seoultimes.news/news/article.html?no=2000104219",
     "https://www.pointe.co.kr/news/articleView.html?idxno=89982",
@@ -1764,14 +1763,14 @@
     "https://www.topstarnews.net/news/articleView.html?idxno=16316089",
     "https://www.thefairnews.co.kr/news/articleView.html?idxno=99595",
     "http://www.enewstoday.co.kr/news/articleView.html?idxno=2510984",
-    "https://www.newspim.com/news/view/20270101000197"
+    "https://www.newspim.com/news/view/20270101000197",
+    "http://www.stoo.com/article.php?aid=110657560255",
+    "https://www.newspim.com/news/view/20270101000195",
+    "https://basketkorea.com/news/newsview.php?ncode=1065606057790080",
+    "https://www.kjdaily.com/article.php?aid=1798796409696875276",
+    "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262941"
    ],
    "seen_titles": [
-    "새해첫주말사장단부르는이재용…2027년화두는‘신사업·조직결속...",
-    "삼전닉스가띄우고끌어내렸다…요동친올해코스피",
-    "[2026제약·바이오결산]기술수출23조·국산신약4개…K바이오,글로...",
-    "SK하이닉스,지역청소년교육격차해소..AI교육사업5년간8785명배...",
-    "SK하이닉스,여주에청소년AI교육거점구축…5년간8785명참여",
     "SK오션플랜트,3600톤급최신예호위함'전남함'해군인도",
     "SK하이닉스'행복AI스터디랩'장관상…2년간8785명교육",
     "[오늘일본은]닛케이,사상첫6만선에서한해마감…연간상승폭역...",
@@ -3266,10 +3265,15 @@
     "이관희♥유시은,유튜브로올해결혼발표",
     "[중국증시연간결산]중학개미보유액4조9천억→2조3천억원…상하이9...",
     "용인시,반도체클러스터하루26만5000톤공업용수공급개시",
-    "[AI그래픽]1일KBL현대모비스-SK전기록,현대모비스리바운드14개우..."
+    "[AI그래픽]1일KBL현대모비스-SK전기록,현대모비스리바운드14개우...",
+    "프림27점+베즐리·이우석더블더블…최하위현대모비스,SK25점차완파",
+    "[AI상보]'프림·베즐리51점합작'현대모비스,SK98-73완파…25점차...",
+    "[승리뷰]‘완승’양동근감독“새해에는더많이이기길”",
+    "美반도체지수지난해31.9%상승…4분기엔26%급락",
+    "새해첫날부터달력뚫고나오는AI···韓금융365일이달라진다"
    ],
    "initialized": true,
-   "last_run": "2027-01-01T18:40:24.229834+09:00"
+   "last_run": "2027-01-01T18:45:26.836185+09:00"
   }
  },
  "press_names": {
