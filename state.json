@@ -609,10 +609,6 @@
     ]
    ],
    "seen_urls": [
-    "https://www.businessplus.kr/news/articleView.html?idxno=122372",
-    "http://www.osen.co.kr/article/G1112930322",
-    "https://www.news1.kr/industry/general-industry/6403259",
-    "https://www.businessplus.kr/news/articleView.html?idxno=122373",
     "https://www.shinailbo.co.kr/news/articleView.html?idxno=5098234",
     "https://view.asiae.co.kr/article/2026122309475080837",
     "https://it.chosun.com/news/articleView.html?idxno=3000000004440",
@@ -2108,13 +2104,13 @@
     "https://www.sidae.com/article/2027010112142067628",
     "https://www.wolyo.co.kr/news/articleView.html?idxno=323074",
     "https://www.headlinejeju.co.kr/news/articleView.html?idxno=604774",
-    "https://www.lcnews.co.kr/news/articleView.html?idxno=213937"
+    "https://www.lcnews.co.kr/news/articleView.html?idxno=213937",
+    "http://www.newsfc.co.kr/news/articleView.html?idxno=83574",
+    "https://www.newscj.com/news/articleView.html?idxno=3462831",
+    "https://www.fnnews.com/news/202701010933283998",
+    "https://www.lcnews.co.kr/news/articleView.html?idxno=213938"
    ],
    "seen_titles": [
-    "[비즈+]동부건설,SK하이닉스용인Y2수주…반도체공사1조원돌파",
-    "[2026올해의낭만]\"수많은이들의낭만의근원\"2부에서도떠나지않은...",
-    "[IMF30년]①'덩치'서'체력'으로…수출1조달러한국다시시험대",
-    "[이슈+]\"나무위키읊고010번호표달고\"…기초부터흔들?SKT'에이닷올...",
     "[규제Watch-2026]'나쁜규제'…자사주의무소각,부작용외면'졸속입법...",
     "[과학이현실로]]③배터리여권시행코앞인데...유럽·한국기업대응...",
     "휴대전화쓰는것보다비싼일시정지요금",
@@ -3610,10 +3606,14 @@
     "'용인반도체클러스터'공업용수이달부터1단계공급",
     "[신년사]정재헌SKT대표,3대목표'AX·AI사업화·신뢰축적'제시",
     "[인사]제주SKFC신임대표이사에배정한SK에너지부문장취임",
-    "[신년사]최태원SK회장\"'상득익창'지혜,하나의성취를또다른성장..."
+    "[신년사]최태원SK회장\"'상득익창'지혜,하나의성취를또다른성장...",
+    "'4300선추락'vs'9000선회복'…새해코스피전망'극과극'",
+    "맥쿼리인프라,잠실스포츠·MICE에8000억원투자…2027년상반기착공...",
+    "[신년사]정재헌SKTCEO\"통신전영역혁신…AI사업화본격확대\"",
+    "[신년사]정재헌SKTCEO\"'따뜻한패기'로'원팀'뭉쳐야…AI사업화결..."
    ],
    "initialized": true,
-   "last_run": "2027-01-01T12:50:24.624718+09:00"
+   "last_run": "2027-01-01T12:55:20.313751+09:00"
   }
  },
  "press_names": {
