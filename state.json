@@ -4,14 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2027-01-01T10:30:32.676599+09:00",
-     "알려준다 헷갈렸다면 티맵 우회전할 신호 남은 시간 보행자"
-    ],
-    [
-     "2027-01-01T10:30:32.676599+09:00",
-     "맞은 덕담부터 새해 모두의AI 모닝콜까지 첫날"
-    ],
-    [
      "2027-01-01T10:35:36.975180+09:00",
      "마법사 연말 군단 창단멤버 김민혁 받았다 선물"
     ],
@@ -314,15 +306,17 @@
     [
      "2027-01-01T16:25:34.079812+09:00",
      "3대 은퇴합니다 꿀조합으로 조기 ETF"
+    ],
+    [
+     "2027-01-01T16:30:50.978606+09:00",
+     "용인특례시장 일상에 결실 스민다 시민 이상일 반도체"
+    ],
+    [
+     "2027-01-01T16:30:50.978606+09:00",
+     "이충우 기준 여주시장 시민이 현장이"
     ]
    ],
    "seen_urls": [
-    "https://www.segye.com/newsView/20261231502293?OutUrl=naver",
-    "https://www.bloter.net/news/articleView.html?idxno=682810",
-    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519474",
-    "https://www.sidae.com/article/2026123108104427188",
-    "https://www.mk.co.kr/article/12246663",
-    "http://www.rookie.co.kr/news/articleView.html?idxno=133591",
     "https://www.getnews.co.kr/news/articleView.html?idxno=892557",
     "https://www.econovill.com/news/articleView.html?idxno=762995",
     "https://www.theguru.co.kr/news/article.html?no=111723",
@@ -1816,15 +1810,15 @@
     "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089621",
     "https://www.topstarnews.net/news/articleView.html?idxno=16316022",
     "https://www.kwnews.co.kr/article/20270101500189",
-    "https://www.mk.co.kr/article/12247745"
+    "https://www.mk.co.kr/article/12247745",
+    "https://m.sports.naver.com/basketball/article/065/0000307187",
+    "https://www.newspim.com/news/view/20270101000187",
+    "http://www.fieldnews.kr/news/articleView.html?idxno=34401",
+    "https://www.sisajournal-e.com/news/articleView.html?idxno=426166",
+    "http://www.breaknews.com/1266319",
+    "http://www.breaknews.com/1266322"
    ],
    "seen_titles": [
-    "마지막거래일까지팔아치운외국인…2026년232조원순매도",
-    "[거버넌스리포트]SK,총수일가보수결정에'견제장치'마련",
-    "데이터센터가바꾸는하드웨어시장…대덕전자·서버부품주주시하라",
-    "뉴욕증시,AI관련기술주·반도체주하락…나스닥0.82%↓",
-    "“그때팔았어야했나”…37만전자·300만닉스의씁쓸한연말",
-    "벌써3R6승챙긴가스공사,그러면서점점더커지는이주영의3라운드...",
     "'삼전닉스,'내년영업익1000조전망...주가전망은'극과극'",
     "[아듀2026증시]코스피9천에서5천대로…역대급상승뒤급락",
     "삼성전자,AI투자지속성우려에26년만에최악의분기주가하락",
@@ -3318,10 +3312,16 @@
     "이관희유시은결혼발표…솔로지옥3첫부부에2세계획언급",
     "알바노36점폭발…DB,LG에21점뒤집고연패끊다",
     "강원FC,크로아티아수비수마트코·미드필더박장한결영입발표",
-    "\"ETF3대꿀조합으로조기은퇴합니다\""
+    "\"ETF3대꿀조합으로조기은퇴합니다\"",
+    "[웜업터뷰]‘2027년첫경기’양동근감독“선수들더이상안다쳤으...",
+    "[AI상보]'알바노36점'DB,LG에93-89제압하며21점차대역전승…4연...",
+    "[신년사]최태원SK회장\"AI반도체경쟁력기반으로인프라·에너지·...",
+    "12월반도체수출,車1년치넘었다···韓연수출첫1조달러시대",
+    "[신년인터뷰]이상일용인특례시장\"반도체결실,시민일상에스민다\"",
+    "[신년인터뷰]이충우여주시장\"현장이곧답,시민이곧기준“"
    ],
    "initialized": true,
-   "last_run": "2027-01-01T16:25:34.079812+09:00"
+   "last_run": "2027-01-01T16:30:50.978606+09:00"
   }
  },
  "press_names": {
