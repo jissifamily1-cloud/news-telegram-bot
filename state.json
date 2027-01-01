@@ -4,18 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2027-01-01T06:35:20.386655+09:00",
-     "뉴욕증시 휘말리며 반도체 급락 앤트로픽 기술주 소송 가까이"
-    ],
-    [
-     "2027-01-01T06:35:20.386655+09:00",
-     "지하 기업들 5m 사다리까지 협력사 맨홀부터 챙기는 안전"
-    ],
-    [
-     "2027-01-01T06:35:20.386655+09:00",
-     "독자 LG 기술개방 참전한 SKT 네이버 역설 해법은"
-    ],
-    [
      "2027-01-01T06:40:25.716895+09:00",
      "2026년 P500 끝난 연간 없이 그친 산타"
     ],
@@ -626,13 +614,17 @@
     [
      "2027-01-01T12:30:47.515414+09:00",
      "영입 급하면 FC서울 수비수 장신 최전방까지 박호영"
+    ],
+    [
+     "2027-01-01T12:35:38.969537+09:00",
+     "유치 에이전트 투자 시장 공략 시리즈 브레인크루 기업용 25억원"
+    ],
+    [
+     "2027-01-01T12:35:38.969537+09:00",
+     "규제에 보복 삼전 반도체 닉스 초긴장 카드"
     ]
    ],
    "seen_urls": [
-    "https://www.medipana.com/news/articleView.html?idxno=425513",
-    "https://www.medipana.com/news/articleView.html?idxno=425527",
-    "http://www.newsmp.com/news/articleView.html?idxno=260262",
-    "https://www.sportschosun.com/basketball/2026-12-30/202612310100175050013020",
     "https://www.enetnews.co.kr/news/articleView.html?idxno=57981",
     "https://www.enetnews.co.kr/news/articleView.html?idxno=57977",
     "https://www.thelec.kr/news/articleView.html?idxno=67637",
@@ -2128,13 +2120,13 @@
     "https://www.ddaily.co.kr/page/view/2027010112191040847",
     "https://www.newsway.co.kr/news/view?ud=2026122908454807361",
     "https://www.techm.kr/news/articleView.html?idxno=158843",
-    "https://www.edaily.co.kr/News/Read?newsId=02125446648593456&mediaCodeNo=257"
+    "https://www.edaily.co.kr/News/Read?newsId=02125446648593456&mediaCodeNo=257",
+    "https://www.newstopkorea.com/ko-kr/articles/50089",
+    "https://biz.newdaily.co.kr/site/data/html/2027/01/01/2027010150035.html",
+    "https://www.aitimes.kr/news/articleView.html?idxno=43522",
+    "http://www.newsfc.co.kr/news/articleView.html?idxno=83572"
    ],
    "seen_titles": [
-    "[결산]뇌전증약3개성분급여진입…시장넓힌세갈래길",
-    "[결산]제약·바이오ESG'A+등급',HK이노엔등5곳으로늘어",
-    "막판급등유가증권제약지수,시총160조돌파",
-    "다시다가온'연휴시리즈'흥행대박이어갈까…성탄시리즈성공→연...",
     "[브랜드평판]네이버페이,간편결제12월1위...삼성페이,토스페이뒤...",
     "[이넷뉴스브랜드평판]포스코인터내셔널,자원개발상장기업12월1위....",
     "방사청,3600t급호위함'전남함'인도",
@@ -3630,10 +3622,14 @@
     "최태원SK회장,2027년신년사통해'상득익창'강조…\"AI플라이휠성...",
     "다같은'초청'이아니다?…K-바이오의JPMHC활용법",
     "[신년사]김성수SKB대표\"변화두려워하지말자...신사업기반마련가...",
-    "급하면최전방까지...FC서울,198㎝장신수비수박호영영입"
+    "급하면최전방까지...FC서울,198㎝장신수비수박호영영입",
+    "‘상득익창’띄운최태원…SKAI풀스택생태계확장",
+    "최태원\"상득익창지혜로AI플라이휠성장이어가자\"AI사업확장주문",
+    "브레인크루,25억원시리즈A투자유치…기업용AI에이전트시장공략...",
+    "美반도체규제에中보복카드?…삼전·닉스'초긴장'"
    ],
    "initialized": true,
-   "last_run": "2027-01-01T12:30:47.515414+09:00"
+   "last_run": "2027-01-01T12:35:38.969537+09:00"
   }
  },
  "press_names": {
