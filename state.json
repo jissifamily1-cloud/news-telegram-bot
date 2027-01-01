@@ -474,12 +474,17 @@
     [
      "2027-01-01T14:10:24.226121+09:00",
      "멈춰 9개월 D램값 상승 PC용 만에 낸드는 하락"
+    ],
+    [
+     "2027-01-01T14:15:26.628159+09:00",
+     "이코노미로 확장해야 최태원 서비스 토큰 무대"
+    ],
+    [
+     "2027-01-01T14:15:26.628159+09:00",
+     "시기 전자소재 올해는 회장 두산 박정원 반도체에 기회의 중요한"
     ]
    ],
    "seen_urls": [
-    "https://www.daejonilbo.com/news/articleView.html?idxno=2324172",
-    "https://www.businesspost.co.kr/BP?command=article_view&num=455220",
-    "https://www.the-today.com/news/articleView.html?idxno=95967",
     "https://www.socialvalue.kr/news/view/1065598528413357",
     "https://www.newsquest.co.kr/news/articleView.html?idxno=308010",
     "https://www.dailian.co.kr/news/view/1733774/?sc=Naver",
@@ -1976,12 +1981,12 @@
     "http://www.osen.co.kr/article/G1112931053",
     "https://www.wikitree.co.kr/articles/1188256",
     "https://www.mk.co.kr/article/12247696",
-    "https://www.chosun.com/economy/tech_it/2027/01/01/F5C23X65UVEJPP6SI5YPMJPSJQ/"
+    "https://www.chosun.com/economy/tech_it/2027/01/01/F5C23X65UVEJPP6SI5YPMJPSJQ/",
+    "https://www.koreajoongangdaily.com/business/sk-chief-sees-ai-flywheel-as-powering-groups-next-phase-of-growth/13049911",
+    "https://www.apnews.kr/news/articleView.html?idxno=3054822",
+    "https://www.insight.co.kr/news/588215"
    ],
    "seen_titles": [
-    "[김재근칼럼]30년같았던1년을보내며",
-    "[WhoIs?]김남구한국투자금융지주대표이사회장",
-    "뉴욕증시사흘째하락…새해코스피5100선시험대",
     "엔비디아독주에균열조짐…삼성·SK,HBM시장기회넓어진다",
     "2026퇴직연금ETF결산…'삼전닉스'열풍이남긴교훈",
     "[격변2026]커진산업,쪼그라든시장…코인의잃어버린1년",
@@ -3478,10 +3483,13 @@
     "'하루에두명'강원FC폭풍영입…마트코·박장한결품고중원과수비동...",
     "'솔로지옥'첫부부탄생하나…신년부터결혼설불거진9세나이차'공개...",
     "“코스피1만시대꿈꿨는데”…5100선으로밀린코스피,올해는웃을까",
-    "PC용D램값9개월만에상승멈춰…낸드는두달새21%하락"
+    "PC용D램값9개월만에상승멈춰…낸드는두달새21%하락",
+    "SKchiefsees‘AIflywheel’aspoweringgroup'snextphaseofgrowth",
+    "[신년사]최태원\"SK무대,AI서비스·토큰이코노미로확장해야\"",
+    "박정원두산회장\"올해는중요한기회의시기\"...전자소재·반도체에역..."
    ],
    "initialized": true,
-   "last_run": "2027-01-01T14:10:24.226121+09:00"
+   "last_run": "2027-01-01T14:15:26.628159+09:00"
   }
  },
  "press_names": {
