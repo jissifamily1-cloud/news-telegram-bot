@@ -246,11 +246,13 @@
     [
      "2027-01-01T20:05:19.533599+09:00",
      "이끌 2027시즌 충남아산 완료 사단 변성환호 구성 코칭"
+    ],
+    [
+     "2027-01-01T20:25:20.348292+09:00",
+     "기존 얽매 회장 박정원 전제 달라지면 투자 두산그룹 결정에"
     ]
    ],
    "seen_urls": [
-    "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005995686",
-    "http://www.engjournal.co.kr/news/articleView.html?idxno=4121",
     "https://www.startuptoday.co.kr/news/articleView.html?idxno=823569",
     "https://www.newspost.kr/news/articleView.html?idxno=228975",
     "http://www.srtimes.kr/news/articleView.html?idxno=221754",
@@ -1748,11 +1750,11 @@
     "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919705&plink=ORI&cooper=NAVER",
     "https://www.goal.com/kr/뉴스/a/blt4aee1dca2eac0d05",
     "https://www.itdaily.kr/news/articleView.html?idxno=244086",
-    "https://www.hanyangeconomy.com/news/articleView.html?idxno=80358"
+    "https://www.hanyangeconomy.com/news/articleView.html?idxno=80358",
+    "https://www.businessplus.kr/news/articleView.html?idxno=122443",
+    "http://www.newsroad.co.kr/news/articleView.html?idxno=70621"
    ],
    "seen_titles": [
-    "증시오늘'핫이슈'…\"다우지수'5만선붕괴'\"",
-    "수자원·에너지·탄소아우르는환경R&D\"현장적용에주력\"",
     "[단독]한옥5성호텔송도'경원재바이워커힐'…'가짜비건'조식논...",
     "SK하이닉스'행복AI스터디랩'이지역사회청소년에미친영향",
     "대신증권\"새해초코스피,반도체실적·미중갈등이분수령\"",
@@ -3250,10 +3252,12 @@
     "변압기부터HBM까지…올해도'AI특수'이어지나보니",
     "[오피셜]'변성환호'사단구성완료...충남아산,2027시즌이끌코칭·지...",
     "[신년사]최태원SK회장\"메모리경쟁력기반AI인프라확대\"",
-    "[2027신년사]'AI플라이휠'가동하는SK…최태원회장의2027년'선순환..."
+    "[2027신년사]'AI플라이휠'가동하는SK…최태원회장의2027년'선순환...",
+    "[신년사]박정원두산회장\"AI시대성장기회…적기투자로성장기반...",
+    "[신년사]박정원두산그룹회장\"투자전제달라지면기존결정에얽매..."
    ],
    "initialized": true,
-   "last_run": "2027-01-01T20:20:26.619266+09:00"
+   "last_run": "2027-01-01T20:25:20.348292+09:00"
   }
  },
  "press_names": {
