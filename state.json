@@ -242,10 +242,13 @@
     [
      "2027-01-02T07:40:25.826057+09:00",
      "선발 양동근 프림 감독의 적중 용병술 카드"
+    ],
+    [
+     "2027-01-02T07:45:25.491127+09:00",
+     "김민석 탄핵 걸린 제미나이에 논리 물었다가"
     ]
    ],
    "seen_urls": [
-    "https://www.joongangenews.com/news/articleView.html?idxno=574498",
     "http://www.kdfnews.com/news/articleView.html?idxno=192995",
     "http://www.smedaily.co.kr/news/articleView.html?idxno=368305",
     "https://www.news1.kr/finance/general-stock/6404211",
@@ -1744,10 +1747,10 @@
     "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089690",
     "https://www.g-enews.com/view.php?ud=202701011749422350fbbec65dfb_1",
     "https://www.betanews.net/article/view/beta202701020004",
-    "https://basketkorea.com/news/newsview.php?ncode=1065616285953406"
+    "https://basketkorea.com/news/newsview.php?ncode=1065616285953406",
+    "https://www.wikitree.co.kr/articles/1188388"
    ],
    "seen_titles": [
-    "역대급호황뒤에남은숙제…삼성전자·SK하이닉스,2027년넘어야할...",
     "코스피연22.9%올랐지만…고점5~6월에96조원담은개인엔'체감약...",
     "롯데자회사들신사업고도화속도전",
     "새해첫거래앞둔코스피,악재겹쳤다…美반도체하락·금리인상압...",
@@ -3246,10 +3249,11 @@
     "1월4일증시개장…국제유가80달러·트럼프관세·AI반도체·금리4대...",
     "[2027세계경제안보질서대전환⑦·끝]미·중이필요로하는한국의...",
     "SK하이닉스,그룹심장부서린빌딩으로…SK이노베이션은30년만에이전",
-    "[게임리포트]양동근감독의용병술,프림선발카드적중"
+    "[게임리포트]양동근감독의용병술,프림선발카드적중",
+    "제미나이에'탄핵논리'물었다가딱걸린김민석"
    ],
    "initialized": true,
-   "last_run": "2027-01-02T07:40:25.826057+09:00"
+   "last_run": "2027-01-02T07:45:25.491127+09:00"
   }
  },
  "press_names": {
