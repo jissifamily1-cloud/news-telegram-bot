@@ -134,11 +134,13 @@
     [
      "2027-01-02T06:25:18.507722+09:00",
      "LG DB 당한 끊은 4연패"
+    ],
+    [
+     "2027-01-02T06:45:26.662682+09:00",
+     "자본시장 압박 대주주는 동전주 숨통 변화는"
     ]
    ],
    "seen_urls": [
-    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519596",
-    "https://sports.donga.com/region/article/all/20261231/135296650/1",
     "https://www.sisajournal-e.com/news/articleView.html?idxno=426120",
     "http://www.finomy.com/news/articleView.html?idxno=271582",
     "http://www.4th.kr/news/articleView.html?idxno=2125297",
@@ -1636,11 +1638,11 @@
     "https://www.newsinside.kr/news/articleView.html?idxno=5084566",
     "https://www.mt.co.kr/tech/2027/01/02/2026123110145959072",
     "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919868&plink=ORI&cooper=NAVER",
-    "https://www.newdaily.co.kr/site/data/html/2027/01/01/2027010150080.html"
+    "https://www.newdaily.co.kr/site/data/html/2027/01/01/2027010150080.html",
+    "https://m.sports.naver.com/basketball/article/065/0000307205",
+    "https://it.chosun.com/news/articleView.html?idxno=3000000004383"
    ],
    "seen_titles": [
-    "소비자물가2.7%로뛰었다…유가상승에내수주비상",
-    "조용익부천시장,2027년신년사…산업·교통·도시공간‘부천대전환...",
     "D램·낸드가격상승공식'흔들'···삼성전자·SK하이닉스내년실적...",
     "2026년ETF성적표,AI·원유'웃고'인버스·중국'울고'",
     "농어촌교실에도로봇·코딩수업…지역청소년AI교육확대",
@@ -3138,10 +3140,12 @@
     "﻿[정해균의Zoom-人]해현경장에서상득익창으로…최태원의4년과SK의...",
     "반쯤닫힌'취업문',그틈비집으려면...AI가바꿔놓은'채용기준'",
     "새해에도반도체·AI산업기대감↑…순풍이어지나",
-    "4연패끊은DB,4연패당한LG"
+    "4연패끊은DB,4연패당한LG",
+    "SK요상한징크스,슛난조선수가SK만나면살아난다",
+    "[증시2027③]동전주숨통,대주주는압박…자본시장변화는?"
    ],
    "initialized": true,
-   "last_run": "2027-01-02T06:40:35.628286+09:00"
+   "last_run": "2027-01-02T06:45:26.662682+09:00"
   }
  },
  "press_names": {
