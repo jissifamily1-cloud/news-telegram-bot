@@ -4,14 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2027-01-01T17:30:55.855058+09:00",
-     "투입 승인 7568억 안성캠퍼스 반도체 소부장 최종"
-    ],
-    [
-     "2027-01-01T17:35:18.712502+09:00",
-     "호황 온기 언제 오나 수출 가계엔 사상 1조1931억달러 반도체"
-    ],
-    [
      "2027-01-01T17:40:22.778498+09:00",
      "최우선 안성시의회 의정 현장중심 의장 시민권익 실현 반인숙"
     ],
@@ -194,12 +186,21 @@
     [
      "2027-01-01T23:25:19.263880+09:00",
      "New 브로드밴드 만들자 30년 김성수 SKB 여는"
+    ],
+    [
+     "2027-01-01T23:35:19.822255+09:00",
+     "성장 가스터빈까지 그리는 반도체에서 두산의 지도 박정원이"
+    ],
+    [
+     "2027-01-01T23:35:19.822255+09:00",
+     "기탁 디지털 온누리상품권 5000만원 여주시에 SK하이닉스"
+    ],
+    [
+     "2027-01-01T23:35:19.822255+09:00",
+     "피해자 연속 증가 4년 보호 지원 충북경찰"
     ]
    ],
    "seen_urls": [
-    "https://www.edaily.co.kr/News/Read?newsId=02158246645684096&mediaCodeNo=257",
-    "https://www.ezyeconomy.com/news/articleView.html?idxno=243418",
-    "https://biz.sbs.co.kr/article_hub/20000356048?division=NAVER",
     "https://www.etoday.co.kr/news/view/2667254",
     "https://news.ifm.kr/news/articleView.html?idxno=488815",
     "https://www.news1.kr/industry/distribution/6404071",
@@ -1696,12 +1697,12 @@
     "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202701010061&t=NN",
     "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202701012303281940587",
     "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202701012301478480586",
-    "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=103179"
+    "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=103179",
+    "https://www.peoplewatch.co.kr/article/view/ppw202701010003",
+    "https://www.etnews.com/20270101000115",
+    "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8754277"
    ],
    "seen_titles": [
-    "공정위,네이버·두나무기업결합불허…20조빅딜좌초",
-    "SK하이닉스,청소년AI교육거점5곳운영…연인원8785명참여",
-    "대신증권\"반도체실적·미중갈등,연초코스피좌우\"",
     "SK하이닉스,지역청소년AI교육지원…행복AI스터디랩8785명참여",
     "SK하이닉스'행복AI스터디랩'여주5호점,행안부장관상수상",
     "롯데,AI커머스·바이오·첨단소재신사업성과본격화",
@@ -3198,10 +3199,13 @@
     "개미들삼전닉스만쳐다볼때조용히웃었다…'500%폭등'놀라운성적",
     "정재헌SKTCEO,AX기반통신혁신“고객이체감할때까지”",
     "SKB김성수“새30년여는New브로드밴드만들자”",
-    "[오피셜]강원FC,'195cm크로아티아센터백'마트코영입…수비진높이..."
+    "[오피셜]강원FC,'195cm크로아티아센터백'마트코영입…수비진높이...",
+    "반도체에서가스터빈까지…박정원이그리는두산의AI성장지도",
+    "SK하이닉스,여주시에'디지털온누리상품권'총5000만원기탁",
+    "충북경찰,피해자보호·지원4년연속증가"
    ],
    "initialized": true,
-   "last_run": "2027-01-01T23:30:36.221787+09:00"
+   "last_run": "2027-01-01T23:35:19.822255+09:00"
   }
  },
  "press_names": {
