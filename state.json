@@ -4,18 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2027-01-01T06:20:28.018935+09:00",
-     "모두 농구영신 500명 팔리며 운집 입석까지 안양에서 처음 열렸다"
-    ],
-    [
-     "2027-01-01T06:20:28.018935+09:00",
-     "내일의 경기 3일"
-    ],
-    [
-     "2027-01-01T06:20:28.018935+09:00",
-     "1일 오늘의 경기"
-    ],
-    [
      "2027-01-01T06:25:20.783675+09:00",
      "지방재정 7곳 반도체 세수 불교부 시대 급증이 바꾼 지자체 지도"
     ],
@@ -641,9 +629,6 @@
     ]
    ],
    "seen_urls": [
-    "https://www.news1.kr/it-science/security-hacking/6396776",
-    "https://www.hankyung.com/article/2026123018451",
-    "https://www.newspim.com/news/view/20261230001086",
     "https://www.dailian.co.kr/news/view/1734000/?sc=Naver",
     "https://www.news1.kr/finance/general-stock/6403668",
     "https://www.sidae.com/article/2026123013275295277",
@@ -2140,12 +2125,12 @@
     "https://www.discoverynews.kr/news/articleView.html?idxno=1111450",
     "https://www.financialpost.co.kr/news/articleView.html?idxno=309962",
     "https://www.sidae.com/article/2027010111023086054",
-    "https://www.topstarnews.net/news/articleView.html?idxno=16315957"
+    "https://www.topstarnews.net/news/articleView.html?idxno=16315957",
+    "https://www.autodaily.co.kr/news/articleView.html?idxno=603313",
+    "https://weekly.hankooki.com/news/articleView.html?idxno=7201633",
+    "https://www.thefairnews.co.kr/news/articleView.html?idxno=99579"
    ],
    "seen_titles": [
-    "금융권은AI해킹,클라우드는연쇄유출…공장까지멈춘2026년",
-    "'6월에안팔길잘했다'환호…1년새408%폭등한회사",
-    "[2026건설돌아보기]대형사는일감쓸어담고,중소사는문닫았다",
     "폐식용유로비행기띄운다…SAF의무화앞둔정유4사,준비어디까지",
     "SK하닉레버리지1천만원이130만원됐다…'증시부양'광풍의비극",
     "재계리더들의새해특명,AI·로봇을선점하라",
@@ -3642,10 +3627,13 @@
     "용인반도체클러스터공업용수공급시작…하루최대26만5000톤",
     "[신년사]김성수SKB사장\"AI로일하는방식·사업구조혁신…새30년준...",
     "최태원\"상득익창지혜로'AI플라이휠'성장이어가자\"",
-    "지난해수출역대최대1조1931억달러…반도체호황에도서민경제대책..."
+    "지난해수출역대최대1조1931억달러…반도체호황에도서민경제대책...",
+    "9년소송끝낸SK최태원⋯세계'반도체패권'도전",
+    "[신년사2027]최태원\"AI성과가다음동력으로\"…'상득익창'지혜강조",
+    "SK하이닉스,21조원노광장비확보…AI메모리수요자신감"
    ],
    "initialized": true,
-   "last_run": "2027-01-01T12:15:28.999016+09:00"
+   "last_run": "2027-01-01T12:20:40.951628+09:00"
   }
  },
  "press_names": {
