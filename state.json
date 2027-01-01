@@ -201,11 +201,6 @@
     ]
    ],
    "seen_urls": [
-    "https://www.impacton.net/news/articleView.html?idxno=31293",
-    "https://www.lawissue.co.kr/view.php?ud=202612310937569970204ead0791_12",
-    "http://www.newsprime.co.kr/news/article.html?no=761398",
-    "https://www.moneystorm.kr/news/articleView.html?idxno=10255",
-    "http://www.kdfnews.com/news/articleView.html?idxno=192978",
     "https://www.ppss.kr/news/articleView.html?idxno=329419",
     "https://news.einfomax.co.kr/news/articleView.html?idxno=4452054",
     "https://www.jbnews.com/news/articleView.html?idxno=1519181",
@@ -1700,14 +1695,14 @@
     "https://www.webeconomy.co.kr/news/articleView.html?idxno=2436490",
     "https://www.kyeonggi.com/article/20270101580120",
     "http://coinreaders.com/282516",
-    "http://kor.theasian.asia/archives/428601"
+    "http://kor.theasian.asia/archives/428601",
+    "http://www.osen.co.kr/article/G1112931277",
+    "http://www.osen.co.kr/article/G1112931276",
+    "http://www.osen.co.kr/article/G1112931274",
+    "http://www.osen.co.kr/article/G1112931275",
+    "https://m.sports.naver.com/basketball/article/065/0000307202"
    ],
    "seen_titles": [
-    "12월4주차국내ESG핫클립",
-    "잡플래닛리뷰1000만건분석…직장인불만,연봉서업무체계·성장으로...",
-    "2027년한미증시전망'극과극'…새해방향가를'AI·금리'",
-    "SK하이닉스'행복AI스터디랩'참여청소년,AI교육흥미도15.68%상승",
-    "잡플래닛,직장인은'식사복지'∙기업은'AI역량'주목",
     "뉴욕증시3일째동반하락...다우5만선붕괴,AI투자우려재부각",
     "[오늘의외환분석]22년만의12월31일거래",
     "대구한국가스공사,3쿼터30점역전승…신인이주영또날다",
@@ -3202,10 +3197,15 @@
     "[신년사]박정원두산그룹회장\"적기투자와차질없는실행으로AI시대...",
     "취수장은여주에,소유·세수는용인·이천에…상생해법은난항",
     "[저녁판]미장휴장뒤고용예상7만건…FOMC인상갈림길",
-    "[신년특집]세계6개언론이돌아본2026…무엇을기록했고무엇을놓쳤..."
+    "[신년특집]세계6개언론이돌아본2026…무엇을기록했고무엇을놓쳤...",
+    "[사진]목나경치어리더,신나게즐겨요",
+    "[사진]목나경치어리더,예쁘게예쁘게",
+    "[사진]목나경치어리더,승리의공연",
+    "[사진]목나경치어리더,신나게응원해요",
+    "‘현대모비스는땡큐’워니,데뷔후최소단2점"
    ],
    "initialized": true,
-   "last_run": "2027-01-01T22:35:38.062389+09:00"
+   "last_run": "2027-01-01T22:40:26.914549+09:00"
   }
  },
  "press_names": {
