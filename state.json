@@ -134,11 +134,17 @@
     [
      "2027-01-02T06:20:42.882881+09:00",
      "AI가 닫힌 비집으려면 채용 놓은 기준 반쯤 바꿔 취업문"
+    ],
+    [
+     "2027-01-02T06:25:18.507722+09:00",
+     "산업 기대감 새해에도 이어지나 반도체 순풍"
+    ],
+    [
+     "2027-01-02T06:25:18.507722+09:00",
+     "LG DB 당한 끊은 4연패"
     ]
    ],
    "seen_urls": [
-    "https://biz.heraldcorp.com/article/10985060",
-    "http://www.hansbiz.co.kr/news/articleView.html?idxno=900158",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519596",
     "https://sports.donga.com/region/article/all/20261231/135296650/1",
     "https://www.sisajournal-e.com/news/articleView.html?idxno=426120",
@@ -1636,11 +1642,11 @@
     "https://www.wikitree.co.kr/articles/1188378",
     "https://www.g-enews.com/view.php?ud=202701011627589764fbbec65dfb_1",
     "https://www.newsinside.kr/news/articleView.html?idxno=5084566",
-    "https://www.mt.co.kr/tech/2027/01/02/2026123110145959072"
+    "https://www.mt.co.kr/tech/2027/01/02/2026123110145959072",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919868&plink=ORI&cooper=NAVER",
+    "https://www.newdaily.co.kr/site/data/html/2027/01/01/2027010150080.html"
    ],
    "seen_titles": [
-    "5조원돌파·신약확보·공장가동…K-바이오5개사,올해약속대부분...",
-    "네이버-두나무,15조원대빅딜무산…2.2조투자금융권도불똥",
     "소비자물가2.7%로뛰었다…유가상승에내수주비상",
     "조용익부천시장,2027년신년사…산업·교통·도시공간‘부천대전환...",
     "D램·낸드가격상승공식'흔들'···삼성전자·SK하이닉스내년실적...",
@@ -3138,10 +3144,12 @@
     "SK하이닉스,12단대신8단32GBHBM4E먼저양산…고객요구가순서바꿨...",
     "[2027세계경제안보질서대전환⑥]미국과중국,서로등돌릴수록한...",
     "﻿[정해균의Zoom-人]해현경장에서상득익창으로…최태원의4년과SK의...",
-    "반쯤닫힌'취업문',그틈비집으려면...AI가바꿔놓은'채용기준'"
+    "반쯤닫힌'취업문',그틈비집으려면...AI가바꿔놓은'채용기준'",
+    "새해에도반도체·AI산업기대감↑…순풍이어지나",
+    "4연패끊은DB,4연패당한LG"
    ],
    "initialized": true,
-   "last_run": "2027-01-02T06:20:42.882881+09:00"
+   "last_run": "2027-01-02T06:25:18.507722+09:00"
   }
  },
  "press_names": {
