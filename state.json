@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2027-01-01T19:45:25.892547+09:00",
-     "사둘 톱10 보니 시총 신흥 뭔가 강자 뒤집은 3종목"
-    ],
-    [
      "2027-01-01T19:50:39.524591+09:00",
      "시각 수출 강추위에도 분주한 전진기지 첫날 평택항 새해"
     ],
@@ -186,12 +182,13 @@
     [
      "2027-01-02T01:35:21.347409+09:00",
      "부자 430억달러 1위 머스크 이재용 젠슨 16위"
+    ],
+    [
+     "2027-01-02T01:45:46.176729+09:00",
+     "가격은 명품과 100배 닮았는데 소비 듀프 확산"
     ]
    ],
    "seen_urls": [
-    "https://n.news.naver.com/mnews/article/008/0005462361",
-    "https://www.kyeonggi.com/article/20261231580018",
-    "https://www.ngonews.kr/news/articleView.html?idxno=247600",
     "https://www.ilovepc.co.kr/news/articleView.html?idxno=61829",
     "https://news.einfomax.co.kr/news/articleView.html?idxno=4452065",
     "https://dealsite.co.kr/articles/175644",
@@ -1688,12 +1685,12 @@
     "https://www.chosun.com/economy/economy_general/2027/01/02/P7QDISPS5FEZZO2OUWVCSZSUYI/",
     "https://www.jnilbo.com/news/articleView.html?idxno=90000100308",
     "https://www.joongang.co.kr/article/25492756",
-    "http://www.issuenbiz.com/news/articleView.html?idxno=83243"
+    "http://www.issuenbiz.com/news/articleView.html?idxno=83243",
+    "https://www.donga.com/news/Sports/article/all/20270102/135304307/2",
+    "https://www.apnews.kr/news/articleView.html?idxno=3054834",
+    "https://www.donga.com/news/Society/article/all/20270101/135303538/2"
    ],
    "seen_titles": [
-    "장보기부터세금상담까지AI로…내년6월민생AI서비스확대",
-    "문재인“좋은군주가좋은참모를만든다”…옛참모가쓴AI책추천하...",
-    "반크,'모두의AI'검증…90개답변중61개오류",
     "[디지털포스트모닝픽]SK하이닉스,9조원대DUV들여온다...\"수요선제...",
     "[남승표의궁변통구]수출로1조달러벌고증시에서4천조원날리고",
     "코람코자산신탁,구로렌터카차고지데이터센터로탈바꿈",
@@ -3190,10 +3187,13 @@
     "지난해수출1조1931억달러신기록",
     "2027년코스피9000선열리나…증권사8곳전망은4300~9000",
     "최태원“반도체발성장선순환”…박정원“AI성장맞춰적기투자”",
-    "[뉴스이슈&비즈]머스크9,430억달러'부자1위'…젠슨황16위·이재용..."
+    "[뉴스이슈&비즈]머스크9,430억달러'부자1위'…젠슨황16위·이재용...",
+    "‘농구영신’사상첫1-2위대결…양띠감독이웃었다",
+    "[신년사]두산박정원\"적기투자·실행으로AI시대성장기회선점\"",
+    "명품과닮았는데가격은100배싼‘듀프소비’확산"
    ],
    "initialized": true,
-   "last_run": "2027-01-02T01:40:26.203114+09:00"
+   "last_run": "2027-01-02T01:45:46.176729+09:00"
   }
  },
  "press_names": {
