@@ -281,9 +281,6 @@
     ]
    ],
    "seen_urls": [
-    "https://www.news2day.co.kr/article/20261231500047",
-    "http://www.econonews.co.kr/news/articleView.html?idxno=449518",
-    "https://www.newspim.com/news/view/20261231000129",
     "http://www.finomy.com/news/articleView.html?idxno=271570",
     "https://www.newsian.co.kr/news/articleView.html?idxno=104219",
     "http://www.yonhapnewstv.co.kr/news/AKR20261231092042asI",
@@ -1780,12 +1777,12 @@
     "https://www.newsworker.co.kr/news/articleView.html?idxno=522969",
     "https://www.ytn.co.kr/_ln/0102_202701011839579265",
     "https://www.newstopkorea.com/ko-kr/articles/50090",
-    "https://basketkorea.com/news/newsview.php?ncode=1065606756751578"
+    "https://basketkorea.com/news/newsview.php?ncode=1065606756751578",
+    "https://m.sports.naver.com/basketball/article/065/0000307197",
+    "https://m.sports.naver.com/basketball/article/065/0000307196",
+    "https://www.kyeonggi.com/article/20270101580113"
    ],
    "seen_titles": [
-    "“새해코스피반등시험대…삼성전자실적·CES주목”<대신證>",
-    "SK하이닉스,지역청소년AI교육지원…'행복AI스터디랩'누적참여878...",
-    "[모닝리포트]\"로봇·조선株실적눈높이쑥…STX엔진내년영업익전망...",
     "한전,공기업유일'지식재산투자선도기관'선정",
     "9회말투아웃이후'역전만루홈런'의짜릿한순간",
     "붙어도최종등록은포기…삼전닉스·대학간판보다결국의대?",
@@ -3282,10 +3279,13 @@
     "[뉴스워커_SK그룹]AI인프라·전기화확대…모델·서비스로활동무대...",
     "'양극화극복·초지능진화AI'...올해경제전망과변수는?",
     "‘AI동료’꺼낸박정원…두산3대사업축투자고삐",
-    "[BK플레이어]현대모비스이우석이밝힌연승의조건"
+    "[BK플레이어]현대모비스이우석이밝힌연승의조건",
+    "‘프림-베즐리’조합본격가동한현대모비스,양동근감독“선수들...",
+    "‘25점차패배’고개숙인전희철감독...“경기력을논하기전에경...",
+    "새해삼성닉스반등온다?…물린개미들주목할분석나왔다"
    ],
    "initialized": true,
-   "last_run": "2027-01-01T18:55:31.696399+09:00"
+   "last_run": "2027-01-01T19:00:51.655152+09:00"
   }
  },
  "press_names": {
