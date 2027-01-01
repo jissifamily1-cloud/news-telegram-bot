@@ -302,10 +302,13 @@
     [
      "2027-01-02T08:20:25.992390+09:00",
      "ESG 기업 평가 250대 등급 KT 최고 삼성전자"
+    ],
+    [
+     "2027-01-02T08:30:32.647614+09:00",
+     "수출통제 AI법에 반도체 조항 대외 반격"
     ]
    ],
    "seen_urls": [
-    "https://www.shinailbo.co.kr/news/articleView.html?idxno=5101368",
     "http://www.biztribune.co.kr/news/articleView.html?idxno=365399",
     "http://www.biztribune.co.kr/news/articleView.html?idxno=365400",
     "http://www.popcornnews.net/news/articleView.html?idxno=146089",
@@ -1804,10 +1807,10 @@
     "https://www.starnewskorea.com/sports/2027/01/02/2027010207460822896",
     "https://www.kbmaeil.com/article/20270102500024",
     "https://www.bloter.net/news/articleView.html?idxno=683019",
-    "http://www.hansbiz.co.kr/news/articleView.html?idxno=900568"
+    "http://www.hansbiz.co.kr/news/articleView.html?idxno=900568",
+    "http://kor.theasian.asia/archives/428668"
    ],
    "seen_titles": [
-    "삼전·닉스실적우려커졌지만…새해주가반등론고개",
     "이재용,새해신년사장단만찬…신사업육성·조직결속에방점",
     "SK하이닉스,2028년서린사옥입성…그룹핵심으로부상",
     "정유4사,내년역대급실적재현'부담'…비정유사업이관건",
@@ -3306,10 +3309,11 @@
     "25점차대승에신인발견까지,최하위현대모비스의기분좋은새해출...",
     "SK하이닉스,그룹심장부로…반도체중심위상재편",
     "두산行앞둔SK실트론,1.5조차환여력확보…신용도는시험대",
-    "250대기업ESG평가…삼성전자·KT&G'최고등급'"
+    "250대기업ESG평가…삼성전자·KT&G'최고등급'",
+    "[동북아정세브리핑]中AI법에대외반격조항·美반도체수출통제강..."
    ],
    "initialized": true,
-   "last_run": "2027-01-02T08:25:21.013353+09:00"
+   "last_run": "2027-01-02T08:30:32.647614+09:00"
   }
  },
  "press_names": {
