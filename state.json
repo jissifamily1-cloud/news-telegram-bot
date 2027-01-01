@@ -4,18 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2027-01-01T10:40:25.731490+09:00",
-     "삼전닉스에 물려있는데 1월은 대차게 반등할까"
-    ],
-    [
-     "2027-01-01T10:40:25.731490+09:00",
-     "최태원 SK에게 기회의 있다 열리고 유례없는"
-    ],
-    [
-     "2027-01-01T10:40:25.731490+09:00",
-     "생산능력 귀해진다 쏠린 HBM에 AI칩 확산에 D램도"
-    ],
-    [
      "2027-01-01T10:45:25.900238+09:00",
      "세종 대표변호사 2027년 오종한 신년사 법무법인"
     ],
@@ -302,12 +290,17 @@
     [
      "2027-01-01T16:30:50.978606+09:00",
      "이충우 기준 여주시장 시민이 현장이"
+    ],
+    [
+     "2027-01-01T16:45:25.698541+09:00",
+     "직격탄 계약해지에 전기차 둔화 흔들 K배터리 성장"
+    ],
+    [
+     "2027-01-01T16:45:25.698541+09:00",
+     "1일 오늘의 1월 프리미엄9 다이제스트 콘텐츠"
     ]
    ],
    "seen_urls": [
-    "http://www.beyondpost.co.kr/view.php?ud=20261231081714967946a9e4dd7f_30",
-    "https://www.theguru.co.kr/news/article.html?no=111745",
-    "https://www.newspim.com/news/view/20261231000089",
     "https://www.tjb.co.kr/news05/bodo/view/id/107831",
     "https://www.cstimes.com/news/articleView.html?idxno=733956",
     "https://www.pressian.com/pages/articles/2026123014412531219",
@@ -1804,12 +1797,12 @@
     "https://www.seoul.co.kr/news/economy/industry/2027/01/01/20270101500143?wlog_tag3=naver",
     "http://www.fieldnews.kr/news/articleView.html?idxno=34402",
     "https://www.g-enews.com/view.php?ud=202701011630031890056c162803_1",
-    "https://www.jejusori.net/news/articleView.html?idxno=509841"
+    "https://www.jejusori.net/news/articleView.html?idxno=509841",
+    "https://daily.hankooki.com/news/articleView.html?idxno=1440869",
+    "https://www.mk.co.kr/article/12247759",
+    "https://www.hankyung.com/article/202701015116i"
    ],
    "seen_titles": [
-    "네이버페이,간편결제브랜드평판2026년12월...1위",
-    "이모션글로벌,'외국인눈높이'UX로iF·웹어워드연이어수상",
-    "511조원공매도시장…매도는보이는데상환매수는안보인다",
     "뉴욕증시3거래일연속하락…다우1%↓,5만선아래로",
     "SK하이닉스,메모리수요대비9.3조원규모노광장비선확보",
     "문재인\"좋은군주가좋은참모만든다\"",
@@ -3306,10 +3299,13 @@
     "김성수“창립30주년맞은SK브로드밴드,새로운30년준비해야”",
     "[신년사]박정원두산회장\"AI시대성장기회선점…적기투자로사업...",
     "프로농구DB,대역전승…4연패탈출",
-    "제주SKFC신임대표에배정한SK에너지부문장"
+    "제주SKFC신임대표에배정한SK에너지부문장",
+    "[신년사]최태원SK회장\"AI시대,기업작동원리부터다시설계해야\"",
+    "美전기차성장둔화직격탄…K배터리계약해지에'흔들'",
+    "오늘의프리미엄9콘텐츠다이제스트(1월1일)"
    ],
    "initialized": true,
-   "last_run": "2027-01-01T16:40:23.019213+09:00"
+   "last_run": "2027-01-01T16:45:25.698541+09:00"
   }
  },
  "press_names": {
