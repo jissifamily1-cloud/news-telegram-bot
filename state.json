@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2027-01-01T09:35:45.061608+09:00",
-     "삼전닉스 다시 화양연화 오려나"
-    ],
-    [
      "2027-01-01T09:45:24.737287+09:00",
      "공채 대세 나홀로 삼성이 수시채용 감수하는"
     ],
@@ -386,11 +382,13 @@
     [
      "2027-01-01T15:35:19.748727+09:00",
      "대표이사도 구단 맡는다 모기업 현직 제주 역사상 임원이"
+    ],
+    [
+     "2027-01-01T15:40:24.008268+09:00",
+     "국적을 진도 있다 음모론 언론이 충돌 SNS에 퍼진 선박의 숨기고"
     ]
    ],
    "seen_urls": [
-    "https://www.kbmaeil.com/article/20261231500037",
-    "https://www.financialpost.co.kr/news/articleView.html?idxno=309684",
     "https://www.newspim.com/news/view/20261230000617",
     "https://www.the-today.com/news/articleView.html?idxno=95969",
     "https://www.mediatoday.co.kr/news/articleView.html?idxno=339474",
@@ -1888,11 +1886,11 @@
     "https://www.polinews.co.kr/news/articleView.html?idxno=752169",
     "https://www.ajunews.com/view/20270101151451236",
     "https://www.jibs.co.kr/news/articles/articlesDetail/69389?feed=na",
-    "https://www.besteleven.com/news/articleView.html?idxno=315403"
+    "https://www.besteleven.com/news/articleView.html?idxno=315403",
+    "https://www.mediapen.com/news/view/1148440",
+    "https://weekly.khan.co.kr/article/202701011537001"
    ],
    "seen_titles": [
-    "2027년코스피전망4300~9000…AI이익·금리가가른다",
-    "미국,법으로막고허가는미뤄…삼성전자·SK하이닉스연말시험대",
     "[데스크칼럼]SK하이닉스1주가가르쳐준것",
     "원스토어글로벌,USDT·USDC결제가동…넥써쓰Web3전환의첫단계",
     "李'돌맹이힘'호소에동아일보\"반(半)통령되지않겠다는다짐되새...",
@@ -3390,10 +3388,12 @@
     "SKT정재헌,통신AX·AI사업확장강조···고객신뢰회복병행",
     "[신년사]박정원두산회장\"적기투자·차질없는실행으로AI시대기회...",
     "7조적자에서181조흑자로...최태원새해꺼낸사자성어'상득익창(相得...",
-    "구단역사상최초!모기업현직임원이구단대표이사도맡는다…제주..."
+    "구단역사상최초!모기업현직임원이구단대표이사도맡는다…제주...",
+    "지난해수출1조1931억달러'역대최대'…반도체가끌었다",
+    "진도충돌선박의국적을언론이숨기고있다?…SNS에퍼진음모론"
    ],
    "initialized": true,
-   "last_run": "2027-01-01T15:35:19.748727+09:00"
+   "last_run": "2027-01-01T15:40:24.008268+09:00"
   }
  },
  "press_names": {
