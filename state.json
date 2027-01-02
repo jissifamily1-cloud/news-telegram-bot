@@ -477,12 +477,6 @@
     ]
    ],
    "seen_urls": [
-    "https://www.theguru.co.kr/news/article.html?no=111732",
-    "https://www.shinailbo.co.kr/news/articleView.html?idxno=5101413",
-    "https://daily.hankooki.com/news/articleView.html?idxno=1440606",
-    "https://biz.chosun.com/distribution/channel/2026/12/31/NEKBPSH6VVHJ5AIBL6OEM4EH2E/",
-    "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612310050&t=NN",
-    "https://www.m-i.kr/news/articleView.html?idxno=2036859",
     "https://www.m-i.kr/news/articleView.html?idxno=2035506",
     "https://www.naeil.com/news/read/614230",
     "https://www.m-i.kr/news/articleView.html?idxno=2035495",
@@ -1976,15 +1970,15 @@
     "https://www.the-today.com/news/articleView.html?idxno=96036",
     "https://www.newspim.com/news/view/20270102000040",
     "https://www.youthdaily.co.kr/news/article.html?no=231900",
-    "https://www.koreaherald.com/article/10986186"
+    "https://www.koreaherald.com/article/10986186",
+    "https://m.sports.naver.com/basketball/article/065/0000307208",
+    "https://www.news1.kr/sports/soccer/6405565",
+    "https://www.mediapen.com/news/view/1148499",
+    "http://www.4th.kr/news/articleView.html?idxno=2125370",
+    "https://www.inthenews.co.kr/news/article.html?no=96660",
+    "https://news.tvchosun.com/site/data/html_dir/2027/01/02/2027010290032.html"
    ],
    "seen_titles": [
-    "헝가리,환경·인허가규제확대...SK온이반차이어코마롬공장도대상",
-    "롯데,미래사업투자결실…바이오·AI성과가시화",
-    "롯데그룹,이머시브커머스·바이오등신사업포트폴리오재편",
-    "롯데,AI·바이오·첨단소재신사업고도화",
-    "비트코인대박에집까지샀던서동주…어쩌다'서반꿀'신세",
-    "새해벽두부터뛰는이재용·최태원·정의선…AI주도권확보'사활'",
     "[상생성장투게더코리아]기술경쟁넘어인재연대…재계,미래인력함...",
     "[혁신을일구는사람들42조형국한양티이씨대표]45년전기·소방기술...",
     "[상생성장투게더코리아]AI·로봇대응…재계,국경·업종넘는'초동맹...",
@@ -3478,10 +3472,16 @@
     "SK,노조위원장4억위로금·재고용…보수누락공시엔안무인서명(2부...",
     "휘발유가격33주째하락…경유43주만에1700원대진입",
     "SK하이닉스,2028년서린빌딩입주추진…전략·재무·영업등주요부서...",
-    "SKhynixCEOwarnsagainstcomplacencyasAImemoryraceheatsup"
+    "SKhynixCEOwarnsagainstcomplacencyasAImemoryraceheatsup",
+    "양동근감독의정관장수비예찬“모든팀이추구하는수비”",
+    "'세르지우호'제주SKFC,국대출신미드필더김동현영입",
+    "휘발유공급가상한해제…전국평균가ℓ당20원추가하락전망",
+    "곽노정\"AI보다빠른변화\"…SK하이닉스체질전환",
+    "[2027신년사]최태원SK회장“AI더하는수준넘어기업작동원리다...",
+    "SK하이닉스,그룹본사에전략·영업집결…강남엔신사옥추진"
    ],
    "initialized": true,
-   "last_run": "2027-01-02T10:45:23.425277+09:00"
+   "last_run": "2027-01-02T10:50:25.357422+09:00"
   }
  },
  "press_names": {
