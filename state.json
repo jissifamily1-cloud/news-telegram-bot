@@ -4,18 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2027-01-02T09:45:25.177463+09:00",
-     "흔든 골망 새해엔 FC서울 서울맨 바이시클킥으로 이건희"
-    ],
-    [
-     "2027-01-02T09:45:25.177463+09:00",
-     "통신 1년 승부수는 합친 올해 만에 SKT 정재헌"
-    ],
-    [
-     "2027-01-02T09:45:25.177463+09:00",
-     "Simply LG 고객 완성한 유플러스 행사 1주년 아이디어로"
-    ],
-    [
      "2027-01-02T09:50:34.810570+09:00",
      "코스피 새해부터 날벼락 초비상"
     ],
@@ -330,13 +318,21 @@
     [
      "2027-01-02T15:40:45.734096+09:00",
      "영국 줄이는 이동하나 무게중심 비중 블루웨일 엔비디아 투자"
+    ],
+    [
+     "2027-01-02T15:45:25.344210+09:00",
+     "리스크 데이터센터 증설에 삼전닉스 경고등 40GW"
+    ],
+    [
+     "2027-01-02T15:45:25.344210+09:00",
+     "주요정책 대도약 중단없이 이상일 시장 용인"
+    ],
+    [
+     "2027-01-02T15:45:25.344210+09:00",
+     "의원 늑장 공시 엔비디아 467억 매도 하락"
     ]
    ],
    "seen_urls": [
-    "https://mhnse.com/news/articleView.html?idxno=1760198",
-    "https://view.asiae.co.kr/article/2026123115162993356",
-    "https://daily.hankooki.com/news/articleView.html?idxno=1440686",
-    "https://www.todayeconomic.com/news/article.html?no=33538",
     "https://sports.donga.com/sports/article/all/20261230/135290585/1",
     "https://www.fntimes.com/html/view.php?ud=2026123017392215605e6e69892f_18",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519721",
@@ -1832,13 +1828,13 @@
     "http://www.hansbiz.co.kr/news/articleView.html?idxno=900598",
     "https://www.interfootball.co.kr/news/articleView.html?idxno=701977",
     "https://www.sportsseoul.com/news/read/1660176",
-    "https://www.jemin.com/news/articleView.html?idxno=856906"
+    "https://www.jemin.com/news/articleView.html?idxno=856906",
+    "https://www.newstnt.com/news/articleView.html?idxno=736753",
+    "https://www.pennmike.com/news/articleView.html?idxno=135841",
+    "https://www.onews.tv/news/articleView.html?idxno=295064",
+    "http://www.hansbiz.co.kr/news/articleView.html?idxno=900601"
    ],
    "seen_titles": [
-    "최주환,내년에도키움유니폼입는다...구단관계자,\"선수측과이야...",
-    "[신년사]이상일시장“새해10월‘용인산HBM’첫수출…150만광역시...",
-    "LS전선,전력인프라선제투자결실…매출10조원성큼",
-    "주가는고점서반토막,판은뒤집히는중…삼성전자'HBM1위탈환'시나...",
     "한대화역전포부터김도영마지막만루포까지…잠실야구장명장면10선...",
     "AX수장상무→부사장격상…외부수혈로역량'강화'[2027금융권조직...",
     "AI반도체국산화속도내는중국…한미반도체·원익IPS영향은?",
@@ -3334,10 +3330,14 @@
     "[신년사]최태원\"AI시대,기업의작동원리부터바꿔라\"",
     "[오피셜]충남아산에'천군만마가돌아왔다...이은범군전역-김정현임...",
     "새해첫날‘충격비보’울산HD와겨룬브라질FW훈련중머리부상,2...",
-    "엔비디아비중줄이는영국블루웨일…AI투자무게중심이동하나"
+    "엔비디아비중줄이는영국블루웨일…AI투자무게중심이동하나",
+    "[신년사]SK텔레콤정재헌CEO\"'따뜻한패기'로AI기회를결실로\"",
+    "[재계핫이슈]삼전닉스새리스크…美AI데이터센터40GW증설에경고등",
+    "[2027년신년사]이상일시장\"주요정책중단없이추진'용인대도약'속...",
+    "[단독]美의원,엔비디아최대467억매도…24%하락뒤늑장공시"
    ],
    "initialized": true,
-   "last_run": "2027-01-02T15:40:45.734096+09:00"
+   "last_run": "2027-01-02T15:45:25.344210+09:00"
   }
  },
  "press_names": {
