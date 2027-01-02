@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2027-01-02T14:15:36.366617+09:00",
-     "중요 상승기간이 국제유가 하나증권 전쟁보단"
-    ],
-    [
      "2027-01-02T14:25:19.900860+09:00",
      "삼전닉스 6억 넘게 출렁일 됐다 숨은 넣었으면 1억"
     ],
@@ -230,10 +226,13 @@
     [
      "2027-01-02T19:47:38.492226+09:00",
      "반도체 접합 참여 SK하이닉스 명지대 연구 기술"
+    ],
+    [
+     "2027-01-02T20:20:26.465136+09:00",
+     "하이닉스 다시 달렸다 실적에 코스피 2분기 갈까 삼성전자"
     ]
    ],
    "seen_urls": [
-    "https://www.businesskorea.co.kr/news/articleView.html?idxno=285087",
     "https://www.discoverynews.kr/news/articleView.html?idxno=1111414",
     "https://www.yna.co.kr/view/AKR20261231123500003?input=1195m",
     "https://www.sedaily.com/article/20133202",
@@ -1732,10 +1731,10 @@
     "http://www.biztribune.co.kr/news/articleView.html?idxno=365456",
     "https://www.etnews.com/20270102000041",
     "http://www.biztribune.co.kr/news/articleView.html?idxno=365457",
-    "https://www.naeil.com/news/read/614326"
+    "https://www.naeil.com/news/read/614326",
+    "https://www.newsis.com/view/NISX20270102_0003932686"
    ],
    "seen_titles": [
-    "삼성전자2배,하이닉스3배간다?…증권가의새해전망",
     "\"AI로돈버는기업이승자…자본쟁탈전더격화\"",
     "KT이음큐브,KTX조회부터결제·발권까지한번에가능",
     "[송년기획-대구의왕]'스포츠도시,대구'최다관중과객단가1위,그리...",
@@ -3234,10 +3233,11 @@
     "[2027신년사]정재헌SKTCEO\"'따뜻한패기'와'원팀'정신으로새로운...",
     "외국인'232조'매도폭탄버티다무너진코스피…새해증시버팀목될...",
     "[2027신년사]김성수SK브로드밴드사장\"창립30주년저력위에새로운...",
-    "명지대,SK하이닉스반도체접합기술연구참여"
+    "명지대,SK하이닉스반도체접합기술연구참여",
+    "코스피8000다시갈까…2분기삼성전자·하이닉스실적에달렸다"
    ],
    "initialized": true,
-   "last_run": "2027-01-02T20:15:32.805960+09:00"
+   "last_run": "2027-01-02T20:20:26.465136+09:00"
   }
  },
  "press_names": {
