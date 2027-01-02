@@ -330,11 +330,13 @@
     [
      "2027-01-02T15:45:25.344210+09:00",
      "의원 늑장 공시 엔비디아 467억 매도 하락"
+    ],
+    [
+     "2027-01-02T15:50:25.374103+09:00",
+     "가격 720억 기반 마이크론 메모리 장기 확보 공급계약 달러 둔화에"
     ]
    ],
    "seen_urls": [
-    "https://sports.donga.com/sports/article/all/20261230/135290585/1",
-    "https://www.fntimes.com/html/view.php?ud=2026123017392215605e6e69892f_18",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519721",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519720",
     "http://www.srtimes.kr/news/articleView.html?idxno=221792",
@@ -1832,11 +1834,11 @@
     "https://www.newstnt.com/news/articleView.html?idxno=736753",
     "https://www.pennmike.com/news/articleView.html?idxno=135841",
     "https://www.onews.tv/news/articleView.html?idxno=295064",
-    "http://www.hansbiz.co.kr/news/articleView.html?idxno=900601"
+    "http://www.hansbiz.co.kr/news/articleView.html?idxno=900601",
+    "https://www.starnewskorea.com/sports/2027/01/02/2027010212110542206",
+    "https://www.jemin.com/news/articleView.html?idxno=856907"
    ],
    "seen_titles": [
-    "한대화역전포부터김도영마지막만루포까지…잠실야구장명장면10선...",
-    "AX수장상무→부사장격상…외부수혈로역량'강화'[2027금융권조직...",
     "AI반도체국산화속도내는중국…한미반도체·원익IPS영향은?",
     "변동성커진증권시장…키움증권·한국금융지주실적변수부상",
     "SK하닉,일본반도체공장신설說…끊이지않는까닭은",
@@ -3334,10 +3336,12 @@
     "[신년사]SK텔레콤정재헌CEO\"'따뜻한패기'로AI기회를결실로\"",
     "[재계핫이슈]삼전닉스새리스크…美AI데이터센터40GW증설에경고등",
     "[2027년신년사]이상일시장\"주요정책중단없이추진'용인대도약'속...",
-    "[단독]美의원,엔비디아최대467억매도…24%하락뒤늑장공시"
+    "[단독]美의원,엔비디아최대467억매도…24%하락뒤늑장공시",
+    "'홈2G연속매진'화력폭발한소노,공동4위도약!KCC2연패[고양현...",
+    "마이크론,1,720억달러공급계약기반확보…메모리가격둔화에장기..."
    ],
    "initialized": true,
-   "last_run": "2027-01-02T15:45:25.344210+09:00"
+   "last_run": "2027-01-02T15:50:25.374103+09:00"
   }
  },
  "press_names": {
