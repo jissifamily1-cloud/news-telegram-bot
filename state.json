@@ -4,30 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2027-01-02T10:05:21.327301+09:00",
-     "일상 정치 청년이 전남광주 바라는 안전한 일자리 소통하는"
-    ],
-    [
-     "2027-01-02T10:05:21.327301+09:00",
-     "엠플러스 공백 포석 CB 확대 수주 대응 한도"
-    ],
-    [
-     "2027-01-02T10:05:21.327301+09:00",
-     "이끈 많이 6억원 아파트값 지역 돌파 전국 올랐다 서울보다"
-    ],
-    [
-     "2027-01-02T10:05:21.327301+09:00",
-     "글로벌 확장 새해 출격 K바이오 승부수 JP모건"
-    ],
-    [
-     "2027-01-02T10:05:21.327301+09:00",
-     "메가프로젝트 투입 9조 내는 속도"
-    ],
-    [
-     "2027-01-02T10:05:21.327301+09:00",
-     "주주환원은 분기 영업익 100조 삼성전자"
-    ],
-    [
      "2027-01-02T10:15:24.314224+09:00",
      "Closure Market at Hynix Quoted Linked Is Contract During"
     ],
@@ -334,11 +310,13 @@
     [
      "2027-01-02T16:05:21.289628+09:00",
      "관중 20점 도약 4위 공동 앞에서 만원 KCC 완파 소노"
+    ],
+    [
+     "2027-01-02T16:10:46.612617+09:00",
+     "Memory Price Turning Growth Point DRAM Supercycle"
     ]
    ],
    "seen_urls": [
-    "https://sports.khan.co.kr/article/202612311525003?pt=nv",
-    "https://www.niceeconomy.co.kr/news/articleView.html?idxno=92519",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519723",
     "http://www.4th.kr/news/articleView.html?idxno=2125325",
     "https://www.newsis.com/view/NISX20261231_0003930655",
@@ -1836,11 +1814,11 @@
     "https://www.businesskorea.co.kr/news/articleView.html?idxno=285128",
     "http://www.osen.co.kr/article/G1112931469",
     "https://www.koreaherald.com/article/10985135",
-    "https://www.newspim.com/news/view/20270102000123"
+    "https://www.newspim.com/news/view/20270102000123",
+    "https://www.jejumaeil.net/news/articleView.html?idxno=408293",
+    "https://www.businesskorea.co.kr/news/articleView.html?idxno=285129"
    ],
    "seen_titles": [
-    "김보경은은퇴,기성용은FA…‘런던동메달신화’의그들,그라운드에...",
-    "SK하이닉스청소년인공지능교육,연인원8785명참여",
     "SK하이닉스도저평가분석…반도체株새해반등할까",
     "美합작공장홀로서기나선K배터리…위기?기회?",
     "\"내년코스피7000회복기대…반도체·전력·건설·로봇주목하라\"",
@@ -3338,10 +3316,12 @@
     "[WeeklyITReport]메모리슈퍼사이클의변곡점:DRAM상승세둔화와NAN...",
     "부천FC1995,U-20대표팀출신조인정영입…젊은수비진에빌드업능력...",
     "Istherestillsuchathingasasafeasset?[HumanityinTech]",
-    "[AI상보]소노,만원관중앞에서KCC20점차완파…공동4위도약"
+    "[AI상보]소노,만원관중앞에서KCC20점차완파…공동4위도약",
+    "제주SK,국가대표미드필더김동현영입…중원재편",
+    "[WeeklyITReport]MemorySupercycle'sTurningPoint:DRAMPriceGrow"
    ],
    "initialized": true,
-   "last_run": "2027-01-02T16:05:21.289628+09:00"
+   "last_run": "2027-01-02T16:10:46.612617+09:00"
   }
  },
  "press_names": {
