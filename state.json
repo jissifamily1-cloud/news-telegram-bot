@@ -462,13 +462,17 @@
     [
      "2027-01-02T10:30:50.686927+09:00",
      "옮긴다 주요 본사로 부서 SK하이닉스"
+    ],
+    [
+     "2027-01-02T10:40:23.082218+09:00",
+     "눈여겨봤다 김동현 코스타의 벤투호 선택은 새해 시절부터"
+    ],
+    [
+     "2027-01-02T10:40:23.082218+09:00",
+     "2부 안무인 노조위원장 누락 공시엔 보수 재고용 위로금 서명 4억"
     ]
    ],
    "seen_urls": [
-    "https://biz.chosun.com/industry/company/2026/12/31/4JAB6GZOAJCKBMIRUPET72ANIU/",
-    "https://www.econovill.com/news/articleView.html?idxno=763037",
-    "https://www.koreaittimes.com/news/articleView.html?idxno=160717",
-    "https://www.koreaittimes.com/news/articleView.html?idxno=160716",
     "https://www.tokenpost.kr/news/blockchain/462796",
     "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/31/2026123180069.html",
     "http://www.newstomato.com/ReadNews.aspx?no=1325825&inflow=N",
@@ -1964,13 +1968,13 @@
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519935",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519932",
     "http://www.smedaily.co.kr/news/articleView.html?idxno=368345",
-    "https://biz.sbs.co.kr/article_hub/20000356285?division=NAVER"
+    "https://biz.sbs.co.kr/article_hub/20000356285?division=NAVER",
+    "https://biz.newdaily.co.kr/site/data/html/2027/01/02/2027010250017.html",
+    "https://www.mediafine.co.kr/news/articleView.html?idxno=97876",
+    "https://www.edaily.co.kr/News/Read?newsId=01285766648593784&mediaCodeNo=257",
+    "https://www.the-today.com/news/articleView.html?idxno=96036"
    ],
    "seen_titles": [
-    "샤힌프로젝트가동지연에엇갈린희비…한숨돌린석화업계,투자비...",
-    "[반도체정산④]젠슨황방한부터사임·복귀까지…韓,기회와변수는...",
-    "SKhynixCommitsOverKRW21TrilliontoASMLLithographyEquipmentasA",
-    "SK하이닉스,ASML노광장비에21조원투자…AI메모리생산기반확대",
     "[로빈후드온체인]유나이티드스테이츠오일펀드토큰13만달러어치가...",
     "[미리보는CES2027]올해도피지컬AI에쏠린눈…글로벌기술경쟁이...",
     "SK하닉,2028년서린빌딩입주…그룹핵심거점입성",
@@ -3466,10 +3470,14 @@
     "세노바메이트앞세운SK바이오팜…JP모건서성장성입증할까",
     "실적은우상향인데주가는제자리…KX하이텍재평가가능할까",
     "SK하이닉스주요부서그룹본사로옮긴다",
-    "K바이오,새해JP모건콘퍼런스출격…글로벌확장전략공개"
+    "K바이오,새해JP모건콘퍼런스출격…글로벌확장전략공개",
+    "이란전재점화세계경제초긴장…증시또블랙먼데이오나[트럼프공...",
+    "FC서울,공격수이건희영입…K리그12연패도전전력강화",
+    "‘벤투호’시절부터눈여겨봤다…코스타의새해첫선택은김동현",
+    "SK,노조위원장4억위로금·재고용…보수누락공시엔안무인서명(2부..."
    ],
    "initialized": true,
-   "last_run": "2027-01-02T10:35:33.853427+09:00"
+   "last_run": "2027-01-02T10:40:23.082218+09:00"
   }
  },
  "press_names": {
