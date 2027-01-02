@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2027-01-02T07:45:25.491127+09:00",
-     "김민석 탄핵 걸린 제미나이에 논리 물었다가"
-    ],
-    [
      "2027-01-02T07:55:37.225238+09:00",
      "최태원 플라이휠 이끄는 성장 돌려야 상득익창"
     ],
@@ -390,11 +386,13 @@
     [
      "2027-01-02T13:45:24.725089+09:00",
      "떠나고 SK의 달라진 중심축 입성 SK이노베이션 하이닉스"
+    ],
+    [
+     "2027-01-02T13:50:24.913542+09:00",
+     "서린빌딩 입성 신사옥 강남엔 SK하이닉스 심장부"
     ]
    ],
    "seen_urls": [
-    "https://daily.hankooki.com/news/articleView.html?idxno=1440656",
-    "https://www.edaily.co.kr/News/Read?newsId=02997926645684096&mediaCodeNo=257",
     "https://www.edaily.co.kr/News/Read?newsId=02991366645684096&mediaCodeNo=257",
     "https://www.tournews21.com/news/articleView.html?idxno=151475",
     "https://www.hankyung.com/article/202612313602v",
@@ -1892,11 +1890,11 @@
     "https://news.jtbc.co.kr/article/NB12335941?influxDiv=NAVER",
     "https://www.nocutnews.co.kr/news/6630203",
     "https://www.webeconomy.co.kr/news/articleView.html?idxno=2436620",
-    "https://www.peoplewatch.co.kr/article/view/ppw202701020002"
+    "https://www.peoplewatch.co.kr/article/view/ppw202701020002",
+    "https://economist.co.kr/article/view/ecn202701020006",
+    "https://www.ziksir.com/news/articleView.html?idxno=159300"
    ],
    "seen_titles": [
-    "HBM다음주자는'3DD램'…2029년상용화전망",
-    "개인'삼전닉스'사고‘셀트리온’팔고…외국인과정반대행보",
     "10조양극재계약이1.6조‘뚝’…K배터리,삼원계줄이고LFP속도전",
     "[송년특집]투어코리아뉴스가선정한이상일시장의2026년핵심키워드...",
     "하이닉스공사현장서월747만원벌었다…내역보니'깜짝'[이거봤어...",
@@ -3394,10 +3392,12 @@
     "\"AI보다더빨리변해야\"...SK하이닉스곽노정,새해화두는'속도'",
     "두산박정원\"적기투자와실행으로AI시대주도권확보\"",
     "[신년사]곽노정SK하이닉스사장\"AI시대,우리의성장방식도달라져...",
-    "SK이노베이션떠나고하이닉스입성…달라진SK의중심축"
+    "SK이노베이션떠나고하이닉스입성…달라진SK의중심축",
+    "SK이노베이션비운서린빌딩…하이닉스전략·영업조직모인다",
+    "SK하이닉스,그룹심장부서린빌딩입성…강남엔신사옥추진"
    ],
    "initialized": true,
-   "last_run": "2027-01-02T13:45:24.725089+09:00"
+   "last_run": "2027-01-02T13:50:24.913542+09:00"
   }
  },
  "press_names": {
