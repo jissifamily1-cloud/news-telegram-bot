@@ -486,13 +486,13 @@
     [
      "2027-01-02T11:15:27.880292+09:00",
      "리마스터드 스포 서재응이 돌아본 이종범 타임머신 한국시리즈"
+    ],
+    [
+     "2027-01-02T11:20:45.363117+09:00",
+     "본격 AI의 2027년 결합이 CEO 통신과 SK텔레콤 사업화 경쟁력 정재헌"
     ]
    ],
    "seen_urls": [
-    "https://biz.sbs.co.kr/article_hub/20000356033?division=NAVER",
-    "http://www.dailypop.kr/news/articleView.html?idxno=106490",
-    "https://www.sisaon.co.kr/news/articleView.html?idxno=207397",
-    "https://www.yna.co.kr/view/AKR20261231091500007?input=1195m",
     "https://news.einfomax.co.kr/news/articleView.html?idxno=4452112",
     "http://www.hansbiz.co.kr/news/articleView.html?idxno=900276",
     "https://www.bloter.net/news/articleView.html?idxno=682921",
@@ -1988,13 +1988,13 @@
     "https://www.newspim.com/news/view/20270102000047",
     "https://news.dealsitetv.com/articles/180814",
     "https://www.dt.co.kr/article/12103444",
-    "https://www.kukinews.com/article/view/kuk202701020005?mtm_campaign=naver"
+    "https://www.kukinews.com/article/view/kuk202701020005?mtm_campaign=naver",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008920171&plink=ORI&cooper=NAVER",
+    "https://www.joongangenews.com/news/articleView.html?idxno=574654",
+    "https://www.shinailbo.co.kr/news/articleView.html?idxno=5101571",
+    "https://www.e-science.co.kr/news/articleView.html?idxno=143618"
    ],
    "seen_titles": [
-    "서울집값,대세하락장진입했을까?[직설]",
-    "동부건설,SK하이닉스용인2기팹부속시설·변전소공사3213억원수주",
-    "SA전국망가동한달…통신3사,5G경쟁2라운드",
-    "K리그1서울,대전서뛴베테랑공격자원김현욱영입",
     "LG전자,4분기에흑자전환하나…\"냉각·로봇신사업기대\"",
     "美배터리규제,양극재가분리막일감가른다",
     "K배터리소재,하이니켈넘어LFP로…中의존도낮춘다",
@@ -3490,10 +3490,14 @@
     "[프로축구]대표팀시절부터눈여겨봤다…제주코스타감독의첫선택은...",
     "[신년사][2027]곽노정SK하이닉스사장\"AI보다빠르게변해야\"",
     "美칩통제·중국차금지에‘미중격랑’…한국산업계불똥",
-    "이종범·서재응이돌아본한국시리즈…‘스포타임머신AI리마스터드-프..."
+    "이종범·서재응이돌아본한국시리즈…‘스포타임머신AI리마스터드-프...",
+    "제주,코스타감독과대표팀서만났던MF김동현영입",
+    "곽노정SK하이닉스사장\"AI가세상바꾸는속도보다빨라야\"",
+    "[2027신년사]SK하이닉스곽노정\"AI보다더빠르게변해야\"",
+    "정재헌SK텔레콤CEO,통신과AI의결합이경쟁력…2027년AI사업화본격..."
    ],
    "initialized": true,
-   "last_run": "2027-01-02T11:15:27.880292+09:00"
+   "last_run": "2027-01-02T11:20:45.363117+09:00"
   }
  },
  "press_names": {
