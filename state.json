@@ -134,12 +134,21 @@
     [
      "2027-01-03T00:25:21.717476+09:00",
      "순매수 주식 순매도 속슬 TOP50 급감"
+    ],
+    [
+     "2027-01-03T00:30:34.787772+09:00",
+     "핵심 부서 이전 서린빌딩 변화 위상 SK하이닉스"
+    ],
+    [
+     "2027-01-03T00:30:34.787772+09:00",
+     "7만 이웃에게 건넨 SK이노베이션 시간 6800명이"
+    ],
+    [
+     "2027-01-03T00:30:34.787772+09:00",
+     "디지털 보호까지 새해 비서부터 달라지는 개인정보 생활"
     ]
    ],
    "seen_urls": [
-    "https://www.joongang.co.kr/article/25492505",
-    "https://biz.chosun.com/it-science/ict/2026/12/31/3SUB5DGLJFBE7GHN7C7WTYFV7I/",
-    "http://www.srtimes.kr/news/articleView.html?idxno=221832",
     "https://www.koreajoongangdaily.com/business/4000-to-9300-brokerages-sharply-divided-over-kospis-2027-outlook/13049360",
     "https://www.joongangenews.com/news/articleView.html?idxno=574618",
     "https://www.jnilbo.com/news/articleView.html?idxno=90000101782",
@@ -1636,12 +1645,12 @@
     "https://www.kjdaily.com/article.php?aid=1798902608696890276",
     "https://www.kjdaily.com/article.php?aid=1798902550696888276",
     "https://www.kjdaily.com/article.php?aid=1798902554696881276",
-    "https://www.kjdaily.com/article.php?aid=1798903188696895276"
+    "https://www.kjdaily.com/article.php?aid=1798903188696895276",
+    "https://www.kjdaily.com/article.php?aid=1798903596696885276",
+    "https://www.s-journal.co.kr/news/articleView.html?idxno=46988",
+    "https://www.smartbizn.com/news/articleView.html?idxno=164035"
    ],
    "seen_titles": [
-    "[병오년을관통한10대뉴스-항공·방산]'메가캐리어'출범부터K-방산...",
-    "목표가하향리포트50%급증…반도체·車‘희비’",
-    "탄탄한현금창출력에성장성갖춰…렌털업계지각변동‘촉각’[시그...",
     "[단독]SK네트웍스,SK인텔릭스매각추진[시그널]",
     "한국경제에던지는묵직한[최태원의질문]",
     "김보라안성시장,반도체소부장특화단지조성본격화...내년상반기협...",
@@ -3138,10 +3147,13 @@
     "보안·AIETF강세…원유ETN7종목두배",
     "코스피200ETF거래급증…반도체도13배",
     "광통신·보안주강세…반도체장비주도약진",
-    "美주식TOP50순매수급감…속슬순매도"
+    "美주식TOP50순매수급감…속슬순매도",
+    "SK하이닉스핵심부서서린빌딩이전…그룹내위상변화",
+    "SK이노베이션6800명이이웃에게건넨7만시간",
+    "새해달라지는디지털생활···AI비서부터개인정보보호까지"
    ],
    "initialized": true,
-   "last_run": "2027-01-03T00:25:21.717476+09:00"
+   "last_run": "2027-01-03T00:30:34.787772+09:00"
   }
  },
  "press_names": {
