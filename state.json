@@ -325,8 +325,6 @@
     ]
    ],
    "seen_urls": [
-    "https://biz.newdaily.co.kr/site/data/html/2026/12/31/2026123150055.html",
-    "https://www.smarttoday.co.kr/ko-kr/articles/115008",
     "https://www.newsworks.co.kr/news/articleView.html?idxno=908799",
     "https://www.ftimes.kr/news/articleView.html?idxno=41998",
     "https://www.sisajournal-e.com/news/articleView.html?idxno=426149",
@@ -1824,11 +1822,11 @@
     "https://www.etnews.com/20261230000332",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519955",
     "https://www.mediapen.com/news/view/1148516",
-    "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202701020022&t=NN"
+    "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202701020022&t=NN",
+    "https://m.sports.naver.com/basketball/article/065/0000307223",
+    "https://www.greened.kr/news/articleView.html?idxno=359285"
    ],
    "seen_titles": [
-    "'반도체착시'갇힌새,韓제조업위기골더깊어져…'차이나웨이브...",
-    "[2026코스피]삼성전기시총35위→8위'껑충'…조선·방산·원전주는...",
     "[2027이렇게바뀐다-AI]구독료없는'모두의AI'…데이터센터특별법...",
     "김주원310억계약에치솟은KBO유격수몸값…SSG박성한은얼마받을...",
     "보름새10조줄어든공급계약···배터리소재사,증설'제동'",
@@ -3326,10 +3324,12 @@
     "[ET시선]반도체공급망재정비의시간",
     "NHN,200억적자딛고AI로반전…GPU사업이바꾼기업가치",
     "초격차CDMO부터비만·AI까지…K제약·바이오,JP모건승부수",
-    "곽노정SK하이닉스사장\"AI보다더빠르게변화해야\""
+    "곽노정SK하이닉스사장\"AI보다더빠르게변화해야\"",
+    "[기록]‘방성윤과공동2위’이주영,1위김주성-오세근과1경기차",
+    "[신년사]곽노정SK하이닉스CEO\"고객맞춤형통합AI메모리역량확보..."
    ],
    "initialized": true,
-   "last_run": "2027-01-02T15:20:28.975755+09:00"
+   "last_run": "2027-01-02T15:25:20.195009+09:00"
   }
  },
  "press_names": {
