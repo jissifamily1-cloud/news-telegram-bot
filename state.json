@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2027-01-02T11:10:24.680174+09:00",
-     "위상 SK하이닉스 입주한다 핵심 2028년 SK서린빌딩"
-    ],
-    [
      "2027-01-02T11:15:27.880292+09:00",
      "금지에 중국차 통제 미중 산업계 격랑 한국 불똥"
     ],
@@ -294,17 +290,21 @@
     [
      "2027-01-02T17:00:37.981263+09:00",
      "시대의 우리 새로운 지도자상"
+    ],
+    [
+     "2027-01-02T17:10:24.993287+09:00",
+     "하루 정유사 다시 받나 규제 돌린 가격 만에 휘발유"
+    ],
+    [
+     "2027-01-02T17:10:24.993287+09:00",
+     "5만t 1단계 공급 공업용수 하루 시작 용인반도체클러스터"
+    ],
+    [
+     "2027-01-02T17:10:24.993287+09:00",
+     "수급상황 점검회의 긴급 차관 산업통상부 주재 자원"
     ]
    ],
    "seen_urls": [
-    "https://www.smarttoday.co.kr/ko-kr/articles/114999",
-    "https://www.mt.co.kr/policy/2026/12/31/2026123114470989090",
-    "https://www.shinailbo.co.kr/news/articleView.html?idxno=5101260",
-    "https://biz.sbs.co.kr/article_hub/20000356109?division=NAVER",
-    "https://www.joongangenews.com/news/articleView.html?idxno=574598",
-    "https://www.veritas-a.com/news/articleView.html?idxno=645809",
-    "https://biz.sbs.co.kr/article_hub/20000356111?division=NAVER",
-    "https://www.hankyung.com/article/2026123127781",
     "https://www.dizzotv.com/site/data/html_dir/2026/12/31/2026123180058.html",
     "https://www.newstnt.com/news/articleView.html?idxno=736673",
     "http://coinreaders.com/282252",
@@ -1796,14 +1796,17 @@
     "https://isplus.com/article/view/isp202701020036",
     "https://biz.newdaily.co.kr/site/data/html/2027/01/02/2027010250046.html",
     "https://www.ngonews.kr/news/articleView.html?idxno=247804",
-    "https://www.kukinews.com/article/view/kuk202701020011?mtm_campaign=naver"
+    "https://www.kukinews.com/article/view/kuk202701020011?mtm_campaign=naver",
+    "https://www.hidomin.com/news/articleView.html?idxno=736275",
+    "https://www.newspim.com/news/view/20270101000209",
+    "https://www.newsis.com/view/NISI20270102_0002340928",
+    "https://www.newsis.com/view/NISI20270102_0002340926",
+    "https://www.newsis.com/view/NISI20270102_0002340927",
+    "https://www.dailian.co.kr/news/view/1734918/?sc=Naver",
+    "https://www.newspim.com/news/view/20270101000208",
+    "https://www.newsis.com/view/NISI20270102_0002340925"
    ],
    "seen_titles": [
-    "티맵매각나선SK스퀘어김정규,日반도체기술기업에주목한까닭[송...",
-    "공장만짓는게아니다…1448만㎡에'반도체도시'들어선다",
-    "잡플래닛,기업리뷰1000만건분석…직장인'식대'·기업'AI역량'주목",
-    "국내증시다시날아오를까?\"2027년변곡점은2분기\"[오후장체크포인...",
-    "2027년재계키워드는'AI실전'…4대그룹총수,미래먹거리선점나선...",
     "[단독][2027정시]채용형계약학과수시이월14명'축소'..연대시스템...",
     "챗봇때와는차원이다르다30년차엔지니어\"AI보안의현실\"[셀럽의...",
     "'반도체달러'에1280원갈수도vs하반기1400~1500원'유턴'가능성",
@@ -3298,10 +3301,15 @@
     "\"괜찮아,실수해도\"강혁감독의믿음에2.9초남기고화답한슈퍼루키...",
     "휘발유최고가격제해제하루만에원점으로…정부\"재도입검토\"[이...",
     "우리시대의새로운지도자상",
-    "슈퍼루키넘어이제는‘대구슈퍼스타’…이주영위닝샷가스공사4연..."
+    "슈퍼루키넘어이제는‘대구슈퍼스타’…이주영위닝샷가스공사4연...",
+    "[프로농구]'슈퍼루키'이주영데뷔후9경기연속두자릿수득점...한...",
+    "[신년사]이상일용인시장\"새해에도새역사\"…반도체·교통망확충에...",
+    "산업통상부차관주재자원수급상황긴급점검회의",
+    "숨돌린지하루만에…정유사,휘발유가격규제다시받나",
+    "용인반도체클러스터1단계공업용수공급시작…하루최대26.5만t"
    ],
    "initialized": true,
-   "last_run": "2027-01-02T17:05:40.739807+09:00"
+   "last_run": "2027-01-02T17:10:24.993287+09:00"
   }
  },
  "press_names": {
