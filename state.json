@@ -314,11 +314,13 @@
     [
      "2027-01-02T16:15:24.905017+09:00",
      "줄이고 정유의 석화 새해 손실 막고 공장 고단한"
+    ],
+    [
+     "2027-01-02T16:20:24.900615+09:00",
+     "휘발유 하루만 원유 1월 예정대로 물량 정부 해제"
     ]
    ],
    "seen_urls": [
-    "http://www.4th.kr/news/articleView.html?idxno=2125325",
-    "https://www.newsis.com/view/NISX20261231_0003930655",
     "https://www.businesspost.co.kr/BP?command=article_view&num=455701",
     "https://www.delighti.co.kr/news/articleView.html?idxno=127689",
     "https://www.bloter.net/news/articleView.html?idxno=682950",
@@ -1816,11 +1818,11 @@
     "https://www.newspim.com/news/view/20270102000123",
     "https://www.jejumaeil.net/news/articleView.html?idxno=408293",
     "https://www.businesskorea.co.kr/news/articleView.html?idxno=285129",
-    "http://www.hansbiz.co.kr/news/articleView.html?idxno=900607"
+    "http://www.hansbiz.co.kr/news/articleView.html?idxno=900607",
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519971",
+    "https://www.edaily.co.kr/News/Read?newsId=01459606648593784&mediaCodeNo=257"
    ],
    "seen_titles": [
-    "美합작공장홀로서기나선K배터리…위기?기회?",
-    "\"내년코스피7000회복기대…반도체·전력·건설·로봇주목하라\"",
     "SK새주주환원책에'SK하이닉스초호황'반영될까,최태원'손크기'좌...",
     "대신증권\"새해초코스피는반도체실적회복기대와미중갈등향방에...",
     "[단독]창원기전,엘에스이지분먼저샀다…3000억반도체빅딜",
@@ -3318,10 +3320,12 @@
     "[AI상보]소노,만원관중앞에서KCC20점차완파…공동4위도약",
     "제주SK,국가대표미드필더김동현영입…중원재편",
     "[WeeklyITReport]MemorySupercycle'sTurningPoint:DRAMPriceGrow",
-    "공장줄이고손실막고…석화·정유의고단한새해"
+    "공장줄이고손실막고…석화·정유의고단한새해",
+    "[신년사]곽노정SK하이닉스사장\"AI가세상바꾸는속도보다우리의변...",
+    "[美이란재공습]정부,1월원유물량예정대로...해제하루만\"휘발유최..."
    ],
    "initialized": true,
-   "last_run": "2027-01-02T16:15:24.905017+09:00"
+   "last_run": "2027-01-02T16:20:24.900615+09:00"
   }
  },
  "press_names": {
