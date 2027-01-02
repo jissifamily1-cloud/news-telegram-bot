@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2027-01-02T07:55:37.225238+09:00",
-     "최태원 플라이휠 이끄는 성장 돌려야 상득익창"
-    ],
-    [
      "2027-01-02T08:05:22.681051+09:00",
      "연준 국채시장까지 월가가 금융충격 경고한 독립성 흔들리고 위기"
     ],
@@ -390,12 +386,13 @@
     [
      "2027-01-02T13:50:24.913542+09:00",
      "서린빌딩 입성 신사옥 강남엔 SK하이닉스 심장부"
+    ],
+    [
+     "2027-01-02T13:55:38.790139+09:00",
+     "기업 훼손 하나증권 이익까지 이란발 장기화하면 고유가"
     ]
    ],
    "seen_urls": [
-    "https://www.edaily.co.kr/News/Read?newsId=02991366645684096&mediaCodeNo=257",
-    "https://www.tournews21.com/news/articleView.html?idxno=151475",
-    "https://www.hankyung.com/article/202612313602v",
     "https://zdnet.co.kr/view/?no=20261231142400",
     "https://www.fntimes.com/html/view.php?ud=2026123114305027397de3572ddd_18",
     "https://www.segye.com/newsView/20261231510267?OutUrl=naver",
@@ -1892,12 +1889,12 @@
     "https://www.webeconomy.co.kr/news/articleView.html?idxno=2436620",
     "https://www.peoplewatch.co.kr/article/view/ppw202701020002",
     "https://economist.co.kr/article/view/ecn202701020006",
-    "https://www.ziksir.com/news/articleView.html?idxno=159300"
+    "https://www.ziksir.com/news/articleView.html?idxno=159300",
+    "https://www.g-enews.com/view.php?ud=202701021348029554923c501012_1",
+    "https://www.viva100.com/article/20270102500118",
+    "https://www.newspim.com/news/view/20270102000097"
    ],
    "seen_titles": [
-    "10조양극재계약이1.6조‘뚝’…K배터리,삼원계줄이고LFP속도전",
-    "[송년특집]투어코리아뉴스가선정한이상일시장의2026년핵심키워드...",
-    "하이닉스공사현장서월747만원벌었다…내역보니'깜짝'[이거봤어...",
     "'SK하이닉스협력사'BKM,CNS시스템즈특허분쟁법원으로",
     "[THECOMPASS]주성엔지니어링,반도체장비집중…차세대기술상용화...",
     "반토막난삼성전자·SK하이닉스…그래도내년엔반도체?",
@@ -3394,10 +3391,13 @@
     "[신년사]곽노정SK하이닉스사장\"AI시대,우리의성장방식도달라져...",
     "SK이노베이션떠나고하이닉스입성…달라진SK의중심축",
     "SK이노베이션비운서린빌딩…하이닉스전략·영업조직모인다",
-    "SK하이닉스,그룹심장부서린빌딩입성…강남엔신사옥추진"
+    "SK하이닉스,그룹심장부서린빌딩입성…강남엔신사옥추진",
+    "K-바이오,'2027JP모건헬스케어'총출동…글로벌파트너발굴가속",
+    "곽노정SK하이닉스대표“AI가세상을바꾸는속도보다더빨리변화해...",
+    "\"이란발고유가장기화하면기업이익까지훼손\"-하나증권"
    ],
    "initialized": true,
-   "last_run": "2027-01-02T13:50:24.913542+09:00"
+   "last_run": "2027-01-02T13:55:38.790139+09:00"
   }
  },
  "press_names": {
