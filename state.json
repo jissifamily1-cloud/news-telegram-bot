@@ -425,8 +425,6 @@
     ]
    ],
    "seen_urls": [
-    "https://www.newspim.com/news/view/20261231000320",
-    "https://www.m-i.kr/news/articleView.html?idxno=2037318",
     "https://www.mk.co.kr/article/12246902",
     "https://thetracker.co.kr/View.aspx?No=4381241",
     "https://www.onews.tv/news/articleView.html?idxno=295022",
@@ -1924,11 +1922,11 @@
     "https://www.bloter.net/news/articleView.html?idxno=683018",
     "https://www.newscj.com/news/articleView.html?idxno=3463038",
     "https://www.wikitree.co.kr/articles/1188421",
-    "https://www.cbci.co.kr/news/articleView.html?idxno=640355"
+    "https://www.cbci.co.kr/news/articleView.html?idxno=640355",
+    "https://www.nocutnews.co.kr/news/6630198",
+    "https://www.jnilbo.com/news/articleView.html?idxno=90000102518"
    ],
    "seen_titles": [
-    "AI투자에달라진증시판도…코스피반도체독주·코스닥바이오약화",
-    "이상일용인특례시장\"새해에도새역사\"…반도체·교통망확충속도",
     "핸드볼H리그남자부1라운드,박재용50세이브…이창우는44.44%최고효...",
     "[2026재계결산②]SK,반도체호황타고재무체력강화…미래사업재...",
     "롯데,신사업재편본격화…AI상거래·바이오·첨단소재사업확대",
@@ -3426,10 +3424,12 @@
     "에코프로비엠,10조수주신화가남긴씁쓸한성적표…올해반등조건은",
     "SK하이닉스,전략·영업조직그룹본사로…강남엔신사옥추진",
     "강원FC,서울출신23세미드필더박장한결영입…정확한킥으로중원폭...",
-    "파이오링크6%대약세·케이엔솔상승…데이터센터·액침냉각주종목별..."
+    "파이오링크6%대약세·케이엔솔상승…데이터센터·액침냉각주종목별...",
+    "SK하닉곽노정\"AI가세상바꾸는속도보다빨리변화해야\"",
+    "삼성·SK중국공장,미국반도체규제직접적용피했다…장비반입은..."
    ],
    "initialized": true,
-   "last_run": "2027-01-02T13:10:23.525047+09:00"
+   "last_run": "2027-01-02T13:15:24.908371+09:00"
   }
  },
  "press_names": {
