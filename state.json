@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2027-01-02T05:55:22.263444+09:00",
-     "국산 성적표 20년의 시장이 이후 신약 갈랐다 허가"
-    ],
-    [
      "2027-01-02T06:00:53.641336+09:00",
      "추가 반도체 시험대 긴축 코스피 반등 변수 연초"
     ],
@@ -510,11 +506,13 @@
     [
      "2027-01-02T11:45:25.155207+09:00",
      "TK 이재명 돔구장 패싱 공모 행정통합도 떨어져 매일신문 정부가"
+    ],
+    [
+     "2027-01-02T12:00:53.574455+09:00",
+     "세금 전세난 2027년 집값 가를 vs 팔고 버티고"
     ]
    ],
    "seen_urls": [
-    "http://www.breaknews.com/1265910",
-    "https://www.bzeronews.com/news/articleView.html?idxno=827539",
     "https://www.sisajournal-e.com/news/articleView.html?idxno=426139",
     "http://www.e-platform.net/news/articleView.html?idxno=108363",
     "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519669",
@@ -2012,11 +2010,11 @@
     "https://www.financialpost.co.kr/news/articleView.html?idxno=309986",
     "https://www.ppss.kr/news/articleView.html?idxno=329609",
     "https://www.mediatoday.co.kr/news/articleView.html?idxno=339494",
-    "http://www.kdfnews.com/news/articleView.html?idxno=193029"
+    "http://www.kdfnews.com/news/articleView.html?idxno=193029",
+    "https://daily.hankooki.com/news/articleView.html?idxno=1440879",
+    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519936"
    ],
    "seen_titles": [
-    "성수석시장,'동심개신'으로3조5,633억살림",
-    "[신년사]이장섭청주시장\"청주성장,시민행복으로\"…'메가성장'실행...",
     "8개월연속코스피순매도한외국인,LIGD&A·HMM은꾸준히담았다",
     "SK가스,내년1월국내LPG가격동결",
     "주택공급계획늘어도입주공백…수도권공급시차불가피",
@@ -3514,10 +3512,12 @@
     "삼전닉스,공장예외받았지만허가는해넘겼다…칩통제법발효",
     "[PPSS기획특집②·끝]외국인은262조팔고국민연금적립금은넉달새...",
     "이재명정부가TK패싱?매일신문\"돔구장공모또떨어져,행정통합도...",
-    "[신년사]SK하이닉스곽노정사장\"AI가세상을바꾸는속도보다우리의..."
+    "[신년사]SK하이닉스곽노정사장\"AI가세상을바꾸는속도보다우리의...",
+    "[신년사]곽노정SK하이닉스대표\"AI가바꾸는속도보다더빨리변해야...",
+    "[새해집값향방]'팔고'vs'버티고'…2027년집값가를세금·전세난"
    ],
    "initialized": true,
-   "last_run": "2027-01-02T11:55:19.120632+09:00"
+   "last_run": "2027-01-02T12:00:53.574455+09:00"
   }
  },
  "press_names": {
