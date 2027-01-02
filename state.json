@@ -4,10 +4,6 @@
   "-1004347147762": {
    "recent_sigs": [
     [
-     "2027-01-02T13:45:24.725089+09:00",
-     "떠나고 SK의 달라진 중심축 입성 SK이노베이션 하이닉스"
-    ],
-    [
      "2027-01-02T13:50:24.913542+09:00",
      "서린빌딩 입성 신사옥 강남엔 SK하이닉스 심장부"
     ],
@@ -246,11 +242,13 @@
     [
      "2027-01-02T19:40:27.096496+09:00",
      "정재헌 패기 정신으로 새로운 CEO SKT 따뜻한"
+    ],
+    [
+     "2027-01-02T19:45:25.101223+09:00",
+     "사장 김성수 위에 SK브로드밴드 창립 새로운 30주년 저력"
     ]
    ],
    "seen_urls": [
-    "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519758",
-    "https://www.job-post.co.kr/news/articleView.html?idxno=248971",
     "https://www.sportsseoul.com/news/read/1659982",
     "https://www.businesskorea.co.kr/news/articleView.html?idxno=285087",
     "https://www.discoverynews.kr/news/articleView.html?idxno=1111414",
@@ -1748,11 +1746,11 @@
     "https://www.newsis.com/view/NISX20270102_0003932683",
     "http://www.biztribune.co.kr/news/articleView.html?idxno=365455",
     "https://www.thedailypost.kr/news/articleView.html?idxno=118333",
-    "http://www.biztribune.co.kr/news/articleView.html?idxno=365456"
+    "http://www.biztribune.co.kr/news/articleView.html?idxno=365456",
+    "https://www.etnews.com/20270102000041",
+    "http://www.biztribune.co.kr/news/articleView.html?idxno=365457"
    ],
    "seen_titles": [
-    "환희와충격이공존한2026년증시…내년은어떨까[증시인사이트]",
-    "SK하이닉스,AI메모리사업영역확대…연산·공유·기억기술공개",
     "전남광주통합특별시,반도체유치로미래성장동력확보",
     "삼성전자2배,하이닉스3배간다?…증권가의새해전망",
     "\"AI로돈버는기업이승자…자본쟁탈전더격화\"",
@@ -3250,10 +3248,12 @@
     "\"4~5%대중금리시대온다\"…빚투도'100%현금보유'도경계",
     "[2027신년사]'거안사위'꺼낸곽노정…SK하이닉스,AI경쟁속위기대...",
     "[신년사]SK최태원회장'상득익창'내걸고SK계열사AI역량결집주...",
-    "[2027신년사]정재헌SKTCEO\"'따뜻한패기'와'원팀'정신으로새로운..."
+    "[2027신년사]정재헌SKTCEO\"'따뜻한패기'와'원팀'정신으로새로운...",
+    "외국인'232조'매도폭탄버티다무너진코스피…새해증시버팀목될...",
+    "[2027신년사]김성수SK브로드밴드사장\"창립30주년저력위에새로운..."
    ],
    "initialized": true,
-   "last_run": "2027-01-02T19:40:27.096496+09:00"
+   "last_run": "2027-01-02T19:45:25.101223+09:00"
   }
  },
  "press_names": {
